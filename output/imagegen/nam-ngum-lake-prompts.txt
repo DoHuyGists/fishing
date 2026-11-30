@@ -1,0 +1,22 @@
+# Nam Ngum Lake, Laos — fishing backgrounds
+
+Mode: built-in imagegen. Four time variants from the same day master.
+Final format: PNG, 1664 x 936 (16:9), centered crop without resampling; originals retained.
+Scene inspired by Nam Ngum Lake, not an exact documentary viewpoint.
+
+## day
+
+Use case: photorealistic-natural. Asset: realistic fishing game background, single wide 16:9 landscape ideally 1664x936. DAY 13:00. Inspired by Nam Ngum Lake, Laos: expansive tranquil green-blue freshwater reservoir with scattered low rounded forest-covered islands and layered distant wooded hills, natural tropical broadleaf trees and bamboo, no dramatic karst towers. First-person standing at a low natural lakeshore, eye level 1.6m, level 28mm lens looking outward over open fishable water. Open water occupies lower 60 percent, sky upper 28 percent, island shoreline around 40 percent from top. A small wooded island in left mid-distance, smaller rounded island center-right, distant hazy rolling hills spanning background with open water channels between islands. Only minimal warm gray stones, sandy ochre soil and sparse grass at extreme bottom corners; water reaches bottom center. A few leafy branches enter from far left edge, never cover central sky or water. Fine realistic gentle lake ripples, subdued green-blue water, sunlit foliage and authentic earth textures, lifelike photography, blue sky and soft white clouds. Quiet natural scene, no people, hands, fishing rods, fishing line, tackle, boats, buildings, docks, bridges, animals, text, watermark or UI. Fixed master camera and shore geometry for four time variants.
+
+## dawn
+
+Use case: lighting-weather. Input image is edit target: master DAY Nam Ngum Lake scene. Preserve EXACT camera, lens, crop, horizon, all island positions and outlines, distant hill contours, shore geometry, every rock, grass and branch, water level and season. Change ONLY time of day, sky, lighting, haze and corresponding water reflections. Photorealistic natural fishing game background, single 16:9 landscape ideally 1664x936. No added objects, people, gear, boats, buildings, text, logo or UI. Time DAWN 05:30. Pale peach-pink near horizon fading into cool powder blue above, soft pink wispy clouds, gentle morning mist between islands and distant hills, diffuse early light, cool green foliage still visible, pale rose and blue reflections on gently rippled lake. No visible sun disk.
+
+## dusk
+
+Use case: lighting-weather. Input image is edit target: master DAY Nam Ngum Lake scene. Preserve EXACT camera, lens, crop, horizon, all island positions and outlines, distant hill contours, shore geometry, every rock, grass and branch, water level and season. Change ONLY time of day, sky, lighting, haze and corresponding water reflections. Photorealistic natural fishing game background, single 16:9 landscape ideally 1664x936. No added objects, people, gear, boats, buildings, text, logo or UI. Time DUSK 18:00. Warm orange-peach horizon, lavender and coral clouds above, low sun outside frame to right, golden grazing light touches foliage and shoreline stones, distant hills muted purple, warm copper and rose reflections on broad open water. Convincing sunset photography, retain scene visibility, no visible sun disk.
+
+## night
+
+Use case: lighting-weather. Input image is edit target: master DAY Nam Ngum Lake scene. Preserve EXACT camera, lens, crop, horizon, all island positions and outlines, distant hill contours, shore geometry, every rock, grass and branch, water level and season. Change ONLY time of day, sky, lighting, haze and corresponding water reflections. Photorealistic natural fishing game background, single 16:9 landscape ideally 1664x936. No added objects, people, gear, boats, buildings, text, logo or UI. Time NIGHT 23:00. Deep navy blue sky with a few sparse subtle stars and thin blue-gray cloud wisps. Moon outside frame high right provides soft natural silver-blue illumination, restrained rippled reflection on lake, islands dark with readable silhouettes, faint leaf and stone detail visible in foreground. Clearly nighttime, realistic photographic low light, no artificial spotlight, no visible moon disk, no daylight or sunset glow.
+
