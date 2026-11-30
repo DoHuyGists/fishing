@@ -1,0 +1,287 @@
+{
+  "tool": "built-in image_gen",
+  "destination": "public/area/US/{location}/{phase}.png",
+  "finalDimensions": { "width": 1664, "height": 936, "aspectRatio": "16:9" },
+  "normalization": "All originals were 1672x941. Final assets use the same 1664x936 crop at x=4,y=2, preserving scene alignment across phases.",
+  "dayPromptTemplate": "Use case: photorealistic-natural. ONE 16:9 photorealistic landscape background for a fishing game, at {location}, USA. Scene: {location description}. Standing on dry shoreline at human eye level looking outward across water, not aerial. Wide natural 28mm view, horizon 38% down from top, open castable water fills center and lower majority, only thin shore strip at bottom and natural vegetation framing corners. DAY at midday with clear blue sky, scattered soft white clouds, natural colors and realistic fine textures. Geographically characteristic landscape. No people, fishing equipment, boats, buildings, text, UI or watermark. Fixed camera scene to later relight at dawn dusk and night. Exactly 16:9 landscape, target 1664x936.",
+  "reference": "public/area/VN/HaGiang",
+  "phases": {
+    "dawn": "DAWN, immediately before sunrise: soft pale peach and pink horizon fading to cool lavender blue sky, low subtle morning mist over distant water, cool subdued vegetation, gentle warm reflection. Distinct early morning atmosphere, no direct midday sun.",
+    "dusk": "DUSK at sunset: rich warm orange and coral low sky fading to mauve above, glowing clouds, low warm directional light catching shoreline and vegetation, elongated warm reflections on water. Photorealistic restrained golden sunset, not oversaturated.",
+    "night": "NIGHT well after sunset: deep navy sky with sparse natural stars and dim clouds, subdued moonlight from outside frame, dark silhouette distant shore, cool blue reflections on water. Subtle soft off-camera angler headlamp fill on nearest shore only, keep center water readable yet convincingly dark. No visible lamp, no visible moon, no aurora, no city lights."
+  },
+  "locations": [
+    [
+      "Lake Okeechobee",
+      "Florida freshwater lake with flat sawgrass marsh horizon, sparse distant cypress, sandy mud grassy shore"
+    ],
+    [
+      "Lake Erie",
+      "Great Lake seen from a pale limestone pebble shore, broad blue freshwater to a flat horizon, low wooded headland on right, sparse beach grass at corners, no mountains"
+    ],
+    [
+      "Kenai River",
+      "Alaska turquoise glacial river sweeping gently left, gravel and smooth river stones at feet, spruce forest on both banks, distant blue snow-streaked Kenai mountains"
+    ],
+    [
+      "Lake Champlain",
+      "Vermont lake from a smooth slate rocky shore, broad freshwater, low wooded headland left and distant rounded Adirondack mountains beyond water"
+    ],
+    [
+      "Columbia River",
+      "Pacific Northwest Columbia River Gorge, basalt pebble riverbank, wide flowing river, layered basalt cliffs and dark Douglas fir forests along distant banks, no dams"
+    ],
+    [
+      "Florida Keys",
+      "a sheltered saltwater fishing flat in Florida Keys from a low limestone shoreline, crystal clear turquoise water over sand, mangroves framing sides, distant low mangrove island, flat tropical horizon, no mountains"
+    ],
+    [
+      "Lake Powell",
+      "desert reservoir from a gently sloping red sandstone shore, broad deep blue water, warm layered Navajo sandstone canyon walls and mesas in distance, sparse desert scrub at corners"
+    ],
+    [
+      "Yellowstone River",
+      "Montana Yellowstone River from rounded gravel riverbank, clear flowing wide river, grassy cottonwood banks, distant Absaroka foothills and rugged mountains, no geysers"
+    ],
+    [
+      "Lake Fork",
+      "Texas freshwater bass lake from grassy clay shore, calm broad greenish water, partially submerged bare timber sparsely along far left and right, distant low oak wooded bank, flat rolling landscape"
+    ],
+    [
+      "Chesapeake Bay",
+      "Maryland Chesapeake estuary from sandy shell shore, broad brackish bay, saltmarsh cordgrass along sides, low distant wooded shoreline and headland, no mountains"
+    ]
+  ],
+  "assets": [
+    {
+      "name": "Lake Okeechobee",
+      "phase": "day",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-d76a930c-1129-4eab-958e-393faa68d193.png"
+    },
+    {
+      "name": "Lake Erie",
+      "phase": "day",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-8b498ed5-c11b-46eb-92e4-517aa5c5f4af.png"
+    },
+    {
+      "name": "Kenai River",
+      "phase": "day",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-ae3c3eee-0e5e-4154-95bb-c96425782b44.png"
+    },
+    {
+      "name": "Lake Champlain",
+      "phase": "day",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-c4ae86a0-f232-4089-a213-cce5601a3a6f.png"
+    },
+    {
+      "name": "Columbia River",
+      "phase": "day",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-fc878fa9-3f3c-4079-a7a4-0ddced9dd006.png"
+    },
+    {
+      "name": "Florida Keys",
+      "phase": "day",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-2ed05d90-6a91-4298-8131-b7190e13e77d.png"
+    },
+    {
+      "name": "Lake Powell",
+      "phase": "day",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-bac2c105-6aec-48f0-ac37-18fa111bd4c4.png"
+    },
+    {
+      "name": "Yellowstone River",
+      "phase": "day",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-c62057e0-7eb3-4216-8ac0-eaa4465ab9b3.png"
+    },
+    {
+      "name": "Lake Fork",
+      "phase": "day",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-39881917-a568-455d-907a-ea0f9541b842.png"
+    },
+    {
+      "name": "Chesapeake Bay",
+      "phase": "day",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-e946fd35-fa03-48e4-9f48-e0cdd96c6a95.png"
+    },
+    {
+      "name": "Lake Okeechobee",
+      "phase": "dawn",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-571fdad9-89a4-4d82-96d0-80069a478ff1.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Okeechobee fishing shoreline scene. Create ONE photorealistic dawn variant of this EXACT image. DAWN, immediately before sunrise: soft pale peach and pink horizon fading to cool lavender blue sky, low subtle morning mist over distant water, cool subdued vegetation, gentle warm reflection. Distinct early morning atmosphere, no direct midday sun. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Erie",
+      "phase": "dawn",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-fce80c76-d207-4699-a526-0301825c7bee.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Erie fishing shoreline scene. Create ONE photorealistic dawn variant of this EXACT image. DAWN, immediately before sunrise: soft pale peach and pink horizon fading to cool lavender blue sky, low subtle morning mist over distant water, cool subdued vegetation, gentle warm reflection. Distinct early morning atmosphere, no direct midday sun. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Kenai River",
+      "phase": "dawn",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-d9199570-4f6a-4e24-95b3-bf159bb6818c.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Kenai River fishing shoreline scene. Create ONE photorealistic dawn variant of this EXACT image. DAWN, immediately before sunrise: soft pale peach and pink horizon fading to cool lavender blue sky, low subtle morning mist over distant water, cool subdued vegetation, gentle warm reflection. Distinct early morning atmosphere, no direct midday sun. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Champlain",
+      "phase": "dawn",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-93a964a4-9e19-4b64-aca8-5b38874ce11d.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Champlain fishing shoreline scene. Create ONE photorealistic dawn variant of this EXACT image. DAWN, immediately before sunrise: soft pale peach and pink horizon fading to cool lavender blue sky, low subtle morning mist over distant water, cool subdued vegetation, gentle warm reflection. Distinct early morning atmosphere, no direct midday sun. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Columbia River",
+      "phase": "dawn",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-7fa2ac47-66da-469b-ac16-2711a36a190b.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Columbia River fishing shoreline scene. Create ONE photorealistic dawn variant of this EXACT image. DAWN, immediately before sunrise: soft pale peach and pink horizon fading to cool lavender blue sky, low subtle morning mist over distant water, cool subdued vegetation, gentle warm reflection. Distinct early morning atmosphere, no direct midday sun. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Florida Keys",
+      "phase": "dawn",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-a1ec3aec-d5c3-43b5-9691-87f56eb495d8.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Florida Keys fishing shoreline scene. Create ONE photorealistic dawn variant of this EXACT image. DAWN, immediately before sunrise: soft pale peach and pink horizon fading to cool lavender blue sky, low subtle morning mist over distant water, cool subdued vegetation, gentle warm reflection. Distinct early morning atmosphere, no direct midday sun. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Powell",
+      "phase": "dawn",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-d48534c1-0e8c-494f-9a02-35ced4a10cc0.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Powell fishing shoreline scene. Create ONE photorealistic dawn variant of this EXACT image. DAWN, immediately before sunrise: soft pale peach and pink horizon fading to cool lavender blue sky, low subtle morning mist over distant water, cool subdued vegetation, gentle warm reflection. Distinct early morning atmosphere, no direct midday sun. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Yellowstone River",
+      "phase": "dawn",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-bcfb541c-7fd3-4695-aac5-01fe61234c5a.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Yellowstone River fishing shoreline scene. Create ONE photorealistic dawn variant of this EXACT image. DAWN, immediately before sunrise: soft pale peach and pink horizon fading to cool lavender blue sky, low subtle morning mist over distant water, cool subdued vegetation, gentle warm reflection. Distinct early morning atmosphere, no direct midday sun. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Fork",
+      "phase": "dawn",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-30694ec1-7e14-433d-af26-88dc127a6771.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Fork fishing shoreline scene. Create ONE photorealistic dawn variant of this EXACT image. DAWN, immediately before sunrise: soft pale peach and pink horizon fading to cool lavender blue sky, low subtle morning mist over distant water, cool subdued vegetation, gentle warm reflection. Distinct early morning atmosphere, no direct midday sun. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Chesapeake Bay",
+      "phase": "dawn",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-edfe92c5-aa5b-4b2a-8ba5-621e65b22e89.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Chesapeake Bay fishing shoreline scene. Create ONE photorealistic dawn variant of this EXACT image. DAWN, immediately before sunrise: soft pale peach and pink horizon fading to cool lavender blue sky, low subtle morning mist over distant water, cool subdued vegetation, gentle warm reflection. Distinct early morning atmosphere, no direct midday sun. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Okeechobee",
+      "phase": "dusk",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-4b3ece92-744f-4b5c-860e-4d058d262bd2.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Okeechobee fishing shoreline scene. Create ONE photorealistic dusk variant of this EXACT image. DUSK at sunset: rich warm orange and coral low sky fading to mauve above, glowing clouds, low warm directional light catching shoreline and vegetation, elongated warm reflections on water. Photorealistic restrained golden sunset, not oversaturated. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Erie",
+      "phase": "dusk",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-74a26ff7-7b78-45c7-8e37-7cd4555bd79d.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Erie fishing shoreline scene. Create ONE photorealistic dusk variant of this EXACT image. DUSK at sunset: rich warm orange and coral low sky fading to mauve above, glowing clouds, low warm directional light catching shoreline and vegetation, elongated warm reflections on water. Photorealistic restrained golden sunset, not oversaturated. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Kenai River",
+      "phase": "dusk",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-78a72763-99a5-4b59-b620-c43faedbc9c9.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Kenai River fishing shoreline scene. Create ONE photorealistic dusk variant of this EXACT image. DUSK at sunset: rich warm orange and coral low sky fading to mauve above, glowing clouds, low warm directional light catching shoreline and vegetation, elongated warm reflections on water. Photorealistic restrained golden sunset, not oversaturated. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Champlain",
+      "phase": "dusk",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-7017cae2-e0ba-43cf-a8ba-e110c0dd75fc.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Champlain fishing shoreline scene. Create ONE photorealistic dusk variant of this EXACT image. DUSK at sunset: rich warm orange and coral low sky fading to mauve above, glowing clouds, low warm directional light catching shoreline and vegetation, elongated warm reflections on water. Photorealistic restrained golden sunset, not oversaturated. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Columbia River",
+      "phase": "dusk",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-60c498bc-34bc-43b9-8dab-8e7798e7f841.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Columbia River fishing shoreline scene. Create ONE photorealistic dusk variant of this EXACT image. DUSK at sunset: rich warm orange and coral low sky fading to mauve above, glowing clouds, low warm directional light catching shoreline and vegetation, elongated warm reflections on water. Photorealistic restrained golden sunset, not oversaturated. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Florida Keys",
+      "phase": "dusk",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-a83d3805-8a5c-4643-9fe2-a4d104eaa422.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Florida Keys fishing shoreline scene. Create ONE photorealistic dusk variant of this EXACT image. DUSK at sunset: rich warm orange and coral low sky fading to mauve above, glowing clouds, low warm directional light catching shoreline and vegetation, elongated warm reflections on water. Photorealistic restrained golden sunset, not oversaturated. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Powell",
+      "phase": "dusk",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-3d5072a3-4cdc-42fb-8935-e93492b3081e.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Powell fishing shoreline scene. Create ONE photorealistic dusk variant of this EXACT image. DUSK at sunset: rich warm orange and coral low sky fading to mauve above, glowing clouds, low warm directional light catching shoreline and vegetation, elongated warm reflections on water. Photorealistic restrained golden sunset, not oversaturated. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Yellowstone River",
+      "phase": "dusk",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-f81576ad-2950-4306-9982-d50a5048b728.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Yellowstone River fishing shoreline scene. Create ONE photorealistic dusk variant of this EXACT image. DUSK at sunset: rich warm orange and coral low sky fading to mauve above, glowing clouds, low warm directional light catching shoreline and vegetation, elongated warm reflections on water. Photorealistic restrained golden sunset, not oversaturated. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Fork",
+      "phase": "dusk",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-72edd938-fd8f-4498-bf37-1918e5f5acd4.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Fork fishing shoreline scene. Create ONE photorealistic dusk variant of this EXACT image. DUSK at sunset: rich warm orange and coral low sky fading to mauve above, glowing clouds, low warm directional light catching shoreline and vegetation, elongated warm reflections on water. Photorealistic restrained golden sunset, not oversaturated. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Chesapeake Bay",
+      "phase": "dusk",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-1b24dca7-1d74-448e-8647-e746be64795d.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Chesapeake Bay fishing shoreline scene. Create ONE photorealistic dusk variant of this EXACT image. DUSK at sunset: rich warm orange and coral low sky fading to mauve above, glowing clouds, low warm directional light catching shoreline and vegetation, elongated warm reflections on water. Photorealistic restrained golden sunset, not oversaturated. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Okeechobee",
+      "phase": "night",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-3a8c580c-5498-47c4-aae6-665236f04866.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Okeechobee fishing shoreline scene. Create ONE photorealistic night variant of this EXACT image. NIGHT well after sunset: deep navy sky with sparse natural stars and dim clouds, subdued moonlight from outside frame, dark silhouette distant shore, cool blue reflections on water. Subtle soft off-camera angler headlamp fill on nearest shore only, keep center water readable yet convincingly dark. No visible lamp, no visible moon, no aurora, no city lights. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Erie",
+      "phase": "night",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-9c68ed13-249c-4ba7-8aa5-c47ae3fd1b3e.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Erie fishing shoreline scene. Create ONE photorealistic night variant of this EXACT image. NIGHT well after sunset: deep navy sky with sparse natural stars and dim clouds, subdued moonlight from outside frame, dark silhouette distant shore, cool blue reflections on water. Subtle soft off-camera angler headlamp fill on nearest shore only, keep center water readable yet convincingly dark. No visible lamp, no visible moon, no aurora, no city lights. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Kenai River",
+      "phase": "night",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-897e49f5-c835-46a7-8ef7-7ccdd019b12b.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Kenai River fishing shoreline scene. Create ONE photorealistic night variant of this EXACT image. NIGHT well after sunset: deep navy sky with sparse natural stars and dim clouds, subdued moonlight from outside frame, dark silhouette distant shore, cool blue reflections on water. Subtle soft off-camera angler headlamp fill on nearest shore only, keep center water readable yet convincingly dark. No visible lamp, no visible moon, no aurora, no city lights. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Champlain",
+      "phase": "night",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-7aedb08f-945e-429b-bf13-3d6298de6fac.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Champlain fishing shoreline scene. Create ONE photorealistic night variant of this EXACT image. NIGHT well after sunset: deep navy sky with sparse natural stars and dim clouds, subdued moonlight from outside frame, dark silhouette distant shore, cool blue reflections on water. Subtle soft off-camera angler headlamp fill on nearest shore only, keep center water readable yet convincingly dark. No visible lamp, no visible moon, no aurora, no city lights. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Columbia River",
+      "phase": "night",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-b26705a5-6b35-4d0b-815b-23e9aa9f4538.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Columbia River fishing shoreline scene. Create ONE photorealistic night variant of this EXACT image. NIGHT well after sunset: deep navy sky with sparse natural stars and dim clouds, subdued moonlight from outside frame, dark silhouette distant shore, cool blue reflections on water. Subtle soft off-camera angler headlamp fill on nearest shore only, keep center water readable yet convincingly dark. No visible lamp, no visible moon, no aurora, no city lights. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Florida Keys",
+      "phase": "night",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-ab629321-953a-4df5-9cec-b606523d82d7.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Florida Keys fishing shoreline scene. Create ONE photorealistic night variant of this EXACT image. NIGHT well after sunset: deep navy sky with sparse natural stars and dim clouds, subdued moonlight from outside frame, dark silhouette distant shore, cool blue reflections on water. Subtle soft off-camera angler headlamp fill on nearest shore only, keep center water readable yet convincingly dark. No visible lamp, no visible moon, no aurora, no city lights. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Powell",
+      "phase": "night",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-6c69e836-adfe-43ec-a104-af58407afa3e.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Powell fishing shoreline scene. Create ONE photorealistic night variant of this EXACT image. NIGHT well after sunset: deep navy sky with sparse natural stars and dim clouds, subdued moonlight from outside frame, dark silhouette distant shore, cool blue reflections on water. Subtle soft off-camera angler headlamp fill on nearest shore only, keep center water readable yet convincingly dark. No visible lamp, no visible moon, no aurora, no city lights. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Yellowstone River",
+      "phase": "night",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-5aa21330-2a17-44d5-ba28-84ccfe4b5a49.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Yellowstone River fishing shoreline scene. Create ONE photorealistic night variant of this EXACT image. NIGHT well after sunset: deep navy sky with sparse natural stars and dim clouds, subdued moonlight from outside frame, dark silhouette distant shore, cool blue reflections on water. Subtle soft off-camera angler headlamp fill on nearest shore only, keep center water readable yet convincingly dark. No visible lamp, no visible moon, no aurora, no city lights. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Lake Fork",
+      "phase": "night",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-e097d14e-c098-483a-ae9f-95fefd4d73b7.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Lake Fork fishing shoreline scene. Create ONE photorealistic night variant of this EXACT image. NIGHT well after sunset: deep navy sky with sparse natural stars and dim clouds, subdued moonlight from outside frame, dark silhouette distant shore, cool blue reflections on water. Subtle soft off-camera angler headlamp fill on nearest shore only, keep center water readable yet convincingly dark. No visible lamp, no visible moon, no aurora, no city lights. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    },
+    {
+      "name": "Chesapeake Bay",
+      "phase": "night",
+      "path": "C:\\Users\\lapto\\.codex\\generated_images\\01a22bd9-f332-7843-acd8-78304445a0ea\\exec-4c4ed4c8-48d7-4a03-a365-d7355876ffa9.png",
+      "prompt": "Use case: lighting-weather. Input image is the EDIT TARGET: Chesapeake Bay fishing shoreline scene. Create ONE photorealistic night variant of this EXACT image. NIGHT well after sunset: deep navy sky with sparse natural stars and dim clouds, subdued moonlight from outside frame, dark silhouette distant shore, cool blue reflections on water. Subtle soft off-camera angler headlamp fill on nearest shore only, keep center water readable yet convincingly dark. No visible lamp, no visible moon, no aurora, no city lights. Change ONLY time-of-day lighting, sky, atmospheric haze and matching water reflections. Preserve exact camera position, lens, 16:9 framing, horizon height, all shoreline geometry, mountain shapes, rock placements, tree silhouettes and vegetation locations. Same scene, no camera movement, no zoom, no crop, no added landscape objects. Water remains open and unobstructed for fishing. No people, boats, fishing equipment, buildings, text, UI or watermark. Wide 16:9 output."
+    }
+  ]
+}
