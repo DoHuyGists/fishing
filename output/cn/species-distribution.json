@@ -1,0 +1,554 @@
+{
+  "project_ref": "qxgiisntmkiehpptjsud",
+  "date": "2026-12-01",
+  "notes": [
+    "Curated gameplay distribution informed by published regional species records and habitat suitability; not an exhaustive modern field survey.",
+    "Relative weight_rate values are gameplay choices, not ecological abundance estimates.",
+    "Kanas uses taimen, lenok, burbot and Arctic grayling; Amur grayling and Amur pike are restricted to Heilongjiang.",
+    "Tibetan species are restricted to Yarlung Tsangpo. Coastal species are restricted to Zhoushan.",
+    "Source gameplay stats are retained; newly promoted coastal fish_type is corrected to salt_water.",
+    "Existing shared species retain their image and add CN to comma-separated location.",
+    "All new areas use Asia/Shanghai, official civil time. Generated dawn/dusk images illustrate phases rather than measured solar times.",
+    "New area insertion requires the pending user approval. No remote DDL or RPC changes."
+  ],
+  "promoted": [
+    {
+      "id": "18506333-0d67-482c-891e-09dd7f4ec657",
+      "name": "Grass carp",
+      "scientific_name": "Ctenopharyngodon idella"
+    },
+    {
+      "id": "1cfd2ed0-8cd5-46b6-941f-78105daf614a",
+      "name": "Black carp",
+      "scientific_name": "Mylopharyngodon piceus"
+    },
+    {
+      "id": "0708d77b-603b-4d83-a195-b13f4c8265ef",
+      "name": "Bighead carp",
+      "scientific_name": "Hypophthalmichthys nobilis"
+    },
+    {
+      "id": "f9a0802a-b709-4019-902d-ce2ba7954edf",
+      "name": "Silver carp",
+      "scientific_name": "Hypophthalmichthys molitrix"
+    },
+    {
+      "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "name": "Goldfish",
+      "scientific_name": "Carassius auratus"
+    },
+    {
+      "id": "f7517906-9b87-42fb-9468-20988e0b8454",
+      "name": "Mandarin fish",
+      "scientific_name": "Siniperca chuatsi"
+    },
+    {
+      "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+      "name": "Yellow catfish",
+      "scientific_name": "Tachysurus fulvidraco"
+    },
+    {
+      "id": "cf6652ef-571d-4006-8ae0-1718ca4f2e79",
+      "name": "Culter alburnus",
+      "scientific_name": "Culter alburnus"
+    },
+    {
+      "id": "de6080e8-811e-48a2-afb3-f6dce7c80c76",
+      "name": "Wuchang bream",
+      "scientific_name": "Megalobrama amblycephala"
+    },
+    {
+      "id": "70234987-b04a-4a9e-a9fd-833ce59e8a86",
+      "name": "Taimen",
+      "scientific_name": "Hucho taimen"
+    },
+    {
+      "id": "12ddaf6d-fa97-4ea3-9d74-effd4b7c7e92",
+      "name": "Lenok",
+      "scientific_name": "Brachymystax lenok"
+    },
+    {
+      "id": "9aa79565-5a8a-4ad3-9214-73f86609070f",
+      "name": "Amur pike",
+      "scientific_name": "Esox reichertii"
+    },
+    {
+      "id": "b7ace158-2798-4800-9b99-065e01ca5fad",
+      "name": "Amur grayling",
+      "scientific_name": "Thymallus grubii"
+    },
+    {
+      "id": "4823dcd7-a184-4e3c-a240-bbfd4c0e76d7",
+      "name": "Schizothorax oconnori",
+      "scientific_name": "Schizothorax oconnori"
+    },
+    {
+      "id": "b7fa52b8-f801-4a75-9ecd-399f71ecd35d",
+      "name": "Schizothorax waltoni",
+      "scientific_name": "Schizothorax waltoni"
+    },
+    {
+      "id": "4a2f02c5-85d9-430c-b0e2-2baa638b7bc7",
+      "name": "Schizopygopsis younghusbandi",
+      "scientific_name": "Schizopygopsis younghusbandi"
+    },
+    {
+      "id": "c5747832-0b94-41c5-9dd2-087b949e3e5a",
+      "name": "Oxygymnocypris stewartii",
+      "scientific_name": "Oxygymnocypris stewartii"
+    },
+    {
+      "id": "d49d1383-22ae-4ca7-b8e4-5283e285fcb9",
+      "name": "Oryzias sinensis",
+      "scientific_name": "Oryzias sinensis"
+    },
+    {
+      "id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+      "name": "Blackhead seabream",
+      "scientific_name": "Acanthopagrus schlegelii"
+    },
+    {
+      "id": "64063763-fd71-4dfa-ba22-7400b0383ca4",
+      "name": "Large yellow croaker",
+      "scientific_name": "Larimichthys crocea"
+    },
+    {
+      "id": "4c4fdc8c-4cda-43ea-8eee-5872721e9161",
+      "name": "Yellow croaker",
+      "scientific_name": "Larimichthys polyactis"
+    },
+    {
+      "id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+      "name": "Japanese Spanish mackerel",
+      "scientific_name": "Scomberomorus niphonius"
+    },
+    {
+      "id": "b2ee429a-6102-4d0a-91b1-7f0ad8158520",
+      "name": "Gobiobotia lii",
+      "scientific_name": "Gobiobotia lii"
+    }
+  ],
+  "existing": [
+    {
+      "id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "name": "Amur catfish",
+      "image": "/fish/JP/Amur-catfish.webp",
+      "location": "JP"
+    },
+    {
+      "id": "ca3b88ce-e288-4d75-b5ab-7975c143a96d",
+      "name": "Arctic grayling",
+      "image": "/fish/US/Arctic-grayling.webp",
+      "location": "US"
+    },
+    {
+      "id": "11b2b16a-b3bc-45c1-9725-75858c8f7bdf",
+      "name": "Burbot",
+      "image": "/fish/US/Burbot.webp",
+      "location": "US"
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp",
+      "location": "US"
+    },
+    {
+      "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "name": "Flathead grey mullet",
+      "image": "/fish/US/Flathead-grey-mullet.webp",
+      "location": "US"
+    }
+  ],
+  "areas": [
+    {
+      "title": "Qiandao Lake",
+      "location": {
+        "k": 25,
+        "lat": 29.61,
+        "lon": 119
+      },
+      "zone_code": "LAKES",
+      "timezone": "Asia/Shanghai",
+      "scene_path": "/area/CN/Qiandao Lake",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": {
+        "Bighead carp": 100,
+        "Silver carp": 95,
+        "Grass carp": 65,
+        "Black carp": 35,
+        "Goldfish": 60,
+        "Mandarin fish": 45,
+        "Yellow catfish": 65,
+        "Culter alburnus": 70,
+        "Common carp": 75
+      }
+    },
+    {
+      "title": "Wanfeng Lake",
+      "location": {
+        "k": 25,
+        "lat": 24.91,
+        "lon": 104.86
+      },
+      "zone_code": "LAKES",
+      "timezone": "Asia/Shanghai",
+      "scene_path": "/area/CN/Wanfeng Lake",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": {
+        "Bighead carp": 90,
+        "Silver carp": 90,
+        "Grass carp": 85,
+        "Black carp": 30,
+        "Goldfish": 75,
+        "Mandarin fish": 40,
+        "Yellow catfish": 80,
+        "Culter alburnus": 65,
+        "Common carp": 90,
+        "Amur catfish": 45
+      }
+    },
+    {
+      "title": "Poyang Lake",
+      "location": {
+        "k": 25,
+        "lat": 29.1,
+        "lon": 116.25
+      },
+      "zone_code": "LAKES",
+      "timezone": "Asia/Shanghai",
+      "scene_path": "/area/CN/Poyang Lake",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": {
+        "Bighead carp": 75,
+        "Silver carp": 85,
+        "Grass carp": 100,
+        "Black carp": 50,
+        "Goldfish": 95,
+        "Mandarin fish": 60,
+        "Yellow catfish": 85,
+        "Culter alburnus": 80,
+        "Wuchang bream": 75,
+        "Common carp": 100,
+        "Amur catfish": 55
+      }
+    },
+    {
+      "title": "Dongting Lake",
+      "location": {
+        "k": 25,
+        "lat": 29.28,
+        "lon": 112.91
+      },
+      "zone_code": "LAKES",
+      "timezone": "Asia/Shanghai",
+      "scene_path": "/area/CN/Dongting Lake",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": {
+        "Bighead carp": 85,
+        "Silver carp": 90,
+        "Grass carp": 95,
+        "Black carp": 60,
+        "Goldfish": 95,
+        "Mandarin fish": 65,
+        "Yellow catfish": 90,
+        "Culter alburnus": 85,
+        "Wuchang bream": 100,
+        "Gobiobotia lii": 25,
+        "Common carp": 100,
+        "Amur catfish": 65
+      }
+    },
+    {
+      "title": "Kanas Lake",
+      "location": {
+        "k": 25,
+        "lat": 48.83,
+        "lon": 87.04
+      },
+      "zone_code": "LAKES",
+      "timezone": "Asia/Shanghai",
+      "scene_path": "/area/CN/Kanas Lake",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": {
+        "Taimen": 15,
+        "Lenok": 75,
+        "Burbot": 55,
+        "Arctic grayling": 90
+      }
+    },
+    {
+      "title": "Fuxian Lake",
+      "location": {
+        "k": 25,
+        "lat": 24.49,
+        "lon": 102.89
+      },
+      "zone_code": "LAKES",
+      "timezone": "Asia/Shanghai",
+      "scene_path": "/area/CN/Fuxian Lake",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": {
+        "Oryzias sinensis": 100,
+        "Goldfish": 80,
+        "Common carp": 70,
+        "Grass carp": 55,
+        "Bighead carp": 60,
+        "Silver carp": 65
+      }
+    },
+    {
+      "title": "Danjiangkou Reservoir",
+      "location": {
+        "k": 25,
+        "lat": 32.72,
+        "lon": 111.52
+      },
+      "zone_code": "LAKES",
+      "timezone": "Asia/Shanghai",
+      "scene_path": "/area/CN/Danjiangkou Reservoir",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": {
+        "Bighead carp": 85,
+        "Silver carp": 90,
+        "Grass carp": 75,
+        "Black carp": 45,
+        "Goldfish": 75,
+        "Mandarin fish": 80,
+        "Yellow catfish": 85,
+        "Culter alburnus": 100,
+        "Common carp": 90,
+        "Amur catfish": 50
+      }
+    },
+    {
+      "title": "Heilongjiang River",
+      "location": {
+        "k": 25,
+        "lat": 49.95,
+        "lon": 127.6
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "Asia/Shanghai",
+      "scene_path": "/area/CN/Heilongjiang River",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": {
+        "Amur pike": 65,
+        "Amur grayling": 75,
+        "Lenok": 70,
+        "Taimen": 15,
+        "Goldfish": 85,
+        "Common carp": 95,
+        "Amur catfish": 80,
+        "Burbot": 50
+      }
+    },
+    {
+      "title": "Yarlung Tsangpo River",
+      "location": {
+        "k": 25,
+        "lat": 29.27,
+        "lon": 91.75
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "Asia/Shanghai",
+      "scene_path": "/area/CN/Yarlung Tsangpo River",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": {
+        "Schizothorax oconnori": 90,
+        "Schizothorax waltoni": 80,
+        "Schizopygopsis younghusbandi": 100,
+        "Oxygymnocypris stewartii": 30
+      }
+    },
+    {
+      "title": "Zhoushan Archipelago",
+      "location": {
+        "k": 25,
+        "lat": 29.92,
+        "lon": 122.39
+      },
+      "zone_code": "COASTAL",
+      "timezone": "Asia/Shanghai",
+      "scene_path": "/area/CN/Zhoushan Archipelago",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": {
+        "Blackhead seabream": 100,
+        "Large yellow croaker": 55,
+        "Yellow croaker": 85,
+        "Japanese Spanish mackerel": 40,
+        "Flathead grey mullet": 70
+      }
+    }
+  ]
+}
