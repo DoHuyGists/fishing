@@ -77,7 +77,7 @@ let previewTrigger: HTMLButtonElement | null = null;
 
 function sceneImageUrl(area: FishingAreaRow) {
   const path = area.scenePath?.trim().replace(/\\/g, "/").replace(/\/+$/, "");
-  return path ? `${path}/day.png` : "";
+  return path ? `${path}/day.webp` : "";
 }
 
 async function openImagePreview(area: FishingAreaRow, event: MouseEvent) {

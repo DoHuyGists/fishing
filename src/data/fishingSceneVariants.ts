@@ -2,11 +2,13 @@ import type { DayPhaseKey, FishingSceneVariants } from '../types/model/fishingSc
 
 // Register only assets that exist. Weather codes must match weathers.code.
 export const fishingSceneVariants: FishingSceneVariants = {
-  '/area/VN/777.430': {
-    night: { RAIN: 'night_rain.png' },
+  '/area/VN/TpHCM': {
+    day: { RAIN: 'day_rain.webp' },
+    night: { RAIN: 'night_rain.webp' },
   },
-  '/area/VN/780.420': {
-    day: { RAIN: 'day_rain.png' },
+  '/area/VN/DaNang': {
+    day: { RAIN: 'day_rain.webp' },
+    night: { RAIN: 'night_rain.webp' },
   },
 };
 
@@ -15,5 +17,6 @@ export function resolveFishingScene(scenePath: string | null | undefined, phase:
   const path = scenePath.replace(/\/+$/, '');
   const code = weatherCode?.trim().toUpperCase();
   const variant = code ? fishingSceneVariants[path]?.[phase]?.[code] : undefined;
-  return `${path}/${variant ?? `${phase}.png`}`;
+  const extension = path.startsWith('/area/') ? 'webp' : 'png';
+  return `${path}/${variant ?? `${phase}.${extension}`}`;
 }

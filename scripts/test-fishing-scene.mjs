@@ -43,11 +43,11 @@ test('weather scenes, ownership and image loading', async t => {
           }
         }
       }
-      assert.equal(resolveFishingScene('/area/VN/777.430/', 'night', ' rain '), '/area/VN/777.430/night_rain.png');
-      assert.equal(resolveFishingScene('/area/VN/780.420', 'day', 'RAIN'), '/area/VN/780.420/day_rain.png');
+      assert.equal(resolveFishingScene('/area/VN/TpHCM/', 'night', ' rain '), '/area/VN/TpHCM/night_rain.webp');
+      assert.equal(resolveFishingScene('/area/VN/DaNang', 'day', 'RAIN'), '/area/VN/DaNang/day_rain.webp');
       for (const phase of ['dawn', 'day', 'dusk', 'night']) {
         assert.equal(resolveFishingScene('/lake', phase, 'RAIN'), `/lake/${phase}.png`);
-        assert.equal(resolveFishingScene('/area/VN/777.430', phase, 'UNKNOWN'), `/area/VN/777.430/${phase}.png`);
+        assert.equal(resolveFishingScene('/area/VN/TpHCM', phase, 'UNKNOWN'), `/area/VN/TpHCM/${phase}.webp`);
       }
       assert.equal(resolveFishingScene('/lake', null, 'RAIN'), '');
       assert.equal(resolveFishingScene(null, 'night', 'RAIN'), '');
@@ -56,12 +56,12 @@ test('weather scenes, ownership and image loading', async t => {
     await t.test('scene follows matching area weather and clock without changing fish buckets or previews', () => {
       setActivePinia(createPinia());
       const day = useDayPhaseStore(), weather = useWeatherStore(), scene = useFishingSceneStore();
-      day.setCurrentScenePhase({ id: 'a', scenePath: '/area/VN/777.430', timezone: 'Asia/Ho_Chi_Minh' });
+      day.setCurrentScenePhase({ id: 'a', scenePath: '/area/VN/TpHCM', timezone: 'Asia/Ho_Chi_Minh' });
       day.now = Date.parse('2026-11-20T20:00:00+07:00');
       day.previewArea = { scenePath: '/other', timezone: 'Asia/Ho_Chi_Minh' };
       weather.areaId = 'a'; weather.zone = zone('z');
-      assert.equal(scene.sceneImage, '/area/VN/777.430/night_rain.png');
-      assert.equal(scene.fallbackSceneImage, '/area/VN/777.430/night.png');
+      assert.equal(scene.sceneImage, '/area/VN/TpHCM/night_rain.webp');
+      assert.equal(scene.fallbackSceneImage, '/area/VN/TpHCM/night.webp');
       assert.equal(day.fishTimeBucket, 'NIGHT');
       assert.equal(day.previewScene, '/other/night.png');
       weather.zone = zone('z', 'CLEAR');
@@ -70,9 +70,9 @@ test('weather scenes, ownership and image loading', async t => {
       assert.equal(scene.sceneImage, scene.fallbackSceneImage);
       weather.areaId = 'a';
       day.now = Date.parse('2026-11-21T10:00:00+07:00');
-      assert.equal(scene.sceneImage, '/area/VN/777.430/day.png');
+      assert.equal(scene.sceneImage, '/area/VN/TpHCM/day_rain.webp');
       assert.equal(day.fishTimeBucket, 'DAY');
-      day.setCurrentScenePhase({ id: 'a', scenePath: '/area/VN/777.430', timezone: 'Invalid/Zone' });
+      day.setCurrentScenePhase({ id: 'a', scenePath: '/area/VN/TpHCM', timezone: 'Invalid/Zone' });
       assert.equal(scene.sceneImage, '');
       scene.$dispose(); weather.$dispose(); day.$dispose();
     });

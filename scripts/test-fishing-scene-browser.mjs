@@ -40,7 +40,7 @@ const server = await createServer({
         import '/src/styles/animation.css';
         const pinia = createPinia();
         const day = useDayPhaseStore(pinia), weather = useWeatherStore(pinia), scene = useFishingSceneStore(pinia);
-        day.setCurrentScenePhase({ id: 'a', scenePath: '/area/VN/777.430', timezone: 'Asia/Ho_Chi_Minh' });
+        day.setCurrentScenePhase({ id: 'a', scenePath: '/area/VN/TpHCM', timezone: 'Asia/Ho_Chi_Minh' });
         day.now = Date.parse('2026-11-20T20:00:00+07:00');
         weather.areaId = 'a'; weather.zone = { id: 'zone', weather: { code: 'CLEAR' } };
         const override = ref('');
@@ -75,27 +75,27 @@ try {
       return images.length === 1 && images[0].src.endsWith(suffix) && images[0].naturalWidth > 0;
     }, suffix);
   };
-  await waitForImage('/night.png');
+  await waitForImage('/night.webp');
   const surface = page.locator('.pond-image');
   const geometry = await surface.boundingBox();
   await surface.click({ position: { x: geometry.width * 0.4, y: geometry.height * 0.65 } });
   assert.deepEqual(await page.evaluate(() => window.sceneTest.state.baitPosition), { x: 40, y: 65 });
   await page.evaluate(() => { window.sceneTest.weather.zone.weather.code = 'RAIN'; });
-  await waitForImage('/night_rain.png');
+  await waitForImage('/night_rain.webp');
   assert.deepEqual(await surface.boundingBox(), geometry);
   assert.equal(await page.evaluate(() => window.sceneTest.state.castPhase), 'waiting');
   assert.deepEqual(await page.evaluate(() => window.sceneTest.state.baitPosition), { x: 40, y: 65 });
 
   await page.route('**/__missing_scene.png', route => route.fulfill({ status: 404, body: '' }));
   await page.evaluate(() => window.sceneTest.setSource('/__missing_scene.png'));
-  await waitForImage('/night.png');
+  await waitForImage('/night.webp');
   await surface.click({ position: { x: geometry.width * 0.5, y: geometry.height * 0.7 } });
   assert.deepEqual(await page.evaluate(() => window.sceneTest.state.baitPosition), { x: 50, y: 70 });
 
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.setViewportSize({ width: 390, height: 650 });
   await page.evaluate(() => window.sceneTest.setSource(''));
-  await waitForImage('/night_rain.png');
+  await waitForImage('/night_rain.webp');
   const mobile = await surface.boundingBox();
   assert.equal(mobile.width, 390);
   await surface.click({ position: { x: mobile.width * 0.5, y: mobile.height * 0.6 } });
@@ -107,11 +107,11 @@ try {
   });
   assert.equal(duration, '0s');
   await page.evaluate(() => {
-    window.sceneTest.day.setCurrentScenePhase({ id: 'b', scenePath: '/area/VN/780.420', timezone: 'Asia/Ho_Chi_Minh' });
+    window.sceneTest.day.setCurrentScenePhase({ id: 'b', scenePath: '/area/VN/DaNang', timezone: 'Asia/Ho_Chi_Minh' });
     window.sceneTest.day.now = Date.parse('2026-11-20T12:00:00+07:00');
     window.sceneTest.weather.areaId = 'b';
   });
-  await waitForImage('/day_rain.png');
+  await waitForImage('/day_rain.webp');
   await surface.click({ position: { x: mobile.width * 0.5, y: mobile.height * 0.6 } });
   assert.deepEqual(await page.evaluate(() => window.sceneTest.state.baitPosition), { x: 50, y: 60 });
   assert.deepEqual(errors, []);

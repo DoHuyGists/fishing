@@ -22,7 +22,7 @@ const isBoundaryPickerOpen = ref(false);
 const boundaryDraft = ref<Array<{ x: number; y: number }>>([]);
 const sceneImageUrl = computed(() => {
   const scenePath = adminFishingAreaStore.target?.scenePath?.trim().replace(/\\/g, "/").replace(/\/+$/, "");
-  return scenePath ? `${scenePath}/day.png` : "";
+  return scenePath ? `${scenePath}/day.webp` : "";
 });
 
 function toggleAnchorMode() {

@@ -4,6 +4,7 @@ import { getFormattingLocale, t as tr } from '../i18n';
 import type { FishingAreaDetails } from '../types/table/fishingArea';
 import type { FishingSceneArea } from '../types/model/fishingScene';
 import { supabaseFishingAreaRepository } from '../data/supabaseFishingAreaRepository';
+import { resolveFishingScene } from '../data/fishingSceneVariants';
 
 // Scene phases are decorative; fish availability uses DAY [06:00, 19:00).
 const DAY_PHASES = [
@@ -71,7 +72,7 @@ export const useDayPhaseStore = defineStore('DayPhase', () => {
   });
   function sceneForArea(value: Pick<FishingAreaDetails, 'scenePath' | 'timezone'> | null) {
     const phase = phaseInTimezone(value?.timezone);
-    return value?.scenePath && phase ? `${value.scenePath}/${phase.key}.png` : '';
+    return resolveFishingScene(value?.scenePath, phase?.key ?? null);
   }
   const currentScenePhace = computed(() => sceneForArea(area.value));
   const previewScene = computed(() => sceneForArea(previewArea.value));

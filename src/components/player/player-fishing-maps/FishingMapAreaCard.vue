@@ -42,7 +42,7 @@ async function openPrepare() {
     >
       <img
         v-if="area.scenePath"
-        :src="area.scenePath + '/day.png'"
+        :src="area.scenePath + '/day.webp'"
         alt=""
         loading="lazy"
         class="h-full w-full object-cover"
