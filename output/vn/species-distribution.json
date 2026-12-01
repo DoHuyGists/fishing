@@ -1,0 +1,236 @@
+{
+  "project_ref": "qxgiisntmkiehpptjsud",
+  "date": "2026-12-01",
+  "promoted": [
+    {
+      "id": "cc37d957-15e4-4635-8c59-5227dac4ebf7",
+      "name": "Spinibarbus denticulatus",
+      "scientific": "Spinibarbus denticulatus",
+      "image": "/fish/VN/Spinibarbus-denticulatus.webp"
+    },
+    {
+      "id": "7e2477ed-1495-4eaa-bb32-cb9413d8f2e9",
+      "name": "Hemibagrus guttatus",
+      "scientific": "Hemibagrus guttatus",
+      "image": "/fish/VN/Hemibagrus-guttatus.webp"
+    },
+    {
+      "id": "9fb9eff3-fb3f-4ecd-982c-6a80a3602bb2",
+      "name": "Bagarius rutilus",
+      "scientific": "Bagarius rutilus",
+      "image": "/fish/VN/Bagarius-rutilus.webp"
+    },
+    {
+      "id": "6f5ee4a5-0567-47ba-ab8f-18f9eb799679",
+      "name": "Semilabeo obscurus",
+      "scientific": "Semilabeo obscurus",
+      "image": "/fish/VN/Semilabeo-obscurus.webp"
+    },
+    {
+      "id": "0213e794-4ba4-4e81-9b34-1616879fd935",
+      "name": "Onychostoma gerlachi",
+      "scientific": "Onychostoma gerlachi",
+      "image": "/fish/VN/Onychostoma-gerlachi.webp"
+    },
+    {
+      "id": "dcea3c59-40ad-4ff5-8478-773152326122",
+      "name": "Onychostoma lepturus",
+      "scientific": "Onychostoma lepturus",
+      "image": "/fish/VN/Onychostoma-lepturus.webp"
+    },
+    {
+      "id": "60d7c18b-1da5-46ec-9264-1e1f9a11ba0e",
+      "name": "Opsariichthys bidens",
+      "scientific": "Opsariichthys bidens",
+      "image": "/fish/VN/Opsariichthys-bidens.webp"
+    },
+    {
+      "id": "7cfcee90-ede5-4dfe-a858-6281f1ea66dd",
+      "name": "Bighead catfish",
+      "scientific": "Clarias macrocephalus",
+      "image": "/fish/VN/Clarias-macrocephalus.webp"
+    },
+    {
+      "id": "44122e65-2e0b-48d3-a410-4df33037e25b",
+      "name": "Three spot gourami",
+      "scientific": "Trichopodus trichopterus",
+      "image": "/fish/VN/Trichopodus-trichopterus.webp"
+    },
+    {
+      "id": "304250ae-3ff6-44dd-a597-5b2ef5f3e425",
+      "name": "Asian swamp eel",
+      "scientific": "Monopterus albus",
+      "image": "/fish/VN/Monopterus-albus.webp"
+    }
+  ],
+  "areas": [
+    {
+      "folder": "HaGiang",
+      "title": "Hà Giang, rừng",
+      "id": "51033bd8-1a19-4b38-ab95-ea75fa2afd54",
+      "habitat": "Northern river pools and forest streams (Lo/Gam basin)",
+      "fish": [
+        {
+          "id": "cc37d957-15e4-4635-8c59-5227dac4ebf7",
+          "name": "Spinibarbus denticulatus",
+          "weight_rate": 25
+        },
+        {
+          "id": "7e2477ed-1495-4eaa-bb32-cb9413d8f2e9",
+          "name": "Hemibagrus guttatus",
+          "weight_rate": 8
+        },
+        {
+          "id": "9fb9eff3-fb3f-4ecd-982c-6a80a3602bb2",
+          "name": "Bagarius rutilus",
+          "weight_rate": 10
+        },
+        {
+          "id": "6f5ee4a5-0567-47ba-ab8f-18f9eb799679",
+          "name": "Semilabeo obscurus",
+          "weight_rate": 12
+        },
+        {
+          "id": "60d7c18b-1da5-46ec-9264-1e1f9a11ba0e",
+          "name": "Opsariichthys bidens",
+          "weight_rate": 65
+        },
+        {
+          "id": "1bea75d9-41bf-4762-8fa2-63dcc0aea869",
+          "name": "Cá chép",
+          "weight_rate": 85
+        },
+        {
+          "id": "18506333-0d67-482c-891e-09dd7f4ec657",
+          "name": "Grass carp",
+          "weight_rate": 60
+        },
+        {
+          "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+          "name": "Goldfish",
+          "weight_rate": 70
+        },
+        {
+          "id": "1e7dbc84-9d16-4cca-9062-c579f292236b",
+          "name": "Cá chạch",
+          "weight_rate": 55
+        }
+      ],
+      "scene_path": "/area/VN/HaGiang"
+    },
+    {
+      "folder": "HaTinh",
+      "title": "Hà Tĩnh, rừng",
+      "id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "habitat": "Freshwater forest streams and pools (Ngan Pho basin)",
+      "fish": [
+        {
+          "id": "0213e794-4ba4-4e81-9b34-1616879fd935",
+          "name": "Onychostoma gerlachi",
+          "weight_rate": 65
+        },
+        {
+          "id": "dcea3c59-40ad-4ff5-8478-773152326122",
+          "name": "Onychostoma lepturus",
+          "weight_rate": 40
+        },
+        {
+          "id": "60d7c18b-1da5-46ec-9264-1e1f9a11ba0e",
+          "name": "Opsariichthys bidens",
+          "weight_rate": 75
+        },
+        {
+          "id": "1bea75d9-41bf-4762-8fa2-63dcc0aea869",
+          "name": "Cá chép",
+          "weight_rate": 85
+        },
+        {
+          "id": "18506333-0d67-482c-891e-09dd7f4ec657",
+          "name": "Grass carp",
+          "weight_rate": 60
+        },
+        {
+          "id": "1cfd2ed0-8cd5-46b6-941f-78105daf614a",
+          "name": "Black carp",
+          "weight_rate": 25
+        },
+        {
+          "id": "d3daa72e-e31d-4b57-91bd-62c615a26c1f",
+          "name": "Cá mè",
+          "weight_rate": 50
+        },
+        {
+          "id": "1e7dbc84-9d16-4cca-9062-c579f292236b",
+          "name": "Cá chạch",
+          "weight_rate": 55
+        },
+        {
+          "id": "75048781-12a9-4412-a788-f262ee89ce67",
+          "name": "Giant mottled eel",
+          "weight_rate": 20
+        },
+        {
+          "id": "c001b4a8-d0dc-4bc4-92e4-a9ec06878fb4",
+          "name": "Bronze featherback",
+          "weight_rate": 35
+        }
+      ],
+      "scene_path": "/area/VN/HaTinh"
+    },
+    {
+      "folder": "CaMau",
+      "title": "Cà Mau, rừng",
+      "id": "42e51e34-7927-4e57-a627-6a67bc09658f",
+      "habitat": "Freshwater flooded melaleuca forest (U Minh Ha), not coastal mangroves",
+      "fish": [
+        {
+          "id": "7cfcee90-ede5-4dfe-a858-6281f1ea66dd",
+          "name": "Bighead catfish",
+          "weight_rate": 75
+        },
+        {
+          "id": "44122e65-2e0b-48d3-a410-4df33037e25b",
+          "name": "Three spot gourami",
+          "weight_rate": 85
+        },
+        {
+          "id": "304250ae-3ff6-44dd-a597-5b2ef5f3e425",
+          "name": "Asian swamp eel",
+          "weight_rate": 45
+        },
+        {
+          "id": "ddee0754-d107-4288-aa21-7d7b6af69d8e",
+          "name": "Cá lóc",
+          "weight_rate": 90
+        },
+        {
+          "id": "a1a06eea-efc6-4632-94b1-37e31439a56e",
+          "name": "Cá rô đồng",
+          "weight_rate": 100
+        },
+        {
+          "id": "d3f8eff0-9721-4842-8761-98c2a79a5a22",
+          "name": "Cá bống tượng",
+          "weight_rate": 30
+        },
+        {
+          "id": "01ab6d1c-e918-4e03-97a6-5878729e1436",
+          "name": "Snakeskin gourami",
+          "weight_rate": 80
+        },
+        {
+          "id": "c001b4a8-d0dc-4bc4-92e4-a9ec06878fb4",
+          "name": "Bronze featherback",
+          "weight_rate": 45
+        },
+        {
+          "id": "a2afc030-dcaf-416e-b134-838c401019b1",
+          "name": "Javanese snakehead",
+          "weight_rate": 35
+        }
+      ],
+      "scene_path": "/area/VN/CaMau"
+    }
+  ],
+  "notes": "Representative habitat-based gameplay roster; encounter weights are relative game choices, not measured abundance. Preserve existing area settings and all source statistics."
+}

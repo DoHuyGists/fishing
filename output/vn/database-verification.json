@@ -1,0 +1,1170 @@
+{
+  "areas": [
+    {
+      "id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "title": "Hà Tĩnh, rừng",
+      "zone_id": null,
+      "location": {
+        "pan": {
+          "x": -5211.52169760502,
+          "y": -1271.2722507599296
+        },
+        "zoom": 40
+      },
+      "timezone": null,
+      "max_depth": null,
+      "country_id": "a69b9669-e262-4752-8bce-885285a1507c",
+      "created_at": "2026-09-03T04:31:09.214399+00:00",
+      "scene_path": "/area/VN/HaTinh",
+      "is_available": false,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 0,
+          "y": 100
+        },
+        {
+          "x": 0.32722513089005234,
+          "y": 49.94797086368366
+        },
+        {
+          "x": 3.8612565445026177,
+          "y": 49.53173777315297
+        },
+        {
+          "x": 6.151832460732985,
+          "y": 51.61290322580645
+        },
+        {
+          "x": 7.329842931937172,
+          "y": 55.56711758584808
+        },
+        {
+          "x": 7.984293193717278,
+          "y": 57.64828303850156
+        },
+        {
+          "x": 9.68586387434555,
+          "y": 58.06451612903226
+        },
+        {
+          "x": 13.481675392670155,
+          "y": 59.937565036420395
+        },
+        {
+          "x": 17.670157068062828,
+          "y": 57.8563995837669
+        },
+        {
+          "x": 20.94240837696335,
+          "y": 57.8563995837669
+        },
+        {
+          "x": 26.112565445026174,
+          "y": 58.06451612903226
+        },
+        {
+          "x": 28.992146596858635,
+          "y": 55.56711758584808
+        },
+        {
+          "x": 31.675392670157066,
+          "y": 52.653485952133195
+        },
+        {
+          "x": 35.47120418848168,
+          "y": 50.36420395421436
+        },
+        {
+          "x": 38.481675392670155,
+          "y": 50.15608740894901
+        },
+        {
+          "x": 43.06282722513089,
+          "y": 50.15608740894901
+        },
+        {
+          "x": 47.38219895287958,
+          "y": 49.53173777315297
+        },
+        {
+          "x": 50.71989528795812,
+          "y": 50.36420395421436
+        },
+        {
+          "x": 55.75916230366492,
+          "y": 52.029136316337144
+        },
+        {
+          "x": 59.16230366492147,
+          "y": 52.653485952133195
+        },
+        {
+          "x": 61.452879581151834,
+          "y": 52.44536940686785
+        },
+        {
+          "x": 62.82722513089005,
+          "y": 52.029136316337144
+        },
+        {
+          "x": 65.70680628272252,
+          "y": 56.81581685744017
+        },
+        {
+          "x": 67.47382198952879,
+          "y": 59.31321540062435
+        },
+        {
+          "x": 69.9607329842932,
+          "y": 60.145681581685736
+        },
+        {
+          "x": 72.57853403141361,
+          "y": 61.602497398543186
+        },
+        {
+          "x": 74.47643979057592,
+          "y": 61.18626430801248
+        },
+        {
+          "x": 77.81413612565446,
+          "y": 59.937565036420395
+        },
+        {
+          "x": 79.97382198952879,
+          "y": 63.89177939646202
+        },
+        {
+          "x": 81.74083769633508,
+          "y": 67.01352757544224
+        },
+        {
+          "x": 83.63874345549738,
+          "y": 69.30280957336107
+        },
+        {
+          "x": 85.6020942408377,
+          "y": 67.42976066597295
+        },
+        {
+          "x": 86.58376963350786,
+          "y": 63.26742976066597
+        },
+        {
+          "x": 88.67801047120419,
+          "y": 61.18626430801248
+        },
+        {
+          "x": 89.79057591623037,
+          "y": 59.5213319458897
+        },
+        {
+          "x": 94.76439790575915,
+          "y": 60.77003121748179
+        },
+        {
+          "x": 99.80366492146598,
+          "y": 63.89177939646202
+        },
+        {
+          "x": 100,
+          "y": 100
+        },
+        {
+          "x": 0,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "id": "51033bd8-1a19-4b38-ab95-ea75fa2afd54",
+      "title": "Hà Giang, rừng",
+      "zone_id": null,
+      "location": {
+        "pan": {
+          "x": -5241.121642673379,
+          "y": -1508.8722339752617
+        },
+        "zoom": 40
+      },
+      "timezone": null,
+      "max_depth": null,
+      "country_id": "a69b9669-e262-4752-8bce-885285a1507c",
+      "created_at": "2026-09-03T04:31:09.214399+00:00",
+      "scene_path": "/area/VN/HaGiang",
+      "is_available": false,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 0,
+          "y": 100
+        },
+        {
+          "x": 9.048117154811715,
+          "y": 99.67355821545158
+        },
+        {
+          "x": 8.838912133891213,
+          "y": 93.57997823721436
+        },
+        {
+          "x": 7.688284518828452,
+          "y": 93.14472252448314
+        },
+        {
+          "x": 6.956066945606694,
+          "y": 89.95284729778746
+        },
+        {
+          "x": 8.943514644351465,
+          "y": 81.10264780558578
+        },
+        {
+          "x": 11.506276150627615,
+          "y": 84.00435255712732
+        },
+        {
+          "x": 12.186192468619247,
+          "y": 80.9575625680087
+        },
+        {
+          "x": 10.094142259414227,
+          "y": 77.76568734131301
+        },
+        {
+          "x": 10.826359832635983,
+          "y": 72.68770402611534
+        },
+        {
+          "x": 7.792887029288703,
+          "y": 70.94668117519043
+        },
+        {
+          "x": 2.7719665271966525,
+          "y": 67.02937976060936
+        },
+        {
+          "x": 1.778242677824268,
+          "y": 63.837504533913666
+        },
+        {
+          "x": 12.290794979079497,
+          "y": 60.790714544795065
+        },
+        {
+          "x": 12.761506276150628,
+          "y": 60.21037359448677
+        },
+        {
+          "x": 23.797071129707113,
+          "y": 58.17918026840769
+        },
+        {
+          "x": 26.25523012552301,
+          "y": 58.904606456293074
+        },
+        {
+          "x": 27.77196652719665,
+          "y": 57.743924555676465
+        },
+        {
+          "x": 30.700836820083683,
+          "y": 57.01849836779108
+        },
+        {
+          "x": 42.73012552301255,
+          "y": 56.43815741748277
+        },
+        {
+          "x": 46.65271966527197,
+          "y": 56.43815741748277
+        },
+        {
+          "x": 46.12970711297071,
+          "y": 59.920203119332605
+        },
+        {
+          "x": 48.69246861924686,
+          "y": 62.38665215814291
+        },
+        {
+          "x": 52.45815899581589,
+          "y": 63.11207834602829
+        },
+        {
+          "x": 57.11297071129707,
+          "y": 64.56293072179906
+        },
+        {
+          "x": 61.45397489539749,
+          "y": 66.01378309756983
+        },
+        {
+          "x": 66.68410041841004,
+          "y": 66.1588683351469
+        },
+        {
+          "x": 72.69874476987448,
+          "y": 69.93108451215089
+        },
+        {
+          "x": 74.7907949790795,
+          "y": 73.99347116430903
+        },
+        {
+          "x": 78.76569037656904,
+          "y": 75.73449401523395
+        },
+        {
+          "x": 82.5836820083682,
+          "y": 75.73449401523395
+        },
+        {
+          "x": 87.081589958159,
+          "y": 75.15415306492564
+        },
+        {
+          "x": 89.27824267782427,
+          "y": 75.00906782734856
+        },
+        {
+          "x": 98.06485355648536,
+          "y": 79.07145447950671
+        },
+        {
+          "x": 99.94769874476988,
+          "y": 81.68298875589409
+        },
+        {
+          "x": 100,
+          "y": 100
+        },
+        {
+          "x": 0,
+          "y": 100
+        }
+      ]
+    },
+    {
+      "id": "42e51e34-7927-4e57-a627-6a67bc09658f",
+      "title": "Cà Mau, rừng",
+      "zone_id": null,
+      "location": {
+        "pan": {
+          "x": -5244.32165488041,
+          "y": -1960.8722797516289
+        },
+        "zoom": 40
+      },
+      "timezone": null,
+      "max_depth": null,
+      "country_id": "a69b9669-e262-4752-8bce-885285a1507c",
+      "created_at": "2026-09-03T04:31:09.214399+00:00",
+      "scene_path": "/area/VN/CaMau",
+      "is_available": false,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 0,
+          "y": 100
+        },
+        {
+          "x": 7,
+          "y": 95
+        },
+        {
+          "x": 16,
+          "y": 94
+        },
+        {
+          "x": 16,
+          "y": 91
+        },
+        {
+          "x": 6,
+          "y": 85
+        },
+        {
+          "x": 6,
+          "y": 76
+        },
+        {
+          "x": 10,
+          "y": 76
+        },
+        {
+          "x": 11,
+          "y": 73
+        },
+        {
+          "x": 15,
+          "y": 74
+        },
+        {
+          "x": 18,
+          "y": 71
+        },
+        {
+          "x": 20,
+          "y": 71
+        },
+        {
+          "x": 30,
+          "y": 71
+        },
+        {
+          "x": 42,
+          "y": 71
+        },
+        {
+          "x": 37,
+          "y": 65
+        },
+        {
+          "x": 39,
+          "y": 62
+        },
+        {
+          "x": 49,
+          "y": 63
+        },
+        {
+          "x": 65,
+          "y": 64
+        },
+        {
+          "x": 80,
+          "y": 66
+        },
+        {
+          "x": 100,
+          "y": 72
+        },
+        {
+          "x": 100,
+          "y": 100
+        },
+        {
+          "x": 0,
+          "y": 100
+        }
+      ]
+    }
+  ],
+  "species": [
+    {
+      "id": "01ab6d1c-e918-4e03-97a6-5878729e1436",
+      "name": "Snakeskin gourami",
+      "image": "/fish/LA/Snakeskin-gourami.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "LA,TH,VN",
+      "strength": 65.54,
+      "alertness": 8.04,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 4.69,
+      "weight_min": 0.61,
+      "active_time": "ALL",
+      "information": "Scientific name: Trichopodus pectoralis\nNotes: Found in shallow sluggish or standing-water habitats with a lot of aquatic vegetation.  Occurs in flooded forests of the lower Mekong and gradually moves back to rivers and Great Lake as floodwaters recede (Ref. 12693, 57235).  Generally feeds on aquatic plants.  Can breathe air directly, as well as absorb oxygen from water through its gills (Ref. 9987).  The flesh is of good quality; may be grilled or used for fish soup.  In Thailand there is a trade of dried pla salid for the benefit of people in areas where it is not caught (Ref 2686).  Cultured both for food and for export as aquarium fish (Ref. 9987).  Marketed fresh (Ref. 12693).  Highly economic species; both by capture and culture includes in the peat areas (Ref. 57235).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.45,
+      "experience_point": 1
+    },
+    {
+      "id": "0213e794-4ba4-4e81-9b34-1616879fd935",
+      "name": "Onychostoma gerlachi",
+      "image": "/fish/VN/Onychostoma-gerlachi.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 34.07,
+      "alertness": 2.21,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 1.59,
+      "weight_min": 0.69,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Onychostoma gerlachi\nNotes: Adults live in rapid current of  mountain streams.",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.27,
+      "experience_point": 1
+    },
+    {
+      "id": "18506333-0d67-482c-891e-09dd7f4ec657",
+      "name": "Grass carp",
+      "image": "/fish/CN/Grass-carp.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "CN,VN",
+      "strength": 25.41,
+      "alertness": 1.11,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.15,
+      "weight_min": 0.11,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Ctenopharyngodon idella\nNotes: Adults occur in lakes, ponds, pools and backwaters of large rivers (Ref. 5723), preferring large, slow-flowing or standing water bodies with vegetation (Ref. 52193). Tolerant of a wide range of temperatures from 0° to 38°C, and salinities to as much as 10 ppt and oxygen levels down to 0.5 ppm (Ref. 52193). It feeds on higher aquatic plants and submerged grasses; takes also detritus, insects and other invertebrates. One of the world's most important aquaculture species and also used for weed control in rivers, fish ponds and reservoirs (Ref. 9987).  Spawn on riverbeds with very strong current (Ref. 30578).  Utilized also fresh and eaten steamed, pan-fried, broiled and baked (Ref. 9987).  Considered as a pest in most countries because of the damages made to submerged vegetation (Ref. 43281).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.6,
+      "experience_point": 3
+    },
+    {
+      "id": "1bea75d9-41bf-4762-8fa2-63dcc0aea869",
+      "name": "Cá chép",
+      "image": "/fish/VN/Carp.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 35.03,
+      "alertness": 0.646,
+      "fish_type": "fresh_water",
+      "created_at": "2026-09-25T08:34:09.814589+00:00",
+      "weight_max": 10.07,
+      "weight_min": 0.11,
+      "active_time": "DAY",
+      "information": "Cá nước ngọt phổ biến, dễ nuôi",
+      "rare_weight": 5,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.9,
+      "experience_point": 2
+    },
+    {
+      "id": "1cfd2ed0-8cd5-46b6-941f-78105daf614a",
+      "name": "Black carp",
+      "image": "/fish/CN/Black-carp.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "CN,VN",
+      "strength": 8.11,
+      "alertness": 0.5,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 5.74,
+      "weight_min": 0.41,
+      "active_time": "ALL",
+      "information": "Scientific name: Mylopharyngodon piceus\nNotes: Adults inhabit large lowland rivers and lakes, preferably with clear water and high oxygen concentrations.  Larvae feed on zooplankton, then on ostracods and aquatic insects. At about 120 mm SL, juveniles start to prey on small snails and clams while larger juveniles and adults feed almost entirely on molluscs. Undertake upriver migration and spawns in open waters. Deposit pelagic or semipelagic eggs which hatch while drifting downstream. Larvae settle into floodplain lakes and channels with little or no current (Ref. 59043). Maximum age probably exceeds 15 years; the figure of 20 years is not supported by data (Ref. 55930).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.94,
+      "experience_point": 5
+    },
+    {
+      "id": "1e7dbc84-9d16-4cca-9062-c579f292236b",
+      "name": "Cá chạch",
+      "image": "/fish/VN/Loach.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 20.08,
+      "alertness": 0.322,
+      "fish_type": "fresh_water",
+      "created_at": "2026-09-25T08:37:13.502058+00:00",
+      "weight_max": 12.21,
+      "weight_min": 0.41,
+      "active_time": "ALL",
+      "information": "Cá thân dài, sống dưới bùn, vị ngọt đặc trưng",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.63,
+      "experience_point": 1
+    },
+    {
+      "id": "304250ae-3ff6-44dd-a597-5b2ef5f3e425",
+      "name": "Asian swamp eel",
+      "image": "/fish/VN/Monopterus-albus.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 43.45,
+      "alertness": 8.57,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 6.45,
+      "weight_min": 0.42,
+      "active_time": "ALL",
+      "information": "Scientific name: Monopterus albus\nNotes: Found in hill streams to lowland wetlands (Ref. 57235) often occurring in ephemeral waters (Ref. 44894).  Adults are found in medium to large rivers, flooded fields and stagnant waters including sluggish flowing canals (Ref. 12975, 12693), in streamlets and estuaries (Ref. 41236).  Benthic (Ref. 58302), burrowing in moist earth in dry season surviving for long periods without water (Ref 2686). Occasionally dug out in old taro fields, in Hawaii, long after the field has been drained; more frequently observed in stream clearing operations using heavy equipment to remove large amounts of silt and vegetation where the eels are hidden (Ref. 44091).  Nocturnal predators devouring fishes, worms, crustaceans, and other small aquatic animals (Ref. 44091); also feed on detritus.  Are protandrous hermaphrodites. The male guards and builds nest or burrow (Ref. 205). Marketed fresh and can be kept alive for long periods of time as long as the skin is kept moist (Ref. 12693).  Good flesh (Ref. 2686).  Important fisheries throughout Southeast Asia (Ref. 57235).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.1,
+      "experience_point": 1
+    },
+    {
+      "id": "44122e65-2e0b-48d3-a410-4df33037e25b",
+      "name": "Three spot gourami",
+      "image": "/fish/VN/Trichopodus-trichopterus.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 26.44,
+      "alertness": 1.74,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.2,
+      "weight_min": 0.64,
+      "active_time": "DAY",
+      "information": "Scientific name: Trichopodus trichopterus\nNotes: Lives in lowland wetlands (Ref. 57235).  Found in marshes, swamps and canals (Ref. 43281).  Inhabits shallow sluggish or standing-water with a lot of aquatic vegetation.  Occurs in seasonally flooded forests throughout the middle and lower Mekong (Ref. 12693).  Undertakes lateral migrations from the Mekong mainstream, or other permanent water bodies, to  flooded areas during the flood season and returns to the permanent water bodies at the onset of the dry season (Ref. 37770).  An air-breathing species (Ref. 118402).  Feeds on zooplankton, crustaceans and insect larvae.  Processed into salted, dried fish in Java (Ref. 4929).  Also marketed fresh and commonly seen in the aquarium fish trade (Ref. 12693).  Aquarium keeping:  minimum aquarium size 100 cm (Ref. 51539).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.48,
+      "experience_point": 3
+    },
+    {
+      "id": "60d7c18b-1da5-46ec-9264-1e1f9a11ba0e",
+      "name": "Opsariichthys bidens",
+      "image": "/fish/VN/Opsariichthys-bidens.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 71.22,
+      "alertness": 4.22,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10.29,
+      "weight_min": 0.11,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Opsariichthys bidens",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.05,
+      "experience_point": 5
+    },
+    {
+      "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "name": "Goldfish",
+      "image": "/fish/CN/Goldfish.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "CN,VN",
+      "strength": 85.67,
+      "alertness": 1.82,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.34,
+      "weight_min": 0.34,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Carassius auratus\nNotes: Inhabit rivers, lakes, ponds and ditches (Ref. 5258, 10294) with stagnant or slow-flowing water (Ref. 30578).  Occur in eutrophic waters, well vegetated ponds and canals (Ref. 59043).  Live better in cold water.  Feed mainly on plankton, benthic invertebrates, plant material and detritus (Ref. 59043).  Goldfish lay eggs on submerged vegetation.  Females spawn multiple times during the spawning period (Ref. 88808).  Oviparous, with pelagic larvae.  They last long in captivity (Ref. 7248).  Maximum recorded salinity is 17 ppt (Ref. 39171), but unable to withstand prolonged exposure above 15 ppt (Ref. 39172, 39174).  Used as an experimental species (Ref. 4537).  Valued as ornamental fish for ponds and aquaria; edible but rarely eaten (Ref. 9987).  Aquarium keeping:  in groups of 5 or more individuals; minimum aquarium size 100 cm (Ref. 51539).  Reported individual hooked by an angler in a lake in Poole, Dorset measured 40 cm (16 in), weighing 2.3 kg (Practical Fishkeeping, 2010).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.44,
+      "experience_point": 1
+    },
+    {
+      "id": "6f5ee4a5-0567-47ba-ab8f-18f9eb799679",
+      "name": "Semilabeo obscurus",
+      "image": "/fish/VN/Semilabeo-obscurus.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 26.01,
+      "alertness": 6.25,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.48,
+      "weight_min": 0.47,
+      "active_time": "DAY",
+      "information": "Scientific name: Semilabeo obscurus",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.33,
+      "experience_point": 4
+    },
+    {
+      "id": "75048781-12a9-4412-a788-f262ee89ce67",
+      "name": "Giant mottled eel",
+      "image": "/fish/JP/Giant-mottled-eel.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "JP,VN",
+      "strength": 89.83,
+      "alertness": 8.25,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 3.13,
+      "weight_min": 0.52,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Anguilla marmorata\nNotes: Live in freshwater areas as adults, estuaries and seas as young (Ref. 12693).  Found in lowland rivers as well as upland tributaries (Ref. 2847).  While in river, the sex gland does not develop. But in winter when they move from the stream to river mouth, the sex gland begins to develop as mature individuals go to deep sea to breed (Ref. 45563).  The spawning grounds are deep sea gullies among the south of the Philippines, east of Indonesia and Papua New Guinea (Ref. 45563).  Are active at night, feeding on a wide range of prey (Ref. 7248, 79840), especially crabs, frogs and fish (Ref. 7248).  Thought to breed east of Madagascar where the young are wafted to the East Coast by ocean currents (Ref. 13337, 79840).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.87,
+      "experience_point": 4
+    },
+    {
+      "id": "7cfcee90-ede5-4dfe-a858-6281f1ea66dd",
+      "name": "Bighead catfish",
+      "image": "/fish/VN/Clarias-macrocephalus.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 19.34,
+      "alertness": 6.79,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10,
+      "weight_min": 0.54,
+      "active_time": "ALL",
+      "information": "Scientific name: Clarias macrocephalus\nNotes: Lives in lowland wetlands and rivers (Ref. 57235). Recorded as having been or being farmed in rice fields (Ref. 119549). Occurs in shallow, open water and is capable of lying buried in mud for lengthy period if ponds and lakes evaporate during dry seasons (Ref. 9987).  Can move out of the water using its extended fins (Ref. 9987).  Found in medium to large-sized rivers, stagnant water bodies including sluggish flowing canals and flooded fields of the Mekong (Ref. 12975).  Spawns in small streams (Ref. 9987).  Feeds on aquatic insects, young shrimps and small fishes (Ref. 6459).  In Thailand, it was thought wrongly as female of <i>Clarias batrachus</i> (Ref 2686).  Important foodfish and in pond cultures (Ref. 57235).  Marketed live, fresh and frozen; consumed fried, broiled and baked (Ref. 9987).  Cultivated on a small scale but attempts to farm it are increasing (Ref. 9987).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.86,
+      "experience_point": 2
+    },
+    {
+      "id": "7e2477ed-1495-4eaa-bb32-cb9413d8f2e9",
+      "name": "Hemibagrus guttatus",
+      "image": "/fish/VN/Hemibagrus-guttatus.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 44.46,
+      "alertness": 9.38,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10.73,
+      "weight_min": 0.99,
+      "active_time": "DAY",
+      "information": "Scientific name: Hemibagrus guttatus\nNotes: Adults inhabit large rivers, with current (Ref. 43281).  Oviparous, distinct pairing possibly like other members of the same family (Ref. 205).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.3,
+      "experience_point": 2
+    },
+    {
+      "id": "9fb9eff3-fb3f-4ecd-982c-6a80a3602bb2",
+      "name": "Bagarius rutilus",
+      "image": "/fish/VN/Bagarius-rutilus.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 92.25,
+      "alertness": 4.43,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 9.69,
+      "weight_min": 0.59,
+      "active_time": "DAY",
+      "information": "Scientific name: Bagarius rutilus",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.75,
+      "experience_point": 1
+    },
+    {
+      "id": "a1a06eea-efc6-4632-94b1-37e31439a56e",
+      "name": "Cá rô đồng",
+      "image": "/fish/VN/Perch.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 92.59,
+      "alertness": 0.444,
+      "fish_type": "fresh_water",
+      "created_at": "2026-09-25T08:37:13.502058+00:00",
+      "weight_max": 4.66,
+      "weight_min": 0.84,
+      "active_time": "DAY",
+      "information": "Cá đồng nhỏ, rất ngon khi kho tộ hoặc nướng",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.11,
+      "experience_point": 3
+    },
+    {
+      "id": "a2afc030-dcaf-416e-b134-838c401019b1",
+      "name": "Javanese snakehead",
+      "image": "/fish/TH/Javanese-snakehead.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "TH,VN",
+      "strength": 14.44,
+      "alertness": 1.63,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 3.15,
+      "weight_min": 0.8,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Channa lucius\nNotes: Inhabits slow moving streams and rivers, as well as lakes, ponds (Ref. 12693) and swamps (Ref. 57235).  A common species in forest streams (Ref. 56749).  Often found in areas with plenty of aquatic vegetation, as well as submerged woody plants.  Feeds on fishes, prawns, and crabs and slightly less on shrimps.  Marketed fresh and often alive (Ref. 12693).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.98,
+      "experience_point": 3
+    },
+    {
+      "id": "c001b4a8-d0dc-4bc4-92e4-a9ec06878fb4",
+      "name": "Bronze featherback",
+      "image": "/fish/LA/Bronze-featherback.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "LA,TH,VN",
+      "strength": 43.68,
+      "alertness": 9.85,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 9.13,
+      "weight_min": 0.27,
+      "active_time": "ALL",
+      "information": "Scientific name: Notopterus notopterus\nNotes: Found in clear streams and enters brackish waters (Ref. 4832).  Adults inhabit standing and sluggish waters of lakes, floodplains, canals and ponds (Ref. 12693).  Undertake localized lateral migrations from the Mekong River to floodplains during the flood season and back to the mainstream or other permanent water bodies during the dry season (Ref. 37770).  Common in tanks throughout the greater parts of India.  Feed on insects, fish (Ref. 12693), crustaceans and some young roots of aquatic plants (Ref. 6459).  Active during twilight and night.  Colonize and breed seasonally during rainy days and migrates back to permanent waters in dry season (Ref. 12693).  Breeding takes place in stagnant or running waters in the rainy season.  Eggs are laid in small clumps on submerged vegetation.  A female measuring 21-25 cm usually lays 1,200-3,000 eggs.  The fish is relished both in fresh and dried state.  Soup made from it is reported to be given to people with measles (Ref. 7431).  Of high economic importance as food fish in South and Southeast Asia to Borneo and Sumatra and taken by all types of small-scale fishing gears (Ref. 57235).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.71,
+      "experience_point": 2
+    },
+    {
+      "id": "cc37d957-15e4-4635-8c59-5227dac4ebf7",
+      "name": "Spinibarbus denticulatus",
+      "image": "/fish/VN/Spinibarbus-denticulatus.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 67.43,
+      "alertness": 5.68,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 17.08,
+      "weight_min": 0.71,
+      "active_time": "ALL",
+      "information": "Scientific name: Spinibarbus denticulatus\nNotes: Adults live in the deep pools of streams.",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.69,
+      "experience_point": 2
+    },
+    {
+      "id": "d3daa72e-e31d-4b57-91bd-62c615a26c1f",
+      "name": "Cá mè",
+      "image": "/fish/VN/Silver-Carp.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 86.19,
+      "alertness": 0.243,
+      "fish_type": "fresh_water",
+      "created_at": "2026-09-25T08:37:13.502058+00:00",
+      "weight_max": 2.28,
+      "weight_min": 0.61,
+      "active_time": "ALL",
+      "information": "Cá ăn thực vật, thường dùng nấu canh chua",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.77,
+      "experience_point": 1
+    },
+    {
+      "id": "d3f8eff0-9721-4842-8761-98c2a79a5a22",
+      "name": "Cá bống tượng",
+      "image": "/fish/VN/Goby-Giant.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 81.03,
+      "alertness": 0.31,
+      "fish_type": "fresh_water",
+      "created_at": "2026-09-25T08:34:09.814589+00:00",
+      "weight_max": 12.8,
+      "weight_min": 0.16,
+      "active_time": "ALL",
+      "information": "Cá đặc sản miền Trung, thịt chắc và thơm",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.21,
+      "experience_point": 1
+    },
+    {
+      "id": "dcea3c59-40ad-4ff5-8478-773152326122",
+      "name": "Onychostoma lepturus",
+      "image": "/fish/VN/Onychostoma-lepturus.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 95.11,
+      "alertness": 0.39,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 5.28,
+      "weight_min": 0.97,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Onychostoma lepturus\nNotes: Adults inhabit streams with swift and clear waters (Ref. 43281).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.09,
+      "experience_point": 4
+    },
+    {
+      "id": "ddee0754-d107-4288-aa21-7d7b6af69d8e",
+      "name": "Cá lóc",
+      "image": "/fish/VN/Mottled Snakehead.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "VN",
+      "strength": 99.05,
+      "alertness": 0.743,
+      "fish_type": "fresh_water",
+      "created_at": "2026-09-25T08:37:13.502058+00:00",
+      "weight_max": 2.65,
+      "weight_min": 0.86,
+      "active_time": "DAY",
+      "information": "Cá nước ngọt phổ biến, thịt ngọt và săn chắc",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.59,
+      "experience_point": 3
+    }
+  ],
+  "memberships": [
+    {
+      "id": "d45a2914-1b6b-4965-8a90-941741b076c9",
+      "area_id": "51033bd8-1a19-4b38-ab95-ea75fa2afd54",
+      "boundary": null,
+      "species_id": "cc37d957-15e4-4635-8c59-5227dac4ebf7",
+      "weight_rate": 25,
+      "depth_scope_id": null
+    },
+    {
+      "id": "01f505ee-7fc4-4814-9057-ccaea4dcfb54",
+      "area_id": "51033bd8-1a19-4b38-ab95-ea75fa2afd54",
+      "boundary": null,
+      "species_id": "7e2477ed-1495-4eaa-bb32-cb9413d8f2e9",
+      "weight_rate": 8,
+      "depth_scope_id": null
+    },
+    {
+      "id": "c8ea8604-ccf2-4333-90d0-1f79ab816810",
+      "area_id": "51033bd8-1a19-4b38-ab95-ea75fa2afd54",
+      "boundary": null,
+      "species_id": "9fb9eff3-fb3f-4ecd-982c-6a80a3602bb2",
+      "weight_rate": 10,
+      "depth_scope_id": null
+    },
+    {
+      "id": "f7c067a0-d7c3-4384-b147-3c8e48a83c74",
+      "area_id": "51033bd8-1a19-4b38-ab95-ea75fa2afd54",
+      "boundary": null,
+      "species_id": "6f5ee4a5-0567-47ba-ab8f-18f9eb799679",
+      "weight_rate": 12,
+      "depth_scope_id": null
+    },
+    {
+      "id": "832e8758-e90d-4c53-b8fc-900fa56bceae",
+      "area_id": "51033bd8-1a19-4b38-ab95-ea75fa2afd54",
+      "boundary": null,
+      "species_id": "60d7c18b-1da5-46ec-9264-1e1f9a11ba0e",
+      "weight_rate": 65,
+      "depth_scope_id": null
+    },
+    {
+      "id": "1c76495b-2eb6-4589-8477-bcdfacdb2c5e",
+      "area_id": "51033bd8-1a19-4b38-ab95-ea75fa2afd54",
+      "boundary": null,
+      "species_id": "1bea75d9-41bf-4762-8fa2-63dcc0aea869",
+      "weight_rate": 85,
+      "depth_scope_id": null
+    },
+    {
+      "id": "04a80ce9-8853-41c0-bcf5-5aa1a745132a",
+      "area_id": "51033bd8-1a19-4b38-ab95-ea75fa2afd54",
+      "boundary": null,
+      "species_id": "18506333-0d67-482c-891e-09dd7f4ec657",
+      "weight_rate": 60,
+      "depth_scope_id": null
+    },
+    {
+      "id": "65405679-a241-4399-8561-eb1fe3d20b0c",
+      "area_id": "51033bd8-1a19-4b38-ab95-ea75fa2afd54",
+      "boundary": null,
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 70,
+      "depth_scope_id": null
+    },
+    {
+      "id": "9a46b1c8-1651-4584-8d5b-f7b9eddefae7",
+      "area_id": "51033bd8-1a19-4b38-ab95-ea75fa2afd54",
+      "boundary": null,
+      "species_id": "1e7dbc84-9d16-4cca-9062-c579f292236b",
+      "weight_rate": 55,
+      "depth_scope_id": null
+    },
+    {
+      "id": "adae9f37-2a2f-4adc-a53c-110f70cfe4b9",
+      "area_id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "boundary": null,
+      "species_id": "0213e794-4ba4-4e81-9b34-1616879fd935",
+      "weight_rate": 65,
+      "depth_scope_id": null
+    },
+    {
+      "id": "2a9d7b92-2e2d-40bf-8a77-efd5b2fdc572",
+      "area_id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "boundary": null,
+      "species_id": "dcea3c59-40ad-4ff5-8478-773152326122",
+      "weight_rate": 40,
+      "depth_scope_id": null
+    },
+    {
+      "id": "8a4a6d60-9901-451a-b52f-64d780967539",
+      "area_id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "boundary": null,
+      "species_id": "60d7c18b-1da5-46ec-9264-1e1f9a11ba0e",
+      "weight_rate": 75,
+      "depth_scope_id": null
+    },
+    {
+      "id": "2d5e24cb-9864-4bc3-bbc4-6b4a093c3382",
+      "area_id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "boundary": null,
+      "species_id": "1bea75d9-41bf-4762-8fa2-63dcc0aea869",
+      "weight_rate": 85,
+      "depth_scope_id": null
+    },
+    {
+      "id": "f235d3e6-7d5c-401c-be72-cc15dd620fcd",
+      "area_id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "boundary": null,
+      "species_id": "18506333-0d67-482c-891e-09dd7f4ec657",
+      "weight_rate": 60,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6fa534ff-6eb6-4b04-b09e-01b3309e310c",
+      "area_id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "boundary": null,
+      "species_id": "1cfd2ed0-8cd5-46b6-941f-78105daf614a",
+      "weight_rate": 25,
+      "depth_scope_id": null
+    },
+    {
+      "id": "dc6a2fe1-f26f-472f-9731-dac5acfcc063",
+      "area_id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "boundary": null,
+      "species_id": "d3daa72e-e31d-4b57-91bd-62c615a26c1f",
+      "weight_rate": 50,
+      "depth_scope_id": null
+    },
+    {
+      "id": "29031802-0d62-49f2-ad86-23bf1839cb32",
+      "area_id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "boundary": null,
+      "species_id": "1e7dbc84-9d16-4cca-9062-c579f292236b",
+      "weight_rate": 55,
+      "depth_scope_id": null
+    },
+    {
+      "id": "638a3b68-9e1d-471b-88be-95d6927b73ea",
+      "area_id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "boundary": null,
+      "species_id": "75048781-12a9-4412-a788-f262ee89ce67",
+      "weight_rate": 20,
+      "depth_scope_id": null
+    },
+    {
+      "id": "4c762b66-b2b0-4170-97c7-d792ea159940",
+      "area_id": "4cdeea94-b092-49f0-a1de-b4821fced000",
+      "boundary": null,
+      "species_id": "c001b4a8-d0dc-4bc4-92e4-a9ec06878fb4",
+      "weight_rate": 35,
+      "depth_scope_id": null
+    },
+    {
+      "id": "14828183-1c06-449c-9230-a0adba40a9d2",
+      "area_id": "42e51e34-7927-4e57-a627-6a67bc09658f",
+      "boundary": null,
+      "species_id": "7cfcee90-ede5-4dfe-a858-6281f1ea66dd",
+      "weight_rate": 75,
+      "depth_scope_id": null
+    },
+    {
+      "id": "8f548f97-55b0-4015-ac2d-729f59a63ba5",
+      "area_id": "42e51e34-7927-4e57-a627-6a67bc09658f",
+      "boundary": null,
+      "species_id": "44122e65-2e0b-48d3-a410-4df33037e25b",
+      "weight_rate": 85,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6834443c-8cd5-493c-8fa2-2f2e469564ab",
+      "area_id": "42e51e34-7927-4e57-a627-6a67bc09658f",
+      "boundary": null,
+      "species_id": "304250ae-3ff6-44dd-a597-5b2ef5f3e425",
+      "weight_rate": 45,
+      "depth_scope_id": null
+    },
+    {
+      "id": "2b3f9c55-8a97-40fd-9068-8adbb5f873ca",
+      "area_id": "42e51e34-7927-4e57-a627-6a67bc09658f",
+      "boundary": null,
+      "species_id": "ddee0754-d107-4288-aa21-7d7b6af69d8e",
+      "weight_rate": 90,
+      "depth_scope_id": null
+    },
+    {
+      "id": "4a166968-f7fb-4116-8598-f2ade82401ac",
+      "area_id": "42e51e34-7927-4e57-a627-6a67bc09658f",
+      "boundary": null,
+      "species_id": "a1a06eea-efc6-4632-94b1-37e31439a56e",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "e9c02741-a33b-4963-9683-6d577d1599e8",
+      "area_id": "42e51e34-7927-4e57-a627-6a67bc09658f",
+      "boundary": null,
+      "species_id": "d3f8eff0-9721-4842-8761-98c2a79a5a22",
+      "weight_rate": 30,
+      "depth_scope_id": null
+    },
+    {
+      "id": "587d5db9-f041-4b7c-b692-0c02a3241d06",
+      "area_id": "42e51e34-7927-4e57-a627-6a67bc09658f",
+      "boundary": null,
+      "species_id": "01ab6d1c-e918-4e03-97a6-5878729e1436",
+      "weight_rate": 80,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6d53fbe9-9b00-4886-ac6f-b18b7ee63eb3",
+      "area_id": "42e51e34-7927-4e57-a627-6a67bc09658f",
+      "boundary": null,
+      "species_id": "c001b4a8-d0dc-4bc4-92e4-a9ec06878fb4",
+      "weight_rate": 45,
+      "depth_scope_id": null
+    },
+    {
+      "id": "01afe934-6f45-4f9c-95b0-0a0f613576c3",
+      "area_id": "42e51e34-7927-4e57-a627-6a67bc09658f",
+      "boundary": null,
+      "species_id": "a2afc030-dcaf-416e-b134-838c401019b1",
+      "weight_rate": 35,
+      "depth_scope_id": null
+    }
+  ],
+  "vault_remaining": 0
+}

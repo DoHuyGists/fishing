@@ -1,0 +1,342 @@
+[
+  {
+    "file": "public/fish/VN/Spinibarbus-denticulatus.webp",
+    "bytes": 268428,
+    "width": 1536,
+    "height": 1024,
+    "transparent": 1129228,
+    "solid": 410048,
+    "corners": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "public/fish/VN/Hemibagrus-guttatus.webp",
+    "bytes": 254720,
+    "width": 1536,
+    "height": 1024,
+    "transparent": 1165998,
+    "solid": 345864,
+    "corners": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "public/fish/VN/Bagarius-rutilus.webp",
+    "bytes": 270890,
+    "width": 1536,
+    "height": 1024,
+    "transparent": 1149219,
+    "solid": 361811,
+    "corners": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "public/fish/VN/Semilabeo-obscurus.webp",
+    "bytes": 228492,
+    "width": 1536,
+    "height": 1024,
+    "transparent": 1147054,
+    "solid": 403279,
+    "corners": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "public/fish/VN/Onychostoma-gerlachi.webp",
+    "bytes": 248808,
+    "width": 1536,
+    "height": 1024,
+    "transparent": 1153972,
+    "solid": 378870,
+    "corners": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "public/fish/VN/Onychostoma-lepturus.webp",
+    "bytes": 258614,
+    "width": 1536,
+    "height": 1024,
+    "transparent": 1156007,
+    "solid": 333184,
+    "corners": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "file": "public/fish/VN/Opsariichthys-bidens.webp",
+    "bytes": 245984,
+    "width": 1536,
+    "height": 1024,
+    "transparent": 1165204,
+    "solid": 376129,
+    "corners": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "public/fish/VN/Clarias-macrocephalus.webp",
+    "bytes": 266708,
+    "width": 1536,
+    "height": 1024,
+    "transparent": 1128005,
+    "solid": 398992,
+    "corners": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "public/fish/VN/Trichopodus-trichopterus.webp",
+    "bytes": 453740,
+    "width": 1536,
+    "height": 1024,
+    "transparent": 818196,
+    "solid": 695878,
+    "corners": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "public/fish/VN/Monopterus-albus.webp",
+    "bytes": 114548,
+    "width": 1536,
+    "height": 1024,
+    "transparent": 1383401,
+    "solid": 171141,
+    "corners": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  }
+]

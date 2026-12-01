@@ -139,3 +139,49 @@ Distribution references used for the representative allocation:
 - [Varzuga sanctuary fauna](https://terskyrayon.gov-murman.ru/tourism/en/objects/attractions/natural-tourism-objects/national-biological-fisheries-sanctuary-varzugskiy/)
 - [Kavgolovskoye local fishing roster](https://xn--80aaf4ape0b.xn--p1ai/entsiklopediya/vodoemy/kavgolovskoe-ozero)
 - [Black Sea Commission coastal fish communities](https://www.blackseacommission.org/Downloads/KerchReport_compressed.pdf)
+
+## Vietnam forest species (2026-12-01)
+
+The three existing VN scenes with no species memberships have been populated:
+HaGiang (9 species), HaTinh (10), and CaMau (9). The allocation contains 28
+memberships and 23 distinct species, including ten promoted vault records.
+The freshwater CaMau forest scene uses a U Minh Ha assemblage. Northern
+river species remain in HaGiang, while HaTinh uses a central Vietnamese
+river/forest assemblage. Weights are relative gameplay encounter choices,
+not measured population abundance.
+
+Promotions preserve original UUIDs, timestamps, names, classifications, and
+all gameplay statistics. Only location (`VN`) and image are set. Existing
+shared species keep their canonical portraits and gain the VN location tag
+where necessary. The ten new 1536 x 1024 portraits are in
+`public/fish/VN/<Scientific-name>.webp`; `species.image` uses the matching
+`/fish/VN/...` public path. Each is a generated natural-history illustration
+with real alpha transparency, a left-facing whole fish, and no labels.
+Composition follows the inspected `Carp.webp` sample.
+
+Remote status: applied and verified on `qxgiisntmkiehpptjsud` in one
+transaction using `scripts/supabase/seed-vn-forest-species.sql`. The selected
+vault records are gone, all ten promoted records and image paths are present,
+and the 28 memberships match the saved plan. Existing area settings are
+preserved, including `is_available = false` on all three areas. This content
+update does not open the areas to players.
+
+Backups, allocation, exact built-in image_gen prompts, image provenance,
+alpha validation, remote verification, and a fish contact sheet are under
+`output/vn/`. `database-backup.json` includes complete original shared
+species and area rows; `promotion-source-backup.json` contains the original
+vault rows. `validate-sql.mjs` runs the actual seed twice in PGlite and checks
+idempotency, membership weights, source fields, and area preservation.
+`verify-assets.mjs` checks all 23 canonical portrait paths and all ten new
+images' dimensions and alpha. The asset importer refuses overwrites.
+
+Distribution references:
+
+- [Ha Giang river fauna](https://baotuyenquang.com.vn/kinh-te/201708/mot-so-loai-ca-quy-hiem-o-thuong-nguon-song-lo-song-gam-can-duoc-bao-ve-709341/)
+- [Ngan Pho fish survey, Vinh University (2024)](https://canbo.vinhuni.edu.vn/Resources/Upload/User/ScientificResearchProof/1926/NCKH_1926_20241106203946.pdf)
+- [Rao Cai fish checklist (Ha Tinh)](https://thuvienso.net/document/view/da-dang-thanh-phan-loai-ca-o-song-rao-cai-tinh-ha-tinh-325662)
+- [U Minh Ha inland fish assemblage study](https://researchoutput.csu.edu.au/ws/portalfiles/portal/301506826/Do_Inland_Protected_Areas_Work_Catch_and_Culture_2010.pdf)
+- [Ca Mau conservation plan, U Minh Ha roster (2025)](https://cdn.thuviennhadat.vn/upload/hinh-anh-bai-viet/NTTH/thang-12/30-12-2025/de-an.pdf)
+
+Validation completed: local seed test (two runs), remote record comparison,
+23 asset paths, ten alpha-preserving WebP conversions, and `npm.cmd run build`.
