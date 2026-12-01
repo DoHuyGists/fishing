@@ -61,9 +61,6 @@ onMounted(() => {
     class="slide-fade-in from-left player-content-in min-w-0 w-full rounded-2xl border border-border-default bg-surface p-4 text-content sm:p-6"
   >
     <div class="text-lg font-bold">{{ tr("CurrencyConvertTable.quy_doi_tien_te") }}</div>
-    <div class="mt-1 text-sm">
-      {{ tr("CurrencyConvertTable.chon_so_goi_muon_doi_moi_goi_ap_dung_theo_menh_gia_trong_bang") }}
-    </div>
 
     <div v-if="currencyStore.conversionRatesLoading" role="status" class="mt-4 text-sm">
       {{ tr("CurrencyConvertTable.dang_tai_ty_gia") }}
@@ -77,8 +74,8 @@ onMounted(() => {
     <div v-else-if="!currencyStore.conversionRates.length" class="mt-4 text-sm">
       {{ tr("CurrencyConvertTable.chua_co_ty_gia_quy_doi_duoc_kich_hoat") }}
     </div>
-    <div v-else class="mt-5 overflow-x-auto">
-      <table class="w-full min-w-[680px] text-left text-sm">
+    <div v-else class="conversion-layout mt-4">
+      <table class="conversion-table w-full text-left text-sm">
         <caption class="sr-only">
           {{
             tr("CurrencyConvertTable.menh_gia_va_so_luong_quy_doi_tien_vo_so_va_ve")
@@ -106,12 +103,15 @@ onMounted(() => {
             class="border-b border-border-default last:border-0"
           >
             <td class="px-2 py-3">
+              <span class="conversion-label">{{ tr("CurrencyConvertTable.chi_moi_goi") }}</span>
               <component :is="currencies[rate.source_currency]" :amount="rate.source_amount" :size="22" />
             </td>
             <td class="px-2 py-3">
+              <span class="conversion-label">{{ tr("CurrencyConvertTable.nhan_moi_goi") }}</span>
               <component :is="currencies[rate.target_currency]" :amount="rate.target_amount" :size="22" />
             </td>
             <td class="px-2 py-3">
+              <label :for="`convert-${rate.source_currency}-${rate.target_currency}`" class="conversion-label">{{ tr("CurrencyConvertTable.so_goi") }}</label>
               <div class="flex items-center gap-1">
                 <button
                   type="button"
@@ -159,9 +159,10 @@ onMounted(() => {
               </div>
             </td>
             <td class="px-2 py-3">
+              <span class="conversion-label">{{ tr("CurrencyConvertTable.tong_quy_doi") }}</span>
               <div
                 v-if="currencyStore.hasValidConversionAmounts(rate)"
-                class="flex items-center gap-1 whitespace-nowrap"
+                class="flex flex-wrap items-center gap-1"
               >
                 <component
                   :is="currencies[rate.source_currency]"
@@ -243,3 +244,77 @@ onMounted(() => {
     </template>
   </PaymentConfirmation>
 </template>
+
+<style scoped>
+.conversion-layout {
+  container-type: inline-size;
+}
+
+.conversion-label {
+  display: none;
+}
+
+@container (max-width: 48rem) {
+  .conversion-table,
+  .conversion-table tbody {
+    display: block;
+  }
+
+  .conversion-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .conversion-table tbody {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .conversion-table tbody tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 0.5rem;
+    padding: 0.75rem;
+    border: 1px solid var(--color-border-default);
+    border-radius: 0.75rem;
+    background: var(--color-white);
+  }
+
+  .conversion-table td {
+    min-width: 0;
+    padding: 0;
+  }
+
+  .conversion-table td:nth-child(n + 3) {
+    grid-column: 1 / -1;
+  }
+
+  .conversion-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+
+  .conversion-table td:last-child > button {
+    width: 100%;
+  }
+
+  .conversion-table :deep(.ocean-currency-chip) {
+    max-width: 100%;
+    padding-inline: 0.5rem;
+    gap: 0.375rem;
+  }
+
+  .conversion-table :deep(.ocean-currency-chip span) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .conversion-table :deep(.ocean-currency-chip img) {
+    flex-shrink: 0;
+  }
+}
+</style>

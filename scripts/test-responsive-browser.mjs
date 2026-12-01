@@ -23,6 +23,7 @@ import Market from '/src/components/player/player-market/MarketListingsTab.vue';
 import DepthForm from '/src/components/admin/admin-depth-scope/DepthScopeForm.vue';
 import EquipmentMenu from '/src/components/player/player-fishing/EquipmentMenu.vue';
 import TensionChallenge from '/src/components/player/player-fishing-challenge/TensionChallenge.vue';
+import RedeemCodeModal from '/src/components/player/player-redeem-code/RedeemCodeModal.vue';
 import { useAuthStore } from '/src/stores/auth.ts';
 import { useMarketStore } from '/src/stores/player-market-store.ts';
 import { useCurrencyStore } from '/src/stores/player-currency-store.ts';
@@ -36,6 +37,15 @@ const auth = useAuthStore(pinia); auth.user = { id: 'responsive-test' }; auth.in
 const market = useMarketStore(pinia);
 market.marketListings = Array.from({length: 5}, (_, i) => ({ id: String(i), user_id: mode === 'my' ? auth.user.id : 'seller', price: 123456789, created_at: '2026-11-23T12:00:00Z', caught: { id: String(i), fish: { id: String(i), name: 'Sample fish with a long display name', weight: 12.5, rarity: 'RARE' } } }));
 const currency = useCurrencyStore(pinia); currency.cash = 123456789; currency.shells = 12345; currency.tickets = 1234;
+if (mode === 'redeem') {
+ currency.fetchCurrency = async () => {};
+ currency.fetchConversionRates = async () => {};
+ currency.conversionRates = [
+  {source_currency:'cash',target_currency:'shells',source_amount:1000000,target_amount:100},
+  {source_currency:'shells',target_currency:'tickets',source_amount:100,target_amount:1},
+ ];
+ currency.conversionBatches = {'cash-shells':1,'shells-tickets':1};
+}
 const turns = useUserTurnsStore(pinia); turns.status = { turns: 5, max_turns: 20 };
 const depth = useDepthScopeStore(pinia); depth.formOpen = true;
 depth.draft = {code:'SHALLOW',name:'Shallow',minDepth:0,maxDepth:1,peakDepth:0,curvePower:1};
@@ -43,6 +53,7 @@ i18n.global.locale.value = params.get('lang');
 window.action = null;
 const controller = { tensionChallenge: { config: { safeMin:20, safeMax:75, maxTension:100, startDistance:12, tickRate:30 }, startedAt:performance.now(), expiresAt:performance.now()+90000 }, tensionStartedAt:null, tensionFight:null, tensionReeling:false, serverClockOffset:0, castPhase:'bite', advanceTensionFight(){}, setTensionReeling(){} };
 const app = createApp({ render() {
+ if (mode === 'redeem') return h(RedeemCodeModal);
  if (mode === 'confirm') return h(Confirm, { title: 'Session warning', message: 'Sample long message. '.repeat(40), firstText:'Close tab', secondText:'Sign out', onSecond:()=>window.action='confirm' });
  if (mode === 'badge') return h(Badge, { badge: { name: 'Sample achievement', description:'Sample description. '.repeat(24), reward:{cash:1000}, is_earned:true, quantity:1, can_claim:true, badge_id:'badge' }, claimingId:'', claimError:'', onClaim:()=>window.action='claim' });
  if (mode === 'depth') return h(DepthForm);
@@ -79,7 +90,7 @@ try {
   await page.route('https://**/*', route => route.abort());
   for (const lang of ['vi', 'en']) {
     for (const [width, height] of [[320, 568], [360, 800], [768, 1024], [1024, 768], [844, 390], [1440, 900]]) {
-      for (const mode of ['modal', 'compact', 'my', 'species', 'badge', 'confirm', 'depth', 'touch']) {
+      for (const mode of ['modal', 'compact', 'my', 'species', 'badge', 'confirm', 'depth', 'touch', 'redeem']) {
         const label = lang + ' ' + mode + ' ' + width + 'x' + height;
         await page.setViewportSize({ width, height });
         await page.goto(server.resolvedUrls.local[0] + '__responsive?mode=' + mode + '&lang=' + lang);
@@ -90,7 +101,7 @@ try {
           for (const el of document.querySelectorAll('.shared-modal__header, .shared-modal__header > div, article, article > div, .shared-modal__content section, .shared-modal__content .border-t')) {
             if (el.clientWidth && el.scrollWidth > el.clientWidth + 2) problems.push('horizontal overflow: ' + el.className);
           }
-          const dialog = document.querySelector('.shared-confirmation, [aria-labelledby=badge-detail-title], form');
+          const dialog = document.querySelector('.shared-confirmation, [aria-labelledby=badge-detail-title], form:not(.player-content-in)');
           if (dialog) {
             const rect = dialog.getBoundingClientRect();
             if (rect.top < 0 || rect.bottom > innerHeight + 1) problems.push('dialog outside viewport');
@@ -100,6 +111,15 @@ try {
           return problems;
         });
         assert.deepEqual(failures, [], label);
+        if (mode === 'redeem') {
+          const table = page.locator('.conversion-table');
+          assert.equal(await table.evaluate(el => el.scrollWidth <= el.clientWidth + 1), true, label + ' conversion fits');
+          const row = table.locator('tbody tr').first();
+          await row.locator('td:nth-child(3) button').last().click();
+          assert.equal(await row.locator('input').inputValue(), '2', label + ' increase batches');
+          await row.locator('td:last-child button').click();
+          await page.locator('.shared-payment').waitFor();
+        }
         if (mode === 'species' || mode === 'my') {
           const button = mode === 'species' ? page.locator('article button').first() : page.locator('.shared-modal__content .border-t button').first();
           await button.click();
