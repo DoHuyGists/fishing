@@ -1,0 +1,439 @@
+{
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "database_images_updated": 43,
+  "alpha_validation_passed": 43,
+  "reference": "public/fish/VN/Carp.webp",
+  "species": [
+    {
+      "i": 0,
+      "id": "1cad3b5f-a2f8-4d8a-8fae-d78703117235",
+      "name": "Cachama",
+      "scientific": "Colossoma macropomum",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-9bd175a6-defd-4bbd-a9eb-c59803307b8c.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Colossoma-macropomum.png",
+      "image": "/fish/BR/Colossoma-macropomum.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing game species catalog transparent cutout. Generate exactly ONE adult Colossoma macropomum (Cachama), anatomically accurate with its characteristic natural coloration and proportions. Entire fish in strict lateral side profile, head pointing LEFT, tail RIGHT, horizontal centered composition, fins naturally spread, entire snout, fins and tail included with 6% transparent margins. Detailed lifelike scales or skin, natural glossy eye, soft neutral studio lighting. Similar composition to a realistic catalog carp cutout. Landscape canvas. Actual transparent alpha background; no water, scenery, floor, cast shadow, text, labels, frame, logos or checkerboard pixels. Species background information: Scientific name: Colossoma macropomum\nNotes: This species is usually solitary.  Adults stay in flooded forests during first 5 months of flooding and consume but fruits and grains.  Young and juveniles live in black waters of flood plains until their sexual maturity.  Feeds on zooplankton, insects, snails and decaying plants (Ref. 32894).  Used in aquaculture because it can live in mineral poor waters and is very resistant to diseases.  Marketed fresh and frozen (Ref. 9987)."
+    },
+    {
+      "i": 1,
+      "id": "1fe3d209-5433-450f-9fa8-d221c9bc8780",
+      "name": "Red piranha",
+      "scientific": "Pygocentrus nattereri",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-7b8fe1c8-169e-452b-bd14-6733e460ed3f.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Pygocentrus-nattereri.png",
+      "image": "/fish/BR/Pygocentrus-nattereri.png",
+      "prompt": "Use case: scientific-educational. Realistic fishing game catalog asset. Exactly ONE adult Pygocentrus nattereri (Red piranha), anatomically accurate natural coloration, realistic detailed skin/scales. Entire fish strict lateral profile head LEFT tail RIGHT, horizontal and centered on landscape canvas. Fins spread naturally, full snout, all fins, barbels if applicable and tail inside frame, 6% clear margins. Neutral studio lighting, lifelike eye. Genuine transparent alpha background. No water, scenery, floor, shadow, text, labels, logos, border or checkerboard. Reference layout: realistic carp catalog cutout. Species information: Scientific name: Pygocentrus nattereri\nNotes: Common in creeks and interconnected ponds in Matto Grosso, Brazil, where it influences distribution and feeding of other fish (Ref. 9080) and in areas of high primary production in Rio Machado and Rio Negro (Ref.9096).  Adults feed mainly at dusk and dawn.  Feeds on insects, worms and fish (Ref. 7020).  Medium-sized to large individuals (15-24 cm length) forage mainly at dawn, late afternoon and night up to about 2200H, whereas smaller fish (8-11 cm) are active mainly during the day (Ref. 9080).  Teeth replacement on alternating sides of jaw allows continuous feeding.  Its powerful dentition  can inflict serious bites.  Has a highly evolved auditory capacity and  a 'lurking', then 'dashing' behavior during daytime.  Shows hierarchies within small schools (Ref.  9077).  Available information on body composition of 'piranha caju' flesh is 8.2% fat, 15.0% protein and 4.4% ash (Ref. 9251)."
+    },
+    {
+      "i": 2,
+      "id": "20f2fbad-0c8c-4e6d-9f5f-06be1fa480fa",
+      "name": "Dog snapper",
+      "scientific": "Lutjanus jocu",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-0b381485-0a04-47ba-966f-fc9bd837ff57.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Lutjanus-jocu.png",
+      "image": "/fish/BR/Lutjanus-jocu.png",
+      "prompt": "Use case: scientific-educational. Realistic fishing game catalog asset. Exactly ONE adult Lutjanus jocu (Dog snapper), anatomically accurate natural coloration, realistic detailed skin/scales. Entire fish strict lateral profile head LEFT tail RIGHT, horizontal and centered on landscape canvas. Fins spread naturally, full snout, all fins, barbels if applicable and tail inside frame, 6% clear margins. Neutral studio lighting, lifelike eye. Genuine transparent alpha background. No water, scenery, floor, shadow, text, labels, logos, border or checkerboard. Reference layout: realistic carp catalog cutout. Species information: Scientific name: Lutjanus jocu\nNotes: Adults are common around rocky or coral reefs.  Young are found in estuaries and occasionally enters rivers.  Feed mainly on fishes and benthic invertebrates, including shrimps, crabs, gastropods and cephalopods."
+    },
+    {
+      "i": 3,
+      "id": "29352cb1-2aea-40ae-b603-5e4b85801bab",
+      "name": "Serrasalmus gouldingi",
+      "scientific": "Serrasalmus gouldingi",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-b0d840ea-8fb8-41d1-840d-5b4490b854b0.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Serrasalmus-gouldingi.png",
+      "image": "/fish/BR/Serrasalmus-gouldingi.png",
+      "prompt": "Use case: scientific-educational. Realistic fishing game catalog asset. Exactly ONE adult Serrasalmus gouldingi (Serrasalmus gouldingi), anatomically accurate natural coloration, realistic detailed skin/scales. Entire fish strict lateral profile head LEFT tail RIGHT, horizontal and centered on landscape canvas. Fins spread naturally, full snout, all fins, barbels if applicable and tail inside frame, 6% clear margins. Neutral studio lighting, lifelike eye. Genuine transparent alpha background. No water, scenery, floor, shadow, text, labels, logos, border or checkerboard. Reference layout: realistic carp catalog cutout. Species information: Scientific name: Serrasalmus gouldingi"
+    },
+    {
+      "i": 4,
+      "id": "2a322859-bd36-402d-bc57-84158adb01bc",
+      "name": "Tiger sorubim",
+      "scientific": "Pseudoplatystoma tigrinum",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-82b0667d-3661-4026-9e0e-35df619d20c8.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Pseudoplatystoma-tigrinum.png",
+      "image": "/fish/BR/Pseudoplatystoma-tigrinum.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Pseudoplatystoma tigrinum (Tiger sorubim) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Pseudoplatystoma tigrinum\nNotes: Occurs in estuarine zones, mainly upstream of the first rapids up to the basin's headwaters.  Nocturnal species which lives in the main bed of slow or fast zones, as well as in the flooded forests, particularly the juveniles., Opportunistic, piscivorous fish which may feed on crabs and shrimps.  At the end of the dry season, they can migrate at the same time as their prey, then return at the end of the rainy season (Ref. 35381).  Most important catfish in gill-net fisheries of Guaporé and Mamoré rivers."
+    },
+    {
+      "i": 5,
+      "id": "2cf0f17f-7ff9-4ab1-969f-f7186eb08d3b",
+      "name": "Dorado",
+      "scientific": "Salminus brasiliensis",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-3eeeea43-9485-4076-a005-820bb956f20c.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Salminus-brasiliensis.png",
+      "image": "/fish/BR/Salminus-brasiliensis.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Salminus brasiliensis (Dorado) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Salminus brasiliensis\nNotes: Occurs in ponds (Ref. 11229).  Carnivorous (Ref. 79585).  Feeds on fish and crustaceans (Ref. 13614)."
+    },
+    {
+      "i": 6,
+      "id": "30d1ad50-0d25-47c2-9621-50d4271ba859",
+      "name": "Speckled pavon",
+      "scientific": "Cichla temensis",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-423f6f42-7952-4a19-9c96-66442403126f.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Cichla-temensis.png",
+      "image": "/fish/BR/Cichla-temensis.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Cichla temensis (Speckled pavon) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Cichla temensis\nNotes: Occupies deeper littoral areas in lagoons and sandy and rocky banks of the main river channel.  Feeds mainly on small fish (especially characids measuring <10 cm SL) (Ref. 26329, 27531).  Oviparous (Ref. 205).  Has been introduced to Florida and Texas, but is considered not established yet."
+    },
+    {
+      "i": 7,
+      "id": "3fbfdff9-e53d-48e2-9724-3afc6e0e41a9",
+      "name": "White piranha",
+      "scientific": "Serrasalmus brandtii",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-38094d1b-c593-4f6b-ba95-b48a37966f7e.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Serrasalmus-brandtii.png",
+      "image": "/fish/BR/Serrasalmus-brandtii.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Serrasalmus brandtii (White piranha) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Serrasalmus brandtii"
+    },
+    {
+      "i": 8,
+      "id": "444b0242-24b5-4199-b84a-ecdfa68e92f7",
+      "name": "Pacu",
+      "scientific": "Piaractus mesopotamicus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-5c9b3699-2001-45b7-9871-17f0eb9a2a7d.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Piaractus-mesopotamicus.png",
+      "image": "/fish/BR/Piaractus-mesopotamicus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Piaractus mesopotamicus (Pacu) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Piaractus mesopotamicus\nNotes: Invades the flooded forests to feed on nuts and seeds which fall from trees (Ref. 32894).  Reaches around 50.0 cm SL (Ref. 81048)."
+    },
+    {
+      "i": 9,
+      "id": "4bef6997-3b6e-40bc-adee-a52b4a24fa6f",
+      "name": "Coney",
+      "scientific": "Cephalopholis fulva",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-c3ba9a47-7009-48d6-b089-d600d5571e5b.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Cephalopholis-fulva.png",
+      "image": "/fish/BR/Cephalopholis-fulva.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Cephalopholis fulva (Coney) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Cephalopholis fulva\nNotes: Adults prefer coral reefs and clear water.  In the Gulf of Mexico, they are found in clear deep reefs (at least 45 m).  At Bermuda and the West Indies, they are common in shallow water, but they usually hide in caves or under ledges during the day.  The species is protogynous with females maturing at 16 cm TL and transforming to males at about 20 cm.  Males are territorial.  Feed mainly on small fishes and crustaceans.  May follow morays and snake eels to feed on flushed preys.  Wary, but approachable (Ref. 9710)."
+    },
+    {
+      "i": 10,
+      "id": "5ab37440-64d3-492a-8bc7-f5501a948a09",
+      "name": "Horse-eye jack",
+      "scientific": "Caranx latus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-8d86da0e-c549-474f-ae08-9e10bafba3a3.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Caranx-latus.png",
+      "image": "/fish/BR/Caranx-latus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Caranx latus (Horse-eye jack) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Caranx latus\nNotes: A pelagic (Ref. 26340) schooling species usually found in offshore reefs (Ref. 9710).  Juveniles are encountered along shores of sandy beaches, also over muddy bottoms (Ref. 9626).  May penetrate into brackish water and ascend rivers.  Adults feed on fishes, shrimps, and other invertebrates (Ref. 3277).  Often approach divers (Ref. 9710).  Eggs are pelagic (Ref. 4233)."
+    },
+    {
+      "i": 11,
+      "id": "68a2f067-c739-4503-8daa-45d2887d15b6",
+      "name": "San Francisco piranha",
+      "scientific": "Pygocentrus piraya",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-5dfb40be-3db5-45af-a4e1-776870d35832.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Pygocentrus-piraya.png",
+      "image": "/fish/BR/Pygocentrus-piraya.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Pygocentrus piraya (San Francisco piranha) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Pygocentrus piraya\nNotes: Dangerous, import prohibited in some countries.  Largest of the piranhas."
+    },
+    {
+      "i": 12,
+      "id": "6b182cb0-9689-4962-81e6-8424897080f5",
+      "name": "Redeye piranha",
+      "scientific": "Serrasalmus rhombeus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-331cafc6-1e77-4044-823e-b0c3bebbac17.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Serrasalmus-rhombeus.png",
+      "image": "/fish/BR/Serrasalmus-rhombeus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Serrasalmus rhombeus (Redeye piranha) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Serrasalmus rhombeus\nNotes: Occurs in the rapids but is also captured in deep zones of main rivers with the use of fish bait.  Is essentially a carnivore, feeds on small fish, crabs, mammals, lizards and coleopteran insects.  Its opportunistic behavior allows it to adapt to various biotopes (Ref. 12225).  It is timid and not aggressive but it possesses powerful dentition that can cause serious bites, and is therefore, potentially dangerous.  Import is prohibited in some areas.  However, the incorporation of this species in fish-based house security systems has been proposed (see Ref. 9506)."
+    },
+    {
+      "i": 13,
+      "id": "735fcd1a-60b3-4cdd-be18-cf3cbfaae7ff",
+      "name": "Cichla kelberi",
+      "scientific": "Cichla kelberi",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-da61dce6-1b80-41d6-88c6-e52d37c35aa6.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Cichla-kelberi.png",
+      "image": "/fish/BR/Cichla-kelberi.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Cichla kelberi (Cichla kelberi) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Cichla kelberi"
+    },
+    {
+      "i": 14,
+      "id": "8b3c2b3a-14c2-4e9d-a090-553e591d23f5",
+      "name": "Streaked prochilod",
+      "scientific": "Prochilodus lineatus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-ecb736a1-bf35-4e4e-9b0d-8e13b7c064dc.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Prochilodus-lineatus.png",
+      "image": "/fish/BR/Prochilodus-lineatus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Prochilodus lineatus (Streaked prochilod) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Prochilodus lineatus\nNotes: Maximum length based on examined specimen; reported to reach 74 cm TL in literature (Ref. 37057)."
+    },
+    {
+      "i": 15,
+      "id": "9644c203-9d92-434e-beff-dc59abc86927",
+      "name": "Brycon orthotaenia",
+      "scientific": "Brycon orthotaenia",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-14459f5b-f88e-4aa7-adaf-c9154c4d413e.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Brycon-orthotaenia.png",
+      "image": "/fish/BR/Brycon-orthotaenia.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Brycon orthotaenia (Brycon orthotaenia) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Brycon orthotaenia"
+    },
+    {
+      "i": 16,
+      "id": "99643f34-740c-49da-9462-ad3c8af28c70",
+      "name": "Pseudoplatystoma punctifer",
+      "scientific": "Pseudoplatystoma punctifer",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-9a1915c8-2912-4de9-b0d9-94a4bfb80d73.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Pseudoplatystoma-punctifer.png",
+      "image": "/fish/BR/Pseudoplatystoma-punctifer.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Pseudoplatystoma punctifer (Pseudoplatystoma punctifer) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Pseudoplatystoma punctifer"
+    },
+    {
+      "i": 17,
+      "id": "9f4f987e-33e1-4ed4-8b70-ff3a1c3f17cd",
+      "name": "Cichla piquiti",
+      "scientific": "Cichla piquiti",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-a85c8e99-b257-4930-8f78-6bee3fa3d51f.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Cichla-piquiti.png",
+      "image": "/fish/BR/Cichla-piquiti.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Cichla piquiti (Cichla piquiti) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Cichla piquiti"
+    },
+    {
+      "i": 18,
+      "id": "a04f23f8-fb4b-4f04-8f27-079b8eac0f7f",
+      "name": "Cichla melaniae",
+      "scientific": "Cichla melaniae",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-ec2afa48-6086-468a-bc12-34dac0a16dfe.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Cichla-melaniae.png",
+      "image": "/fish/BR/Cichla-melaniae.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Cichla melaniae (Cichla melaniae) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Cichla melaniae\nNotes: Specimens collected from Balneário do Pedral were in shallow water, pH 6.5, less than 1 dGH, and temperature 30- 32°C, in strong current among lava rocks (Ref. 57716)."
+    },
+    {
+      "i": 19,
+      "id": "a6ad7b1e-3f73-4bfb-b1c4-73464133ae51",
+      "name": "Salminus franciscanus",
+      "scientific": "Salminus franciscanus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-7757de95-1664-4c6b-9311-ecc1e35db58c.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Salminus-franciscanus.png",
+      "image": "/fish/BR/Salminus-franciscanus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Salminus franciscanus (Salminus franciscanus) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Salminus franciscanus\nNotes: There is little published information about the general biology and ecology of this species when compared to its much better known <i>S. brasiliensis</i>, even though this species has been recognized as distinct (even if under misapplied names) since late 19th century.  Under the name <i>S. brasiliensis</i>, it has been reported to reach one meter in total length and weigh up to 30 kg, consequently, one of the largest known Characiformes; piscivorous; undertakes reproductive migrations during the rainy season; juveniles (< 600 g) were collected in marginal lagoons of the rio São Francisco, an indication that these are recruiting habitats for the species; one of the main targets of the commercial and amateur fisheries in the middle rio São Francisco basin (Ref. 75797)."
+    },
+    {
+      "i": 20,
+      "id": "ad3fba40-bb19-4d1a-b45c-ba172a1ad7d6",
+      "name": "Hydrolycus armatus",
+      "scientific": "Hydrolycus armatus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-86858e7f-3298-4f24-83c1-734d0c274682.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Hydrolycus-armatus.png",
+      "image": "/fish/BR/Hydrolycus-armatus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Hydrolycus armatus (Hydrolycus armatus) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Hydrolycus armatus"
+    },
+    {
+      "i": 21,
+      "id": "ad66d945-f839-47bd-a755-f871c530105f",
+      "name": "Cichla pinima",
+      "scientific": "Cichla pinima",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-b944d468-67a6-44f5-b6d0-c54a5109e71b.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Cichla-pinima.png",
+      "image": "/fish/BR/Cichla-pinima.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Cichla pinima (Cichla pinima) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Cichla pinima"
+    },
+    {
+      "i": 22,
+      "id": "bc497ad5-4bde-4a02-9137-c98a4f3fec98",
+      "name": "Payara",
+      "scientific": "Hydrolycus scomberoides",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-413e31bc-033c-4341-b711-7966e1528543.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Hydrolycus-scomberoides.png",
+      "image": "/fish/BR/Hydrolycus-scomberoides.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Hydrolycus scomberoides (Payara) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Hydrolycus scomberoides\nNotes: Apparently carnivorous, probably ichthyophagous.  Maximum length reported to reach 40 cm TL (Ref. 12468)."
+    },
+    {
+      "i": 23,
+      "id": "c7a64fec-8249-45e6-a38d-210abfc72129",
+      "name": "Brycon hilarii",
+      "scientific": "Brycon hilarii",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-dc51dc57-e371-410b-87a0-0d40bd554236.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Brycon-hilarii.png",
+      "image": "/fish/BR/Brycon-hilarii.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Brycon hilarii (Brycon hilarii) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Brycon hilarii"
+    },
+    {
+      "i": 24,
+      "id": "c909486d-4c62-4542-978d-aa59f220152c",
+      "name": "Cichla monoculus",
+      "scientific": "Cichla monoculus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-ff61628e-6d8b-42a9-82b2-33661c5ae9e9.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Cichla-monoculus.png",
+      "image": "/fish/BR/Cichla-monoculus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Cichla monoculus (Cichla monoculus) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Cichla monoculus\nNotes: Specimens collected were from flood prone areas, but in the Amazon the biotopes are more varied.  This fish forays along the shore where small fishes may be concentrated.  Juveniles feed on shrimps, while adults are almost exclusively piscivore.  Oviparous (Ref. 205).  Males are sexually mature after one year while females mature after two years.  During reproduction which is not markedly seasonal, large males develop a frontal hump and become territorial (Ref. 35237).  Maximum length 80 cm TL (Ref. 35237)."
+    },
+    {
+      "i": 25,
+      "id": "c99bfd16-5ba8-4db6-9287-f7e2736a20c8",
+      "name": "Prochilodus argenteus",
+      "scientific": "Prochilodus argenteus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-df0845d4-e153-45bf-b6ab-b91632e49772.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Prochilodus-argenteus.png",
+      "image": "/fish/BR/Prochilodus-argenteus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Prochilodus argenteus (Prochilodus argenteus) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Prochilodus argenteus"
+    },
+    {
+      "i": 26,
+      "id": "cfbd6951-6c7d-4f01-872c-d600a2165226",
+      "name": "Black jack",
+      "scientific": "Caranx lugubris",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-54c53eec-8541-4a63-a102-894b7ac7f740.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Caranx-lugubris.png",
+      "image": "/fish/BR/Caranx-lugubris.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Caranx lugubris (Black jack) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Caranx lugubris\nNotes: An oceanic and insular species, very much restricted to clear oceanic waters (Ref. 9283).  Not commonly found in shallow banks (Ref. 9283).  Sometimes seen near drop-off at outer edge of reefs (Ref. 26938).  Occasionally forming schools.  Feed on fishes at night (Ref. 5213).  Eggs are pelagic (Ref. 4233).  Marketed mainly fresh, also dried or salted (Ref. 9283)."
+    },
+    {
+      "i": 27,
+      "id": "d140e6b2-1e0c-47d6-b359-cfc6fc7f0232",
+      "name": "Black prochilodus",
+      "scientific": "Prochilodus nigricans",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-b53f3463-7bc7-4a97-8ca1-6c13676eda60.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Prochilodus-nigricans.png",
+      "image": "/fish/BR/Prochilodus-nigricans.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Prochilodus nigricans (Black prochilodus) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Prochilodus nigricans"
+    },
+    {
+      "i": 28,
+      "id": "d35196f8-96f8-45e8-881a-07cbbdfa5056",
+      "name": "Pseudoplatystoma reticulatum",
+      "scientific": "Pseudoplatystoma reticulatum",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-39ca8682-b90d-4ff2-a5ea-5cb1743755f3.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Pseudoplatystoma-reticulatum.png",
+      "image": "/fish/BR/Pseudoplatystoma-reticulatum.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Pseudoplatystoma reticulatum (Pseudoplatystoma reticulatum) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Pseudoplatystoma reticulatum"
+    },
+    {
+      "i": 29,
+      "id": "d8885f8f-7ae2-4813-9638-7088e88860ef",
+      "name": "Redtail catfish",
+      "scientific": "Phractocephalus hemioliopterus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-4cd97519-fc08-4dbc-9191-f0e4c354d7e7.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Phractocephalus-hemioliopterus.png",
+      "image": "/fish/BR/Phractocephalus-hemioliopterus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Phractocephalus hemioliopterus (Redtail catfish) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Phractocephalus hemioliopterus\nNotes: Feeds on fish, crabs and fruits (Ref. 6868).  The species is introduced but not established in Florida."
+    },
+    {
+      "i": 30,
+      "id": "deacd19c-6db7-47ae-b879-e45040742e16",
+      "name": "Spotted sorubim",
+      "scientific": "Pseudoplatystoma corruscans",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-72095261-577c-4593-b708-7dd92f86488b.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Pseudoplatystoma-corruscans.png",
+      "image": "/fish/BR/Pseudoplatystoma-corruscans.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Pseudoplatystoma corruscans (Spotted sorubim) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Pseudoplatystoma corruscans\nNotes: Feeds mainly on fishes (Ref. 26762).  Utilized for human consumption (Ref. 4537)."
+    },
+    {
+      "i": 31,
+      "id": "e317d448-00b2-4c29-8cba-77e2f5ea780e",
+      "name": "Threespot leporinus",
+      "scientific": "Leporinus friderici",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-cd5009a2-1d9e-433e-9e1c-08930f04a39e.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Leporinus-friderici.png",
+      "image": "/fish/BR/Leporinus-friderici.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Leporinus friderici (Threespot leporinus) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Leporinus friderici\nNotes: Adults occur in ponds (Ref. 11229).  Very active during the rainy season, they gain the flooded zones where they are captured with nets.  In dry season, they are confined to the deepest parts of the river where they are captured with fishing rods.  Feed primarily on fruits, seeds and termites.  The food is crushed by four strong teeth on each half-jaw.  (Ref. 27188).  Males are sexually mature at 1 yr, while females are mature at 2 years.  Distinct pairs breed on densely grown weedy places (Ref. 205).  Reproduction takes place from November to June, with a peak from December to March but mature individuals can be found year round.  Females spawn around 100,000 to 200,000 eggs (Ref. 12225).  The females grow slightly faster than the males; however this difference is clearly perceptible only after 4 years of age.  Its excellent flesh makes it ideal for consumption in spite of its numerous bones (Ref. 27188)."
+    },
+    {
+      "i": 32,
+      "id": "e418cad5-598b-447f-875e-ab97f5eb1247",
+      "name": "Prochilodus costatus",
+      "scientific": "Prochilodus costatus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-ddd251d2-0337-4a01-8607-e974d2814267.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Prochilodus-costatus.png",
+      "image": "/fish/BR/Prochilodus-costatus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Prochilodus costatus (Prochilodus costatus) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Prochilodus costatus"
+    },
+    {
+      "i": 33,
+      "id": "e4c4af67-51a2-4646-88fd-d074a1277d56",
+      "name": "Squirrelfish",
+      "scientific": "Holocentrus adscensionis",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-7d4471cf-cd61-41a7-8d86-53c414808bc9.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Holocentrus-adscensionis.png",
+      "image": "/fish/BR/Holocentrus-adscensionis.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Holocentrus adscensionis (Squirrelfish) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Holocentrus adscensionis\nNotes: Occurs in shallow coral reefs, as well as deeper offshore waters (Ref. 3724).  A nocturnal species, hiding in deep crevices or under coral ledges during the day; at night it usually moves over sand and grass beds, taking mainly crabs and other small crustaceans (Ref. 3634).  Capable of producing sounds (Ref. 6537).  Spawning documented as far north as North Carolina in May (Ref. 27549). Marketed fresh (Ref. 3724)."
+    },
+    {
+      "i": 34,
+      "id": "e9d16a33-683a-431e-a495-5169895c5087",
+      "name": "Cichla orinocensis",
+      "scientific": "Cichla orinocensis",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-d1dd994c-296b-4e33-8ebb-29f9f72b037b.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Cichla-orinocensis.png",
+      "image": "/fish/BR/Cichla-orinocensis.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Cichla orinocensis (Cichla orinocensis) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Cichla orinocensis\nNotes: Inhabits rivers (Ref. 12251).  Is usually captured in shallow near-shore areas of lagoons and slow moving reaches of the river channel.  Feeds mainly on small characiform fish (Ref. 26329, 27531)."
+    },
+    {
+      "i": 35,
+      "id": "ec2168d3-8cc7-40d3-aab8-78b2cfc39c8e",
+      "name": "Lophiosilurus alexandri",
+      "scientific": "Lophiosilurus alexandri",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-30c92bad-7633-4ba4-b277-19ef4fe4c7d7.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Lophiosilurus-alexandri.png",
+      "image": "/fish/BR/Lophiosilurus-alexandri.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Lophiosilurus alexandri (Lophiosilurus alexandri) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Lophiosilurus alexandri"
+    },
+    {
+      "i": 36,
+      "id": "ed36a39c-0cb2-4524-927e-aed0b3df405c",
+      "name": "Yellowtail snapper",
+      "scientific": "Ocyurus chrysurus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-bae18c04-c7fc-4e95-aa3f-45a82db178fe.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Ocyurus-chrysurus.png",
+      "image": "/fish/BR/Ocyurus-chrysurus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Ocyurus chrysurus (Yellowtail snapper) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Ocyurus chrysurus\nNotes: Adults inhabit coastal waters, mostly around coral reefs.  Usually seen well above the bottom, frequently in aggregations.  They feed on a combination of plankton and benthic animals including fishes, crustaceans, worms, gastropods and cephalopods, mainly at night (Ref. 9987).  Young individuals are usually found over weed beds.  They feed primarily on plankton (Ref. 9710).  Spawning occurs throughout the year, with peaks at different times in different areas (Ref. 26938).  Marketed fresh and frozen (Ref. 9987).  Has been reared in captivity (Ref. 35420)."
+    },
+    {
+      "i": 37,
+      "id": "ef5ef453-6efd-4845-a58f-9968c9488327",
+      "name": "Zungaro dorado",
+      "scientific": "Brachyplatystoma rousseauxii",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-810dd0d7-b7a4-4e8d-b0c4-b2d89f20eef5.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Brachyplatystoma-rousseauxii.png",
+      "image": "/fish/BR/Brachyplatystoma-rousseauxii.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Brachyplatystoma rousseauxii (Zungaro dorado) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Brachyplatystoma rousseauxii"
+    },
+    {
+      "i": 38,
+      "id": "efea3833-0839-4a57-aeea-b1cf8908c7a7",
+      "name": "Trahira",
+      "scientific": "Hoplias malabaricus",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-dda022a1-b956-4c2e-956c-43aa1da53b94.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Hoplias-malabaricus.png",
+      "image": "/fish/BR/Hoplias-malabaricus.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Hoplias malabaricus (Trahira) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Hoplias malabaricus\nNotes: Occurs in diverse habitats from free flowing clear water streams, well up into the valleys, to slow turbid waters, water courses, irrigation and drainage ditches, and ponds on the plains (Ref. 11225).  Rests in vegetation during the day and is active at night (Ref. 6858).  Adults feed on fish; juveniles feed on crustacean and insect larvae (Ref. 26543), shrimps and other small invertebrates (Ref. 12225).  Spawn in pits located in shallow water at a temperature of about 26°C (Ref. 205).  Males guard the nests even after the eggs have hatched (Ref. 205).  Reaches more than 3 kg (Mark Fitzgerald, pers. comm., 2001).  Live fish are difficult to handle and potentially dangerous because of their sharp teeth, strong jaws, and slippery bodies."
+    },
+    {
+      "i": 39,
+      "id": "f01d2593-e8ab-49a0-bb59-53e76484212a",
+      "name": "Kumakuma",
+      "scientific": "Brachyplatystoma filamentosum",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-1b0ce9df-b893-4187-bd5c-4792007d4fc6.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Brachyplatystoma-filamentosum.png",
+      "image": "/fish/BR/Brachyplatystoma-filamentosum.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Brachyplatystoma filamentosum (Kumakuma) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Brachyplatystoma filamentosum\nNotes: Juveniles and subadults may be found in brackish water of river mouths.  Found on soft bottoms (Ref. 5217).  Feeds on fish (Ref. 27188).  Stomach contents are said to include parts of monkeys.  In parts of the Amazon, this catfish occasionally makes prey of a man (Ref. 6868).  Flesh considered excellent quality (Ref. 5217).  Captured using nets and longlines (Ref.  35381).  Threatened due to over harvesting (Ref. 58490)."
+    },
+    {
+      "i": 40,
+      "id": "f41bf869-853a-4989-9f3a-95102f96ffbd",
+      "name": "San Francisco croaker",
+      "scientific": "Pachyurus francisci",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-14ff8f6a-25ab-4e7c-b69f-f825b5874484.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Pachyurus-francisci.png",
+      "image": "/fish/BR/Pachyurus-francisci.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Pachyurus francisci (San Francisco croaker) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Pachyurus francisci\nNotes: Important food fish."
+    },
+    {
+      "i": 41,
+      "id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+      "name": "Great barracuda",
+      "scientific": "Sphyraena barracuda",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-b02e93e9-ada2-402e-a971-069d00501563.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Sphyraena-barracuda.png",
+      "image": "/fish/BR/Sphyraena-barracuda.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Sphyraena barracuda (Great barracuda) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Sphyraena barracuda\nNotes: Found predominantly at or near the surface (Ref. 6949, 48637). Juvenile occurs among mangroves, estuaries and shallow sheltered inner reef areas; adult occurs in a wide range of habitats from murky inner harbors to open seas.  Diurnal and solitary, but can also be found in small aggregations.  Feeds on fishes, cephalopods and sometimes on shrimps (Ref. 9626, 48637).  Sold fresh.  Utilized also dried or salted (Ref. 9987).  Although this species is ciguatoxic elsewhere throughout its range, it has not been reported to be poisonous in the eastern Atlantic (Ref. 6949, 48637).  Rarely attacks humans, usually with one quick, fierce strike, which, although serious, is rarely fatal.  The world's record on hook and line is a 5.5-ft.  fish taken in the Bahamas that weighed 103 lbs. (Ref. 13442).  Caught by handline, set nets, and other fishing gear (Ref. 9768).  Minimum depth reported taken from Ref. 128797."
+    },
+    {
+      "i": 42,
+      "id": "fea159bf-5d65-4538-b438-096cd2d48ae7",
+      "name": "Hoplias aimara",
+      "scientific": "Hoplias aimara",
+      "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a22f1e-4a34-7a02-b8fc-19438a5a6d1d\\exec-7172a93c-905f-470e-8947-d86d8c86be52.png",
+      "target": "D:\\fishing\\public\\fish\\BR\\Hoplias-aimara.png",
+      "image": "/fish/BR/Hoplias-aimara.png",
+      "prompt": "Use case: scientific-educational. Asset type: realistic fishing-game fish catalog cutout. Generate exactly ONE adult Hoplias aimara (Hoplias aimara) with anatomically accurate species-specific shape, fins, markings and natural coloration. Photorealistic detailed skin/scales, soft neutral studio lighting, lifelike eye. Layout matches a realistic carp catalog: whole fish strict lateral view, head LEFT tail RIGHT, horizontal centered landscape composition, naturally spread fins, all fins snout barbels and tail fully visible, clear transparent margins on every side. True transparent alpha background, no background objects, water, environment, floor, cast shadow, labels, text, logos, frames or baked-in checkerboard. Species information: Scientific name: Hoplias aimara\nNotes: Frequently occurs in counter current zones of principal rivers and creeks.  Feeds mainly on fish but also on other animals that fall into the water like small terrestrial invertebrates.  Is active at dusk and at night.  Reproduction takes place at the onset of the rainy season from December to March.  Depending on the size, the female can carry around 6,000 to 60,000 eggs (Ref. 12225).  Known for the quality of its flesh (Ref. 27188)."
+    }
+  ]
+}
