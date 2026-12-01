@@ -25,6 +25,8 @@ import EquipmentMenu from '/src/components/player/player-fishing/EquipmentMenu.v
 import TensionChallenge from '/src/components/player/player-fishing-challenge/TensionChallenge.vue';
 import RedeemCodeModal from '/src/components/player/player-redeem-code/RedeemCodeModal.vue';
 import StorageModal from '/src/components/player/player-item-storage/StorageModal.vue';
+import CaughtModal from '/src/components/player/player-fish-storage/CaughtModal.vue';
+import { useCaughtStore } from '/src/stores/player-caught-store';
 import { useStorageStore } from '/src/stores/player-storage-store';
 import { useInventoryStore } from '/src/stores/player-inventory-store';
 import { useAuthStore } from '/src/stores/auth.ts';
@@ -50,6 +52,13 @@ if (mode === 'redeem') {
  currency.conversionBatches = {'cash-shells':1,'shells-tickets':1};
 }
 const turns = useUserTurnsStore(pinia); turns.status = { turns: 5, max_turns: 20 };
+if (mode === 'caught') {
+ const caught = useCaughtStore(pinia);
+ caught.loadCaughtFishes = async () => {};
+ caught.caughtFishes = Array.from({length:24}, (_, i) => ({id:'caught-'+i,status:'normal',weight:i+1,created_at:'2026-11-23T12:00:00Z',variant_type:'NORMAL',star_rating:3,is_shiny:false,
+  species:{id:'species-'+Math.floor(i/3),name:'Fish species '+Math.floor(i/3),rarity:'Common',image:'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="400" height="'+(i%2?300:500)+'"><rect width="100%" height="100%" fill="#526b45"/></svg>')}
+ }));
+}
 if (mode === 'storage') {
  const storage = useStorageStore(pinia);
  storage.owner = auth.user.id; storage.generation = auth.sessionGeneration; storage.ready = true;
@@ -65,6 +74,7 @@ const controller = { tensionChallenge: { config: { safeMin:20, safeMax:75, maxTe
 const app = createApp({ render() {
  if (mode === 'redeem') return h(RedeemCodeModal);
  if (mode === 'storage') return h(StorageModal);
+ if (mode === 'caught') return h(CaughtModal);
  if (mode === 'confirm') return h(Confirm, { title: 'Session warning', message: 'Sample long message. '.repeat(40), firstText:'Close tab', secondText:'Sign out', onSecond:()=>window.action='confirm' });
  if (mode === 'badge') return h(Badge, { badge: { name: 'Sample achievement', description:'Sample description. '.repeat(24), reward:{cash:1000}, is_earned:true, quantity:1, can_claim:true, badge_id:'badge' }, claimingId:'', claimError:'', onClaim:()=>window.action='claim' });
  if (mode === 'depth') return h(DepthForm);
@@ -101,7 +111,7 @@ try {
   await page.route('https://**/*', route => route.abort());
   for (const lang of ['vi', 'en']) {
     for (const [width, height] of [[320, 568], [360, 800], [768, 1024], [1024, 768], [844, 390], [1440, 900]]) {
-      for (const mode of ['modal', 'compact', 'my', 'species', 'badge', 'confirm', 'depth', 'touch', 'redeem', 'storage']) {
+      for (const mode of (process.env.RESPONSIVE_MODES?.split(',') ?? ['modal', 'compact', 'my', 'species', 'badge', 'confirm', 'depth', 'touch', 'redeem', 'storage', 'caught'])) {
         const label = lang + ' ' + mode + ' ' + width + 'x' + height;
         await page.setViewportSize({ width, height });
         await page.goto(server.resolvedUrls.local[0] + '__responsive?mode=' + mode + '&lang=' + lang);
@@ -122,6 +132,25 @@ try {
           return problems;
         });
         assert.deepEqual(failures, [], label);
+        if (mode === 'caught') {
+          const assertNoOverlap = async (state) => {
+            const overlaps = await page.locator('article').evaluateAll(async cards => {
+              await Promise.all(cards.flatMap(card => [...card.querySelectorAll('img')].map(img => img.decode().catch(() => {}))));
+              await Promise.all(cards.flatMap(card => card.getAnimations().map(animation => animation.finished.catch(() => {}))));
+              const rects = cards.map(card => card.getBoundingClientRect());
+              return rects.flatMap((a, i) => rects.slice(i+1).filter(b => a.left < b.right-1 && a.right > b.left+1 && a.top < b.bottom-1 && a.bottom > b.top+1).map(() => i));
+            });
+            assert.deepEqual(overlaps, [], label + ' ' + state + ' cards do not overlap');
+          };
+          await assertNoOverlap('collapsed');
+          const toggle = page.locator('article > div > button[aria-expanded]').first();
+          await toggle.click();
+          await assertNoOverlap('expanded');
+          assert.equal(await toggle.getAttribute('aria-expanded'), 'true', label + ' expanded');
+          const lastCard = page.locator('article').last();
+          await lastCard.scrollIntoViewIfNeeded();
+          assert.equal(await lastCard.isVisible(), true, label + ' last species reachable');
+        }
         if (mode === 'storage') {
           const search = page.locator('input[type=search]');
           const trigger = page.locator('button[aria-controls=storage-filters]');

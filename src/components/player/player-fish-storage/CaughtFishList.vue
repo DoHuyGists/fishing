@@ -36,7 +36,7 @@ function getRarityBadgeClass(rarity: string | null | undefined) {
 <template>
   <div
     class="h-full min-h-0 overflow-y-auto pr-1 gap-3 content-start"
-    :class="viewMode !== 'list' ? 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5' : 'flex flex-col'"
+    :class="viewMode !== 'list' ? 'grid auto-rows-max items-start grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5' : 'flex flex-col'"
   >
     <div v-if="loading" class="col-span-full text-center text-xs text-content">
       {{ tr("CaughtModal.dang_tai_danh_sach_ca") }}
