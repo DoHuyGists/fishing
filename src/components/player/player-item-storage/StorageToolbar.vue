@@ -1,10 +1,7 @@
 <script setup lang="ts">
-import { watch } from "vue";
 import { useStorageStore } from "../../../stores/player-storage-store";
 import { t as tr } from "../../../i18n";
 const storage = useStorageStore();
-watch(() => [storage.search, storage.classification, storage.category, storage.status, storage.sort, storage.pageSize], () => storage.filtersChanged(), { flush: "sync" });
-watch(() => storage.classification, () => { storage.category = ""; }, { flush: "sync" });
 </script>
 
 <template>

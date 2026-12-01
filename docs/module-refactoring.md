@@ -24,6 +24,12 @@ mở xác nhận như trước. Các màn hình chuẩn bị và popup giữ gia
 
 Mỗi đợt chọn một module, xác định hợp đồng hiện tại, chuyển trách nhiệm về đúng lớp, chạy hồi quy và cập nhật tài liệu liên quan. Tách các thay đổi luật chơi, schema hoặc quyền thành công việc riêng có nghiệm thu cụ thể. IC-18/IC-19 vẫn mở đến khi các phần còn lại được xử lý.
 
+## Bộ lọc kho vật phẩm trên mobile
+
+`StorageModal.vue` dùng `StorageFilters.vue` để mở `StorageToolbar.vue` trong popup ở màn hình dưới 1024px; desktop giữ bộ lọc bên cạnh danh sách. Popup giữ trạng thái trong storage store, có nút xem kết quả, đóng bằng Escape hoặc bấm nền ngoài, và tự đóng khi chuyển sang desktop. Các watcher đặt lại trang/chọn vật phẩm khi đổi bộ lọc nằm trong `StorageFilters.vue`, luôn hoạt động cả khi popup đóng.
+
+Kiểm tra responsive VI/EN và thao tác popup bằng `node scripts/test-responsive-browser.mjs`.
+
 ## Đổi mã thưởng — đã refactor ngày 19/11/2026
 
 Luồng: `RedeemCodeForm.vue` → `player-redeem-code-store.ts` → `supabaseRedeemCodeRepository.redeem` → RPC `redeem_code(p_code)`.

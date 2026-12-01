@@ -1242,6 +1242,9 @@
     "da_them": "Added"
   },
   "Storage": {
+    "filters": "Item filters",
+    "openFilters": "Open filters",
+    "showResults": "Show {count} results",
     "search": "Search items",
     "classification": "Item group",
     "category": "Item category",

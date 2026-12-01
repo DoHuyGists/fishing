@@ -24,6 +24,9 @@ import DepthForm from '/src/components/admin/admin-depth-scope/DepthScopeForm.vu
 import EquipmentMenu from '/src/components/player/player-fishing/EquipmentMenu.vue';
 import TensionChallenge from '/src/components/player/player-fishing-challenge/TensionChallenge.vue';
 import RedeemCodeModal from '/src/components/player/player-redeem-code/RedeemCodeModal.vue';
+import StorageModal from '/src/components/player/player-item-storage/StorageModal.vue';
+import { useStorageStore } from '/src/stores/player-storage-store';
+import { useInventoryStore } from '/src/stores/player-inventory-store';
 import { useAuthStore } from '/src/stores/auth.ts';
 import { useMarketStore } from '/src/stores/player-market-store.ts';
 import { useCurrencyStore } from '/src/stores/player-currency-store.ts';
@@ -47,6 +50,13 @@ if (mode === 'redeem') {
  currency.conversionBatches = {'cash-shells':1,'shells-tickets':1};
 }
 const turns = useUserTurnsStore(pinia); turns.status = { turns: 5, max_turns: 20 };
+if (mode === 'storage') {
+ const storage = useStorageStore(pinia);
+ storage.owner = auth.user.id; storage.generation = auth.sessionGeneration; storage.ready = true;
+ storage.load = async () => {};
+ useInventoryStore(pinia).items = Array.from({length:4}, (_, i) => ({id:'item-'+i,userId:auth.user.id,createdAt:'2026-11-23T12:00:00Z',data:{name:'Item '+i,category:'rod',classification:'fishing',quantity:1}}));
+ window.storage = storage;
+}
 const depth = useDepthScopeStore(pinia); depth.formOpen = true;
 depth.draft = {code:'SHALLOW',name:'Shallow',minDepth:0,maxDepth:1,peakDepth:0,curvePower:1};
 i18n.global.locale.value = params.get('lang');
@@ -54,6 +64,7 @@ window.action = null;
 const controller = { tensionChallenge: { config: { safeMin:20, safeMax:75, maxTension:100, startDistance:12, tickRate:30 }, startedAt:performance.now(), expiresAt:performance.now()+90000 }, tensionStartedAt:null, tensionFight:null, tensionReeling:false, serverClockOffset:0, castPhase:'bite', advanceTensionFight(){}, setTensionReeling(){} };
 const app = createApp({ render() {
  if (mode === 'redeem') return h(RedeemCodeModal);
+ if (mode === 'storage') return h(StorageModal);
  if (mode === 'confirm') return h(Confirm, { title: 'Session warning', message: 'Sample long message. '.repeat(40), firstText:'Close tab', secondText:'Sign out', onSecond:()=>window.action='confirm' });
  if (mode === 'badge') return h(Badge, { badge: { name: 'Sample achievement', description:'Sample description. '.repeat(24), reward:{cash:1000}, is_earned:true, quantity:1, can_claim:true, badge_id:'badge' }, claimingId:'', claimError:'', onClaim:()=>window.action='claim' });
  if (mode === 'depth') return h(DepthForm);
@@ -90,7 +101,7 @@ try {
   await page.route('https://**/*', route => route.abort());
   for (const lang of ['vi', 'en']) {
     for (const [width, height] of [[320, 568], [360, 800], [768, 1024], [1024, 768], [844, 390], [1440, 900]]) {
-      for (const mode of ['modal', 'compact', 'my', 'species', 'badge', 'confirm', 'depth', 'touch', 'redeem']) {
+      for (const mode of ['modal', 'compact', 'my', 'species', 'badge', 'confirm', 'depth', 'touch', 'redeem', 'storage']) {
         const label = lang + ' ' + mode + ' ' + width + 'x' + height;
         await page.setViewportSize({ width, height });
         await page.goto(server.resolvedUrls.local[0] + '__responsive?mode=' + mode + '&lang=' + lang);
@@ -111,6 +122,35 @@ try {
           return problems;
         });
         assert.deepEqual(failures, [], label);
+        if (mode === 'storage') {
+          const search = page.locator('input[type=search]');
+          const trigger = page.locator('button[aria-controls=storage-filters]');
+          if (width < 1024) {
+            await assert.doesNotReject(() => page.locator('article').first().waitFor({state:'visible'}));
+            assert.equal(await search.isVisible(), false, label + ' filters hidden initially');
+            await trigger.click();
+            await search.fill('Item 1');
+            assert.equal(await page.locator('article').count(), 1, label + ' live filtering');
+            await page.locator('#storage-filters .sticky.bottom-0 button').click();
+            assert.equal(await search.isVisible(), false, label + ' close results');
+            await trigger.click();
+            assert.equal(await search.inputValue(), 'Item 1', label + ' retained filter');
+            await page.keyboard.press('Escape');
+            assert.equal(await search.isVisible(), false, label + ' escape closes');
+            assert.equal(await trigger.evaluate(el => el === document.activeElement), true, label + ' focus returns');
+            await page.evaluate(() => { window.storage.page = 2; window.storage.selectedIds = ['item-1']; window.storage.classification = 'fishing'; });
+            assert.equal(await page.evaluate(() => window.storage.page), 1, label + ' closed popup resets pagination');
+            await trigger.click();
+            const bounds = await page.locator('#storage-filters').boundingBox();
+            assert.ok(bounds.y >= 0 && bounds.y + bounds.height <= height, label + ' popup fits viewport');
+            await page.setViewportSize({width:1280,height:900});
+            await page.waitForFunction(() => !document.querySelector('#storage-filters'));
+            assert.equal(await search.inputValue(), 'Item 1', label + ' resize retains filter');
+          } else {
+            assert.equal(await trigger.count(), 0, label + ' desktop sidebar');
+            assert.equal(await search.isVisible(), true, label + ' desktop filters visible');
+          }
+        }
         if (mode === 'redeem') {
           const table = page.locator('.conversion-table');
           assert.equal(await table.evaluate(el => el.scrollWidth <= el.clientWidth + 1), true, label + ' conversion fits');

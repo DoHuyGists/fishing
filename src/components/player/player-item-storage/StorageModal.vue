@@ -8,7 +8,7 @@ import CapacityUsage from "../../shared/CapacityUsage.vue";
 import { useUserProfileStore } from "../../../stores/player-user-profile-store";
 import Tab from "../../shared/Tab.vue";
 import TwoOptionsModal from "../../shared/TwoOptionsModal.vue";
-import StorageToolbar from "./StorageToolbar.vue";
+import StorageFilters from "./StorageFilters.vue";
 import StorageItemsPanel from "./StorageItemsPanel.vue";
 const storage = useStorageStore();
 const profile = useUserProfileStore();
@@ -38,7 +38,7 @@ function close() { if (!storage.busy) { if (storage.confirmingDelete) storage.co
         <div class="rounded-xl border border-border-default bg-surface p-3 text-sm">{{ tr('Storage.selected') }} <b>{{ storage.selectedIds.length }}</b></div>
       </div>
       <div class="grid grid-cols-1 items-start gap-4 lg:grid-cols-[18rem_minmax(0,1fr)]">
-        <StorageToolbar class="min-w-0 lg:sticky lg:top-0" />
+        <StorageFilters />
         <Tab v-model="storage.classification" :tabs="storageTabs" :aria-label="tr('Storage.classification')" class="min-w-0">
           <template v-for="tab in storageTabs" :key="tab.key" #[tab.key]>
             <StorageItemsPanel v-if="storage.classification === tab.key" class="pt-4" />
