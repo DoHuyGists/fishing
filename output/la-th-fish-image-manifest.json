@@ -1,0 +1,541 @@
+{
+  "generator": "built-in imagegen",
+  "reference": "public/fish/VN/Carp.webp",
+  "assets": [
+    {
+      "id": "01ab6d1c-e918-4e03-97a6-5878729e1436",
+      "name": "Snakeskin gourami",
+      "scientific": "Trichopodus pectoralis",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Snakeskin-gourami.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Snakeskin-gourami.webp",
+      "pngBytes": 1845623,
+      "webpBytes": 519516,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 885627,
+      "visiblePixels": 687725,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Snakeskin gourami (Trichopodus pectoralis). Anatomy: oval laterally compressed silvery olive body with fine snakeskin reticulation and broken dark horizontal stripe, long threadlike pelvic feelers, long anal fin. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "0556b581-db15-4921-a73d-f6bc4711172b",
+      "name": "Hampala dispar",
+      "scientific": "Hampala dispar",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Hampala-dispar.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Hampala-dispar.webp",
+      "pngBytes": 1470421,
+      "webpBytes": 390986,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1065404,
+      "visiblePixels": 507948,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Hampala dispar (Hampala dispar). Anatomy: streamlined silver scaled barb with one large round black midflank blotch and orange red fins, forked tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "24cbcbbf-4cbc-471a-a17a-d038cc5c7bfa",
+      "name": "Hemibagrus spilopterus",
+      "scientific": "Hemibagrus spilopterus",
+      "countries": [
+        "LA"
+      ],
+      "file": "Hemibagrus-spilopterus.webp",
+      "location": "LA",
+      "image": "/fish/LA/Hemibagrus-spilopterus.webp",
+      "pngBytes": 975644,
+      "webpBytes": 257744,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1208491,
+      "visiblePixels": 364861,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Hemibagrus spilopterus (Hemibagrus spilopterus). Anatomy: elongate smooth gray brown catfish, pale belly, four pairs of slender barbels, dark spotted fins, short dorsal and separate adipose fin, forked tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "2a638b60-c130-4c4d-be46-4ffd34ee14f2",
+      "name": "Beardless barb",
+      "scientific": "Cyclocheilichthys apogon",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Beardless-barb.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Beardless-barb.webp",
+      "pngBytes": 1398052,
+      "webpBytes": 354698,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1048801,
+      "visiblePixels": 524551,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Beardless barb (Cyclocheilichthys apogon). Anatomy: silver deep oval scaled body, distinct black round spot on caudal peduncle, no visible barbels, subtly gray yellow fins, forked tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "2bc7e1db-9be9-4f2b-aeec-d41875acfeb9",
+      "name": "Hampala barb",
+      "scientific": "Hampala macrolepidota",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Hampala-barb.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Hampala-barb.webp",
+      "pngBytes": 1434592,
+      "webpBytes": 388592,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1081900,
+      "visiblePixels": 491452,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Hampala barb (Hampala macrolepidota). Anatomy: powerful silver elongated barb with broad vertical black saddle on middle flank beneath dorsal fin, reddish orange fins and deeply forked tail, small mouth barbels. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "3019ca13-e02f-4e90-ad7b-941ea4d1dfaf",
+      "name": "Giant gourami",
+      "scientific": "Osphronemus goramy",
+      "countries": [
+        "TH"
+      ],
+      "file": "Giant-gourami.webp",
+      "location": "TH",
+      "image": "/fish/TH/Giant-gourami.webp",
+      "pngBytes": 2161446,
+      "webpBytes": 539556,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 739984,
+      "visiblePixels": 833368,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Giant gourami (Osphronemus goramy). Anatomy: massive oval deep laterally compressed gray brown adult body, large forehead and thick fleshy lips, pale scale pattern, long anal and dorsal fins and threadlike pelvic rays. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "472b57a3-27d0-42a0-b667-573b8013810f",
+      "name": "Cyclocheilichthys enoplos",
+      "scientific": "Cyclocheilichthys enoplos",
+      "countries": [
+        "LA"
+      ],
+      "file": "Cyclocheilichthys-enoplos.webp",
+      "location": "LA",
+      "image": "/fish/LA/Cyclocheilichthys-enoplos.webp",
+      "pngBytes": 1385341,
+      "webpBytes": 358544,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1082513,
+      "visiblePixels": 490839,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Cyclocheilichthys enoplos (Cyclocheilichthys enoplos). Anatomy: elongate silver scaled carp with high pointed dorsal fin and elongated first rays, numerous fine dark longitudinal scale-row lines, deeply forked gray tail, small barbels. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "5c3d364a-b880-4d86-a72c-e33e56c20587",
+      "name": "Mekongina erythrospila",
+      "scientific": "Mekongina erythrospila",
+      "countries": [
+        "LA"
+      ],
+      "file": "Mekongina-erythrospila.webp",
+      "location": "LA",
+      "image": "/fish/LA/Mekongina-erythrospila.webp",
+      "pngBytes": 1384538,
+      "webpBytes": 352518,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1055668,
+      "visiblePixels": 517684,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Mekongina erythrospila (Mekongina erythrospila). Anatomy: streamlined thick silver gray cyprinid with darker back, red orange spots or flush at fin bases, inferior fleshy grazing mouth, forked tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "5d9bc732-4951-44a5-8819-4bc76c9d57d8",
+      "name": "Tinfoil barb",
+      "scientific": "Barbonymus schwanefeldii",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Tinfoil-barb.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Tinfoil-barb.webp",
+      "pngBytes": 1526569,
+      "webpBytes": 402384,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 984268,
+      "visiblePixels": 589084,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Tinfoil barb (Barbonymus schwanefeldii). Anatomy: very deep silver diamond-shaped scaled body, bright red orange fins, black dorsal fin tip and thick black margins along caudal lobes, forked tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "61afdb1b-77f3-4290-aff6-2f349ab1d923",
+      "name": "Giant pangasius",
+      "scientific": "Pangasius sanitwongsei",
+      "countries": [
+        "LA"
+      ],
+      "file": "Giant-pangasius.webp",
+      "location": "LA",
+      "image": "/fish/LA/Giant-pangasius.webp",
+      "pngBytes": 1212477,
+      "webpBytes": 293562,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1067269,
+      "visiblePixels": 506083,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Giant pangasius (Pangasius sanitwongsei). Anatomy: huge smooth dark gray shark catfish, white underside, broad flattened head, short barbels, extremely tall pointed dorsal fin and long pectoral filaments, forked tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "87e5865c-fd87-48fc-ae1c-5b985e068871",
+      "name": "Nile tilapia",
+      "scientific": "Oreochromis niloticus",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Nile-tilapia.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Nile-tilapia.webp",
+      "pngBytes": 1948753,
+      "webpBytes": 499504,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 827654,
+      "visiblePixels": 745698,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Nile tilapia (Oreochromis niloticus). Anatomy: deep compressed gray olive cichlid body, faint dark vertical flank bars, continuous spiny dorsal fin, rounded caudal fin with crisp dark vertical stripes. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "9949c804-7c03-4fae-8612-f86dbb6167b5",
+      "name": "Osteochilus lini",
+      "scientific": "Osteochilus lini",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Osteochilus-lini.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Osteochilus-lini.webp",
+      "pngBytes": 1383401,
+      "webpBytes": 346268,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1069218,
+      "visiblePixels": 504134,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Osteochilus lini (Osteochilus lini). Anatomy: elongated silver olive cyprinid with small grazing mouth, neat large scales, faint darker scale-row streaks, forked pale reddish gray fins, dark caudal peduncle spot. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "9d8e1dc4-03e2-4b17-a3f1-72a460c33b29",
+      "name": "Mekong giant catfish",
+      "scientific": "Pangasianodon gigas",
+      "countries": [
+        "LA"
+      ],
+      "file": "Mekong-giant-catfish.webp",
+      "location": "LA",
+      "image": "/fish/LA/Mekong-giant-catfish.webp",
+      "pngBytes": 1336903,
+      "webpBytes": 306750,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1051774,
+      "visiblePixels": 521578,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Mekong giant catfish (Pangasianodon gigas). Anatomy: enormous robust adult silver gray smooth scaleless catfish, broad rounded head, tiny low-set eyes, broad near toothless mouth without visible adult barbels, pale belly, small dorsal, forked tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "9e53a100-f4ca-415b-8275-1a6775051d96",
+      "name": "Pangasius macronema",
+      "scientific": "Pangasius macronema",
+      "countries": [
+        "LA"
+      ],
+      "file": "Pangasius-macronema.webp",
+      "location": "LA",
+      "image": "/fish/LA/Pangasius-macronema.webp",
+      "pngBytes": 966944,
+      "webpBytes": 236884,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1224000,
+      "visiblePixels": 349352,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Pangasius macronema (Pangasius macronema). Anatomy: slender smooth silver pangasiid catfish with darker back, extremely long thin maxillary barbels, forked tail and small pointed dorsal fin, pale belly. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "a2afc030-dcaf-416e-b134-838c401019b1",
+      "name": "Javanese snakehead",
+      "scientific": "Channa lucius",
+      "countries": [
+        "TH"
+      ],
+      "file": "Javanese-snakehead.webp",
+      "location": "TH",
+      "image": "/fish/TH/Javanese-snakehead.webp",
+      "pngBytes": 1237417,
+      "webpBytes": 334602,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1131509,
+      "visiblePixels": 441843,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Javanese snakehead (Channa lucius). Anatomy: elongated mottled brown forest snakehead, broad flattened reptilian head with pointed snout, irregular large dark oblique flank blotches, long low dorsal and anal fins and rounded tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "a310c1da-2675-4ba6-8a9e-f03c6c3dfc8b",
+      "name": "Leptobarbus rubripinna",
+      "scientific": "Leptobarbus rubripinna",
+      "countries": [
+        "LA"
+      ],
+      "file": "Leptobarbus-rubripinna.webp",
+      "location": "LA",
+      "image": "/fish/LA/Leptobarbus-rubripinna.webp",
+      "pngBytes": 1404790,
+      "webpBytes": 368154,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1071835,
+      "visiblePixels": 501517,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Leptobarbus rubripinna (Leptobarbus rubripinna). Anatomy: elongated silver gold large-scaled carp, bronze dorsal surface, vivid red orange pelvic anal and caudal fins, dark edged forked tail, small mouth barbels. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "acb6c761-52e3-46cc-9040-4cdbfd41d29b",
+      "name": "Anematichthys repasson",
+      "scientific": "Anematichthys repasson",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Anematichthys-repasson.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Anematichthys-repasson.webp",
+      "pngBytes": 1643255,
+      "webpBytes": 440150,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 968248,
+      "visiblePixels": 605104,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Anematichthys repasson (Anematichthys repasson). Anatomy: deep silver oval cyprinid, neat dark-edged scales, dark blotch on caudal peduncle, pale orange fins, forked tail, small head. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "b3d8005f-d792-4336-b5e6-b1de4349082e",
+      "name": "Osteochilus melanopleura",
+      "scientific": "Osteochilus melanopleura",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Osteochilus-melanopleura.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Osteochilus-melanopleura.webp",
+      "pngBytes": 1672111,
+      "webpBytes": 426006,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 966447,
+      "visiblePixels": 606905,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Osteochilus melanopleura (Osteochilus melanopleura). Anatomy: large deep oblong silver gray carp, golden olive scales, pronounced broad dark longitudinal lateral shading toward tail, thick fleshy downturned lips, forked gray red tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "bfd48ab0-b73d-41f9-afab-0605797d00e1",
+      "name": "Hemibagrus wyckioides",
+      "scientific": "Hemibagrus wyckioides",
+      "countries": [
+        "LA"
+      ],
+      "file": "Hemibagrus-wyckioides.webp",
+      "location": "LA",
+      "image": "/fish/LA/Hemibagrus-wyckioides.webp",
+      "pngBytes": 1234349,
+      "webpBytes": 289414,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1099014,
+      "visiblePixels": 474338,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Hemibagrus wyckioides (Hemibagrus wyckioides). Anatomy: large smooth charcoal gray catfish, white belly, broad head with long white barbels, distinct vivid red caudal fin and reddish anal edges, separate adipose fin. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "c001b4a8-d0dc-4bc4-92e4-a9ec06878fb4",
+      "name": "Bronze featherback",
+      "scientific": "Notopterus notopterus",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Bronze-featherback.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Bronze-featherback.webp",
+      "pngBytes": 1417554,
+      "webpBytes": 356360,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1095194,
+      "visiblePixels": 478158,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Bronze featherback (Notopterus notopterus). Anatomy: laterally flattened bronze silver knife-shaped body, small head, humped back and tiny dorsal fin, extremely long undulating anal fin continuous with very small tail, no eye spots. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "d5676986-a13c-4c92-829c-3f75175fcce2",
+      "name": "Bonylip barb",
+      "scientific": "Osteochilus vittatus",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Bonylip-barb.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Bonylip-barb.webp",
+      "pngBytes": 1584602,
+      "webpBytes": 421834,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1009723,
+      "visiblePixels": 563629,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Bonylip barb (Osteochilus vittatus). Anatomy: silvery olive robust scaled body, thick inferior grazing lips with tiny barbels, distinct dark round caudal peduncle blotch, reddish orange lower fins and forked tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "d667fe1d-3f6c-404a-a402-45fcc70c72a1",
+      "name": "Silver barb",
+      "scientific": "Barbonymus gonionotus",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Silver-barb.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Silver-barb.webp",
+      "pngBytes": 1489862,
+      "webpBytes": 395742,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1007756,
+      "visiblePixels": 565596,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Silver barb (Barbonymus gonionotus). Anatomy: deep laterally compressed bright silver carp with golden sheen, large neat scales, small head and pale yellow orange fins, deeply forked tail without heavy black borders. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "ed896f9e-ad55-4517-ad69-b346326ceb9c",
+      "name": "Pangasius conchophilus",
+      "scientific": "Pangasius conchophilus",
+      "countries": [
+        "LA"
+      ],
+      "file": "Pangasius-conchophilus.webp",
+      "location": "LA",
+      "image": "/fish/LA/Pangasius-conchophilus.webp",
+      "pngBytes": 1386253,
+      "webpBytes": 333310,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1030050,
+      "visiblePixels": 543302,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Pangasius conchophilus (Pangasius conchophilus). Anatomy: robust smooth silver-gray pangasiid catfish, blunt broad rounded head, inferior mollusk-feeding mouth and short barbels, white belly, tall triangular dorsal and forked gray tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "efc036ff-031d-47c7-b95c-a1cc10e0ba95",
+      "name": "Indochina featherback",
+      "scientific": "Chitala blanci",
+      "countries": [
+        "LA"
+      ],
+      "file": "Indochina-featherback.webp",
+      "location": "LA",
+      "image": "/fish/LA/Indochina-featherback.webp",
+      "pngBytes": 1627215,
+      "webpBytes": 400394,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1031352,
+      "visiblePixels": 542000,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Indochina featherback (Chitala blanci). Anatomy: silver laterally compressed knife-shaped body, high arched back, tiny dorsal and very long anal fin, many small dark black speckles evenly across flanks, no large ringed eye spots. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "f2bce8f4-2f2c-4abc-9d4a-e4bca0d8437c",
+      "name": "Clown featherback",
+      "scientific": "Chitala ornata",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Clown-featherback.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Clown-featherback.webp",
+      "pngBytes": 1578894,
+      "webpBytes": 391020,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 986830,
+      "visiblePixels": 586522,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Clown featherback (Chitala ornata). Anatomy: silver knife-shaped deep compressed body with high arched back, small dorsal fin, long anal fin blending into tail, row of six large black white-ringed eye spots along lower rear flank. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "3cbe8d65-4469-4702-8424-b7b5cc6c4514",
+      "name": "Thai river sprat",
+      "scientific": "Clupeichthys aesarnensis",
+      "countries": [
+        "LA",
+        "TH"
+      ],
+      "file": "Thai-river-sprat.webp",
+      "location": "LA,TH",
+      "image": "/fish/LA/Thai-river-sprat.webp",
+      "pngBytes": 922658,
+      "webpBytes": 254458,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1232418,
+      "visiblePixels": 340934,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Thai river sprat (Clupeichthys aesarnensis). Anatomy: tiny slender translucent silver freshwater clupeid, big eye, narrow bright silver side stripe, small triangular dorsal and forked translucent tail, belly keel, no barbels. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    },
+    {
+      "id": "d3cce580-b2ea-457c-816c-b78c70729bb4",
+      "name": "Indonesian snakehead",
+      "scientific": "Channa micropeltes",
+      "countries": [
+        "TH"
+      ],
+      "file": "Indonesian-snakehead.webp",
+      "location": "TH",
+      "image": "/fish/TH/Indonesian-snakehead.webp",
+      "pngBytes": 1528826,
+      "webpBytes": 380362,
+      "width": 1672,
+      "height": 941,
+      "alphaDifferences": 0,
+      "transparentPixels": 1048791,
+      "visiblePixels": 524561,
+      "prompt": "Use case: scientific-educational. Create a realistic natural-history fish cutout for a fishing game. Subject: one adult Indonesian snakehead (Channa micropeltes). Anatomy: large adult giant snakehead, long muscular cylindrical body, broad powerful reptilian head, dark bluish black upper flank with irregular black markings, silvery white belly, long low dorsal and anal fins, rounded tail. Reference image is ONLY a composition and realistic rendering guide, replace the carp with the requested species. Strict left-facing side profile, head left, tail right, whole fish and every fin visible, centered horizontally, fish spans about 90% of image width, landscape 16:9 canvas matching reference. Natural colors, detailed authentic anatomy, soft neutral lighting. Truly transparent alpha background. No text, labels, watermark, water, scenery, ground, cast shadow or extra subjects."
+    }
+  ],
+  "transparent_background": true,
+  "format": "webp",
+  "quality": 0.95,
+  "count": 27,
+  "fileCount": 41,
+  "pngBytes": 39158490,
+  "webpBytes": 10039312,
+  "alphaPreservedExactly": true
+}

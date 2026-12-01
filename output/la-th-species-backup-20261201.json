@@ -1,0 +1,1208 @@
+{
+  "project_ref": "qxgiisntmkiehpptjsud",
+  "source": "species_in_vault",
+  "records": [
+    {
+      "id": "01ab6d1c-e918-4e03-97a6-5878729e1436",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Trichopodus pectoralis\nNotes: Found in shallow sluggish or standing-water habitats with a lot of aquatic vegetation.  Occurs in flooded forests of the lower Mekong and gradually moves back to rivers and Great Lake as floodwaters recede (Ref. 12693, 57235).  Generally feeds on aquatic plants.  Can breathe air directly, as well as absorb oxygen from water through its gills (Ref. 9987).  The flesh is of good quality; may be grilled or used for fish soup.  In Thailand there is a trade of dried pla salid for the benefit of people in areas where it is not caught (Ref 2686).  Cultured both for food and for export as aquarium fish (Ref. 9987).  Marketed fresh (Ref. 12693).  Highly economic species; both by capture and culture includes in the peat areas (Ref. 57235).",
+      "location": null,
+      "name": "Snakeskin gourami",
+      "image": null,
+      "rarity": "RARE",
+      "weight_min": "0.61",
+      "weight_max": "4.69",
+      "base_catch_rate": "0.50",
+      "active_time": "ALL",
+      "rare_weight": "2",
+      "experience_point": 1,
+      "fish_type": "fresh_water",
+      "strength": "65.54",
+      "alertness": "8.04",
+      "burst_multiplier": "7.45",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "0556b581-db15-4921-a73d-f6bc4711172b",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Hampala dispar\nNotes: Occurs in slowly moving or standing water habitats (Ref. 12693).  Encountered also in rapid-running mountain streams of the middle Mekong (Ref. 12975).  Common in impoundments, with small individuals frequenting areas of dense vegetation.  Feeds mainly on prawns, crabs, and shrimps, along with some insect larvae and some fish as well.  Breeds at the start of the rainy season and the young are found in seasonally flooded habitats in June.  Marketed fresh (Ref. 12693).",
+      "location": null,
+      "name": "Hampala dispar",
+      "image": null,
+      "rarity": "RARE",
+      "weight_min": "0.67",
+      "weight_max": "16.02",
+      "base_catch_rate": "0.50",
+      "active_time": "ALL",
+      "rare_weight": "2",
+      "experience_point": 1,
+      "fish_type": "fresh_water",
+      "strength": "6.49",
+      "alertness": "9.13",
+      "burst_multiplier": "2.69",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "24cbcbbf-4cbc-471a-a17a-d038cc5c7bfa",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Hemibagrus spilopterus\nNotes: Feeds on exogenous insects, aquatic insect larvae, shrimps and other crustaceans, as well as fishes.  In Cambodian Mekong, it moves into flooded forest to spawn and the young are first observed in August, with the adults returning to rivers in November and December.",
+      "location": null,
+      "name": "Hemibagrus spilopterus",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "weight_min": "0.19",
+      "weight_max": "16.40",
+      "base_catch_rate": "0.50",
+      "active_time": "ALL",
+      "rare_weight": "2",
+      "experience_point": 2,
+      "fish_type": "fresh_water",
+      "strength": "54.64",
+      "alertness": "5.62",
+      "burst_multiplier": "2.05",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "2a638b60-c130-4c4d-be46-4ffd34ee14f2",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Cyclocheilichthys apogon\nNotes: Inhabits small streams, reservoirs, lakes (Ref. 4832), canals, ditches, and generally areas with slow moving or standing water (Ref. 12693).  Occurs in medium to large-sized rivers (Ref. 12975, 57235).  Stomach contents are composed of fish and insect remains (Ref. 56749). Typically found around surfaces, such as plant, leaves, branches and tree roots where it browses for small plankton and crustaceans.  Moves into flooded forests and non-forested floodplains.  Reported to breed late during high-water season from September to October as water levels peak and begin to decline (Ref. 12693).  Found in the basin-wide tributary of the lower Mekong (Ref. 36667).  Common foodfish in markets (Ref. 57235).",
+      "location": null,
+      "name": "Beardless barb",
+      "image": null,
+      "rarity": "RARE",
+      "weight_min": "0.31",
+      "weight_max": "11.56",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "1",
+      "experience_point": 1,
+      "fish_type": "fresh_water",
+      "strength": "35.42",
+      "alertness": "2.03",
+      "burst_multiplier": "4.63",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "2bc7e1db-9be9-4f2b-aeec-d41875acfeb9",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Hampala macrolepidota\nNotes: Occurs mainly in clear rivers or streams with running water and sandy to muddy bottoms (Ref. 4832).  Found in most water bodies, except small creeks, torrents, and shallow swamps (Ref. 27732, 57235).  A migratory species (Ref. 37772).  Enters flooded forest (Ref. 9497).  Abundant in the Mekong and in the Nam Ngum Reservoir.  Found in the basin-wide tributary of the lower Mekong (Ref. 36667).  Largest individual believed to be in a pool below the Chendoroh Dam in Perah, Malaysia.  A predatory fish:  adults mainly piscivorous in Zoo Negara Lake, Malaysia, but  in Saguling Reservoir, West Java, 74 % of the diet  consists of  aquatic insects.  Breeds throughout the rainy season (Ref. 12693).  Good fish though bony.  May be made into `Lap pa'.  Marketed fresh (Ref. 12693).  Commonly seen in markets; economic important foodfish (Ref. 57235).",
+      "location": null,
+      "name": "Hampala barb",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "weight_min": "0.34",
+      "weight_max": "1.66",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "2",
+      "experience_point": 5,
+      "fish_type": "fresh_water",
+      "strength": "45.77",
+      "alertness": "3.72",
+      "burst_multiplier": "2.73",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "3019ca13-e02f-4e90-ad7b-941ea4d1dfaf",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Osphronemus goramy\nNotes: Inhabits swamps, lakes and rivers (Ref. 9987), among vegetation (Ref. 56749).  Enters flooded forest (Ref. 9497).  Found in medium to large rivers and stagnant water bodies including sluggish flowing canals (Ref. 12975).  Omnivorous.  Feeds on both plants and animals such as some aquatic weeds, fish, frogs, earthworms and sometimes dead animals (Ref. 6459).  Can breathe moist air, so can be kept alive for long periods out of water, making it possible to distribute it in areas lacking a cold chain (Ref. 9987).  Was reported from miocene deposits in Central Sumatra (Ref. 7426).  Utilized fresh and eaten steamed, pan-fried and baked (Ref. 9987).",
+      "location": null,
+      "name": "Giant gourami",
+      "image": null,
+      "rarity": "COMMON",
+      "weight_min": "0.72",
+      "weight_max": "8.80",
+      "base_catch_rate": "0.50",
+      "active_time": "ALL",
+      "rare_weight": "1",
+      "experience_point": 1,
+      "fish_type": "fresh_water",
+      "strength": "56.27",
+      "alertness": "2.62",
+      "burst_multiplier": "9.00",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "472b57a3-27d0-42a0-b667-573b8013810f",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Cyclocheilichthys enoplos\nNotes: Occurs at midwater to bottom levels of rivers (Ref. 12693).  Feeds mainly on bivalves, roots of plants, zooplankton and green algae (Ref. 6459).  Young are known to feed on zooplankton while adults prey also on insect larvae, crustaceans and fish (12693).  Lives in rivers and spawns during the rainy season, probably on the floodplains or inundated riparian forests.  Returns to the rivers from October to December.  Does not occur in impoundments (Ref. 12693).  A strongly migratory species which lives in the mainstream and larger tributaries of the Mekong (Ref. 9497).  Found in the basin-wide mainstream of the lower Mekong (Ref. 36667).  In the Mekong, it undertakes an upstream migration from Phnom Penh to Khone Falls from November to February, and a downstream migration from May to August.  This migration continues down to the Mekong delta area in Viet Nam, where it continues until the peak of floods in October-November.  These two migrations mainly constitute juveniles and sub-adults, although adults of  90 cm are reported very near the Khone Falls.  Above the Khone Falls, upstream migrations occur from April to September which are dominated by adult fishes and probably these are spawning migrations because of the presence of mature fishes bearing eggs (Ref. 37770).  These upstream migrations above the Khone Falls are reported to be triggered by the first rainfall at the end of the dry season, rising of water levels and higher turbidity (Ref. 37770).  A desirable food fish, marketed fresh (Ref. 12693).",
+      "location": null,
+      "name": "Cyclocheilichthys enoplos",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "weight_min": "0.17",
+      "weight_max": "10.32",
+      "base_catch_rate": "0.50",
+      "active_time": "NIGHT",
+      "rare_weight": "2",
+      "experience_point": 1,
+      "fish_type": "fresh_water",
+      "strength": "71.50",
+      "alertness": "0.19",
+      "burst_multiplier": "3.13",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "5c3d364a-b880-4d86-a72c-e33e56c20587",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Mekongina erythrospila\nNotes: Found in rapidly flowing water in medium and large-sized rivers (Ref. 12693).  Inhabits slower deeper reaches during dry-season (Ref. 37769).  Prefers rocky stretches with rapids and a fast-flowing current (Ref. 37770).  Feeds on aquatic chlorophytes (Ref. 37769 ), periphyton and phytoplankton (Ref. 12693).  Migrates in big schools, comprising several hundred fish, usually together with other cyprinids and loaches such <i>Hypsibarbus</i> spp., <i>Scaphognathops</i> spp., <i>Cirrhinus siamensis</i> and <i>Botia modesta</i> (Ref. 37770).  Sold fresh, sometimes dried or salted (Ref. 12693).",
+      "location": null,
+      "name": "Mekongina erythrospila",
+      "image": null,
+      "rarity": "EPIC",
+      "weight_min": "0.96",
+      "weight_max": "15.87",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "4",
+      "experience_point": 4,
+      "fish_type": "fresh_water",
+      "strength": "78.06",
+      "alertness": "2.69",
+      "burst_multiplier": "9.03",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "5d9bc732-4951-44a5-8819-4bc76c9d57d8",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Barbonymus schwanefeldii\nNotes: Found in rivers, streams, canals and ditches (Ref. 12693).  Occurs in medium to large-sized rivers and enters flooded fields (Ref. 12975).  In east Kalimantan, Indonesia a temperature range of 20.4-33.7°C  was recorded for this species (Ref. 6129).  Largely herbivorous, consuming aquatic macrophytes and submerged land plants, as well as filamentous algae  and occasionally insects (Ref. 12693).  Also feeds on small fishes (Ref. 12693), worms and crustaceans (Ref. 7020).  Usually marketed fresh (Ref. 12693).",
+      "location": null,
+      "name": "Tinfoil barb",
+      "image": null,
+      "rarity": "EPIC",
+      "weight_min": "0.52",
+      "weight_max": "1.64",
+      "base_catch_rate": "0.50",
+      "active_time": "NIGHT",
+      "rare_weight": "3",
+      "experience_point": 1,
+      "fish_type": "fresh_water",
+      "strength": "74.79",
+      "alertness": "6.40",
+      "burst_multiplier": "7.06",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "61afdb1b-77f3-4290-aff6-2f349ab1d923",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Pangasius sanitwongsei\nNotes: Inhabits large rivers.  Juveniles are found in larger tributaries (Ref. 58784). Both young and adults feeds on fishes and crustaceans (Ref. 12693).  Larger individuals have been known to feed on carcasses of fowl or dog (which are commonly used for bait) (Ref. 7432).  A migratory species (Ref. 37772).  Spawns just before the rainy season and the young of the year reach a length of about 10 cm by mid-June (Ref. 12693).  Fishery used to be accompanied by rites and ceremonies of a religious nature (Ref 2686).  Important food fish and is often referred to in textbooks and popular press or news media (Ref. 4537).  Marketed fresh (Ref. 12693).  Threatened due to over harvesting, habitat loss and pollution (Ref. 58490).",
+      "location": null,
+      "name": "Giant pangasius",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "weight_min": "0.71",
+      "weight_max": "7.30",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "2",
+      "experience_point": 2,
+      "fish_type": "fresh_water",
+      "strength": "5.68",
+      "alertness": "9.58",
+      "burst_multiplier": "6.65",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "87e5865c-fd87-48fc-ae1c-5b985e068871",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Oreochromis niloticus\nNotes: Occurs in a wide variety of freshwater habitats like rivers, lakes, sewage canals and irrigation channels (Ref. 28714). Does not do well in pure salt water, but is able to survive in brackish water (Ref. 52307). Mainly diurnal. Feeds mainly on phytoplankton or benthic algae. Additionally, insect larvae are of some importance, as are aufwuchs and detritus; juveniles tend to be more omnivorous than adults (Ref. 52307). Oviparous (Ref. 205), ovophilic (Ref. 52307). A maternal mouthbrooder (Ref. 2, 28714, 52307, 118638), males dig simple pits in shallow water (Ref. 118638). May mature early (about 11 cm TL females, 14 cm TL males) (Ref. 28714). Globally, the most important tilapia species in fish farming and supports major capture fisheries where established; generally highly invasive and known to hybridise with many other <i>Oreochromis</i> species and for this reason further stocking has been banned in a number of countries, e.g. South Africa, Malawi and Zambia (Ref. 118638). Extended temperature range 8-42 °C, natural temperature range 13.5 - 33 °C (Ref. 3). Maximum depth from Ref. 34290. Marketed fresh and frozen (Ref. 9987).",
+      "location": null,
+      "name": "Nile tilapia",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "weight_min": "0.73",
+      "weight_max": "3.46",
+      "base_catch_rate": "0.50",
+      "active_time": "NIGHT",
+      "rare_weight": "1",
+      "experience_point": 1,
+      "fish_type": "fresh_water",
+      "strength": "73.83",
+      "alertness": "3.24",
+      "burst_multiplier": "5.22",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "9949c804-7c03-4fae-8612-f86dbb6167b5",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Osteochilus lini\nNotes: Found at midwater to bottom depths in large and medium-sized streams.  Moves into flooded forests or open fields and begins to re-enter rivers in October.  Young of the year are first seen in August.  Feeds on periphyton, phytoplankton and some detritus.  Usually used to make prahoc (Ref. 12693).",
+      "location": null,
+      "name": "Osteochilus lini",
+      "image": null,
+      "rarity": "EPIC",
+      "weight_min": "0.75",
+      "weight_max": "6.68",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "3",
+      "experience_point": 3,
+      "fish_type": "fresh_water",
+      "strength": "41.48",
+      "alertness": "5.84",
+      "burst_multiplier": "7.45",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "9d8e1dc4-03e2-4b17-a3f1-72a460c33b29",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Pangasianodon gigas\nNotes: A migratory species (Ref. 37772) which occurs in medium to large-sized rivers (Ref. 12975).  Feeds on detritus and algae on the bottom (Ref. 58784); feeds only on vegetation in the river but takes other food in captivity; little is known on its general pattern of life and migratory journeys for spawning (Ref. 2686).  Shows one of the fastest growth rates of any fish in the world, reaching 150 to 200 kg in 6 years (Ref. 12693).  Cited in the Guinness Book of Records as largest freshwater fish (Ref. 6472).  Marketed fresh (Ref. 12693).  Maximum length of 300 cm needs confirmation.  Threatened due to over harvesting and habitat loss (Ref. 58490).",
+      "location": null,
+      "name": "Mekong giant catfish",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "weight_min": "0.21",
+      "weight_max": "12.75",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "4",
+      "experience_point": 5,
+      "fish_type": "fresh_water",
+      "strength": "64.62",
+      "alertness": "3.25",
+      "burst_multiplier": "4.43",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "9e53a100-f4ca-415b-8275-1a6775051d96",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Pangasius macronema\nNotes: Occurs in rivers, lakes and reservoirs (Ref. 43281).  Found in rapids (Ref. 37771).  Forms large schools.  Moves into tributary streams and flooded forests along with many species of cyprinids and other species of visually oriented catfishes such as  <i>P. pleurotaenia</i> when water transparency decreases.  Feeds on mollusks and chironomid insects (Ref. 12975), small fish and prawns (Ref. 56749).  Marketed fresh (Ref. 12693).",
+      "location": null,
+      "name": "Pangasius macronema",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "weight_min": "0.94",
+      "weight_max": "18.63",
+      "base_catch_rate": "0.50",
+      "active_time": "ALL",
+      "rare_weight": "5",
+      "experience_point": 3,
+      "fish_type": "fresh_water",
+      "strength": "22.90",
+      "alertness": "7.67",
+      "burst_multiplier": "9.49",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "a2afc030-dcaf-416e-b134-838c401019b1",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Channa lucius\nNotes: Inhabits slow moving streams and rivers, as well as lakes, ponds (Ref. 12693) and swamps (Ref. 57235).  A common species in forest streams (Ref. 56749).  Often found in areas with plenty of aquatic vegetation, as well as submerged woody plants.  Feeds on fishes, prawns, and crabs and slightly less on shrimps.  Marketed fresh and often alive (Ref. 12693).",
+      "location": null,
+      "name": "Javanese snakehead",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "weight_min": "0.80",
+      "weight_max": "3.15",
+      "base_catch_rate": "0.50",
+      "active_time": "NIGHT",
+      "rare_weight": "1",
+      "experience_point": 3,
+      "fish_type": "fresh_water",
+      "strength": "14.44",
+      "alertness": "1.63",
+      "burst_multiplier": "6.98",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "a310c1da-2675-4ba6-8a9e-f03c6c3dfc8b",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Leptobarbus rubripinna",
+      "location": null,
+      "name": "Leptobarbus rubripinna",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "weight_min": "0.76",
+      "weight_max": "13.85",
+      "base_catch_rate": "0.50",
+      "active_time": "ALL",
+      "rare_weight": "2",
+      "experience_point": 2,
+      "fish_type": "fresh_water",
+      "strength": "23.87",
+      "alertness": "6.09",
+      "burst_multiplier": "1.36",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "acb6c761-52e3-46cc-9040-4cdbfd41d29b",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Anematichthys repasson\nNotes: Found in midwater to bottom levels in small rivers, canals, ponds and reservoirs (Ref. 12693).  Occurs in medium to large-sized rivers (Ref. 12975).  Moves out into flooded forest during high-water season.  Diet consists mainly of insects with some aquatic macrophytes.  Used to make prahoc.  (Ref. 12693).",
+      "location": null,
+      "name": "Anematichthys repasson",
+      "image": null,
+      "rarity": "COMMON",
+      "weight_min": "0.18",
+      "weight_max": "2.39",
+      "base_catch_rate": "0.50",
+      "active_time": "NIGHT",
+      "rare_weight": "1",
+      "experience_point": 1,
+      "fish_type": "fresh_water",
+      "strength": "52.97",
+      "alertness": "5.14",
+      "burst_multiplier": "6.33",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "b3d8005f-d792-4336-b5e6-b1de4349082e",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Osteochilus melanopleura\nNotes: Occurs at midwater to bottom depths in rivers, streams, canals and swamps.  Large individuals also occur in impoundments.  Moves into seasonally flooded habits that supply its preferred diet of mostly periphyton as well as leafy plants like aquatic macrophytes and inundated land plants.  Also feeds on phytoplankton, filamentous algae and benthic algae.  Begins to return to the river  in October, with numbers steadily increasing until January, when they begin to decline again.  Large individuals are sold fresh or dried and salted, smaller ones are made into prahoc (Ref. 12693).",
+      "location": null,
+      "name": "Osteochilus melanopleura",
+      "image": null,
+      "rarity": "COMMON",
+      "weight_min": "0.14",
+      "weight_max": "18.65",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "1",
+      "experience_point": 1,
+      "fish_type": "fresh_water",
+      "strength": "36.55",
+      "alertness": "3.77",
+      "burst_multiplier": "9.25",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "bfd48ab0-b73d-41f9-afab-0605797d00e1",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Hemibagrus wyckioides\nNotes: Occurs in large upland rivers.  Common in areas with rocky bottoms and irregular depths (Ref. 12693).  Apparently does not migrate but reproduces locally and enters the flooded forest during high water in July-October (Ref. 38441).  Feeds on insects, prawns, fish (Ref. 33813) and crabs (Ref. 38441).  Marketed fresh (Ref. 12693).  Maximum weight reported for an individual caught in Mae Klong River, Thailand, reached 86 kg (J-F. Helias, pers.comm., 07/2002; see photo Hewyc_u0.jpg).",
+      "location": null,
+      "name": "Hemibagrus wyckioides",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "weight_min": "0.92",
+      "weight_max": "16.01",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "1",
+      "experience_point": 2,
+      "fish_type": "fresh_water",
+      "strength": "23.65",
+      "alertness": "6.51",
+      "burst_multiplier": "7.35",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "c001b4a8-d0dc-4bc4-92e4-a9ec06878fb4",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Notopterus notopterus\nNotes: Found in clear streams and enters brackish waters (Ref. 4832).  Adults inhabit standing and sluggish waters of lakes, floodplains, canals and ponds (Ref. 12693).  Undertake localized lateral migrations from the Mekong River to floodplains during the flood season and back to the mainstream or other permanent water bodies during the dry season (Ref. 37770).  Common in tanks throughout the greater parts of India.  Feed on insects, fish (Ref. 12693), crustaceans and some young roots of aquatic plants (Ref. 6459).  Active during twilight and night.  Colonize and breed seasonally during rainy days and migrates back to permanent waters in dry season (Ref. 12693).  Breeding takes place in stagnant or running waters in the rainy season.  Eggs are laid in small clumps on submerged vegetation.  A female measuring 21-25 cm usually lays 1,200-3,000 eggs.  The fish is relished both in fresh and dried state.  Soup made from it is reported to be given to people with measles (Ref. 7431).  Of high economic importance as food fish in South and Southeast Asia to Borneo and Sumatra and taken by all types of small-scale fishing gears (Ref. 57235).",
+      "location": null,
+      "name": "Bronze featherback",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "weight_min": "0.27",
+      "weight_max": "9.13",
+      "base_catch_rate": "0.50",
+      "active_time": "ALL",
+      "rare_weight": "2",
+      "experience_point": 2,
+      "fish_type": "fresh_water",
+      "strength": "43.68",
+      "alertness": "9.85",
+      "burst_multiplier": "5.71",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "d5676986-a13c-4c92-829c-3f75175fcce2",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Osteochilus vittatus\nNotes: Adults occur in all type of habitats, but usually associated with large streams with slow current and muddy to sandy substrate (Ref. 27732).  They migrate from river to flooded areas during the onset of the flood season and returns to river habitats at the end of that period (Ref. 37770). Juveniles are usually seen first in August, they move back to permanent water as flooded lands dry up.  Back in the rivers they are attached to brush piles, tree roots and other solid objects (Ref. 12693).  Adults feed on roots of plants (<i>Hydrilla verticillata</i>), unicellular algae and some crustaceans.  Most abundant fish in Nam Ngum reservoir where it is captured with large dip nets set on rafts.  Good flesh but bony and used for lap pa or grilled (Ref. 6459).  Marketed fresh or used to make prahoc (Ref. 12693).",
+      "location": null,
+      "name": "Bonylip barb",
+      "image": null,
+      "rarity": "RARE",
+      "weight_min": "0.32",
+      "weight_max": "13.16",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "2",
+      "experience_point": 3,
+      "fish_type": "fresh_water",
+      "strength": "41.27",
+      "alertness": "7.32",
+      "burst_multiplier": "4.28",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "d667fe1d-3f6c-404a-a402-45fcc70c72a1",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Barbonymus gonionotus\nNotes: Occurs at midwater to bottom depths in rivers, streams, floodplains, and occasionally in reservoirs.  Seems to prefer standing water habitats instead of flowing waters.  Inhabits the flooded forest during high water period (Ref. 12693).  Feeds on plant matter (e.g. leaves, weeds, <i>Ipomea reptans</i> and <i>Hydrilla</i>) and invertebrates (Ref. 4835).  A migratory species but not considered to be a long-distance migrant.  Regarded as local migrant which moves from the Mekong up into small streams and canals and onto flooded areas during the rainy season and back again during receding water (Ref. 37770).  Some reports indicated that upstream migration of this fish is triggered by the first rains and rising water levels.  When it finds a tributary, canal or stream it moves upstream and eventually onto flooded areas.  When water recedes, it migrates back into canals and streams and into the Mekong again (Ref. 37770).  Often used as a pituitary donor for artificial propagation in aquaculture.  Escapees from culture installations have become established in rivers and form the basis for capture fisheries on several Southeast Asian islands (Ref. 1739).  Useful in cropping excessive vegetation in reservoirs (Ref. 2686).  Used for lap pa (in the preparation of which the numerous small bones are ground fine) or grilled or used to make som pa.  Usually marketed fresh and occasionally seen in the aquarium trade (Ref. 12693).  A specimen measuring 45 cm TL (2,100 g) was reportedly caught from Dan Tchang Reservoir, Thailand on 8 July 2003 (Jean-Francois Helias, pers. comm., FISHING ADVENTURES THAILAND [mailto:fishasia@ksc.th.com] ).",
+      "location": null,
+      "name": "Silver barb",
+      "image": null,
+      "rarity": "RARE",
+      "weight_min": "0.73",
+      "weight_max": "7.27",
+      "base_catch_rate": "0.50",
+      "active_time": "ALL",
+      "rare_weight": "3",
+      "experience_point": 3,
+      "fish_type": "fresh_water",
+      "strength": "98.87",
+      "alertness": "2.42",
+      "burst_multiplier": "3.27",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "ed896f9e-ad55-4517-ad69-b346326ceb9c",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Pangasius conchophilus\nNotes: Occurs in large rivers (Ref. 12693) and enters flooded forests (Ref. 9497).  Found in rapids and in deep slow reaches (Ref. 37771).  Juveniles feed on prawns and insects; subadults and adults on prawns, insects and particularly mollusks which are more predominant in stomach contents than in any other <i>Pangasius</i> species (Ref. 7432) and on plants (Ref. 9497).  Migrates into the middle Mekong along the Thai-Lao border as water levels and turbidity begin to increase.  Reproduces early in the flood season and juveniles of 6 to 7 cm are taken by late June (Ref. 12693).  Marketed fresh (Ref. 12693).",
+      "location": null,
+      "name": "Pangasius conchophilus",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "weight_min": "0.90",
+      "weight_max": "15.86",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "2",
+      "experience_point": 1,
+      "fish_type": "fresh_water",
+      "strength": "21.41",
+      "alertness": "9.53",
+      "burst_multiplier": "7.42",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "efc036ff-031d-47c7-b95c-a1cc10e0ba95",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Chitala blanci\nNotes: Apparently restricted to areas with fast flowing waters, deep pools or rapids (Ref. 27732).  Prefer habitats associated with rocky substrates (Ref. 37770).  Occur in the mainstream of the Mekong River.  Avoids tributaries and swamps (Ref. 7431).  Reported to undertake short, local migrations (Ref. 37770).  Active during twilight and night.   Feed on fishes, crustaceans and insects.  Also take smaller vertebrates (Ref. 58784).  Spawning sites are found in inundated forests (Ref. 33813).  Mature adults breed during the rainy season.  Occasionally seen in the aquarium trade.  (Ref. 12693).  Has been bred for several years in Thailand (Ref. 7431).",
+      "location": null,
+      "name": "Indochina featherback",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "weight_min": "0.53",
+      "weight_max": "1.12",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "2",
+      "experience_point": 2,
+      "fish_type": "fresh_water",
+      "strength": "17.29",
+      "alertness": "2.21",
+      "burst_multiplier": "5.34",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "f2bce8f4-2f2c-4abc-9d4a-e4bca0d8437c",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Chitala ornata\nNotes: Inhabits flowing waters of large and medium-sized rivers (Ref. 12693).  Within the Mekong mainstream, it occurs in pools (Ref. 37770).  Found in the basin-wide mainstream of the lower Mekong (Ref. 36667).  A predator on surface-feeding fishes, crustaceans and insects, with a crepuscular or nocturnal activity pattern.  Moves into inundated forest during the high water period from June to October.  Individuals from the Great Lake are shipped to markets in Thailand (Ref. 12693).",
+      "location": null,
+      "name": "Clown featherback",
+      "image": null,
+      "rarity": "RARE",
+      "weight_min": "0.84",
+      "weight_max": "17.81",
+      "base_catch_rate": "0.50",
+      "active_time": "DAY",
+      "rare_weight": "2",
+      "experience_point": 3,
+      "fish_type": "fresh_water",
+      "strength": "74.22",
+      "alertness": "5.86",
+      "burst_multiplier": "3.36",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "3cbe8d65-4469-4702-8424-b7b5cc6c4514",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Clupeichthys aesarnensis\nNotes: Occur in reservoirs and presumably in rivers (Ref. 188).  Found in standing waters and large rivers.  Feed on planktonic crustaceans.  A nocturnal species which can be attracted to bright lights.  Found in schools during the spawning season (Ref. 85859).  Used to produce prahoc and tuk trey (Ref. 12693).",
+      "location": null,
+      "name": "Thai river sprat",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "weight_min": "0.99",
+      "weight_max": "19.46",
+      "base_catch_rate": "0.50",
+      "active_time": "ALL",
+      "rare_weight": "1",
+      "experience_point": 2,
+      "fish_type": "fresh_water",
+      "strength": "45.81",
+      "alertness": "7.22",
+      "burst_multiplier": "9.30",
+      "season_weight": "1",
+      "classify": "fish"
+    },
+    {
+      "id": "d3cce580-b2ea-457c-816c-b78c70729bb4",
+      "created_at": "2026-11-24 06:00:58.668601+00",
+      "information": "Scientific name: Channa micropeltes\nNotes: Occurs in lowland river and swamp (Ref. 57235).  Usually associated with deep water bodies (Ref. 27732).  Found in large streams and canals (Ref. 4833), with standing or slowly flowing water (Ref. 12693).  Feeds mainly on fish but also takes some crustaceans.  Spawns in small streams with dense vegetation (Ref. 56749).  Utilized as a food fish (Ref. 4931).  Economic important mainly from capture fisheries (Ref. 57235).",
+      "location": null,
+      "name": "Indonesian snakehead",
+      "image": null,
+      "rarity": "COMMON",
+      "weight_min": "0.46",
+      "weight_max": "3.48",
+      "base_catch_rate": "0.50",
+      "active_time": "ALL",
+      "rare_weight": "1",
+      "experience_point": 1,
+      "fish_type": "fresh_water",
+      "strength": "19.50",
+      "alertness": "1.55",
+      "burst_multiplier": "6.98",
+      "season_weight": "1",
+      "classify": "fish"
+    }
+  ],
+  "areas": [
+    {
+      "id": "922d4630-b477-40fc-a075-32dd70915c03",
+      "title": "Mê Kông",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 19.89,
+        "lon": 102.13
+      },
+      "timezone": "Asia/Vientiane",
+      "max_depth": null,
+      "country_id": "4728d102-e31e-4518-924d-ba68b9de83f8",
+      "created_at": "2026-11-30T09:15:37.47134+00:00",
+      "scene_path": "/area/LA/Mê Kông",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 0,
+          "y": 50
+        },
+        {
+          "x": 7,
+          "y": 49
+        },
+        {
+          "x": 14,
+          "y": 47
+        },
+        {
+          "x": 27,
+          "y": 46
+        },
+        {
+          "x": 45,
+          "y": 46
+        },
+        {
+          "x": 61,
+          "y": 45
+        },
+        {
+          "x": 72,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 45
+        },
+        {
+          "x": 100,
+          "y": 45
+        },
+        {
+          "x": 100,
+          "y": 84
+        },
+        {
+          "x": 95,
+          "y": 89
+        },
+        {
+          "x": 90,
+          "y": 92
+        },
+        {
+          "x": 85,
+          "y": 93
+        },
+        {
+          "x": 78,
+          "y": 98
+        },
+        {
+          "x": 39,
+          "y": 98
+        },
+        {
+          "x": 28,
+          "y": 97
+        },
+        {
+          "x": 21,
+          "y": 94
+        },
+        {
+          "x": 16,
+          "y": 92
+        },
+        {
+          "x": 10,
+          "y": 90
+        },
+        {
+          "x": 5,
+          "y": 88
+        },
+        {
+          "x": 0,
+          "y": 87
+        }
+      ]
+    },
+    {
+      "id": "266af316-f7a3-4657-a5e8-5dd1c6b7227c",
+      "title": "Nam Ngum Lake",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 18.53,
+        "lon": 102.55
+      },
+      "timezone": "Asia/Vientiane",
+      "max_depth": null,
+      "country_id": "4728d102-e31e-4518-924d-ba68b9de83f8",
+      "created_at": "2026-11-30T09:15:37.47134+00:00",
+      "scene_path": "/area/LA/Nam Ngum Lake",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 4,
+          "y": 46
+        },
+        {
+          "x": 14,
+          "y": 46
+        },
+        {
+          "x": 26,
+          "y": 46
+        },
+        {
+          "x": 39,
+          "y": 45
+        },
+        {
+          "x": 51,
+          "y": 45
+        },
+        {
+          "x": 64,
+          "y": 45
+        },
+        {
+          "x": 67,
+          "y": 45
+        },
+        {
+          "x": 80,
+          "y": 45
+        },
+        {
+          "x": 87,
+          "y": 45
+        },
+        {
+          "x": 100,
+          "y": 45
+        },
+        {
+          "x": 100,
+          "y": 83
+        },
+        {
+          "x": 96,
+          "y": 86
+        },
+        {
+          "x": 92,
+          "y": 90
+        },
+        {
+          "x": 86,
+          "y": 91
+        },
+        {
+          "x": 82,
+          "y": 97
+        },
+        {
+          "x": 33,
+          "y": 98
+        },
+        {
+          "x": 28,
+          "y": 93
+        },
+        {
+          "x": 23,
+          "y": 92
+        },
+        {
+          "x": 20,
+          "y": 95
+        },
+        {
+          "x": 17,
+          "y": 91
+        },
+        {
+          "x": 13,
+          "y": 88
+        },
+        {
+          "x": 10,
+          "y": 85
+        },
+        {
+          "x": 7,
+          "y": 84
+        },
+        {
+          "x": 8,
+          "y": 80
+        },
+        {
+          "x": 5,
+          "y": 79
+        },
+        {
+          "x": 6,
+          "y": 74
+        },
+        {
+          "x": 3,
+          "y": 71
+        },
+        {
+          "x": 5,
+          "y": 66
+        },
+        {
+          "x": 4,
+          "y": 61
+        },
+        {
+          "x": 2,
+          "y": 59
+        },
+        {
+          "x": 3,
+          "y": 54
+        },
+        {
+          "x": 2,
+          "y": 52
+        }
+      ]
+    },
+    {
+      "id": "193bc083-11e5-477d-9cee-4afeceaa19b6",
+      "title": "Si Phan Don",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 14,
+        "lon": 105.85
+      },
+      "timezone": "Asia/Vientiane",
+      "max_depth": null,
+      "country_id": "4728d102-e31e-4518-924d-ba68b9de83f8",
+      "created_at": "2026-11-30T09:15:37.47134+00:00",
+      "scene_path": "/area/LA/Si Phan Don",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 0,
+          "y": 44
+        },
+        {
+          "x": 13,
+          "y": 44
+        },
+        {
+          "x": 28,
+          "y": 44
+        },
+        {
+          "x": 42,
+          "y": 43
+        },
+        {
+          "x": 47,
+          "y": 42
+        },
+        {
+          "x": 48,
+          "y": 41
+        },
+        {
+          "x": 60,
+          "y": 41
+        },
+        {
+          "x": 67,
+          "y": 41
+        },
+        {
+          "x": 68,
+          "y": 42
+        },
+        {
+          "x": 75,
+          "y": 42
+        },
+        {
+          "x": 83,
+          "y": 42
+        },
+        {
+          "x": 88,
+          "y": 41
+        },
+        {
+          "x": 100,
+          "y": 41
+        },
+        {
+          "x": 100,
+          "y": 92
+        },
+        {
+          "x": 91,
+          "y": 93
+        },
+        {
+          "x": 86,
+          "y": 96
+        },
+        {
+          "x": 81,
+          "y": 98
+        },
+        {
+          "x": 51,
+          "y": 98
+        },
+        {
+          "x": 32,
+          "y": 96
+        },
+        {
+          "x": 22,
+          "y": 94
+        },
+        {
+          "x": 15,
+          "y": 93
+        },
+        {
+          "x": 10,
+          "y": 92
+        },
+        {
+          "x": 6,
+          "y": 90
+        },
+        {
+          "x": 4,
+          "y": 84
+        },
+        {
+          "x": 6,
+          "y": 81
+        },
+        {
+          "x": 7,
+          "y": 77
+        },
+        {
+          "x": 9,
+          "y": 74
+        },
+        {
+          "x": 6,
+          "y": 74
+        },
+        {
+          "x": 3,
+          "y": 76
+        },
+        {
+          "x": 2,
+          "y": 71
+        },
+        {
+          "x": 0,
+          "y": 72
+        }
+      ]
+    },
+    {
+      "id": "20de47fd-bc07-41ca-a0fe-80505d498134",
+      "title": "Cheow Lan Lake",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 8.98,
+        "lon": 98.8
+      },
+      "timezone": "Asia/Bangkok",
+      "max_depth": null,
+      "country_id": "0ea1ae93-ee30-4e9f-ae45-685ab0ce2db3",
+      "created_at": "2026-11-30T09:21:20.787509+00:00",
+      "scene_path": "/area/TH/Cheow Lan Lake",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 0,
+          "y": 52
+        },
+        {
+          "x": 15,
+          "y": 52
+        },
+        {
+          "x": 32,
+          "y": 52
+        },
+        {
+          "x": 48,
+          "y": 52
+        },
+        {
+          "x": 55,
+          "y": 52
+        },
+        {
+          "x": 68,
+          "y": 52
+        },
+        {
+          "x": 82,
+          "y": 52
+        },
+        {
+          "x": 90,
+          "y": 53
+        },
+        {
+          "x": 100,
+          "y": 53
+        },
+        {
+          "x": 100,
+          "y": 87
+        },
+        {
+          "x": 93,
+          "y": 88
+        },
+        {
+          "x": 86,
+          "y": 91
+        },
+        {
+          "x": 82,
+          "y": 95
+        },
+        {
+          "x": 77,
+          "y": 98
+        },
+        {
+          "x": 27,
+          "y": 98
+        },
+        {
+          "x": 24,
+          "y": 94
+        },
+        {
+          "x": 22,
+          "y": 91
+        },
+        {
+          "x": 24,
+          "y": 90
+        },
+        {
+          "x": 22,
+          "y": 87
+        },
+        {
+          "x": 16,
+          "y": 85
+        },
+        {
+          "x": 12,
+          "y": 84
+        },
+        {
+          "x": 10,
+          "y": 81
+        },
+        {
+          "x": 8,
+          "y": 78
+        },
+        {
+          "x": 6,
+          "y": 73
+        },
+        {
+          "x": 5,
+          "y": 70
+        },
+        {
+          "x": 2,
+          "y": 68
+        },
+        {
+          "x": 0,
+          "y": 65
+        }
+      ]
+    },
+    {
+      "id": "567449d3-f738-46bf-a337-2f29cb457a43",
+      "title": "Lam Takhong",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 14.85,
+        "lon": 101.56
+      },
+      "timezone": "Asia/Bangkok",
+      "max_depth": null,
+      "country_id": "0ea1ae93-ee30-4e9f-ae45-685ab0ce2db3",
+      "created_at": "2026-11-30T09:21:20.787509+00:00",
+      "scene_path": "/area/TH/Lam Takhong",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 0,
+          "y": 47
+        },
+        {
+          "x": 15,
+          "y": 47
+        },
+        {
+          "x": 33,
+          "y": 47
+        },
+        {
+          "x": 51,
+          "y": 47
+        },
+        {
+          "x": 69,
+          "y": 47
+        },
+        {
+          "x": 75,
+          "y": 47
+        },
+        {
+          "x": 84,
+          "y": 47
+        },
+        {
+          "x": 100,
+          "y": 47
+        },
+        {
+          "x": 100,
+          "y": 98
+        },
+        {
+          "x": 28,
+          "y": 98
+        },
+        {
+          "x": 25,
+          "y": 95
+        },
+        {
+          "x": 22,
+          "y": 94
+        },
+        {
+          "x": 20,
+          "y": 91
+        },
+        {
+          "x": 20,
+          "y": 89
+        },
+        {
+          "x": 18,
+          "y": 87
+        },
+        {
+          "x": 15,
+          "y": 87
+        },
+        {
+          "x": 12,
+          "y": 86
+        },
+        {
+          "x": 9,
+          "y": 84
+        },
+        {
+          "x": 6,
+          "y": 82
+        },
+        {
+          "x": 4,
+          "y": 77
+        },
+        {
+          "x": 2,
+          "y": 74
+        },
+        {
+          "x": 0,
+          "y": 69
+        }
+      ]
+    }
+  ],
+  "existingMemberships": []
+}

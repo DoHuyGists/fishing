@@ -1,0 +1,131 @@
+{
+  "project_ref": "qxgiisntmkiehpptjsud",
+  "speciesCount": 27,
+  "membershipCount": 75,
+  "notes": [
+    "Inland river and reservoir species matched to scene and regional habitat. River-only migrants are excluded from reservoirs.",
+    "Shared species use one record with comma-separated country codes, supported by existing diary location matching.",
+    "Relative weights are gameplay choices, not surveyed abundance.",
+    "Shared artwork is copied into both country asset directories; species.image uses one canonical path.",
+    "Original source fields are preserved except location and subsequent image assignment."
+  ],
+  "areas": [
+    {
+      "id": "922d4630-b477-40fc-a075-32dd70915c03",
+      "title": "Mê Kông",
+      "scene_path": "/area/LA/Mê Kông",
+      "species": {
+        "Mekong giant catfish": 8,
+        "Giant pangasius": 10,
+        "Hemibagrus wyckioides": 35,
+        "Cyclocheilichthys enoplos": 85,
+        "Pangasius conchophilus": 70,
+        "Pangasius macronema": 65,
+        "Mekongina erythrospila": 75,
+        "Indochina featherback": 30,
+        "Hampala dispar": 65,
+        "Leptobarbus rubripinna": 45,
+        "Clown featherback": 45,
+        "Hampala barb": 85,
+        "Bonylip barb": 90,
+        "Tinfoil barb": 70,
+        "Osteochilus melanopleura": 65,
+        "Hemibagrus spilopterus": 55
+      }
+    },
+    {
+      "id": "266af316-f7a3-4657-a5e8-5dd1c6b7227c",
+      "title": "Nam Ngum Lake",
+      "scene_path": "/area/LA/Nam Ngum Lake",
+      "species": {
+        "Hampala barb": 90,
+        "Hampala dispar": 75,
+        "Bonylip barb": 100,
+        "Silver barb": 85,
+        "Tinfoil barb": 65,
+        "Osteochilus melanopleura": 80,
+        "Osteochilus lini": 70,
+        "Anematichthys repasson": 85,
+        "Snakeskin gourami": 60,
+        "Bronze featherback": 55,
+        "Beardless barb": 90,
+        "Thai river sprat": 100,
+        "Nile tilapia": 65,
+        "Clown featherback": 40
+      }
+    },
+    {
+      "id": "193bc083-11e5-477d-9cee-4afeceaa19b6",
+      "title": "Si Phan Don",
+      "scene_path": "/area/LA/Si Phan Don",
+      "species": {
+        "Giant pangasius": 8,
+        "Hemibagrus wyckioides": 30,
+        "Cyclocheilichthys enoplos": 90,
+        "Pangasius conchophilus": 85,
+        "Pangasius macronema": 75,
+        "Mekongina erythrospila": 95,
+        "Indochina featherback": 45,
+        "Hampala dispar": 80,
+        "Leptobarbus rubripinna": 50,
+        "Clown featherback": 60,
+        "Hampala barb": 90,
+        "Bonylip barb": 80,
+        "Silver barb": 65,
+        "Tinfoil barb": 75,
+        "Osteochilus lini": 70,
+        "Hemibagrus spilopterus": 60,
+        "Bronze featherback": 50,
+        "Beardless barb": 75
+      }
+    },
+    {
+      "id": "20de47fd-bc07-41ca-a0fe-80505d498134",
+      "title": "Cheow Lan Lake",
+      "scene_path": "/area/TH/Cheow Lan Lake",
+      "species": {
+        "Indonesian snakehead": 90,
+        "Javanese snakehead": 60,
+        "Giant gourami": 70,
+        "Hampala barb": 100,
+        "Bonylip barb": 75,
+        "Silver barb": 60,
+        "Tinfoil barb": 80,
+        "Osteochilus melanopleura": 65,
+        "Anematichthys repasson": 70,
+        "Beardless barb": 85,
+        "Bronze featherback": 45,
+        "Snakeskin gourami": 40
+      }
+    },
+    {
+      "id": "567449d3-f738-46bf-a337-2f29cb457a43",
+      "title": "Lam Takhong",
+      "scene_path": "/area/TH/Lam Takhong",
+      "species": {
+        "Indonesian snakehead": 65,
+        "Hampala barb": 70,
+        "Hampala dispar": 60,
+        "Bonylip barb": 85,
+        "Silver barb": 95,
+        "Tinfoil barb": 65,
+        "Osteochilus melanopleura": 60,
+        "Osteochilus lini": 70,
+        "Anematichthys repasson": 80,
+        "Snakeskin gourami": 75,
+        "Bronze featherback": 55,
+        "Beardless barb": 90,
+        "Thai river sprat": 95,
+        "Nile tilapia": 100,
+        "Clown featherback": 40
+      }
+    }
+  ],
+  "sources": [
+    "https://archive.iwlearn.net/mrcmekong.org/envir_training_kit/English/Case%20Studies/PDF/CS10%20-%20Nam%20Ngum%20Reservoir%20Fishery.pdf",
+    "https://www.mrcmekong.org/?document_id=01BMXYOABQQBR5FY7EAZFZRXEKJEP6NRZM&download_document=1&name=Distribution-and-Ecology-of-Some-Important-Riverine-Fish-Species-of-the-Mekong-River-Basin.pdf",
+    "https://www.thai-fishing.com/cheow-lan-lake-fishing-report/",
+    "https://doi.org/10.33997/J.AFS.2021.34.1.001",
+    "https://elibrary.tsri.or.th/fullP/PDG5140001/PDG5140001V1/PDG5140001V1_s02.pdf"
+  ]
+}
