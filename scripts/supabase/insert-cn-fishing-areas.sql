@@ -1,4 +1,4 @@
--- CN areas; project_ref qxgiisntmkiehpptjsud. Pending approval to create 10 records.
+-- CN areas; project_ref qxgiisntmkiehpptjsud. User approved and applied.
 -- Representative map coordinates; boundary lies within open water in all four phases.
 BEGIN;
 SET LOCAL lock_timeout='10s';

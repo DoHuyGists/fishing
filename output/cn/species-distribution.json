@@ -9,7 +9,7 @@
     "Source gameplay stats are retained; newly promoted coastal fish_type is corrected to salt_water.",
     "Existing shared species retain their image and add CN to comma-separated location.",
     "All new areas use Asia/Shanghai, official civil time. Generated dawn/dusk images illustrate phases rather than measured solar times.",
-    "New area insertion requires the pending user approval. No remote DDL or RPC changes."
+    "User approved area insertion; all 10 areas and 79 memberships were applied and verified. No remote DDL or RPC changes."
   ],
   "promoted": [
     {

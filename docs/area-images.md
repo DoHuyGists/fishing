@@ -40,12 +40,12 @@ Areas use official civil time, `Asia/Shanghai`. Their casting boundary is
 the central open-water rectangle, x=15-85%, y=45-80%; depth tools and
 survival mode retain table defaults.
 
-Remote status: the 23-species promotion and image paths have been applied
-and verified. Creating the ten missing CN fishing areas is awaiting user
-approval; the 79 memberships and shared-species CN location tags are
-prepared but have not been applied. Run `insert-cn-fishing-areas.sql`
-before `seed-cn-distribution.sql`, both under `scripts/supabase/`, only
-after that approval. `promote-cn-species.sql` is already applied.
+Remote status: user approval was received and all changes have been applied
+and verified: 23 promoted species with image paths, ten available CN fishing
+areas, 79 memberships, and CN location tags on five shared species.
+The area insertion and distribution were committed together in one transaction.
+The applied scripts are `promote-cn-species.sql`, `insert-cn-fishing-areas.sql`,
+and `seed-cn-distribution.sql`, under `scripts/supabase/`.
 Backups of original records are stored under `output/cn/`.
 
 Distribution references:
