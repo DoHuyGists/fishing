@@ -62,3 +62,80 @@ Distribution references:
 Validate the saved CN assets with `node output/cn/verify-assets.mjs`.
 The task-specific importer in the same directory converts generated PNG
 sources to WebP, checks dimensions and fish alpha, and refuses overwrites.
+
+## Russia content (2026-12-01)
+
+`public/area/RU/` contains the ten requested named locations. Each has
+`dawn.webp`, `day.webp`, `dusk.webp`, and `night.webp` at 1664 x 936 (16:9).
+These are generated photorealistic interpretations, with the same day image
+used as the fixed-camera reference for each location's three time variants.
+The central casting rectangle remains open water: x=15-85%, y=45-80%.
+
+Ozernaya identifies the northeastern Kamchatka river draining toward the
+Bering Sea, rather than the identically named river draining Kurile Lake.
+Sedanka identifies the northwestern Kamchatka trout river. Coordinates are
+representative fishing positions, not surveyed access points. Area-specific
+civil timezones are stored in `fishing_areas.timezone`.
+
+| Area | Timezone | Species |
+| --- | --- | ---: |
+| Lake Baikal | Asia/Irkutsk | 8 |
+| Volga River | Europe/Samara | 10 |
+| Volga Delta | Europe/Astrakhan | 11 |
+| Ozernaya River | Asia/Kamchatka | 8 |
+| Sedanka River | Asia/Kamchatka | 9 |
+| Ponoy River | Europe/Moscow | 7 |
+| Varzuga River | Europe/Moscow | 8 |
+| Angara River | Asia/Irkutsk | 11 |
+| Kavgolovskoye Lake | Europe/Moscow | 10 |
+| Black Sea | Europe/Moscow | 7 |
+
+The allocation in `output/ru/species-distribution.json` contains 89 memberships
+and 43 distinct species: 25 promoted vault records and 18 existing shared
+records. Weights are relative gameplay encounter choices, not measured
+abundance. Baikal endemics, Kamchatka salmonids, western Russian river/lake
+fish, and Black Sea marine fish are allocated to their appropriate habitats.
+This is a representative game roster rather than an exhaustive fauna survey.
+
+Promoted records retain their UUIDs and gameplay statistics. Their 25 new
+transparent portraits are stored at `public/fish/RU/<hyphenated-name>.webp`;
+`species.image` stores `/fish/RU/<hyphenated-name>.webp`. The vault's generic
+`fresh_water` classification was corrected to `salt_water` for red mullet,
+Mediterranean horse mackerel, round goby, golden grey mullet, and Black Sea
+turbot. Shared species gained the RU location tag while preserving their
+canonical portraits and all other fields. Depth tools, survival mode, and
+depth settings retain existing table defaults.
+
+Remote status: the user-requested changes were applied to verified project
+`qxgiisntmkiehpptjsud` in one transaction using
+`scripts/supabase/seed-ru-content.sql`. Verification confirmed ten available
+areas, 25 promotions with valid paths, zero remaining selected vault records,
+89 memberships, and no changes to preserved source fields. The transaction
+also advances existing catalog revisions through the installed triggers.
+
+Original records, allocation, image provenance, and verification reports are
+under `output/ru/`. The complete promotion backup is
+`promotion-source-backup.json`; shared originals are in
+`shared-species-backup-20261201.json`. No frontend changes are required because
+the existing scene resolver and catalog loading support these paths.
+
+Validation: `node output/ru/validate-sql.mjs` exercises the actual seed twice
+against local Postgres-compatible tables and checks idempotency, field
+preservation, and every area membership/weight. Run
+`node output/ru/verify-assets.mjs` to decode all 65 WebP assets, validate
+scene dimensions, fish alpha, and night/day luminance, and regenerate the
+two contact sheets. Generated alpha may peak at 252-254, so visible subject
+validation accepts near-opaque alpha >=245 while requiring actual alpha-zero
+background pixels. Imports preserve source files and refuse overwrites.
+
+Distribution references used for the representative allocation:
+
+- [Baikal littoral fish assemblages](https://livrepository.liverpool.ac.uk/3100275/1/ARA_2020_57_Revision%201_V0-1%20-copy.pdf)
+- [Angara and Baikal fisheries](https://archive.artsrn.ualberta.ca/bhaparchive/bhaparchive.artsrn.ualberta.ca/images/uploads/pdfs/Losey_et_al_JICA.pdf)
+- [VNIRO Volga Delta monitoring](https://vniro.ru/index.php/en/news-archive/river-monitoring-studies-in-the-delta-and-foredelta-of-the-volga-river-have-been-completed)
+- [Northeastern Kamchatka Ozernaya basin](https://www.mdpi.com/1424-2818/16/9/592)
+- [Sedanka river operator's species description](https://www.kamchatkatrophyhunts.com/fishing-trips/trout/)
+- [Murmansk regional fishing guide](https://murmansk.travel/en/articles)
+- [Varzuga sanctuary fauna](https://terskyrayon.gov-murman.ru/tourism/en/objects/attractions/natural-tourism-objects/national-biological-fisheries-sanctuary-varzugskiy/)
+- [Kavgolovskoye local fishing roster](https://xn--80aaf4ape0b.xn--p1ai/entsiklopediya/vodoemy/kavgolovskoe-ozero)
+- [Black Sea Commission coastal fish communities](https://www.blackseacommission.org/Downloads/KerchReport_compressed.pdf)

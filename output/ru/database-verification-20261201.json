@@ -1,0 +1,233 @@
+{
+  "project_ref": "qxgiisntmkiehpptjsud",
+  "fish": [
+    {
+      "id": "3e8f3aea-6ee9-4e4d-a7d0-a4e1ee16a305",
+      "name": "Common dace",
+      "image": "/fish/RU/Common-dace.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "b2255d78-d642-4729-9878-24990580597b",
+      "name": "Baikal black grayling",
+      "image": "/fish/RU/Baikal-black-grayling.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "701cf8ef-7914-4452-bebc-722b898b6b74",
+      "name": "Coregonus migratorius",
+      "image": "/fish/RU/Coregonus-migratorius.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "0600010b-3ce9-4acf-a59b-77974f610119",
+      "name": "Siberian dace",
+      "image": "/fish/RU/Siberian-dace.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "70c97669-93e3-4f3e-9434-f3c8307f5106",
+      "name": "Siberian sturgeon",
+      "image": "/fish/RU/Siberian-sturgeon.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "fb4d3c26-e074-4ba8-90a4-7b0474215ef3",
+      "name": "European perch",
+      "image": "/fish/RU/European-perch.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "888abe92-d312-4a56-85f1-b8667bfecfa0",
+      "name": "Roach",
+      "image": "/fish/RU/Roach.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "58a92c31-a263-4c4d-b8cf-460ca3e4f420",
+      "name": "Freshwater bream",
+      "image": "/fish/RU/Freshwater-bream.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "6b33af8b-d63e-4064-a041-dbd46bfbe423",
+      "name": "Pike-perch",
+      "image": "/fish/RU/Pike-perch.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "4447fb1c-c199-4f1a-ae1f-aae3f0116160",
+      "name": "Wels catfish",
+      "image": "/fish/RU/Wels-catfish.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "c87509cf-678f-435b-8435-a94cfdf29cba",
+      "name": "Asp",
+      "image": "/fish/RU/Asp.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "c974ac42-929f-44e9-9d6c-4b9ada57406d",
+      "name": "Ide",
+      "image": "/fish/RU/Ide.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "b0c7a088-6503-4e97-9d46-b9f46e4637c7",
+      "name": "Rudd",
+      "image": "/fish/RU/Rudd.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "272fac4a-e5d7-47c0-9eea-10c0103af92d",
+      "name": "Tench",
+      "image": "/fish/RU/Tench.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "815b73db-5d8c-4fef-a6e7-468f728a64f4",
+      "name": "Crucian carp",
+      "image": "/fish/RU/Crucian-carp.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "3cff0596-df23-4db8-825e-a85a3bf9c862",
+      "name": "Sterlet sturgeon",
+      "image": "/fish/RU/Sterlet-sturgeon.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "ce1cbe71-74ba-425c-8525-a3264ab1b2f8",
+      "name": "Caspian roach",
+      "image": "/fish/RU/Caspian-roach.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "230fe46d-2602-4172-aac6-e0b1ce1f46e8",
+      "name": "Grayling",
+      "image": "/fish/RU/Grayling.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "d218db03-74bd-4c42-ba38-418e1a943a44",
+      "name": "European whitefish",
+      "image": "/fish/RU/European-whitefish.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "7534927e-c26f-4b9b-84d8-f2f2b3164941",
+      "name": "Thymallus mertensii",
+      "image": "/fish/RU/Thymallus-mertensii.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "8c01026c-cbf8-4f79-8a76-498a84052899",
+      "name": "Red mullet",
+      "image": "/fish/RU/Red-mullet.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "9e05df56-a8b0-42e2-a643-6b163f7040f5",
+      "name": "Mediterranean horse mackerel",
+      "image": "/fish/RU/Mediterranean-horse-mackerel.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "519c51c6-a780-4721-aa2f-93d3257503e9",
+      "name": "Round goby",
+      "image": "/fish/RU/Round-goby.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "557fbadd-f2be-476c-b1df-4b004ce2f723",
+      "name": "Golden grey mullet",
+      "image": "/fish/RU/Golden-grey-mullet.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "ab32afd0-b25d-4329-add7-f4f6727ca6aa",
+      "name": "Black Sea turbot",
+      "image": "/fish/RU/Black-Sea-turbot.webp",
+      "fish_type": "salt_water"
+    }
+  ],
+  "areas": [
+    {
+      "title": "Angara River",
+      "timezone": "Asia/Irkutsk",
+      "scene_path": "/area/RU/Angara River",
+      "is_available": true,
+      "species_count": 11
+    },
+    {
+      "title": "Black Sea",
+      "timezone": "Europe/Moscow",
+      "scene_path": "/area/RU/Black Sea",
+      "is_available": true,
+      "species_count": 7
+    },
+    {
+      "title": "Kavgolovskoye Lake",
+      "timezone": "Europe/Moscow",
+      "scene_path": "/area/RU/Kavgolovskoye Lake",
+      "is_available": true,
+      "species_count": 10
+    },
+    {
+      "title": "Lake Baikal",
+      "timezone": "Asia/Irkutsk",
+      "scene_path": "/area/RU/Lake Baikal",
+      "is_available": true,
+      "species_count": 8
+    },
+    {
+      "title": "Ozernaya River",
+      "timezone": "Asia/Kamchatka",
+      "scene_path": "/area/RU/Ozernaya River",
+      "is_available": true,
+      "species_count": 8
+    },
+    {
+      "title": "Ponoy River",
+      "timezone": "Europe/Moscow",
+      "scene_path": "/area/RU/Ponoy River",
+      "is_available": true,
+      "species_count": 7
+    },
+    {
+      "title": "Sedanka River",
+      "timezone": "Asia/Kamchatka",
+      "scene_path": "/area/RU/Sedanka River",
+      "is_available": true,
+      "species_count": 9
+    },
+    {
+      "title": "Varzuga River",
+      "timezone": "Europe/Moscow",
+      "scene_path": "/area/RU/Varzuga River",
+      "is_available": true,
+      "species_count": 8
+    },
+    {
+      "title": "Volga Delta",
+      "timezone": "Europe/Astrakhan",
+      "scene_path": "/area/RU/Volga Delta",
+      "is_available": true,
+      "species_count": 11
+    },
+    {
+      "title": "Volga River",
+      "timezone": "Europe/Samara",
+      "scene_path": "/area/RU/Volga River",
+      "is_available": true,
+      "species_count": 10
+    }
+  ],
+  "promoted": 25,
+  "memberships": 89,
+  "vault_remaining": 0,
+  "distinct_species": 43,
+  "shared_fields_changed": 0,
+  "promoted_stats_changed": 0
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23087-b7bb-7e63-8898-db9030a52c55\\exec-c2ebc203-3a6a-4492-8c77-0c5ae67ec0d1.png",
+    "destination": "area/RU/Angara River/dawn.webp"
+  },
+  {
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23087-b7bb-7e63-8898-db9030a52c55\\exec-04415c30-f0d0-4278-8e42-61227d3abd83.png",
+    "destination": "area/RU/Angara River/dusk.webp"
+  },
+  {
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23087-b7bb-7e63-8898-db9030a52c55\\exec-1c9d3e71-b9db-4177-a53b-38afc598d3a0.png",
+    "destination": "area/RU/Angara River/night.webp"
+  },
+  {
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23087-b7bb-7e63-8898-db9030a52c55\\exec-36d82dce-62ef-4b1a-9349-456b560b75fc.png",
+    "destination": "area/RU/Kavgolovskoye Lake/dawn.webp"
+  },
+  {
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23087-b7bb-7e63-8898-db9030a52c55\\exec-7d08dc9b-f294-4a3f-8f0d-ac5a0b3ecc3d.png",
+    "destination": "area/RU/Kavgolovskoye Lake/night.webp"
+  },
+  {
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23087-b7bb-7e63-8898-db9030a52c55\\exec-69bc57ee-260f-491e-bb90-006892adeb1c.png",
+    "destination": "area/RU/Kavgolovskoye Lake/dusk.webp"
+  },
+  {
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23087-b7bb-7e63-8898-db9030a52c55\\exec-3e38c505-2ad4-41a2-a4a6-6d74f8b3ade6.png",
+    "destination": "area/RU/Black Sea/dawn.webp"
+  },
+  {
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23087-b7bb-7e63-8898-db9030a52c55\\exec-9848ba11-104b-4802-b52d-8455653acc3f.png",
+    "destination": "area/RU/Black Sea/dusk.webp"
+  },
+  {
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23087-b7bb-7e63-8898-db9030a52c55\\exec-181e5722-6109-4ac7-b8ed-8bfd716ec6df.png",
+    "destination": "area/RU/Black Sea/night.webp"
+  }
+]

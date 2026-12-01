@@ -1,0 +1,1066 @@
+{
+  "project_ref": "qxgiisntmkiehpptjsud",
+  "notes": "Representative fishing positions; relative encounter weights are gameplay choices, not surveyed abundance. Ozernaya means northeastern Kamchatka (Bering Sea drainage); Sedanka means northwestern Kamchatka. Canonical existing shared portraits are reused.",
+  "promoted": [
+    {
+      "id": "3e8f3aea-6ee9-4e4d-a7d0-a4e1ee16a305",
+      "name": "Common dace",
+      "scientific_name": "Leuciscus leuciscus",
+      "image": "/fish/RU/Common-dace.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "b2255d78-d642-4729-9878-24990580597b",
+      "name": "Baikal black grayling",
+      "scientific_name": "Thymallus baicalensis",
+      "image": "/fish/RU/Baikal-black-grayling.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "701cf8ef-7914-4452-bebc-722b898b6b74",
+      "name": "Coregonus migratorius",
+      "scientific_name": "Coregonus migratorius",
+      "image": "/fish/RU/Coregonus-migratorius.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "0600010b-3ce9-4acf-a59b-77974f610119",
+      "name": "Siberian dace",
+      "scientific_name": "Leuciscus baicalensis",
+      "image": "/fish/RU/Siberian-dace.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "70c97669-93e3-4f3e-9434-f3c8307f5106",
+      "name": "Siberian sturgeon",
+      "scientific_name": "Acipenser baerii",
+      "image": "/fish/RU/Siberian-sturgeon.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "fb4d3c26-e074-4ba8-90a4-7b0474215ef3",
+      "name": "European perch",
+      "scientific_name": "Perca fluviatilis",
+      "image": "/fish/RU/European-perch.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "888abe92-d312-4a56-85f1-b8667bfecfa0",
+      "name": "Roach",
+      "scientific_name": "Rutilus rutilus",
+      "image": "/fish/RU/Roach.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "58a92c31-a263-4c4d-b8cf-460ca3e4f420",
+      "name": "Freshwater bream",
+      "scientific_name": "Abramis brama",
+      "image": "/fish/RU/Freshwater-bream.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "6b33af8b-d63e-4064-a041-dbd46bfbe423",
+      "name": "Pike-perch",
+      "scientific_name": "Sander lucioperca",
+      "image": "/fish/RU/Pike-perch.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "4447fb1c-c199-4f1a-ae1f-aae3f0116160",
+      "name": "Wels catfish",
+      "scientific_name": "Silurus glanis",
+      "image": "/fish/RU/Wels-catfish.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "c87509cf-678f-435b-8435-a94cfdf29cba",
+      "name": "Asp",
+      "scientific_name": "Leuciscus aspius",
+      "image": "/fish/RU/Asp.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "c974ac42-929f-44e9-9d6c-4b9ada57406d",
+      "name": "Ide",
+      "scientific_name": "Leuciscus idus",
+      "image": "/fish/RU/Ide.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "b0c7a088-6503-4e97-9d46-b9f46e4637c7",
+      "name": "Rudd",
+      "scientific_name": "Scardinius erythrophthalmus",
+      "image": "/fish/RU/Rudd.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "272fac4a-e5d7-47c0-9eea-10c0103af92d",
+      "name": "Tench",
+      "scientific_name": "Tinca tinca",
+      "image": "/fish/RU/Tench.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "815b73db-5d8c-4fef-a6e7-468f728a64f4",
+      "name": "Crucian carp",
+      "scientific_name": "Carassius carassius",
+      "image": "/fish/RU/Crucian-carp.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "3cff0596-df23-4db8-825e-a85a3bf9c862",
+      "name": "Sterlet sturgeon",
+      "scientific_name": "Acipenser ruthenus",
+      "image": "/fish/RU/Sterlet-sturgeon.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "ce1cbe71-74ba-425c-8525-a3264ab1b2f8",
+      "name": "Caspian roach",
+      "scientific_name": "Rutilus caspicus",
+      "image": "/fish/RU/Caspian-roach.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "230fe46d-2602-4172-aac6-e0b1ce1f46e8",
+      "name": "Grayling",
+      "scientific_name": "Thymallus thymallus",
+      "image": "/fish/RU/Grayling.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "d218db03-74bd-4c42-ba38-418e1a943a44",
+      "name": "European whitefish",
+      "scientific_name": "Coregonus lavaretus",
+      "image": "/fish/RU/European-whitefish.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "7534927e-c26f-4b9b-84d8-f2f2b3164941",
+      "name": "Thymallus mertensii",
+      "scientific_name": "Thymallus mertensii",
+      "image": "/fish/RU/Thymallus-mertensii.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "8c01026c-cbf8-4f79-8a76-498a84052899",
+      "name": "Red mullet",
+      "scientific_name": "Mullus barbatus",
+      "image": "/fish/RU/Red-mullet.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "9e05df56-a8b0-42e2-a643-6b163f7040f5",
+      "name": "Mediterranean horse mackerel",
+      "scientific_name": "Trachurus mediterraneus",
+      "image": "/fish/RU/Mediterranean-horse-mackerel.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "519c51c6-a780-4721-aa2f-93d3257503e9",
+      "name": "Round goby",
+      "scientific_name": "Neogobius melanostomus",
+      "image": "/fish/RU/Round-goby.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "557fbadd-f2be-476c-b1df-4b004ce2f723",
+      "name": "Golden grey mullet",
+      "scientific_name": "Chelon auratus",
+      "image": "/fish/RU/Golden-grey-mullet.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "ab32afd0-b25d-4329-add7-f4f6727ca6aa",
+      "name": "Black Sea turbot",
+      "scientific_name": "Scophthalmus maeoticus",
+      "image": "/fish/RU/Black-Sea-turbot.webp",
+      "fish_type": "salt_water"
+    }
+  ],
+  "shared": [
+    {
+      "id": "d8820224-db4d-4aff-9dbf-649c9a63e6ad",
+      "name": "Whitespotted char",
+      "image": "/fish/JP/Whitespotted-char.webp",
+      "location": "JP",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "36f38380-5f0d-4980-88bd-4eb4fbbfdce9",
+      "name": "Atlantic salmon",
+      "image": "/fish/US/Atlantic-salmon.webp",
+      "location": "US",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+      "name": "Bluefish",
+      "image": "/fish/US/Bluefish.webp",
+      "location": "US",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "deee9ebc-1c15-4174-a736-5d45358e93d4",
+      "name": "Chinook salmon",
+      "image": "/fish/US/Chinook-salmon.webp",
+      "location": "US",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+      "name": "Chum salmon",
+      "image": "/fish/US/Chum-salmon.webp",
+      "location": "US",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "42f40682-435e-4007-8e54-7e5de74cc6b1",
+      "name": "Coho salmon",
+      "image": "/fish/US/Coho-salmon.webp",
+      "location": "US",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "4fd89520-9c88-441b-a069-0840f67c0dcd",
+      "name": "Dolly varden",
+      "image": "/fish/US/Dolly-varden.webp",
+      "location": "US",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "c9e1dbcf-688e-4a75-b676-7d14fd0aecd5",
+      "name": "Humpback whitefish",
+      "image": "/fish/US/Humpback-whitefish.webp",
+      "location": "US",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+      "name": "Northern pike",
+      "image": "/fish/US/Northern-pike.webp",
+      "location": "US",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "f3942dfc-eef9-47c1-88d5-6a719bb5e023",
+      "name": "Pink salmon",
+      "image": "/fish/US/Pink-salmon.webp",
+      "location": "US",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+      "name": "Rainbow trout",
+      "image": "/fish/US/Rainbow-trout.webp",
+      "location": "US",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+      "name": "Sea trout",
+      "image": "/fish/US/Sea-trout.webp",
+      "location": "US",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "b5be3280-2ec6-4598-9d99-dc1b17e708ca",
+      "name": "Sockeye salmon",
+      "image": "/fish/US/Sockeye-salmon.webp",
+      "location": "US",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "12ddaf6d-fa97-4ea3-9d74-effd4b7c7e92",
+      "name": "Lenok",
+      "image": "/fish/CN/Lenok.webp",
+      "location": "CN",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "70234987-b04a-4a9e-a9fd-833ce59e8a86",
+      "name": "Taimen",
+      "image": "/fish/CN/Taimen.webp",
+      "location": "CN",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "11b2b16a-b3bc-45c1-9725-75858c8f7bdf",
+      "name": "Burbot",
+      "image": "/fish/US/Burbot.webp",
+      "location": "US,CN",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp",
+      "location": "US,CN",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "name": "Flathead grey mullet",
+      "image": "/fish/US/Flathead-grey-mullet.webp",
+      "location": "US,CN",
+      "fish_type": "salt_water"
+    }
+  ],
+  "areas": [
+    {
+      "title": "Lake Baikal",
+      "location": {
+        "k": 25,
+        "lat": 53.1,
+        "lon": 107.4
+      },
+      "zone_code": "LAKES",
+      "timezone": "Asia/Irkutsk",
+      "scene_path": "/area/RU/Lake Baikal",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Coregonus migratorius",
+          "species_id": "701cf8ef-7914-4452-bebc-722b898b6b74",
+          "weight_rate": 100
+        },
+        {
+          "name": "Baikal black grayling",
+          "species_id": "b2255d78-d642-4729-9878-24990580597b",
+          "weight_rate": 90
+        },
+        {
+          "name": "European perch",
+          "species_id": "fb4d3c26-e074-4ba8-90a4-7b0474215ef3",
+          "weight_rate": 80
+        },
+        {
+          "name": "Siberian dace",
+          "species_id": "0600010b-3ce9-4acf-a59b-77974f610119",
+          "weight_rate": 75
+        },
+        {
+          "name": "Siberian sturgeon",
+          "species_id": "70c97669-93e3-4f3e-9434-f3c8307f5106",
+          "weight_rate": 15
+        },
+        {
+          "name": "Burbot",
+          "species_id": "11b2b16a-b3bc-45c1-9725-75858c8f7bdf",
+          "weight_rate": 55
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 45
+        },
+        {
+          "name": "Lenok",
+          "species_id": "12ddaf6d-fa97-4ea3-9d74-effd4b7c7e92",
+          "weight_rate": 35
+        }
+      ]
+    },
+    {
+      "title": "Volga River",
+      "location": {
+        "k": 25,
+        "lat": 53.2,
+        "lon": 50.1
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "Europe/Samara",
+      "scene_path": "/area/RU/Volga River",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Roach",
+          "species_id": "888abe92-d312-4a56-85f1-b8667bfecfa0",
+          "weight_rate": 100
+        },
+        {
+          "name": "European perch",
+          "species_id": "fb4d3c26-e074-4ba8-90a4-7b0474215ef3",
+          "weight_rate": 90
+        },
+        {
+          "name": "Freshwater bream",
+          "species_id": "58a92c31-a263-4c4d-b8cf-460ca3e4f420",
+          "weight_rate": 90
+        },
+        {
+          "name": "Pike-perch",
+          "species_id": "6b33af8b-d63e-4064-a041-dbd46bfbe423",
+          "weight_rate": 65
+        },
+        {
+          "name": "Asp",
+          "species_id": "c87509cf-678f-435b-8435-a94cfdf29cba",
+          "weight_rate": 55
+        },
+        {
+          "name": "Ide",
+          "species_id": "c974ac42-929f-44e9-9d6c-4b9ada57406d",
+          "weight_rate": 50
+        },
+        {
+          "name": "Wels catfish",
+          "species_id": "4447fb1c-c199-4f1a-ae1f-aae3f0116160",
+          "weight_rate": 35
+        },
+        {
+          "name": "Sterlet sturgeon",
+          "species_id": "3cff0596-df23-4db8-825e-a85a3bf9c862",
+          "weight_rate": 15
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 65
+        },
+        {
+          "name": "Common carp",
+          "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+          "weight_rate": 55
+        }
+      ]
+    },
+    {
+      "title": "Volga Delta",
+      "location": {
+        "k": 25,
+        "lat": 46.15,
+        "lon": 48.4
+      },
+      "zone_code": "SWAMPLANDS",
+      "timezone": "Europe/Astrakhan",
+      "scene_path": "/area/RU/Volga Delta",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Caspian roach",
+          "species_id": "ce1cbe71-74ba-425c-8525-a3264ab1b2f8",
+          "weight_rate": 100
+        },
+        {
+          "name": "Freshwater bream",
+          "species_id": "58a92c31-a263-4c4d-b8cf-460ca3e4f420",
+          "weight_rate": 95
+        },
+        {
+          "name": "Pike-perch",
+          "species_id": "6b33af8b-d63e-4064-a041-dbd46bfbe423",
+          "weight_rate": 85
+        },
+        {
+          "name": "Wels catfish",
+          "species_id": "4447fb1c-c199-4f1a-ae1f-aae3f0116160",
+          "weight_rate": 55
+        },
+        {
+          "name": "Asp",
+          "species_id": "c87509cf-678f-435b-8435-a94cfdf29cba",
+          "weight_rate": 65
+        },
+        {
+          "name": "Rudd",
+          "species_id": "b0c7a088-6503-4e97-9d46-b9f46e4637c7",
+          "weight_rate": 65
+        },
+        {
+          "name": "Tench",
+          "species_id": "272fac4a-e5d7-47c0-9eea-10c0103af92d",
+          "weight_rate": 40
+        },
+        {
+          "name": "Crucian carp",
+          "species_id": "815b73db-5d8c-4fef-a6e7-468f728a64f4",
+          "weight_rate": 65
+        },
+        {
+          "name": "European perch",
+          "species_id": "fb4d3c26-e074-4ba8-90a4-7b0474215ef3",
+          "weight_rate": 80
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 90
+        },
+        {
+          "name": "Common carp",
+          "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+          "weight_rate": 90
+        }
+      ]
+    },
+    {
+      "title": "Ozernaya River",
+      "location": {
+        "k": 25,
+        "lat": 57.64,
+        "lon": 162.81
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "Asia/Kamchatka",
+      "scene_path": "/area/RU/Ozernaya River",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Thymallus mertensii",
+          "species_id": "7534927e-c26f-4b9b-84d8-f2f2b3164941",
+          "weight_rate": 85
+        },
+        {
+          "name": "Sockeye salmon",
+          "species_id": "b5be3280-2ec6-4598-9d99-dc1b17e708ca",
+          "weight_rate": 100
+        },
+        {
+          "name": "Coho salmon",
+          "species_id": "42f40682-435e-4007-8e54-7e5de74cc6b1",
+          "weight_rate": 90
+        },
+        {
+          "name": "Chum salmon",
+          "species_id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+          "weight_rate": 80
+        },
+        {
+          "name": "Pink salmon",
+          "species_id": "f3942dfc-eef9-47c1-88d5-6a719bb5e023",
+          "weight_rate": 75
+        },
+        {
+          "name": "Chinook salmon",
+          "species_id": "deee9ebc-1c15-4174-a736-5d45358e93d4",
+          "weight_rate": 50
+        },
+        {
+          "name": "Rainbow trout",
+          "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+          "weight_rate": 75
+        },
+        {
+          "name": "Dolly varden",
+          "species_id": "4fd89520-9c88-441b-a069-0840f67c0dcd",
+          "weight_rate": 85
+        }
+      ]
+    },
+    {
+      "title": "Sedanka River",
+      "location": {
+        "k": 25,
+        "lat": 57.06,
+        "lon": 159.18
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "Asia/Kamchatka",
+      "scene_path": "/area/RU/Sedanka River",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Thymallus mertensii",
+          "species_id": "7534927e-c26f-4b9b-84d8-f2f2b3164941",
+          "weight_rate": 65
+        },
+        {
+          "name": "Rainbow trout",
+          "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+          "weight_rate": 100
+        },
+        {
+          "name": "Dolly varden",
+          "species_id": "4fd89520-9c88-441b-a069-0840f67c0dcd",
+          "weight_rate": 90
+        },
+        {
+          "name": "Whitespotted char",
+          "species_id": "d8820224-db4d-4aff-9dbf-649c9a63e6ad",
+          "weight_rate": 65
+        },
+        {
+          "name": "Coho salmon",
+          "species_id": "42f40682-435e-4007-8e54-7e5de74cc6b1",
+          "weight_rate": 85
+        },
+        {
+          "name": "Chum salmon",
+          "species_id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+          "weight_rate": 70
+        },
+        {
+          "name": "Pink salmon",
+          "species_id": "f3942dfc-eef9-47c1-88d5-6a719bb5e023",
+          "weight_rate": 65
+        },
+        {
+          "name": "Sockeye salmon",
+          "species_id": "b5be3280-2ec6-4598-9d99-dc1b17e708ca",
+          "weight_rate": 50
+        },
+        {
+          "name": "Chinook salmon",
+          "species_id": "deee9ebc-1c15-4174-a736-5d45358e93d4",
+          "weight_rate": 35
+        }
+      ]
+    },
+    {
+      "title": "Ponoy River",
+      "location": {
+        "k": 25,
+        "lat": 67.1,
+        "lon": 40.7
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "Europe/Moscow",
+      "scene_path": "/area/RU/Ponoy River",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Atlantic salmon",
+          "species_id": "36f38380-5f0d-4980-88bd-4eb4fbbfdce9",
+          "weight_rate": 100
+        },
+        {
+          "name": "Grayling",
+          "species_id": "230fe46d-2602-4172-aac6-e0b1ce1f46e8",
+          "weight_rate": 85
+        },
+        {
+          "name": "Sea trout",
+          "species_id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+          "weight_rate": 75
+        },
+        {
+          "name": "European whitefish",
+          "species_id": "d218db03-74bd-4c42-ba38-418e1a943a44",
+          "weight_rate": 65
+        },
+        {
+          "name": "European perch",
+          "species_id": "fb4d3c26-e074-4ba8-90a4-7b0474215ef3",
+          "weight_rate": 40
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 35
+        },
+        {
+          "name": "Ide",
+          "species_id": "c974ac42-929f-44e9-9d6c-4b9ada57406d",
+          "weight_rate": 30
+        }
+      ]
+    },
+    {
+      "title": "Varzuga River",
+      "location": {
+        "k": 25,
+        "lat": 66.5,
+        "lon": 36.6
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "Europe/Moscow",
+      "scene_path": "/area/RU/Varzuga River",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Atlantic salmon",
+          "species_id": "36f38380-5f0d-4980-88bd-4eb4fbbfdce9",
+          "weight_rate": 100
+        },
+        {
+          "name": "Grayling",
+          "species_id": "230fe46d-2602-4172-aac6-e0b1ce1f46e8",
+          "weight_rate": 90
+        },
+        {
+          "name": "Sea trout",
+          "species_id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+          "weight_rate": 80
+        },
+        {
+          "name": "European whitefish",
+          "species_id": "d218db03-74bd-4c42-ba38-418e1a943a44",
+          "weight_rate": 60
+        },
+        {
+          "name": "Common dace",
+          "species_id": "3e8f3aea-6ee9-4e4d-a7d0-a4e1ee16a305",
+          "weight_rate": 45
+        },
+        {
+          "name": "European perch",
+          "species_id": "fb4d3c26-e074-4ba8-90a4-7b0474215ef3",
+          "weight_rate": 45
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 40
+        },
+        {
+          "name": "Pink salmon",
+          "species_id": "f3942dfc-eef9-47c1-88d5-6a719bb5e023",
+          "weight_rate": 30
+        }
+      ]
+    },
+    {
+      "title": "Angara River",
+      "location": {
+        "k": 25,
+        "lat": 58.5,
+        "lon": 100.1
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "Asia/Irkutsk",
+      "scene_path": "/area/RU/Angara River",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Baikal black grayling",
+          "species_id": "b2255d78-d642-4729-9878-24990580597b",
+          "weight_rate": 90
+        },
+        {
+          "name": "Siberian dace",
+          "species_id": "0600010b-3ce9-4acf-a59b-77974f610119",
+          "weight_rate": 90
+        },
+        {
+          "name": "European perch",
+          "species_id": "fb4d3c26-e074-4ba8-90a4-7b0474215ef3",
+          "weight_rate": 85
+        },
+        {
+          "name": "Ide",
+          "species_id": "c974ac42-929f-44e9-9d6c-4b9ada57406d",
+          "weight_rate": 70
+        },
+        {
+          "name": "Siberian sturgeon",
+          "species_id": "70c97669-93e3-4f3e-9434-f3c8307f5106",
+          "weight_rate": 15
+        },
+        {
+          "name": "Sterlet sturgeon",
+          "species_id": "3cff0596-df23-4db8-825e-a85a3bf9c862",
+          "weight_rate": 20
+        },
+        {
+          "name": "Lenok",
+          "species_id": "12ddaf6d-fa97-4ea3-9d74-effd4b7c7e92",
+          "weight_rate": 60
+        },
+        {
+          "name": "Taimen",
+          "species_id": "70234987-b04a-4a9e-a9fd-833ce59e8a86",
+          "weight_rate": 25
+        },
+        {
+          "name": "Burbot",
+          "species_id": "11b2b16a-b3bc-45c1-9725-75858c8f7bdf",
+          "weight_rate": 75
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 75
+        },
+        {
+          "name": "Humpback whitefish",
+          "species_id": "c9e1dbcf-688e-4a75-b676-7d14fd0aecd5",
+          "weight_rate": 45
+        }
+      ]
+    },
+    {
+      "title": "Kavgolovskoye Lake",
+      "location": {
+        "k": 25,
+        "lat": 60.19,
+        "lon": 30.52
+      },
+      "zone_code": "LAKES",
+      "timezone": "Europe/Moscow",
+      "scene_path": "/area/RU/Kavgolovskoye Lake",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Roach",
+          "species_id": "888abe92-d312-4a56-85f1-b8667bfecfa0",
+          "weight_rate": 100
+        },
+        {
+          "name": "European perch",
+          "species_id": "fb4d3c26-e074-4ba8-90a4-7b0474215ef3",
+          "weight_rate": 100
+        },
+        {
+          "name": "Freshwater bream",
+          "species_id": "58a92c31-a263-4c4d-b8cf-460ca3e4f420",
+          "weight_rate": 80
+        },
+        {
+          "name": "Rudd",
+          "species_id": "b0c7a088-6503-4e97-9d46-b9f46e4637c7",
+          "weight_rate": 65
+        },
+        {
+          "name": "Crucian carp",
+          "species_id": "815b73db-5d8c-4fef-a6e7-468f728a64f4",
+          "weight_rate": 65
+        },
+        {
+          "name": "Tench",
+          "species_id": "272fac4a-e5d7-47c0-9eea-10c0103af92d",
+          "weight_rate": 50
+        },
+        {
+          "name": "Ide",
+          "species_id": "c974ac42-929f-44e9-9d6c-4b9ada57406d",
+          "weight_rate": 40
+        },
+        {
+          "name": "Pike-perch",
+          "species_id": "6b33af8b-d63e-4064-a041-dbd46bfbe423",
+          "weight_rate": 35
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 85
+        },
+        {
+          "name": "Burbot",
+          "species_id": "11b2b16a-b3bc-45c1-9725-75858c8f7bdf",
+          "weight_rate": 40
+        }
+      ]
+    },
+    {
+      "title": "Black Sea",
+      "location": {
+        "k": 25,
+        "lat": 43.55,
+        "lon": 39.8
+      },
+      "zone_code": "COASTAL",
+      "timezone": "Europe/Moscow",
+      "scene_path": "/area/RU/Black Sea",
+      "fishing_boundary": [
+        {
+          "x": 16,
+          "y": 45
+        },
+        {
+          "x": 84,
+          "y": 45
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Mediterranean horse mackerel",
+          "species_id": "9e05df56-a8b0-42e2-a643-6b163f7040f5",
+          "weight_rate": 100
+        },
+        {
+          "name": "Red mullet",
+          "species_id": "8c01026c-cbf8-4f79-8a76-498a84052899",
+          "weight_rate": 90
+        },
+        {
+          "name": "Round goby",
+          "species_id": "519c51c6-a780-4721-aa2f-93d3257503e9",
+          "weight_rate": 85
+        },
+        {
+          "name": "Golden grey mullet",
+          "species_id": "557fbadd-f2be-476c-b1df-4b004ce2f723",
+          "weight_rate": 75
+        },
+        {
+          "name": "Black Sea turbot",
+          "species_id": "ab32afd0-b25d-4329-add7-f4f6727ca6aa",
+          "weight_rate": 25
+        },
+        {
+          "name": "Flathead grey mullet",
+          "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "weight_rate": 75
+        },
+        {
+          "name": "Bluefish",
+          "species_id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+          "weight_rate": 55
+        }
+      ]
+    }
+  ]
+}
