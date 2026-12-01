@@ -1,0 +1,113 @@
+{
+  "project_ref": "qxgiisntmkiehpptjsud",
+  "country": "JP",
+  "speciesCount": 26,
+  "membershipCount": 62,
+  "notes": [
+    "Assignments use the inland water visible in each day scene and representative regional river/lake habitats.",
+    "Matsue includes the freshwater margins and tributaries of the Shinji lake system; Sendai and Toyama include cooler river reaches.",
+    "Relative weights are gameplay choices, not measured ecological abundance.",
+    "Original vault IDs and fields are preserved except location=JP. Image paths are assigned after generated WebP assets pass validation."
+  ],
+  "areas": [
+    {
+      "title": "Kagoshima",
+      "scene_path": "/area/JP/Kagoshima",
+      "species": {
+        "Japanese eel": 75,
+        "Giant mottled eel": 30,
+        "Carassius langsdorfii": 100,
+        "Japanese white crucian carp": 80,
+        "Japanese rice fish": 70,
+        "Japanese smelt": 55,
+        "Ayu sweetfish": 45,
+        "Amur catfish": 60,
+        "Gymnogobius urotaenia": 60,
+        "Rhinogobius nagoyae": 70,
+        "Odontobutis obscurus": 50,
+        "Dark chub": 65
+      }
+    },
+    {
+      "title": "Kushiro",
+      "scene_path": "/area/JP/Kushiro",
+      "species": {
+        "Japanese huchen": 15,
+        "Whitespotted char": 85,
+        "Masu salmon": 65,
+        "Big-scaled redfin": 100,
+        "Pacific redfin": 60,
+        "Pond smelt": 55,
+        "Japanese smelt": 85,
+        "Gymnogobius urotaenia": 70,
+        "Carassius langsdorfii": 65
+      }
+    },
+    {
+      "title": "Matsue",
+      "scene_path": "/area/JP/Matsue",
+      "species": {
+        "Japanese smelt": 100,
+        "Japanese icefish": 80,
+        "Japanese seabass": 45,
+        "Japanese eel": 60,
+        "Carassius langsdorfii": 95,
+        "Japanese white crucian carp": 65,
+        "Japanese rice fish": 70,
+        "Gymnogobius urotaenia": 85,
+        "Rhinogobius nagoyae": 75,
+        "Odontobutis obscurus": 55,
+        "Tanakia lanceolata": 65,
+        "Acheilognathus rhombeus": 55,
+        "Gnathopogon elongatus": 80,
+        "Amur catfish": 45,
+        "Dark chub": 60,
+        "Cobitis biwae": 60
+      }
+    },
+    {
+      "title": "Sendai",
+      "scene_path": "/area/JP/Sendai",
+      "species": {
+        "Ayu sweetfish": 100,
+        "Big-scaled redfin": 95,
+        "Pacific redfin": 55,
+        "Masu salmon": 45,
+        "Whitespotted char": 35,
+        "Japanese fluvial sculpin": 60,
+        "Carassius langsdorfii": 70,
+        "Gnathopogon elongatus": 65,
+        "Japanese eel": 45,
+        "Japanese rice fish": 50,
+        "Gymnogobius urotaenia": 60,
+        "Rhinogobius nagoyae": 70,
+        "Cobitis biwae": 55
+      }
+    },
+    {
+      "title": "Toyama",
+      "scene_path": "/area/JP/Toyama",
+      "species": {
+        "Ayu sweetfish": 100,
+        "Masu salmon": 75,
+        "Big-scaled redfin": 90,
+        "Whitespotted char": 60,
+        "Japanese fluvial sculpin": 65,
+        "Rhinogobius flumineus": 80,
+        "Dark chub": 70,
+        "Carassius langsdorfii": 55,
+        "Amur catfish": 35,
+        "Japanese eel": 40,
+        "Cobitis biwae": 60,
+        "Gymnogobius urotaenia": 50
+      }
+    }
+  ],
+  "sources": [
+    "https://www.city.sendai.jp/waka-katsudo/wakabayashiku/machizukuri/miryoku/mizube/ikimono.html",
+    "https://www.hkd.mlit.go.jp/ks/tisui/obpsos00000008kp.html",
+    "https://www.pref.shimane.lg.jp/infra/river/kasen/hoshin/index.data/hokuseiiki.pdf",
+    "https://www.pref.toyama.jp/documents/5164/01452226.pdf",
+    "https://www.pref.kagoshima.jp/ad05/kurashi-kankyo/kankyo/suishitu/keikaku/documents/2342_20210331123004-1.pdf"
+  ]
+}
