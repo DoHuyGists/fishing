@@ -1,0 +1,741 @@
+{
+  "count": 43,
+  "pngBytes": 94471240,
+  "webpBytes": 25617410,
+  "quality": 0.95,
+  "results": [
+    {
+      "file": "Brachyplatystoma-filamentosum.png",
+      "image": "/fish/BR/Brachyplatystoma-filamentosum.webp",
+      "pngBytes": 1357942,
+      "webpBytes": 342282,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 1034594
+    },
+    {
+      "file": "Brachyplatystoma-rousseauxii.png",
+      "image": "/fish/BR/Brachyplatystoma-rousseauxii.webp",
+      "pngBytes": 1539981,
+      "webpBytes": 425746,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 957690
+    },
+    {
+      "file": "Brycon-hilarii.png",
+      "image": "/fish/BR/Brycon-hilarii.webp",
+      "pngBytes": 2265199,
+      "webpBytes": 594924,
+      "width": 1997,
+      "height": 787,
+      "alphaDifferences": 0,
+      "transparentPixels": 750896
+    },
+    {
+      "file": "Brycon-orthotaenia.png",
+      "image": "/fish/BR/Brycon-orthotaenia.webp",
+      "pngBytes": 2252353,
+      "webpBytes": 609992,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 718712
+    },
+    {
+      "file": "Caranx-latus.png",
+      "image": "/fish/BR/Caranx-latus.webp",
+      "pngBytes": 2050928,
+      "webpBytes": 552596,
+      "width": 1774,
+      "height": 887,
+      "alphaDifferences": 0,
+      "transparentPixels": 847874
+    },
+    {
+      "file": "Caranx-lugubris.png",
+      "image": "/fish/BR/Caranx-lugubris.webp",
+      "pngBytes": 2030922,
+      "webpBytes": 539592,
+      "width": 1774,
+      "height": 887,
+      "alphaDifferences": 0,
+      "transparentPixels": 831741
+    },
+    {
+      "file": "Cephalopholis-fulva.png",
+      "image": "/fish/BR/Cephalopholis-fulva.webp",
+      "pngBytes": 2424744,
+      "webpBytes": 680796,
+      "width": 1942,
+      "height": 809,
+      "alphaDifferences": 0,
+      "transparentPixels": 625203
+    },
+    {
+      "file": "Cichla-kelberi.png",
+      "image": "/fish/BR/Cichla-kelberi.webp",
+      "pngBytes": 1914183,
+      "webpBytes": 554848,
+      "width": 1774,
+      "height": 887,
+      "alphaDifferences": 0,
+      "transparentPixels": 832341
+    },
+    {
+      "file": "Cichla-melaniae.png",
+      "image": "/fish/BR/Cichla-melaniae.webp",
+      "pngBytes": 2530697,
+      "webpBytes": 703240,
+      "width": 1920,
+      "height": 819,
+      "alphaDifferences": 0,
+      "transparentPixels": 631175
+    },
+    {
+      "file": "Cichla-monoculus.png",
+      "image": "/fish/BR/Cichla-monoculus.webp",
+      "pngBytes": 2710041,
+      "webpBytes": 736798,
+      "width": 1983,
+      "height": 793,
+      "alphaDifferences": 0,
+      "transparentPixels": 536202
+    },
+    {
+      "file": "Cichla-orinocensis.png",
+      "image": "/fish/BR/Cichla-orinocensis.webp",
+      "pngBytes": 2509620,
+      "webpBytes": 706744,
+      "width": 2017,
+      "height": 780,
+      "alphaDifferences": 0,
+      "transparentPixels": 600123
+    },
+    {
+      "file": "Cichla-pinima.png",
+      "image": "/fish/BR/Cichla-pinima.webp",
+      "pngBytes": 2552261,
+      "webpBytes": 698620,
+      "width": 1995,
+      "height": 788,
+      "alphaDifferences": 0,
+      "transparentPixels": 628011
+    },
+    {
+      "file": "Cichla-piquiti.png",
+      "image": "/fish/BR/Cichla-piquiti.webp",
+      "pngBytes": 2543575,
+      "webpBytes": 702056,
+      "width": 1983,
+      "height": 793,
+      "alphaDifferences": 0,
+      "transparentPixels": 628454
+    },
+    {
+      "file": "Cichla-temensis.png",
+      "image": "/fish/BR/Cichla-temensis.webp",
+      "pngBytes": 2677140,
+      "webpBytes": 747826,
+      "width": 1983,
+      "height": 793,
+      "alphaDifferences": 0,
+      "transparentPixels": 587598
+    },
+    {
+      "file": "Colossoma-macropomum.png",
+      "image": "/fish/BR/Colossoma-macropomum.webp",
+      "pngBytes": 2330426,
+      "webpBytes": 629596,
+      "width": 1752,
+      "height": 897,
+      "alphaDifferences": 0,
+      "transparentPixels": 673319
+    },
+    {
+      "file": "Holocentrus-adscensionis.png",
+      "image": "/fish/BR/Holocentrus-adscensionis.webp",
+      "pngBytes": 2296262,
+      "webpBytes": 635358,
+      "width": 1774,
+      "height": 887,
+      "alphaDifferences": 0,
+      "transparentPixels": 724275
+    },
+    {
+      "file": "Hoplias-aimara.png",
+      "image": "/fish/BR/Hoplias-aimara.webp",
+      "pngBytes": 2420354,
+      "webpBytes": 659224,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 689916
+    },
+    {
+      "file": "Hoplias-malabaricus.png",
+      "image": "/fish/BR/Hoplias-malabaricus.webp",
+      "pngBytes": 2476576,
+      "webpBytes": 683126,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 682955
+    },
+    {
+      "file": "Hydrolycus-armatus.png",
+      "image": "/fish/BR/Hydrolycus-armatus.webp",
+      "pngBytes": 2233697,
+      "webpBytes": 591686,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 783269
+    },
+    {
+      "file": "Hydrolycus-scomberoides.png",
+      "image": "/fish/BR/Hydrolycus-scomberoides.webp",
+      "pngBytes": 2233437,
+      "webpBytes": 592658,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 811082
+    },
+    {
+      "file": "Leporinus-friderici.png",
+      "image": "/fish/BR/Leporinus-friderici.webp",
+      "pngBytes": 1954317,
+      "webpBytes": 536198,
+      "width": 1942,
+      "height": 809,
+      "alphaDifferences": 0,
+      "transparentPixels": 833151
+    },
+    {
+      "file": "Lophiosilurus-alexandri.png",
+      "image": "/fish/BR/Lophiosilurus-alexandri.webp",
+      "pngBytes": 2035174,
+      "webpBytes": 560474,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 790881
+    },
+    {
+      "file": "Lutjanus-jocu.png",
+      "image": "/fish/BR/Lutjanus-jocu.webp",
+      "pngBytes": 2201162,
+      "webpBytes": 605214,
+      "width": 1774,
+      "height": 887,
+      "alphaDifferences": 0,
+      "transparentPixels": 791474
+    },
+    {
+      "file": "Ocyurus-chrysurus.png",
+      "image": "/fish/BR/Ocyurus-chrysurus.webp",
+      "pngBytes": 2056724,
+      "webpBytes": 573612,
+      "width": 1983,
+      "height": 793,
+      "alphaDifferences": 0,
+      "transparentPixels": 766792
+    },
+    {
+      "file": "Pachyurus-francisci.png",
+      "image": "/fish/BR/Pachyurus-francisci.webp",
+      "pngBytes": 2573103,
+      "webpBytes": 695388,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 649357
+    },
+    {
+      "file": "Phractocephalus-hemioliopterus.png",
+      "image": "/fish/BR/Phractocephalus-hemioliopterus.webp",
+      "pngBytes": 1914513,
+      "webpBytes": 544092,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 848423
+    },
+    {
+      "file": "Piaractus-mesopotamicus.png",
+      "image": "/fish/BR/Piaractus-mesopotamicus.webp",
+      "pngBytes": 2276140,
+      "webpBytes": 610084,
+      "width": 1774,
+      "height": 887,
+      "alphaDifferences": 0,
+      "transparentPixels": 695170
+    },
+    {
+      "file": "Prochilodus-argenteus.png",
+      "image": "/fish/BR/Prochilodus-argenteus.webp",
+      "pngBytes": 2066003,
+      "webpBytes": 552732,
+      "width": 1942,
+      "height": 809,
+      "alphaDifferences": 0,
+      "transparentPixels": 830455
+    },
+    {
+      "file": "Prochilodus-costatus.png",
+      "image": "/fish/BR/Prochilodus-costatus.webp",
+      "pngBytes": 2648735,
+      "webpBytes": 601964,
+      "width": 2048,
+      "height": 768,
+      "alphaDifferences": 0,
+      "transparentPixels": 771609
+    },
+    {
+      "file": "Prochilodus-lineatus.png",
+      "image": "/fish/BR/Prochilodus-lineatus.webp",
+      "pngBytes": 2058568,
+      "webpBytes": 545904,
+      "width": 1920,
+      "height": 819,
+      "alphaDifferences": 0,
+      "transparentPixels": 845578
+    },
+    {
+      "file": "Prochilodus-nigricans.png",
+      "image": "/fish/BR/Prochilodus-nigricans.webp",
+      "pngBytes": 2129619,
+      "webpBytes": 573960,
+      "width": 1895,
+      "height": 830,
+      "alphaDifferences": 0,
+      "transparentPixels": 812071
+    },
+    {
+      "file": "Pseudoplatystoma-corruscans.png",
+      "image": "/fish/BR/Pseudoplatystoma-corruscans.webp",
+      "pngBytes": 1591588,
+      "webpBytes": 418114,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 961858
+    },
+    {
+      "file": "Pseudoplatystoma-punctifer.png",
+      "image": "/fish/BR/Pseudoplatystoma-punctifer.webp",
+      "pngBytes": 1586459,
+      "webpBytes": 410562,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 977174
+    },
+    {
+      "file": "Pseudoplatystoma-reticulatum.png",
+      "image": "/fish/BR/Pseudoplatystoma-reticulatum.webp",
+      "pngBytes": 1506125,
+      "webpBytes": 421262,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 974303
+    },
+    {
+      "file": "Pseudoplatystoma-tigrinum.png",
+      "image": "/fish/BR/Pseudoplatystoma-tigrinum.webp",
+      "pngBytes": 1534475,
+      "webpBytes": 423348,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 998420
+    },
+    {
+      "file": "Pygocentrus-nattereri.png",
+      "image": "/fish/BR/Pygocentrus-nattereri.webp",
+      "pngBytes": 2456691,
+      "webpBytes": 667152,
+      "width": 1774,
+      "height": 887,
+      "alphaDifferences": 0,
+      "transparentPixels": 671147
+    },
+    {
+      "file": "Pygocentrus-piraya.png",
+      "image": "/fish/BR/Pygocentrus-piraya.webp",
+      "pngBytes": 2539871,
+      "webpBytes": 683572,
+      "width": 1774,
+      "height": 887,
+      "alphaDifferences": 0,
+      "transparentPixels": 646803
+    },
+    {
+      "file": "Salminus-brasiliensis.png",
+      "image": "/fish/BR/Salminus-brasiliensis.webp",
+      "pngBytes": 2373407,
+      "webpBytes": 672002,
+      "width": 2023,
+      "height": 777,
+      "alphaDifferences": 0,
+      "transparentPixels": 720271
+    },
+    {
+      "file": "Salminus-franciscanus.png",
+      "image": "/fish/BR/Salminus-franciscanus.webp",
+      "pngBytes": 2427219,
+      "webpBytes": 695870,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 663005
+    },
+    {
+      "file": "Serrasalmus-brandtii.png",
+      "image": "/fish/BR/Serrasalmus-brandtii.webp",
+      "pngBytes": 2310706,
+      "webpBytes": 606480,
+      "width": 1774,
+      "height": 887,
+      "alphaDifferences": 0,
+      "transparentPixels": 683282
+    },
+    {
+      "file": "Serrasalmus-gouldingi.png",
+      "image": "/fish/BR/Serrasalmus-gouldingi.webp",
+      "pngBytes": 2414982,
+      "webpBytes": 655818,
+      "width": 1774,
+      "height": 887,
+      "alphaDifferences": 0,
+      "transparentPixels": 687055
+    },
+    {
+      "file": "Serrasalmus-rhombeus.png",
+      "image": "/fish/BR/Serrasalmus-rhombeus.webp",
+      "pngBytes": 2710330,
+      "webpBytes": 725736,
+      "width": 1773,
+      "height": 887,
+      "alphaDifferences": 0,
+      "transparentPixels": 607517
+    },
+    {
+      "file": "Sphyraena-barracuda.png",
+      "image": "/fish/BR/Sphyraena-barracuda.webp",
+      "pngBytes": 1754991,
+      "webpBytes": 450164,
+      "width": 2172,
+      "height": 724,
+      "alphaDifferences": 0,
+      "transparentPixels": 967382
+    }
+  ],
+  "assets": [
+    {
+      "id": "444b0242-24b5-4199-b84a-ecdfa68e92f7",
+      "name": "Pacu",
+      "image": "/fish/BR/Piaractus-mesopotamicus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Piaractus-mesopotamicus.png"
+    },
+    {
+      "id": "4bef6997-3b6e-40bc-adee-a52b4a24fa6f",
+      "name": "Coney",
+      "image": "/fish/BR/Cephalopholis-fulva.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Cephalopholis-fulva.png"
+    },
+    {
+      "id": "5ab37440-64d3-492a-8bc7-f5501a948a09",
+      "name": "Horse-eye jack",
+      "image": "/fish/BR/Caranx-latus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Caranx-latus.png"
+    },
+    {
+      "id": "68a2f067-c739-4503-8daa-45d2887d15b6",
+      "name": "San Francisco piranha",
+      "image": "/fish/BR/Pygocentrus-piraya.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Pygocentrus-piraya.png"
+    },
+    {
+      "id": "ef5ef453-6efd-4845-a58f-9968c9488327",
+      "name": "Zungaro dorado",
+      "image": "/fish/BR/Brachyplatystoma-rousseauxii.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Brachyplatystoma-rousseauxii.png"
+    },
+    {
+      "id": "efea3833-0839-4a57-aeea-b1cf8908c7a7",
+      "name": "Trahira",
+      "image": "/fish/BR/Hoplias-malabaricus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Hoplias-malabaricus.png"
+    },
+    {
+      "id": "f01d2593-e8ab-49a0-bb59-53e76484212a",
+      "name": "Kumakuma",
+      "image": "/fish/BR/Brachyplatystoma-filamentosum.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Brachyplatystoma-filamentosum.png"
+    },
+    {
+      "id": "f41bf869-853a-4989-9f3a-95102f96ffbd",
+      "name": "San Francisco croaker",
+      "image": "/fish/BR/Pachyurus-francisci.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Pachyurus-francisci.png"
+    },
+    {
+      "id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+      "name": "Great barracuda",
+      "image": "/fish/BR/Sphyraena-barracuda.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Sphyraena-barracuda.png"
+    },
+    {
+      "id": "fea159bf-5d65-4538-b438-096cd2d48ae7",
+      "name": "Hoplias aimara",
+      "image": "/fish/BR/Hoplias-aimara.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Hoplias-aimara.png"
+    },
+    {
+      "id": "1cad3b5f-a2f8-4d8a-8fae-d78703117235",
+      "name": "Cachama",
+      "image": "/fish/BR/Colossoma-macropomum.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Colossoma-macropomum.png"
+    },
+    {
+      "id": "1fe3d209-5433-450f-9fa8-d221c9bc8780",
+      "name": "Red piranha",
+      "image": "/fish/BR/Pygocentrus-nattereri.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Pygocentrus-nattereri.png"
+    },
+    {
+      "id": "20f2fbad-0c8c-4e6d-9f5f-06be1fa480fa",
+      "name": "Dog snapper",
+      "image": "/fish/BR/Lutjanus-jocu.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Lutjanus-jocu.png"
+    },
+    {
+      "id": "29352cb1-2aea-40ae-b603-5e4b85801bab",
+      "name": "Serrasalmus gouldingi",
+      "image": "/fish/BR/Serrasalmus-gouldingi.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Serrasalmus-gouldingi.png"
+    },
+    {
+      "id": "2a322859-bd36-402d-bc57-84158adb01bc",
+      "name": "Tiger sorubim",
+      "image": "/fish/BR/Pseudoplatystoma-tigrinum.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Pseudoplatystoma-tigrinum.png"
+    },
+    {
+      "id": "2cf0f17f-7ff9-4ab1-969f-f7186eb08d3b",
+      "name": "Dorado",
+      "image": "/fish/BR/Salminus-brasiliensis.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Salminus-brasiliensis.png"
+    },
+    {
+      "id": "30d1ad50-0d25-47c2-9621-50d4271ba859",
+      "name": "Speckled pavon",
+      "image": "/fish/BR/Cichla-temensis.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Cichla-temensis.png"
+    },
+    {
+      "id": "3fbfdff9-e53d-48e2-9724-3afc6e0e41a9",
+      "name": "White piranha",
+      "image": "/fish/BR/Serrasalmus-brandtii.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Serrasalmus-brandtii.png"
+    },
+    {
+      "id": "6b182cb0-9689-4962-81e6-8424897080f5",
+      "name": "Redeye piranha",
+      "image": "/fish/BR/Serrasalmus-rhombeus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Serrasalmus-rhombeus.png"
+    },
+    {
+      "id": "735fcd1a-60b3-4cdd-be18-cf3cbfaae7ff",
+      "name": "Cichla kelberi",
+      "image": "/fish/BR/Cichla-kelberi.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Cichla-kelberi.png"
+    },
+    {
+      "id": "8b3c2b3a-14c2-4e9d-a090-553e591d23f5",
+      "name": "Streaked prochilod",
+      "image": "/fish/BR/Prochilodus-lineatus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Prochilodus-lineatus.png"
+    },
+    {
+      "id": "9644c203-9d92-434e-beff-dc59abc86927",
+      "name": "Brycon orthotaenia",
+      "image": "/fish/BR/Brycon-orthotaenia.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Brycon-orthotaenia.png"
+    },
+    {
+      "id": "99643f34-740c-49da-9462-ad3c8af28c70",
+      "name": "Pseudoplatystoma punctifer",
+      "image": "/fish/BR/Pseudoplatystoma-punctifer.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Pseudoplatystoma-punctifer.png"
+    },
+    {
+      "id": "9f4f987e-33e1-4ed4-8b70-ff3a1c3f17cd",
+      "name": "Cichla piquiti",
+      "image": "/fish/BR/Cichla-piquiti.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Cichla-piquiti.png"
+    },
+    {
+      "id": "a04f23f8-fb4b-4f04-8f27-079b8eac0f7f",
+      "name": "Cichla melaniae",
+      "image": "/fish/BR/Cichla-melaniae.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Cichla-melaniae.png"
+    },
+    {
+      "id": "a6ad7b1e-3f73-4bfb-b1c4-73464133ae51",
+      "name": "Salminus franciscanus",
+      "image": "/fish/BR/Salminus-franciscanus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Salminus-franciscanus.png"
+    },
+    {
+      "id": "ad3fba40-bb19-4d1a-b45c-ba172a1ad7d6",
+      "name": "Hydrolycus armatus",
+      "image": "/fish/BR/Hydrolycus-armatus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Hydrolycus-armatus.png"
+    },
+    {
+      "id": "ad66d945-f839-47bd-a755-f871c530105f",
+      "name": "Cichla pinima",
+      "image": "/fish/BR/Cichla-pinima.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Cichla-pinima.png"
+    },
+    {
+      "id": "bc497ad5-4bde-4a02-9137-c98a4f3fec98",
+      "name": "Payara",
+      "image": "/fish/BR/Hydrolycus-scomberoides.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Hydrolycus-scomberoides.png"
+    },
+    {
+      "id": "c7a64fec-8249-45e6-a38d-210abfc72129",
+      "name": "Brycon hilarii",
+      "image": "/fish/BR/Brycon-hilarii.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Brycon-hilarii.png"
+    },
+    {
+      "id": "c909486d-4c62-4542-978d-aa59f220152c",
+      "name": "Cichla monoculus",
+      "image": "/fish/BR/Cichla-monoculus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Cichla-monoculus.png"
+    },
+    {
+      "id": "c99bfd16-5ba8-4db6-9287-f7e2736a20c8",
+      "name": "Prochilodus argenteus",
+      "image": "/fish/BR/Prochilodus-argenteus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Prochilodus-argenteus.png"
+    },
+    {
+      "id": "cfbd6951-6c7d-4f01-872c-d600a2165226",
+      "name": "Black jack",
+      "image": "/fish/BR/Caranx-lugubris.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Caranx-lugubris.png"
+    },
+    {
+      "id": "d140e6b2-1e0c-47d6-b359-cfc6fc7f0232",
+      "name": "Black prochilodus",
+      "image": "/fish/BR/Prochilodus-nigricans.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Prochilodus-nigricans.png"
+    },
+    {
+      "id": "d35196f8-96f8-45e8-881a-07cbbdfa5056",
+      "name": "Pseudoplatystoma reticulatum",
+      "image": "/fish/BR/Pseudoplatystoma-reticulatum.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Pseudoplatystoma-reticulatum.png"
+    },
+    {
+      "id": "d8885f8f-7ae2-4813-9638-7088e88860ef",
+      "name": "Redtail catfish",
+      "image": "/fish/BR/Phractocephalus-hemioliopterus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Phractocephalus-hemioliopterus.png"
+    },
+    {
+      "id": "deacd19c-6db7-47ae-b879-e45040742e16",
+      "name": "Spotted sorubim",
+      "image": "/fish/BR/Pseudoplatystoma-corruscans.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Pseudoplatystoma-corruscans.png"
+    },
+    {
+      "id": "e317d448-00b2-4c29-8cba-77e2f5ea780e",
+      "name": "Threespot leporinus",
+      "image": "/fish/BR/Leporinus-friderici.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Leporinus-friderici.png"
+    },
+    {
+      "id": "e418cad5-598b-447f-875e-ab97f5eb1247",
+      "name": "Prochilodus costatus",
+      "image": "/fish/BR/Prochilodus-costatus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Prochilodus-costatus.png"
+    },
+    {
+      "id": "e4c4af67-51a2-4646-88fd-d074a1277d56",
+      "name": "Squirrelfish",
+      "image": "/fish/BR/Holocentrus-adscensionis.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Holocentrus-adscensionis.png"
+    },
+    {
+      "id": "e9d16a33-683a-431e-a495-5169895c5087",
+      "name": "Cichla orinocensis",
+      "image": "/fish/BR/Cichla-orinocensis.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Cichla-orinocensis.png"
+    },
+    {
+      "id": "ec2168d3-8cc7-40d3-aab8-78b2cfc39c8e",
+      "name": "Lophiosilurus alexandri",
+      "image": "/fish/BR/Lophiosilurus-alexandri.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Lophiosilurus-alexandri.png"
+    },
+    {
+      "id": "ed36a39c-0cb2-4524-927e-aed0b3df405c",
+      "name": "Yellowtail snapper",
+      "image": "/fish/BR/Ocyurus-chrysurus.webp",
+      "location": "BR",
+      "previousImage": "/fish/BR/Ocyurus-chrysurus.png"
+    }
+  ]
+}
