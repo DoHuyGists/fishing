@@ -7,6 +7,7 @@
 - Reuse components from `src/components/shared/` and split large components by responsibility.
 - Reuse existing type definitions in `types/` before creating new ones.
 - Follow `theme.css` and reuse appropriate animations from `animation.css`.
+- Prefer `.webp` for newly created raster images. Optimize file size while preserving visual sharpness; if an image generation tool outputs another format, convert it to WebP before adding it to the project unless a specific requirement calls for another format.
 - Avoid native HTML list, paragraph, and heading elements (`ul`, `ol`, `li`, `p`, `h1`–`h6`).
 - Do not add subtitles beneath main titles.
 - Follow existing vue-i18n configuration except within `src/components/admin/`.
