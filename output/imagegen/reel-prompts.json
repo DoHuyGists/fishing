@@ -1,0 +1,153 @@
+{
+  "mode": "built-in image_gen",
+  "transparent_background": true,
+  "size": [
+    768,
+    768
+  ],
+  "data": {
+    "pull_strength": 20
+  },
+  "jobs": [
+    {
+      "slug": "spincast-pushbutton",
+      "name": "Máy spincast nút bấm",
+      "price": 14000,
+      "information": "Máy spincast vỏ kín màu đỏ bạc, có nút bấm phía sau và tay quay đơn.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible closed-face pushbutton spincast reel, rounded silver nose cone with small line exit hole, red rear housing, rear thumb button, single crank. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "underspin-trigger",
+      "name": "Máy underspin cò bóp",
+      "price": 16000,
+      "information": "Máy underspin vỏ kín màu xanh bạc, có cò bóp dưới chân gá.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible underspin closed-face reel, silver cone and cobalt blue body, long upper mounting stem with finger trigger below, single crank. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "baitcast-bfs",
+      "name": "Máy ngang BFS siêu nhẹ",
+      "price": 32000,
+      "information": "Máy ngang BFS thân thấp màu đen tím, có ống dây nông và tay quay kép.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible ultralight BFS low-profile baitcasting reel, black magnesium and purple accents, shallow exposed spool, double paddle crank. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "round-baitcast",
+      "name": "Máy ngang tròn cổ điển",
+      "price": 28000,
+      "information": "Máy ngang thân tròn bằng nhôm màu vàng đồng, có bộ rải dây và tay quay kép.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible round baitcasting reel, bronze anodized circular aluminum sideplates, levelwind line guide, twin cork crank grips. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "baitcast-power",
+      "name": "Máy ngang tay phải tải nặng",
+      "price": 39000,
+      "information": "Máy ngang tay phải thân rộng màu đen đỏ, có ống dây sâu và tay quay lực.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible right-hand heavy-duty low-profile baitcasting reel, wide black red body, deep spool, oversized single power crank. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "fly-click-pawl",
+      "name": "Máy fly chốt lẫy",
+      "price": 21000,
+      "information": "Máy fly chốt lẫy bằng nhôm bạc, có khung tròn đục lỗ và tay quay nhỏ.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible classic silver click-and-pawl fly reel, perforated circular face, narrow arbor, tiny single rim handle, pale fly line. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "fly-large-arbor",
+      "name": "Máy fly trục lớn",
+      "price": 34000,
+      "information": "Máy fly nhôm xanh ngọc với trục lớn, nan mở và núm hãm đĩa phía sau.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible modern teal large-arbor fly reel, open radial spokes, broad central arbor, rear disc-drag knob, orange fly line. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "fly-saltwater",
+      "name": "Máy fly biển kín nước",
+      "price": 47000,
+      "information": "Máy fly biển màu titan xanh, có khung sâu và cụm hãm kín.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible saltwater fly reel, titanium gray and navy, deep machined cage, sealed central drag housing, thick pale blue fly line. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "centerpin-float",
+      "name": "Máy centerpin câu phao",
+      "price": 26000,
+      "information": "Máy centerpin màu bạc đen, có ống dây tròn lớn và hai núm quay đối xứng.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible centerpin float fishing reel, large flat circular silver spool, black open backplate, two small opposing handles on spool face. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "mooching",
+      "name": "Máy mooching cá hồi",
+      "price": 30000,
+      "information": "Máy mooching màu nâu đồng, có ống dây lớn và hai tay nắm ngắn.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible salmon mooching reel, oversized bronze round spool, broad simple holes, two short black handles on spool face, large drag dial. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "sidecast",
+      "name": "Máy sidecast xoay ngang",
+      "price": 24000,
+      "information": "Máy sidecast màu xanh rêu, có ống dây tròn gắn trên khớp xoay.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible sidecast fishing reel, olive green circular spool, visible pivoting mounting bracket rotated partly sideways for casting, two small handles. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "trolling-star-drag",
+      "name": "Máy trolling hãm sao",
+      "price": 36000,
+      "information": "Máy trolling màu đen bạc, có ống dây sâu và núm hãm hình sao cạnh tay quay.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible conventional trolling reel, black silver round sideplates, deep exposed spool, prominent star drag beside single power crank. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "trolling-lever-drag",
+      "name": "Máy trolling hãm cần gạt",
+      "price": 49000,
+      "information": "Máy trolling màu vàng kim, có cần gạt hãm bên hông và tay quay lực lớn.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible gold anodized lever-drag trolling reel, open top spool cage, curved side drag lever, oversized black power handle. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "trolling-two-speed",
+      "name": "Máy trolling hai tốc độ",
+      "price": 58000,
+      "information": "Máy trolling hai tốc độ màu bạc xanh, có nút chuyển số tại trục tay quay.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible heavy two-speed offshore conventional reel, silver navy frame, very wide spool, shift button in crank hub, large oval handle grip. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "trolling-line-counter",
+      "name": "Máy trolling đếm dây",
+      "price": 43000,
+      "information": "Máy trolling màu đen xám, có cụm đếm dây cơ học phía trên và bộ rải dây.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible black graphite trolling reel with mechanical line-counter box on top, dark blank counter window without readable numbers, levelwind guide, power crank. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "electric-deep-drop",
+      "name": "Máy điện câu sâu",
+      "price": 72000,
+      "information": "Máy câu điện màu đen xanh, có cụm mô tơ, màn hình và tay quay phụ.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible electric deep-drop fishing reel, chunky black blue housing, integrated motor below spool, blank dark top screen, manual backup crank, power socket without cable. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "surf-longcast",
+      "name": "Máy đứng surf 10000",
+      "price": 45000,
+      "information": "Máy đứng câu bờ cỡ 10000 màu bạc cam, có ống dây côn dài và chân gá cao.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible surfcasting long-cast spinning reel, silver orange, tall tapered spool, long mounting stem, wire bail, single long crank. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "carp-baitrunner",
+      "name": "Máy đứng baitrunner câu chép",
+      "price": 37000,
+      "information": "Máy đứng câu chép màu xanh rêu đen, có cần nhả dây phụ phía sau.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible carp baitrunner spinning reel, matte olive black, rear secondary free-spool lever and rear drag knob, wide spool, bail arm, double handle. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "ice-inline",
+      "name": "Máy inline câu băng",
+      "price": 22000,
+      "information": "Máy inline câu băng màu cam đen, có ống dây tròn và cần nhả nhanh.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible inline ice fishing reel, small orange black vented circular spool offset on short angular mounting stem, free-spool trigger, small single crank. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    },
+    {
+      "slug": "spinning-ultralight",
+      "name": "Máy đứng siêu nhẹ 500",
+      "price": 19000,
+      "information": "Máy đứng cỡ 500 màu bạc hồng, có thân nhỏ, ống dây nông và tay nắm nút tròn.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create one mechanically plausible tiny ultralight size 500 spinning reel, silver rose accents, shallow small spool, delicate bail, short stem, single round cork crank knob. Realistic polished 3D product render, crisp metal and material detail, soft studio lighting. Three-quarter view, entire reel and mounting foot and crank fully visible, centered on square canvas with generous transparent margins, object occupies approximately 80 percent. True transparent background. No rod, no hands, no packaging, no ground plane, no cast shadow, no text, no brand, no watermark. Only one complete fishing reel."
+    }
+  ]
+}
