@@ -1,0 +1,173 @@
+{
+  "mode": "built-in image_gen",
+  "transparent_background": true,
+  "size": [
+    768,
+    768
+  ],
+  "data": {
+    "durability": 110
+  },
+  "jobs": [
+    {
+      "slug": "copolymer",
+      "name": "Dây copolymer câu máy",
+      "information": "Dây đơn copolymer màu hổ phách nhạt, cuốn trên ống nhựa thấp.",
+      "price": 9000,
+      "image": "/items/line/copolymer.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a low wide charcoal spool wound with translucent amber copolymer monofilament; one loose smooth strand curls in front. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "hollow-braid",
+      "name": "Dây bện PE lõi rỗng",
+      "information": "Dây bện PE màu xanh lam, cấu trúc lõi rỗng dùng cho bộ dây câu biển.",
+      "price": 26000,
+      "image": "/items/line/hollow-braid.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a large black spool wound with royal blue hollow-core braided line; a short loose end visibly opens into a fine tubular braid. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "fused-superline",
+      "name": "Dây PE ép nhiệt",
+      "information": "Dây PE ép nhiệt màu khói, có bề mặt liền và tiết diện mảnh.",
+      "price": 21000,
+      "image": "/items/line/fused-superline.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a compact silver spool wound with smoke-gray thermally fused fishing superline, a smooth thin loose strand curves beside it. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "lead-core",
+      "name": "Dây câu lõi chì phân màu",
+      "information": "Dây trolling có lõi chì và lớp bện ngoài chia đoạn màu.",
+      "price": 28000,
+      "image": "/items/line/lead-core.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a broad deep black spool of lead-core trolling line, clearly separated bands of red blue yellow and green braided sheath; a short cut tip reveals dull gray metal core. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "dacron-backing",
+      "name": "Dây backing Dacron",
+      "information": "Dây bện polyester Dacron màu cam, dùng làm dây backing cho máy fly.",
+      "price": 14000,
+      "image": "/items/line/dacron-backing.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a shallow white plastic spool densely wound with bright orange Dacron braided fly backing, fine woven texture and one loose orange loop. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "steel-7-strand",
+      "name": "Dây leader thép 7 sợi",
+      "information": "Dây leader thép không gỉ bện 7 sợi màu bạc, cuộn trên ống nhỏ.",
+      "price": 13000,
+      "image": "/items/line/steel-7-strand.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a small dark blue open-flange spool of seven-strand silver stainless steel fishing leader cable; short loose end shows several clearly twisted metallic strands. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "steel-49-strand",
+      "name": "Dây leader thép 49 sợi",
+      "information": "Dây cáp thép bện mềm 49 sợi phủ màu nâu sẫm.",
+      "price": 18000,
+      "image": "/items/line/steel-49-strand.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a squat bronze spool wound with supple dark brown coated 49-strand steel fishing trace cable, one broad loose loop in foreground, subtle tightly woven metal texture. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "titanium-single",
+      "name": "Dây leader titanium đơn",
+      "information": "Dây leader titanium đơn màu xám, dạng sợi kim loại liền.",
+      "price": 25000,
+      "image": "/items/line/titanium-single.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a single loose tidy circular coil of smooth gunmetal titanium single-strand fishing leader wire, four turns, one straight short tip, no spool. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "titanium-knotable",
+      "name": "Dây leader titanium bện",
+      "information": "Dây leader titanium bện mềm màu xám đen, dùng làm đoạn dây ngọn.",
+      "price": 31000,
+      "image": "/items/line/titanium-knotable.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a slim black open spool of dark titanium braided knotable fishing leader wire; short braided tip drapes forward in a relaxed curve, visible fine metallic weave. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "kevlar-leader",
+      "name": "Dây leader sợi aramid",
+      "information": "Dây leader bện sợi aramid màu vàng tự nhiên, không có lớp kim loại.",
+      "price": 17000,
+      "image": "/items/line/kevlar-leader.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a narrow dark brown spool of natural golden yellow aramid Kevlar fishing leader cord, visibly fibrous fine braid and a soft loose end. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "fly-wf-floating",
+      "name": "Dây fly nổi đầu nặng WF",
+      "information": "Dây fly nổi dạng WF màu xanh ngọc, có phần đầu dày hơn phần dây chạy.",
+      "price": 24000,
+      "image": "/items/line/fly-wf-floating.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a neat loose coil of turquoise coated weight-forward floating fly fishing line, thick tapered head clearly transitioning into a thinner running line, five broad loops, no spool. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "fly-dt-floating",
+      "name": "Dây fly nổi hai đầu côn DT",
+      "information": "Dây fly nổi dạng DT màu kem, có cấu trúc thuôn ở cả hai đầu.",
+      "price": 23000,
+      "image": "/items/line/fly-dt-floating.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a cream ivory double-taper floating fly fishing line in a tidy flat oval coil, equal fine tapered tips extend gently at opposite sides, thick flexible coated cord, no spool. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "fly-full-sinking",
+      "name": "Dây fly chìm toàn phần",
+      "information": "Dây fly chìm màu than chì, lớp phủ sẫm và tiết diện tròn.",
+      "price": 27000,
+      "image": "/items/line/fly-full-sinking.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a compact gunmetal spool wound with charcoal black full-sinking coated fly fishing line, thick smooth round cord, one loose heavy curved loop. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "fly-intermediate",
+      "name": "Dây fly chìm chậm",
+      "information": "Dây fly intermediate màu xanh lam nhạt bán trong suốt.",
+      "price": 26000,
+      "image": "/items/line/fly-intermediate.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a loose circular coil of pale ice-blue translucent intermediate fly fishing line, thick smooth flexible coating, subtle glassy highlights, five neatly spaced loops, no spool. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "fly-sink-tip",
+      "name": "Dây fly đầu chìm",
+      "information": "Dây fly hai màu với thân nổi màu vàng và đoạn đầu chìm màu đen.",
+      "price": 29000,
+      "image": "/items/line/fly-sink-tip.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: one neat coil of golden yellow floating fly line with a continuous black sinking tip extending into a smaller arc in front, obvious two-tone joined cord, no connectors, no spool. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "shooting-head",
+      "name": "Dây fly đầu phóng",
+      "information": "Đoạn dây fly shooting head màu đỏ san hô, thân ngắn và dày.",
+      "price": 22000,
+      "image": "/items/line/shooting-head.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a short thick coral-red coated fly fishing shooting-head line loosely arranged in three oval loops with tapered tips, compact robust cord, no spool. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "fly-running",
+      "name": "Dây chạy fly shooting line",
+      "information": "Dây running line màu vàng chanh, tiết diện nhỏ và đều.",
+      "price": 16000,
+      "image": "/items/line/fly-running.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a slim translucent black spool densely wound with thin neon chartreuse fly fishing running line, one uniform fine filament makes a generous loop in front. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "tenkara-level",
+      "name": "Dây Tenkara level",
+      "information": "Dây Tenkara level màu cam huỳnh quang, cuốn trên vòng giữ dây có rãnh.",
+      "price": 15000,
+      "image": "/items/line/tenkara-level.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: an annular round blue foam tenkara line holder with central circular hole and radial slots, thin fluorescent orange level fluorocarbon fishing line wrapped around its outer groove, no rod. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "tenkara-furled",
+      "name": "Dây Tenkara bện côn",
+      "information": "Dây Tenkara bện côn màu nâu vàng, có vòng nối nhỏ ở đầu.",
+      "price": 19000,
+      "image": "/items/line/tenkara-furled.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a loose coil of tan furled tapered tenkara fishing line, clearly twisted double-strand cord growing thinner toward one end, small integral knotted connector loop at thick end, no spool. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    },
+    {
+      "slug": "carp-coated-braid",
+      "name": "Dây thẻo bện phủ câu chép",
+      "information": "Dây thẻo bện phủ màu xanh rêu, phần đầu lộ lõi bện mềm.",
+      "price": 20000,
+      "image": "/items/line/carp-coated-braid.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: a small flat olive-green spool of moss-green coated braided carp hooklink, a loose end with a short peeled-back coating exposing soft pale olive braided core, no hook. Style: highly detailed realistic 3D product rendering matching fishing equipment catalog assets. Composition: one item only, centered in square frame, three-quarter elevated view when on a spool, entire object and loose line fully visible with generous padding; readable silhouette at thumbnail scale. Soft studio lighting, crisp material detail. Genuine transparent alpha background. No floor, no cast shadow, no labels, no lettering, no numbers, no logo, no watermark, no fishing rod, no fishing reel, no hooks, no packaging box. The line spool is a simple storage bobbin, never a mechanical fishing reel."
+    }
+  ]
+}
