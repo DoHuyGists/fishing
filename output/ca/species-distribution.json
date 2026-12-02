@@ -1,0 +1,1146 @@
+{
+  "project_ref": "qxgiisntmkiehpptjsud",
+  "notes": "Representative game roster, not exhaustive species inventory. Relative encounter weights are gameplay choices, not measured abundance. Coordinates represent fishing viewpoints. Existing canonical shared fish portraits are reused.",
+  "promoted": [
+    {
+      "id": "02aa58d0-ed82-4ea0-80b7-b15cf2aaa8b8",
+      "name": "Spottail shiner",
+      "image": "/fish/CA/Spottail-shiner.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "13e53421-cbb2-4857-9b76-a5ce6afff9aa",
+      "name": "Lake sturgeon",
+      "image": "/fish/CA/Lake-sturgeon.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "3a5e97f7-8b6a-4e17-90ce-e1ce292d955d",
+      "name": "Mooneye",
+      "image": "/fish/CA/Mooneye.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "4a64f0f8-e800-4fcf-b52e-deff738cbac0",
+      "name": "Cisco",
+      "image": "/fish/CA/Cisco.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "4c51ff63-2027-4a25-a40c-6419f182ee97",
+      "name": "American eel",
+      "image": "/fish/CA/American-eel.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "5fb4f8ef-26ed-4666-b263-22fb20ca23fc",
+      "name": "Bull trout",
+      "image": "/fish/CA/Bull-trout.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "6a7bfda8-29b7-4c3f-95cb-ccac6d6e42ca",
+      "name": "Sauger",
+      "image": "/fish/CA/Sauger.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "76ce2c09-6a7f-41c8-a0e3-f084e68ee2fe",
+      "name": "Shorthead redhorse",
+      "image": "/fish/CA/Shorthead-redhorse.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "ab928fb1-7f24-4199-966d-3a8afa92566d",
+      "name": "Rainbow smelt",
+      "image": "/fish/CA/Rainbow-smelt.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+      "name": "Brook trout",
+      "image": "/fish/CA/Brook-trout.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "e2cc533d-5ba3-40e7-ac5f-df19d875906d",
+      "name": "Muskellunge",
+      "image": "/fish/CA/Muskellunge.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "f7b27a2b-9aad-4212-bd50-22474172cbc3",
+      "name": "White sucker",
+      "image": "/fish/CA/White-sucker.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "f83695f7-25e0-4964-9bc6-9b99aa816531",
+      "name": "Goldeye",
+      "image": "/fish/CA/Goldeye.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "f8dbd051-415a-4aed-b49f-a68c3379ef2d",
+      "name": "Emerald shiner",
+      "image": "/fish/CA/Emerald-shiner.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "fc459c3b-c7b0-4e7b-9958-c5021f6e48a9",
+      "name": "Silver redhorse",
+      "image": "/fish/CA/Silver-redhorse.webp",
+      "fish_type": "fresh_water"
+    }
+  ],
+  "shared": [
+    {
+      "id": "2a5987ed-444a-4543-ac99-4f8616780fdc",
+      "name": "Bluegill",
+      "image": "/fish/US/Bluegill.webp",
+      "location": "US"
+    },
+    {
+      "id": "64633faa-31e2-4a64-a556-94f4dcfba66d",
+      "name": "American yellow perch",
+      "image": "/fish/US/American-yellow-perch.webp",
+      "location": "US"
+    },
+    {
+      "id": "705de38b-26f6-45b4-bf85-d496ca94e098",
+      "name": "Black crappie",
+      "image": "/fish/US/Black-crappie.webp",
+      "location": "US"
+    },
+    {
+      "id": "f71c83e8-4964-4239-8ec3-a7d1718f6ce7",
+      "name": "Channel catfish",
+      "image": "/fish/US/Channel-catfish.webp",
+      "location": "US"
+    },
+    {
+      "id": "deee9ebc-1c15-4174-a736-5d45358e93d4",
+      "name": "Chinook salmon",
+      "image": "/fish/US/Chinook-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "18c61622-d8d9-402b-91d6-411583784aed",
+      "name": "Cutthroat trout",
+      "image": "/fish/US/Cutthroat-trout.webp",
+      "location": "US"
+    },
+    {
+      "id": "42f40682-435e-4007-8e54-7e5de74cc6b1",
+      "name": "Coho salmon",
+      "image": "/fish/US/Coho-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "4fd89520-9c88-441b-a069-0840f67c0dcd",
+      "name": "Dolly varden",
+      "image": "/fish/US/Dolly-varden.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "cc85d066-9804-4c45-b91e-ef1d9eca82b9",
+      "name": "Freshwater drum",
+      "image": "/fish/US/Freshwater-drum.webp",
+      "location": "US"
+    },
+    {
+      "id": "7dccbd80-f50b-4392-a323-ea954722a5e0",
+      "name": "Lake trout",
+      "image": "/fish/US/Lake-trout.webp",
+      "location": "US"
+    },
+    {
+      "id": "0bc9e5cd-31c4-4373-9fbe-5438db16a54f",
+      "name": "Lake whitefish",
+      "image": "/fish/US/Lake-whitefish.webp",
+      "location": "US"
+    },
+    {
+      "id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+      "name": "Largemouth black bass",
+      "image": "/fish/US/Largemouth-black-bass.webp",
+      "location": "US"
+    },
+    {
+      "id": "120be832-900c-4e81-a2ff-25ab177a450a",
+      "name": "Longnose sucker",
+      "image": "/fish/US/Longnose-sucker.webp",
+      "location": "US"
+    },
+    {
+      "id": "b9184d74-f4bd-4361-a8cc-3d828f07d2aa",
+      "name": "Mountain whitefish",
+      "image": "/fish/US/Mountain-whitefish.webp",
+      "location": "US"
+    },
+    {
+      "id": "85a3c2c2-e62e-47e4-90c6-9abce7874f7a",
+      "name": "Pumpkinseed",
+      "image": "/fish/US/Pumpkinseed.webp",
+      "location": "US"
+    },
+    {
+      "id": "582163f1-d6b1-4477-946e-a6ae62d9a0fd",
+      "name": "Round whitefish",
+      "image": "/fish/US/Round-whitefish.webp",
+      "location": "US"
+    },
+    {
+      "id": "ea07a7e7-14aa-4b22-911d-16de629d94e5",
+      "name": "Slimy sculpin",
+      "image": "/fish/US/Slimy-sculpin.webp",
+      "location": "US"
+    },
+    {
+      "id": "6812edd3-10aa-4831-b5b5-38bb288dc7b3",
+      "name": "Smallmouth bass",
+      "image": "/fish/US/Smallmouth-bass.webp",
+      "location": "US"
+    },
+    {
+      "id": "91bdbf20-8a92-4b4c-bdc8-e5e41459ac83",
+      "name": "Stenodus nelma",
+      "image": "/fish/US/Stenodus-nelma.webp",
+      "location": "US"
+    },
+    {
+      "id": "f8a2cadf-0a6e-4a78-8901-cc21a040fed5",
+      "name": "Striped bass",
+      "image": "/fish/US/Striped-bass.webp",
+      "location": "US"
+    },
+    {
+      "id": "9fe0023c-3165-4937-8ecf-9da08ea546ec",
+      "name": "Walleye",
+      "image": "/fish/US/Walleye.webp",
+      "location": "US"
+    },
+    {
+      "id": "130ccdd9-9ad7-424d-a939-d8a1ddb8ed08",
+      "name": "White sturgeon",
+      "image": "/fish/US/White-sturgeon.webp",
+      "location": "US"
+    },
+    {
+      "id": "ca3b88ce-e288-4d75-b5ab-7975c143a96d",
+      "name": "Arctic grayling",
+      "image": "/fish/US/Arctic-grayling.webp",
+      "location": "US,CN"
+    },
+    {
+      "id": "11b2b16a-b3bc-45c1-9725-75858c8f7bdf",
+      "name": "Burbot",
+      "image": "/fish/US/Burbot.webp",
+      "location": "US,CN,RU"
+    },
+    {
+      "id": "36f38380-5f0d-4980-88bd-4eb4fbbfdce9",
+      "name": "Atlantic salmon",
+      "image": "/fish/US/Atlantic-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+      "name": "Chum salmon",
+      "image": "/fish/US/Chum-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+      "name": "Northern pike",
+      "image": "/fish/US/Northern-pike.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "f3942dfc-eef9-47c1-88d5-6a719bb5e023",
+      "name": "Pink salmon",
+      "image": "/fish/US/Pink-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+      "name": "Rainbow trout",
+      "image": "/fish/US/Rainbow-trout.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "b5be3280-2ec6-4598-9d99-dc1b17e708ca",
+      "name": "Sockeye salmon",
+      "image": "/fish/US/Sockeye-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp",
+      "location": "US,CN,RU"
+    }
+  ],
+  "areas": [
+    {
+      "title": "Great Bear Lake",
+      "scene_path": "/area/CA/Great Bear Lake",
+      "location": {
+        "lat": 65.92,
+        "lon": -120.78,
+        "k": 10
+      },
+      "timezone": "America/Yellowknife",
+      "zone_code": "ICE",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Lake trout",
+          "species_id": "7dccbd80-f50b-4392-a323-ea954722a5e0",
+          "weight_rate": 100
+        },
+        {
+          "name": "Arctic grayling",
+          "species_id": "ca3b88ce-e288-4d75-b5ab-7975c143a96d",
+          "weight_rate": 70
+        },
+        {
+          "name": "Lake whitefish",
+          "species_id": "0bc9e5cd-31c4-4373-9fbe-5438db16a54f",
+          "weight_rate": 80
+        },
+        {
+          "name": "Round whitefish",
+          "species_id": "582163f1-d6b1-4477-946e-a6ae62d9a0fd",
+          "weight_rate": 45
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 40
+        },
+        {
+          "name": "Burbot",
+          "species_id": "11b2b16a-b3bc-45c1-9725-75858c8f7bdf",
+          "weight_rate": 55
+        },
+        {
+          "name": "Longnose sucker",
+          "species_id": "120be832-900c-4e81-a2ff-25ab177a450a",
+          "weight_rate": 45
+        },
+        {
+          "name": "Slimy sculpin",
+          "species_id": "ea07a7e7-14aa-4b22-911d-16de629d94e5",
+          "weight_rate": 30
+        },
+        {
+          "name": "Cisco",
+          "species_id": "4a64f0f8-e800-4fcf-b52e-deff738cbac0",
+          "weight_rate": 50
+        }
+      ]
+    },
+    {
+      "title": "Great Slave Lake",
+      "scene_path": "/area/CA/Great Slave Lake",
+      "location": {
+        "lat": 62.12,
+        "lon": -112.4,
+        "k": 10
+      },
+      "timezone": "America/Yellowknife",
+      "zone_code": "ICE",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Lake trout",
+          "species_id": "7dccbd80-f50b-4392-a323-ea954722a5e0",
+          "weight_rate": 100
+        },
+        {
+          "name": "Lake whitefish",
+          "species_id": "0bc9e5cd-31c4-4373-9fbe-5438db16a54f",
+          "weight_rate": 90
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 75
+        },
+        {
+          "name": "Walleye",
+          "species_id": "9fe0023c-3165-4937-8ecf-9da08ea546ec",
+          "weight_rate": 65
+        },
+        {
+          "name": "Arctic grayling",
+          "species_id": "ca3b88ce-e288-4d75-b5ab-7975c143a96d",
+          "weight_rate": 45
+        },
+        {
+          "name": "Burbot",
+          "species_id": "11b2b16a-b3bc-45c1-9725-75858c8f7bdf",
+          "weight_rate": 65
+        },
+        {
+          "name": "Stenodus nelma",
+          "species_id": "91bdbf20-8a92-4b4c-bdc8-e5e41459ac83",
+          "weight_rate": 25
+        },
+        {
+          "name": "Longnose sucker",
+          "species_id": "120be832-900c-4e81-a2ff-25ab177a450a",
+          "weight_rate": 55
+        },
+        {
+          "name": "Cisco",
+          "species_id": "4a64f0f8-e800-4fcf-b52e-deff738cbac0",
+          "weight_rate": 65
+        },
+        {
+          "name": "White sucker",
+          "species_id": "f7b27a2b-9aad-4212-bd50-22474172cbc3",
+          "weight_rate": 50
+        },
+        {
+          "name": "Goldeye",
+          "species_id": "f83695f7-25e0-4964-9bc6-9b99aa816531",
+          "weight_rate": 35
+        },
+        {
+          "name": "Sauger",
+          "species_id": "6a7bfda8-29b7-4c3f-95cb-ccac6d6e42ca",
+          "weight_rate": 35
+        },
+        {
+          "name": "Spottail shiner",
+          "species_id": "02aa58d0-ed82-4ea0-80b7-b15cf2aaa8b8",
+          "weight_rate": 40
+        }
+      ]
+    },
+    {
+      "title": "Lake of the Woods",
+      "scene_path": "/area/CA/Lake of the Woods",
+      "location": {
+        "lat": 49.44,
+        "lon": -94.82,
+        "k": 10
+      },
+      "timezone": "America/Winnipeg",
+      "zone_code": "LAKES",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Walleye",
+          "species_id": "9fe0023c-3165-4937-8ecf-9da08ea546ec",
+          "weight_rate": 100
+        },
+        {
+          "name": "Sauger",
+          "species_id": "6a7bfda8-29b7-4c3f-95cb-ccac6d6e42ca",
+          "weight_rate": 75
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 80
+        },
+        {
+          "name": "Muskellunge",
+          "species_id": "e2cc533d-5ba3-40e7-ac5f-df19d875906d",
+          "weight_rate": 30
+        },
+        {
+          "name": "Smallmouth bass",
+          "species_id": "6812edd3-10aa-4831-b5b5-38bb288dc7b3",
+          "weight_rate": 75
+        },
+        {
+          "name": "American yellow perch",
+          "species_id": "64633faa-31e2-4a64-a556-94f4dcfba66d",
+          "weight_rate": 85
+        },
+        {
+          "name": "Lake sturgeon",
+          "species_id": "13e53421-cbb2-4857-9b76-a5ce6afff9aa",
+          "weight_rate": 20
+        },
+        {
+          "name": "Lake whitefish",
+          "species_id": "0bc9e5cd-31c4-4373-9fbe-5438db16a54f",
+          "weight_rate": 45
+        },
+        {
+          "name": "Cisco",
+          "species_id": "4a64f0f8-e800-4fcf-b52e-deff738cbac0",
+          "weight_rate": 50
+        },
+        {
+          "name": "White sucker",
+          "species_id": "f7b27a2b-9aad-4212-bd50-22474172cbc3",
+          "weight_rate": 55
+        },
+        {
+          "name": "Mooneye",
+          "species_id": "3a5e97f7-8b6a-4e17-90ce-e1ce292d955d",
+          "weight_rate": 30
+        },
+        {
+          "name": "Shorthead redhorse",
+          "species_id": "76ce2c09-6a7f-41c8-a0e3-f084e68ee2fe",
+          "weight_rate": 40
+        }
+      ]
+    },
+    {
+      "title": "Lake Nipigon",
+      "scene_path": "/area/CA/Lake Nipigon",
+      "location": {
+        "lat": 49.48,
+        "lon": -88.51,
+        "k": 10
+      },
+      "timezone": "America/Toronto",
+      "zone_code": "LAKES",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Brook trout",
+          "species_id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+          "weight_rate": 100
+        },
+        {
+          "name": "Lake trout",
+          "species_id": "7dccbd80-f50b-4392-a323-ea954722a5e0",
+          "weight_rate": 95
+        },
+        {
+          "name": "Lake whitefish",
+          "species_id": "0bc9e5cd-31c4-4373-9fbe-5438db16a54f",
+          "weight_rate": 85
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 65
+        },
+        {
+          "name": "Walleye",
+          "species_id": "9fe0023c-3165-4937-8ecf-9da08ea546ec",
+          "weight_rate": 65
+        },
+        {
+          "name": "Burbot",
+          "species_id": "11b2b16a-b3bc-45c1-9725-75858c8f7bdf",
+          "weight_rate": 55
+        },
+        {
+          "name": "Cisco",
+          "species_id": "4a64f0f8-e800-4fcf-b52e-deff738cbac0",
+          "weight_rate": 75
+        },
+        {
+          "name": "White sucker",
+          "species_id": "f7b27a2b-9aad-4212-bd50-22474172cbc3",
+          "weight_rate": 55
+        },
+        {
+          "name": "Lake sturgeon",
+          "species_id": "13e53421-cbb2-4857-9b76-a5ce6afff9aa",
+          "weight_rate": 20
+        },
+        {
+          "name": "Round whitefish",
+          "species_id": "582163f1-d6b1-4477-946e-a6ae62d9a0fd",
+          "weight_rate": 45
+        },
+        {
+          "name": "Longnose sucker",
+          "species_id": "120be832-900c-4e81-a2ff-25ab177a450a",
+          "weight_rate": 50
+        },
+        {
+          "name": "Slimy sculpin",
+          "species_id": "ea07a7e7-14aa-4b22-911d-16de629d94e5",
+          "weight_rate": 30
+        }
+      ]
+    },
+    {
+      "title": "Lake Simcoe",
+      "scene_path": "/area/CA/Lake Simcoe",
+      "location": {
+        "lat": 44.39,
+        "lon": -79.42,
+        "k": 10
+      },
+      "timezone": "America/Toronto",
+      "zone_code": "LAKES",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Lake trout",
+          "species_id": "7dccbd80-f50b-4392-a323-ea954722a5e0",
+          "weight_rate": 70
+        },
+        {
+          "name": "Lake whitefish",
+          "species_id": "0bc9e5cd-31c4-4373-9fbe-5438db16a54f",
+          "weight_rate": 75
+        },
+        {
+          "name": "American yellow perch",
+          "species_id": "64633faa-31e2-4a64-a556-94f4dcfba66d",
+          "weight_rate": 100
+        },
+        {
+          "name": "Smallmouth bass",
+          "species_id": "6812edd3-10aa-4831-b5b5-38bb288dc7b3",
+          "weight_rate": 85
+        },
+        {
+          "name": "Largemouth black bass",
+          "species_id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+          "weight_rate": 60
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 65
+        },
+        {
+          "name": "Black crappie",
+          "species_id": "705de38b-26f6-45b4-bf85-d496ca94e098",
+          "weight_rate": 50
+        },
+        {
+          "name": "Pumpkinseed",
+          "species_id": "85a3c2c2-e62e-47e4-90c6-9abce7874f7a",
+          "weight_rate": 70
+        },
+        {
+          "name": "Bluegill",
+          "species_id": "2a5987ed-444a-4543-ac99-4f8616780fdc",
+          "weight_rate": 55
+        },
+        {
+          "name": "White sucker",
+          "species_id": "f7b27a2b-9aad-4212-bd50-22474172cbc3",
+          "weight_rate": 50
+        },
+        {
+          "name": "Emerald shiner",
+          "species_id": "f8dbd051-415a-4aed-b49f-a68c3379ef2d",
+          "weight_rate": 65
+        },
+        {
+          "name": "Rainbow smelt",
+          "species_id": "ab928fb1-7f24-4199-966d-3a8afa92566d",
+          "weight_rate": 50
+        }
+      ]
+    },
+    {
+      "title": "Campbell River",
+      "scene_path": "/area/CA/Campbell River",
+      "location": {
+        "lat": 50.04,
+        "lon": -125.29,
+        "k": 10
+      },
+      "timezone": "America/Vancouver",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Chinook salmon",
+          "species_id": "deee9ebc-1c15-4174-a736-5d45358e93d4",
+          "weight_rate": 90
+        },
+        {
+          "name": "Coho salmon",
+          "species_id": "42f40682-435e-4007-8e54-7e5de74cc6b1",
+          "weight_rate": 100
+        },
+        {
+          "name": "Pink salmon",
+          "species_id": "f3942dfc-eef9-47c1-88d5-6a719bb5e023",
+          "weight_rate": 85
+        },
+        {
+          "name": "Chum salmon",
+          "species_id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+          "weight_rate": 70
+        },
+        {
+          "name": "Sockeye salmon",
+          "species_id": "b5be3280-2ec6-4598-9d99-dc1b17e708ca",
+          "weight_rate": 30
+        },
+        {
+          "name": "Rainbow trout",
+          "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+          "weight_rate": 75
+        },
+        {
+          "name": "Cutthroat trout",
+          "species_id": "18c61622-d8d9-402b-91d6-411583784aed",
+          "weight_rate": 80
+        },
+        {
+          "name": "Dolly varden",
+          "species_id": "4fd89520-9c88-441b-a069-0840f67c0dcd",
+          "weight_rate": 40
+        }
+      ]
+    },
+    {
+      "title": "Skeena River",
+      "scene_path": "/area/CA/Skeena River",
+      "location": {
+        "lat": 54.5,
+        "lon": -128.58,
+        "k": 10
+      },
+      "timezone": "America/Vancouver",
+      "zone_code": "MOUNTAINS",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Chinook salmon",
+          "species_id": "deee9ebc-1c15-4174-a736-5d45358e93d4",
+          "weight_rate": 85
+        },
+        {
+          "name": "Coho salmon",
+          "species_id": "42f40682-435e-4007-8e54-7e5de74cc6b1",
+          "weight_rate": 90
+        },
+        {
+          "name": "Sockeye salmon",
+          "species_id": "b5be3280-2ec6-4598-9d99-dc1b17e708ca",
+          "weight_rate": 100
+        },
+        {
+          "name": "Pink salmon",
+          "species_id": "f3942dfc-eef9-47c1-88d5-6a719bb5e023",
+          "weight_rate": 80
+        },
+        {
+          "name": "Chum salmon",
+          "species_id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+          "weight_rate": 50
+        },
+        {
+          "name": "Rainbow trout",
+          "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+          "weight_rate": 95
+        },
+        {
+          "name": "Cutthroat trout",
+          "species_id": "18c61622-d8d9-402b-91d6-411583784aed",
+          "weight_rate": 60
+        },
+        {
+          "name": "Bull trout",
+          "species_id": "5fb4f8ef-26ed-4666-b263-22fb20ca23fc",
+          "weight_rate": 65
+        },
+        {
+          "name": "Dolly varden",
+          "species_id": "4fd89520-9c88-441b-a069-0840f67c0dcd",
+          "weight_rate": 45
+        },
+        {
+          "name": "Mountain whitefish",
+          "species_id": "b9184d74-f4bd-4361-a8cc-3d828f07d2aa",
+          "weight_rate": 55
+        }
+      ]
+    },
+    {
+      "title": "Fraser River",
+      "scene_path": "/area/CA/Fraser River",
+      "location": {
+        "lat": 49.2,
+        "lon": -121.9,
+        "k": 10
+      },
+      "timezone": "America/Vancouver",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "White sturgeon",
+          "species_id": "130ccdd9-9ad7-424d-a939-d8a1ddb8ed08",
+          "weight_rate": 45
+        },
+        {
+          "name": "Chinook salmon",
+          "species_id": "deee9ebc-1c15-4174-a736-5d45358e93d4",
+          "weight_rate": 90
+        },
+        {
+          "name": "Sockeye salmon",
+          "species_id": "b5be3280-2ec6-4598-9d99-dc1b17e708ca",
+          "weight_rate": 100
+        },
+        {
+          "name": "Coho salmon",
+          "species_id": "42f40682-435e-4007-8e54-7e5de74cc6b1",
+          "weight_rate": 75
+        },
+        {
+          "name": "Pink salmon",
+          "species_id": "f3942dfc-eef9-47c1-88d5-6a719bb5e023",
+          "weight_rate": 80
+        },
+        {
+          "name": "Chum salmon",
+          "species_id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+          "weight_rate": 70
+        },
+        {
+          "name": "Rainbow trout",
+          "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+          "weight_rate": 70
+        },
+        {
+          "name": "Cutthroat trout",
+          "species_id": "18c61622-d8d9-402b-91d6-411583784aed",
+          "weight_rate": 55
+        },
+        {
+          "name": "Bull trout",
+          "species_id": "5fb4f8ef-26ed-4666-b263-22fb20ca23fc",
+          "weight_rate": 50
+        },
+        {
+          "name": "Mountain whitefish",
+          "species_id": "b9184d74-f4bd-4361-a8cc-3d828f07d2aa",
+          "weight_rate": 60
+        },
+        {
+          "name": "Longnose sucker",
+          "species_id": "120be832-900c-4e81-a2ff-25ab177a450a",
+          "weight_rate": 45
+        }
+      ]
+    },
+    {
+      "title": "Miramichi River",
+      "scene_path": "/area/CA/Miramichi River",
+      "location": {
+        "lat": 46.97,
+        "lon": -65.62,
+        "k": 10
+      },
+      "timezone": "America/Moncton",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Atlantic salmon",
+          "species_id": "36f38380-5f0d-4980-88bd-4eb4fbbfdce9",
+          "weight_rate": 100
+        },
+        {
+          "name": "Striped bass",
+          "species_id": "f8a2cadf-0a6e-4a78-8901-cc21a040fed5",
+          "weight_rate": 90
+        },
+        {
+          "name": "Brook trout",
+          "species_id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+          "weight_rate": 80
+        },
+        {
+          "name": "American eel",
+          "species_id": "4c51ff63-2027-4a25-a40c-6419f182ee97",
+          "weight_rate": 55
+        },
+        {
+          "name": "Rainbow smelt",
+          "species_id": "ab928fb1-7f24-4199-966d-3a8afa92566d",
+          "weight_rate": 65
+        },
+        {
+          "name": "White sucker",
+          "species_id": "f7b27a2b-9aad-4212-bd50-22474172cbc3",
+          "weight_rate": 60
+        },
+        {
+          "name": "Longnose sucker",
+          "species_id": "120be832-900c-4e81-a2ff-25ab177a450a",
+          "weight_rate": 40
+        }
+      ]
+    },
+    {
+      "title": "St. Lawrence River",
+      "scene_path": "/area/CA/St. Lawrence River",
+      "location": {
+        "lat": 44.36,
+        "lon": -76,
+        "k": 10
+      },
+      "timezone": "America/Toronto",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Smallmouth bass",
+          "species_id": "6812edd3-10aa-4831-b5b5-38bb288dc7b3",
+          "weight_rate": 100
+        },
+        {
+          "name": "Largemouth black bass",
+          "species_id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+          "weight_rate": 80
+        },
+        {
+          "name": "Northern pike",
+          "species_id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+          "weight_rate": 85
+        },
+        {
+          "name": "Muskellunge",
+          "species_id": "e2cc533d-5ba3-40e7-ac5f-df19d875906d",
+          "weight_rate": 30
+        },
+        {
+          "name": "Walleye",
+          "species_id": "9fe0023c-3165-4937-8ecf-9da08ea546ec",
+          "weight_rate": 75
+        },
+        {
+          "name": "American yellow perch",
+          "species_id": "64633faa-31e2-4a64-a556-94f4dcfba66d",
+          "weight_rate": 90
+        },
+        {
+          "name": "Lake sturgeon",
+          "species_id": "13e53421-cbb2-4857-9b76-a5ce6afff9aa",
+          "weight_rate": 20
+        },
+        {
+          "name": "American eel",
+          "species_id": "4c51ff63-2027-4a25-a40c-6419f182ee97",
+          "weight_rate": 30
+        },
+        {
+          "name": "Common carp",
+          "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+          "weight_rate": 65
+        },
+        {
+          "name": "Channel catfish",
+          "species_id": "f71c83e8-4964-4239-8ec3-a7d1718f6ce7",
+          "weight_rate": 55
+        },
+        {
+          "name": "Freshwater drum",
+          "species_id": "cc85d066-9804-4c45-b91e-ef1d9eca82b9",
+          "weight_rate": 50
+        },
+        {
+          "name": "Shorthead redhorse",
+          "species_id": "76ce2c09-6a7f-41c8-a0e3-f084e68ee2fe",
+          "weight_rate": 50
+        },
+        {
+          "name": "Silver redhorse",
+          "species_id": "fc459c3b-c7b0-4e7b-9958-c5021f6e48a9",
+          "weight_rate": 45
+        },
+        {
+          "name": "Spottail shiner",
+          "species_id": "02aa58d0-ed82-4ea0-80b7-b15cf2aaa8b8",
+          "weight_rate": 60
+        },
+        {
+          "name": "Emerald shiner",
+          "species_id": "f8dbd051-415a-4aed-b49f-a68c3379ef2d",
+          "weight_rate": 60
+        },
+        {
+          "name": "Mooneye",
+          "species_id": "3a5e97f7-8b6a-4e17-90ce-e1ce292d955d",
+          "weight_rate": 35
+        }
+      ]
+    }
+  ]
+}

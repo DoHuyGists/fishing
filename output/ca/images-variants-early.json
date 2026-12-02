@@ -1,0 +1,38 @@
+[
+  {
+    "destination": "/area/CA/Great Slave Lake/dawn.webp",
+    "source": "C:/Users/lapto/.codex/generated_images/01a235b4-c11c-7683-98c5-883470eae377/exec-0beb572d-eeab-424e-a594-54a5fa7cce17.png"
+  },
+  {
+    "destination": "/area/CA/Great Slave Lake/dusk.webp",
+    "source": "C:/Users/lapto/.codex/generated_images/01a235b4-c11c-7683-98c5-883470eae377/exec-0e709b36-7f08-4127-abc9-970a77a1d1e1.png"
+  },
+  {
+    "destination": "/area/CA/Great Slave Lake/night.webp",
+    "source": "C:/Users/lapto/.codex/generated_images/01a235b4-c11c-7683-98c5-883470eae377/exec-338d3843-3623-469c-9b95-ab3e9f04092b.png"
+  },
+  {
+    "destination": "/area/CA/Lake of the Woods/dawn.webp",
+    "source": "C:/Users/lapto/.codex/generated_images/01a235b4-c11c-7683-98c5-883470eae377/exec-668a3a52-d6f1-42ef-966d-d1748b1eedca.png"
+  },
+  {
+    "destination": "/area/CA/Lake of the Woods/dusk.webp",
+    "source": "C:/Users/lapto/.codex/generated_images/01a235b4-c11c-7683-98c5-883470eae377/exec-6b22196e-4d46-487c-ac82-7d953a3e4461.png"
+  },
+  {
+    "destination": "/area/CA/Lake of the Woods/night.webp",
+    "source": "C:/Users/lapto/.codex/generated_images/01a235b4-c11c-7683-98c5-883470eae377/exec-6f60cb0b-3f62-41e1-9f21-f88b68a51324.png"
+  },
+  {
+    "destination": "/area/CA/Lake Nipigon/dawn.webp",
+    "source": "C:/Users/lapto/.codex/generated_images/01a235b4-c11c-7683-98c5-883470eae377/exec-abe23b86-7283-491f-a106-fd4ceb81c1de.png"
+  },
+  {
+    "destination": "/area/CA/Lake Nipigon/dusk.webp",
+    "source": "C:/Users/lapto/.codex/generated_images/01a235b4-c11c-7683-98c5-883470eae377/exec-d91834c0-27db-438c-921a-5f5a59105769.png"
+  },
+  {
+    "destination": "/area/CA/Lake Nipigon/night.webp",
+    "source": "C:/Users/lapto/.codex/generated_images/01a235b4-c11c-7683-98c5-883470eae377/exec-ad6e50b1-e728-42e7-a12e-9818e48c5b95.png"
+  }
+]

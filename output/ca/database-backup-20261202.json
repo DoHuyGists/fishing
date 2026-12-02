@@ -1,0 +1,1209 @@
+{
+  "vault": [
+    {
+      "id": "02aa58d0-ed82-4ea0-80b7-b15cf2aaa8b8",
+      "name": "Spottail shiner",
+      "image": null,
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 96.31,
+      "alertness": 7.18,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.32,
+      "weight_min": 0.81,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Notropis hudsonius\nNotes: Inhabit sandy and rocky pools and runs of small to large rivers.  Also found in sandy and rocky shores of lakes and in creeks on Atlantic Slope. Omnivorous, principally feeds on insects, crustaceans, plants and algae (Ref. 27549).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.57,
+      "experience_point": 1
+    },
+    {
+      "id": "13e53421-cbb2-4857-9b76-a5ce6afff9aa",
+      "name": "Lake sturgeon",
+      "image": null,
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": null,
+      "strength": 22.59,
+      "alertness": 6.81,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 12.7,
+      "weight_min": 0.22,
+      "active_time": "DAY",
+      "information": "Scientific name: Acipenser fulvescens\nNotes: Inhabits bottom of lakes and large rivers (Ref. 10294), usually in 5-9 m depth, over mud, sand, and gravel.  Occasionally enters brackish water.  A specimen caught in 1952 was reputed to have been 152 years old (Ref. 6866).  Search for food, with the aid of the sensory ability of the barbels, by constantly moving close to the substrate.  Omnivorous, virtually anything edible that enters the mouth is sucked up and consumed.  The food is worked or pulled in the mouth, often partly ejected and sucked in again (Ref. 1998).  Spawning sites are rocky and boulder filled areas  along the outside bend of rivers (Ref. 41542).  In the 1800s, it was extensively exploited for oil to fire boilers on steamboats, animal feed and fertilizer.  Later is was high-valued as smoked, caviar and isinglass (Ref. 117245).  In 1951, Canada, 2,000 lbs. of caviar were made from the eggs (Ref. 37032).  It continous to be an important source of food for Indigenous people in North America (Ref. 117245).  Threatened due to over harvesting, habitat loss and pollution (Ref. 58490).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.53,
+      "experience_point": 2
+    },
+    {
+      "id": "2a7d201d-e41e-4822-aab0-9f0ffdc3979b",
+      "name": "Atlantic tomcod",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": null,
+      "strength": 88.19,
+      "alertness": 9.15,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.75,
+      "weight_min": 0.66,
+      "active_time": "DAY",
+      "information": "Scientific name: Microgadus tomcod\nNotes: Found in coastal, brackish and fresh water, landlocked in several lakes.  Feeds mostly on small crustaceans, (especially shrimps and amphipods); also worms, small mollusks, squids and fishes (smelt, sticklebacks, striped bass, alewives, shed, herring and sculpins (Ref. 5951))  (Ref. 1371).",
+      "rare_weight": 5,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.69,
+      "experience_point": 5
+    },
+    {
+      "id": "3a5e97f7-8b6a-4e17-90ce-e1ce292d955d",
+      "name": "Mooneye",
+      "image": null,
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": null,
+      "strength": 23.7,
+      "alertness": 8.87,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 4.21,
+      "weight_min": 0.85,
+      "active_time": "ALL",
+      "information": "Scientific name: Hiodon tergisus\nNotes: Occur in deep pools and backwaters of medium to large rivers, lakes and impoundments (Ref. 5723, 10294).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.27,
+      "experience_point": 2
+    },
+    {
+      "id": "4a64f0f8-e800-4fcf-b52e-deff738cbac0",
+      "name": "Cisco",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": null,
+      "strength": 66.97,
+      "alertness": 9.64,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.03,
+      "weight_min": 0.35,
+      "active_time": "DAY",
+      "information": "Scientific name: Coregonus artedi\nNotes: Inhabits open waters of lakes and large rivers, and also coastal waters of Hudson Bay (Ref. 9988, 86798).  Nerito-pelagic species that feeds on plankton and large crustaceans (Ref. 58426).  Utilized fresh, smoked, and frozen; can be steamed, fried, broiled, boiled, microwaved, and baked (Ref. 9988).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.45,
+      "experience_point": 5
+    },
+    {
+      "id": "4c51ff63-2027-4a25-a40c-6419f182ee97",
+      "name": "American eel",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 85.54,
+      "alertness": 0.8,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10.16,
+      "weight_min": 0.83,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Anguilla rostrata\nNotes: Occurs in streams, rivers, muddy or silt-bottomed lakes (Ref. 5951); usually in permanent streams with continuous flow (Ref. 86798).  Hides during the day in undercut banks and in deep pools near logs and boulders (Ref. 86798). Feeds on larvae of Ephemeroptera, Odonata, Plecoptera, Coleoptera, Trichoptera, and Lepidoptera, as well as gastropods, oligochaetes, amphipods, isopods, mysids, and fish from the families Percidae, Cyprinidae, Ictaluridae, Catostomidae and Anguillidae (Ref. 9593).  Migrates in autumn to the Sargasso Sea to spawn (Ref. 3242).  Sexual maturity occurs approximately in less than10 years and up to 40 years in freshwater (Ref. 57533).  Larvae (transparent leptocephali shaped somewhat like a willow leaf) hatch and develop at sea to metamorphose into elvers in nearshore waters and estuaries (Ref. 57533).  Adults are caught with eel pots and trot lines.  Elvers and glass eels are caught with fine mesh fyke nets and dipnets.  Catadromous species.  (Ref. 26938).  Maximum depth reported taken from Ref. 57178.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.71,
+      "experience_point": 2
+    },
+    {
+      "id": "5fb4f8ef-26ed-4666-b263-22fb20ca23fc",
+      "name": "Bull trout",
+      "image": null,
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": null,
+      "strength": 30.08,
+      "alertness": 7.04,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 2.43,
+      "weight_min": 0.23,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Salvelinus confluentus\nNotes: Occurs in deep pools of large cold rivers and lakes (Ref. 5723).  Most common in high mountainous areas where snowfields and glaciers are present (Ref. 5723).  Rarely anadromous (Ref. 5723, Ref. 51243).  Lacustrine form matures in lakes and spawns in tributaries, where young reside for one to three years (Ref. 10367).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.74,
+      "experience_point": 2
+    },
+    {
+      "id": "6a7bfda8-29b7-4c3f-95cb-ccac6d6e42ca",
+      "name": "Sauger",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": null,
+      "strength": 92.39,
+      "alertness": 5.95,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 12.38,
+      "weight_min": 0.28,
+      "active_time": "DAY",
+      "information": "Scientific name: Sander canadensis\nNotes: Inhabits sand and gravel runs, sandy and muddy pools and backwaters of small to large rivers (Ref. 86798). Less frequent in lake and impoundments (Ref. 86798).  Larvae feed on cladocerans, copepods, and midge larvae, while juveniles consume fishes (Ref. 10294).  Spawn between March and June (Ref. 10999) in pairs or small aggregations (Ref. 11003).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.52,
+      "experience_point": 1
+    },
+    {
+      "id": "76ce2c09-6a7f-41c8-a0e3-f084e68ee2fe",
+      "name": "Shorthead redhorse",
+      "image": null,
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": null,
+      "strength": 45.71,
+      "alertness": 3.15,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 6.29,
+      "weight_min": 0.96,
+      "active_time": "DAY",
+      "information": "Scientific name: Moxostoma macrolepidotum\nNotes: Inhabit rocky pools, runs and riffles in small to large rivers.  Also occur in lakes (Ref. 5723, 10294).  Adults feed on benthic insect larvae; juveniles consume microcrustacea and midge larvae (Ref. 10294).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.51,
+      "experience_point": 2
+    },
+    {
+      "id": "ab928fb1-7f24-4199-966d-3a8afa92566d",
+      "name": "Rainbow smelt",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 59.86,
+      "alertness": 1.2,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.73,
+      "weight_min": 0.45,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Osmerus mordax\nNotes: Nerito-pelagic (Ref. 58426).  Inhabits cool clear lakes, medium to large rivers, and coastal waters (Ref. 86798).  A schooling species that occurs in midwater of lakes or inshore coastal waters (Ref. 1998); at temperatures ranging from 7.2-15.6°C.  Coastal population are anadromous (Ref, 86798).  Migrates up to 1,000 km upstream in rivers (Ref. 6793).  Occurs possibly to 425 m (Ref. 2851).  Feeds on invertebrates such as amphipods, ostracods, aquatic insect larvae and aquatic worms (Ref. 1998); food also include copepods, euphausiids, mysids and small fishes (silversides, mummichogs and herring) (Ref. 5951, 10294).  Headed, gutted, sold fresh, frozen and precooked.  Eaten sautéed and fried (Ref. 9988).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.78,
+      "experience_point": 1
+    },
+    {
+      "id": "b7a63b5a-306a-4dae-aeea-347e296c2d37",
+      "name": "Redbreast sunfish",
+      "image": null,
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 39.79,
+      "alertness": 6.27,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10.76,
+      "weight_min": 0.74,
+      "active_time": "ALL",
+      "information": "Scientific name: Lepomis auritus\nNotes: Rocky and sandy pools of creeks and small to medium rivers; rocky and vegetated lake margins (Ref. 5723).  Adults feed on terrestrial insects and both immature and adult aquatic insects, particularly larger varieties such as mayflies and dragonflies.  Juveniles consume benthic organisms such as dipteran larvae (Ref. 10294).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.78,
+      "experience_point": 1
+    },
+    {
+      "id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+      "name": "Brook trout",
+      "image": null,
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 25.97,
+      "alertness": 8.57,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.26,
+      "weight_min": 0.33,
+      "active_time": "ALL",
+      "information": "Scientific name: Salvelinus fontinalis\nNotes: Occurs in clear, cool, well-oxygenated creeks, small to medium rivers, and lakes (Ref. 5723, 86798).  Nerito-pelagic (Ref. 58426).  Anadromous in some populations (Ref. 86798).  In its native range, general upstream movements have been observed in early spring, summer and late fall; downstream movements, in late spring and fall (Ref. 28546, 28548, 28549, 28550).  Some fish, popularly known as salters, run to the sea in the spring as stream temperature rises, but never venture more than a few kilometers from river mouths. It may remain at sea for up to three months (Ref. 28546, 28549, 28551).  Feeds on a wide range of organisms including worms, leeches, crustaceans, insects (chironomids, caddisflies, blackflies, mayflies, stoneflies and dragonflies (Ref. 5951), mollusks, fishes and amphibians (Ref. 3348, 10294); also small mammals (Ref. 1998).  Stomachs of some individuals contained traces of plant remains (Ref. 1998).  There are reports of introduced fish reaching 15 years of age in California, USA (Ref. 28545).  Cultured for food and for stocking (Ref. 27547).  Extensively used as an experimental animal (Ref. 1998).  Marketed fresh and smoked; eaten fried, broiled, boiled, microwaved, and baked (Ref. 9988).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.19,
+      "experience_point": 1
+    },
+    {
+      "id": "e2cc533d-5ba3-40e7-ac5f-df19d875906d",
+      "name": "Muskellunge",
+      "image": null,
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": null,
+      "strength": 61.16,
+      "alertness": 3.06,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 4.83,
+      "weight_min": 0.16,
+      "active_time": "DAY",
+      "information": "Scientific name: Esox masquinongy\nNotes: Lives in clear vegetated lakes, quiet pools and backwaters of creeks and small to large rivers (Ref. 205, 10294).  Solitary, lurking hunter on other fishes as well as on ducklings, muskrats, and snakes. Oviparous, spawn in spring as the ice melts (Ref. 205).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.88,
+      "experience_point": 2
+    },
+    {
+      "id": "f7b27a2b-9aad-4212-bd50-22474172cbc3",
+      "name": "White sucker",
+      "image": null,
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 31.8,
+      "alertness": 2.96,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.82,
+      "weight_min": 0.15,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Catostomus commersonii\nNotes: Inhabits a wide range of habitats, from rocky pools and riffles of headwaters to large lakes.  Usually occurs in small, clear, cool creeks and small to medium rivers.  May be found at a depth greater than 45 m (Ref. 1998).  Moves to shallower water near sunrise and sunset to feed.  Fry (1.2 cm in length) feed on plankton and other small invertebrates; bottom feeding commences upon reaching a length of 1.6-1.8 cm.  Preyed upon by birds, fishes, lamprey, and mammals (Ref. 1998).  Flesh is white, flaky, and sweet (Ref. 1998).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.7,
+      "experience_point": 1
+    },
+    {
+      "id": "f83695f7-25e0-4964-9bc6-9b99aa816531",
+      "name": "Goldeye",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": null,
+      "strength": 31.2,
+      "alertness": 6.74,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 3.92,
+      "weight_min": 0.36,
+      "active_time": "DAY",
+      "information": "Scientific name: Hiodon alosoides\nNotes: Occurs in deep, open pools and channels of turbid, lowland rivers; small lakes and impoundments (Ref. 5723, 10294).  Feeds on surface and aquatic insects, crustaceans, mollusks, small fishes, frogs, shrew, and mice (Ref. 10294).  Migrates upstream in the spring to spawn and feed.  Moves downstream in the fall.  Mainly nocturnal.  Preyed upon by birds, some mammals, and other fishes.  Marketed smoked.",
+      "rare_weight": 5,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.75,
+      "experience_point": 1
+    },
+    {
+      "id": "f8dbd051-415a-4aed-b49f-a68c3379ef2d",
+      "name": "Emerald shiner",
+      "image": null,
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": null,
+      "strength": 56.19,
+      "alertness": 5.28,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.82,
+      "weight_min": 0.33,
+      "active_time": "DAY",
+      "information": "Scientific name: Notropis atherinoides\nNotes: Adults inhabit lakes and pools and runs of medium to large rivers.  Most common in clear water over sand or gravel.  Form schools (Ref. 1998).  Move to the surface at dusk to feed on microcrustaceans, midge larvae, and algae; descends to deeper waters at daybreak (Ref. 1998).  Are preyed upon by birds (gulls, terns, mergansers, cormorants) and fishes (Ref. 1998).  Oviparous (Ref. 205).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.1,
+      "experience_point": 2
+    },
+    {
+      "id": "fc459c3b-c7b0-4e7b-9958-c5021f6e48a9",
+      "name": "Silver redhorse",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 11.92,
+      "alertness": 9.97,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.62,
+      "weight_min": 0.18,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Moxostoma anisurum\nNotes: Inhabits mud-bottomed to rock-bottomed pools and runs of small to large rivers.  Occasionally found in lakes (Ref. 5723, 10294).  Feeds on immature midges, mayflies and caddisflies (Ref. 10294).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.52,
+      "experience_point": 2
+    }
+  ],
+  "zones": [
+    {
+      "id": "51dfd247-35b5-4051-affb-ee3156ec4de6",
+      "code": "MYSTIC"
+    },
+    {
+      "id": "1887d10c-fa6b-46c4-83a8-c971d0b57b41",
+      "code": "DEEP_SEA"
+    },
+    {
+      "id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "code": "RIVERLANDS"
+    },
+    {
+      "id": "3dec270c-c9d9-4d7e-8dda-59872bda857e",
+      "code": "MOUNTAINS"
+    },
+    {
+      "id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "code": "LAKES"
+    },
+    {
+      "id": "75d3fd65-3255-40b3-9ba9-9de5486fbc35",
+      "code": "ICE"
+    },
+    {
+      "id": "9f9d8ffb-7d20-442f-a691-7b0ce6b5685b",
+      "code": "JUNGLE"
+    },
+    {
+      "id": "a8c641b1-47b2-47d5-8f6a-66fb7d677c98",
+      "code": "VOLCANIC"
+    },
+    {
+      "id": "6cb036b4-a191-4b2f-978d-2b91ec428cb6",
+      "code": "SWAMPLANDS"
+    },
+    {
+      "id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "code": "COASTAL"
+    }
+  ],
+  "columns": [
+    {
+      "data_type": "uuid",
+      "table_name": "fishing_areas",
+      "column_name": "id",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "data_type": "timestamp with time zone",
+      "table_name": "fishing_areas",
+      "column_name": "created_at",
+      "column_default": "now()"
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "fishing_areas",
+      "column_name": "country_id",
+      "column_default": null
+    },
+    {
+      "data_type": "boolean",
+      "table_name": "fishing_areas",
+      "column_name": "is_available",
+      "column_default": "false"
+    },
+    {
+      "data_type": "text",
+      "table_name": "fishing_areas",
+      "column_name": "title",
+      "column_default": null
+    },
+    {
+      "data_type": "jsonb",
+      "table_name": "fishing_areas",
+      "column_name": "location",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "fishing_areas",
+      "column_name": "scene_path",
+      "column_default": null
+    },
+    {
+      "data_type": "jsonb",
+      "table_name": "fishing_areas",
+      "column_name": "fishing_boundary",
+      "column_default": "'[]'::jsonb"
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "fishing_areas",
+      "column_name": "zone_id",
+      "column_default": null
+    },
+    {
+      "data_type": "bigint",
+      "table_name": "fishing_areas",
+      "column_name": "max_depth",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "fishing_areas",
+      "column_name": "timezone",
+      "column_default": null
+    },
+    {
+      "data_type": "boolean",
+      "table_name": "fishing_areas",
+      "column_name": "allow_depth_tool",
+      "column_default": "false"
+    },
+    {
+      "data_type": "boolean",
+      "table_name": "fishing_areas",
+      "column_name": "survival_mode",
+      "column_default": "false"
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species",
+      "column_name": "id",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "data_type": "timestamp with time zone",
+      "table_name": "species",
+      "column_name": "created_at",
+      "column_default": "now()"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "information",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "location",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "name",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "image",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "rarity",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "weight_min",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "weight_max",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "base_catch_rate",
+      "column_default": "0.50"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "active_time",
+      "column_default": "'ALL'::text"
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "rare_weight",
+      "column_default": "1"
+    },
+    {
+      "data_type": "bigint",
+      "table_name": "species",
+      "column_name": "experience_point",
+      "column_default": "'1'::bigint"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "fish_type",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "strength",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "alertness",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "burst_multiplier",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "season_weight",
+      "column_default": "1"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "classify",
+      "column_default": null
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species_in_area",
+      "column_name": "id",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species_in_area",
+      "column_name": "area_id",
+      "column_default": null
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species_in_area",
+      "column_name": "species_id",
+      "column_default": null
+    },
+    {
+      "data_type": "integer",
+      "table_name": "species_in_area",
+      "column_name": "weight_rate",
+      "column_default": "100"
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species_in_area",
+      "column_name": "depth_scope_id",
+      "column_default": null
+    },
+    {
+      "data_type": "jsonb",
+      "table_name": "species_in_area",
+      "column_name": "boundary",
+      "column_default": null
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species_in_vault",
+      "column_name": "id",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "data_type": "timestamp with time zone",
+      "table_name": "species_in_vault",
+      "column_name": "created_at",
+      "column_default": "now()"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "information",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "location",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "name",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "image",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "rarity",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "weight_min",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "weight_max",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "base_catch_rate",
+      "column_default": "0.50"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "active_time",
+      "column_default": "'ALL'::text"
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "rare_weight",
+      "column_default": "1"
+    },
+    {
+      "data_type": "bigint",
+      "table_name": "species_in_vault",
+      "column_name": "experience_point",
+      "column_default": "'1'::bigint"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "fish_type",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "strength",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "alertness",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "burst_multiplier",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "season_weight",
+      "column_default": "1"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "classify",
+      "column_default": null
+    }
+  ],
+  "country": [
+    {
+      "id": "e123f5ef-6f25-4bc0-a832-36fb12b5fdfa",
+      "code": "CA",
+      "name": "Canada",
+      "location": {
+        "k": 7,
+        "lat": 56,
+        "lon": -106
+      },
+      "created_at": "2026-10-19T16:27:17.977402+00:00",
+      "updated_at": "2026-11-11T08:30:06.615154+00:00",
+      "information": "\"Môi trường tự nhiên của Canada: Môi trường rộng lớn gồm rừng ôn đới, đồng bằng, núi, hồ băng, sông lớn, vùng đất ngập nước và các bờ biển lạnh đến cận nhiệt. Cá nước ngọt gồm cá bass, cá walleye, cá chó, cá hồi, cá tầm và cá da trơn tùy lưu vực; vùng biển có cá tuyết, cá hồi, cá trích, cá bơn, cá ngừ và cá nổi ven bờ. Các hồ băng và sông nước lạnh là sinh cảnh quan trọng của cá hồi, cá trout, cá trắng hồ và cá chó.\"",
+      "default_timezone": "America/Toronto"
+    }
+  ],
+  "species": [
+    {
+      "id": "861cfb23-8e2e-45dd-98e1-59e330343e00",
+      "name": "Alaska blackfish",
+      "image": "/fish/US/Alaska-blackfish.webp",
+      "location": "US"
+    },
+    {
+      "id": "2a5987ed-444a-4543-ac99-4f8616780fdc",
+      "name": "Bluegill",
+      "image": "/fish/US/Bluegill.webp",
+      "location": "US"
+    },
+    {
+      "id": "aed36ec3-c839-49ad-a0d5-080f1f9d2bd4",
+      "name": "American shad",
+      "image": "/fish/US/American-shad.webp",
+      "location": "US"
+    },
+    {
+      "id": "64633faa-31e2-4a64-a556-94f4dcfba66d",
+      "name": "American yellow perch",
+      "image": "/fish/US/American-yellow-perch.webp",
+      "location": "US"
+    },
+    {
+      "id": "a5abb244-c0b7-4054-8d4b-3b58bdbf9f20",
+      "name": "Atlantic croaker",
+      "image": "/fish/US/Atlantic-croaker.webp",
+      "location": "US"
+    },
+    {
+      "id": "61675df8-e42a-4f18-89c2-92dcc2e97493",
+      "name": "Atlantic menhaden",
+      "image": "/fish/US/Atlantic-menhaden.webp",
+      "location": "US"
+    },
+    {
+      "id": "ef0a5923-5e8f-4061-8291-a34be8e7d0f0",
+      "name": "Atlantic Spanish mackerel",
+      "image": "/fish/US/Atlantic-Spanish-mackerel.webp",
+      "location": "US"
+    },
+    {
+      "id": "705de38b-26f6-45b4-bf85-d496ca94e098",
+      "name": "Black crappie",
+      "image": "/fish/US/Black-crappie.webp",
+      "location": "US"
+    },
+    {
+      "id": "06463c9c-f4e8-42b3-a8e3-4270dbc82a01",
+      "name": "Black drum",
+      "image": "/fish/US/Black-drum.webp",
+      "location": "US"
+    },
+    {
+      "id": "85e68c05-73eb-41c6-8d25-f4b8d6aa2ab0",
+      "name": "Black grouper",
+      "image": "/fish/US/Black-grouper.webp",
+      "location": "US"
+    },
+    {
+      "id": "e4d06ebf-3975-43a7-ab0b-099a243f1e6b",
+      "name": "Blue catfish",
+      "image": "/fish/US/Blue-catfish.webp",
+      "location": "US"
+    },
+    {
+      "id": "bc191ab4-6ab3-4487-83ae-de228434598d",
+      "name": "Bonefish",
+      "image": "/fish/US/Bonefish.webp",
+      "location": "US"
+    },
+    {
+      "id": "dd0a26e2-0795-4d4d-bc55-be03f550a100",
+      "name": "Bowfin",
+      "image": "/fish/US/Bowfin.webp",
+      "location": "US"
+    },
+    {
+      "id": "5e59eba9-5802-4441-bd14-51a3cba56283",
+      "name": "Broad whitefish",
+      "image": "/fish/US/Broad-whitefish.webp",
+      "location": "US"
+    },
+    {
+      "id": "fb34e04a-4245-4199-b9a6-3f8ff584d83a",
+      "name": "White bass",
+      "image": "/fish/US/White-bass.webp",
+      "location": "US"
+    },
+    {
+      "id": "f984a38c-79b7-4438-b218-d53f892e334e",
+      "name": "Brown bullhead",
+      "image": "/fish/US/Brown-bullhead.webp",
+      "location": "US"
+    },
+    {
+      "id": "75b6ce8f-ddb2-455a-aa5a-a4fb34d96c98",
+      "name": "Chain pickerel",
+      "image": "/fish/US/Chain-pickerel.webp",
+      "location": "US"
+    },
+    {
+      "id": "f71c83e8-4964-4239-8ec3-a7d1718f6ce7",
+      "name": "Channel catfish",
+      "image": "/fish/US/Channel-catfish.webp",
+      "location": "US"
+    },
+    {
+      "id": "7fe5bf04-8962-42b5-bbcc-5f62f01ae4be",
+      "name": "Cobia",
+      "image": "/fish/US/Cobia.webp",
+      "location": "US"
+    },
+    {
+      "id": "deee9ebc-1c15-4174-a736-5d45358e93d4",
+      "name": "Chinook salmon",
+      "image": "/fish/US/Chinook-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "9210f690-2abd-465a-b48b-50bd41661533",
+      "name": "Common snook",
+      "image": "/fish/US/Common-snook.webp",
+      "location": "US"
+    },
+    {
+      "id": "18c61622-d8d9-402b-91d6-411583784aed",
+      "name": "Cutthroat trout",
+      "image": "/fish/US/Cutthroat-trout.webp",
+      "location": "US"
+    },
+    {
+      "id": "cf61ece9-970d-4651-b4c2-5c4afe6c1414",
+      "name": "Flathead catfish",
+      "image": "/fish/US/Flathead-catfish.webp",
+      "location": "US"
+    },
+    {
+      "id": "42f40682-435e-4007-8e54-7e5de74cc6b1",
+      "name": "Coho salmon",
+      "image": "/fish/US/Coho-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "4fd89520-9c88-441b-a069-0840f67c0dcd",
+      "name": "Dolly varden",
+      "image": "/fish/US/Dolly-varden.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "64fd6a14-873d-452c-a949-0570c6adda50",
+      "name": "Florida gar",
+      "image": "/fish/US/Florida-gar.webp",
+      "location": "US"
+    },
+    {
+      "id": "cc85d066-9804-4c45-b91e-ef1d9eca82b9",
+      "name": "Freshwater drum",
+      "image": "/fish/US/Freshwater-drum.webp",
+      "location": "US"
+    },
+    {
+      "id": "aac19f6f-90d3-481b-a7cf-b2ce1c8b454f",
+      "name": "Gag",
+      "image": "/fish/US/Gag.webp",
+      "location": "US"
+    },
+    {
+      "id": "db357bc6-2909-4dc4-bffc-d590c22691e5",
+      "name": "Green sunfish",
+      "image": "/fish/US/Green-sunfish.webp",
+      "location": "US"
+    },
+    {
+      "id": "95479b8c-96e6-4bd0-9d82-683d9441b66b",
+      "name": "Grey snapper",
+      "image": "/fish/US/Grey-snapper.webp",
+      "location": "US"
+    },
+    {
+      "id": "c0c7db38-fa1e-40a9-8d9b-22522bb25e6b",
+      "name": "Hickory shad",
+      "image": "/fish/US/Hickory-shad.webp",
+      "location": "US"
+    },
+    {
+      "id": "320aa9d6-6f2d-4623-b97e-be58e1e97cca",
+      "name": "Hogfish",
+      "image": "/fish/US/Hogfish.webp",
+      "location": "US"
+    },
+    {
+      "id": "dcf554cd-0994-48fd-939e-bbbf8e730526",
+      "name": "King mackerel",
+      "image": "/fish/US/King-mackerel.webp",
+      "location": "US"
+    },
+    {
+      "id": "7dccbd80-f50b-4392-a323-ea954722a5e0",
+      "name": "Lake trout",
+      "image": "/fish/US/Lake-trout.webp",
+      "location": "US"
+    },
+    {
+      "id": "c9e1dbcf-688e-4a75-b676-7d14fd0aecd5",
+      "name": "Humpback whitefish",
+      "image": "/fish/US/Humpback-whitefish.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "0bc9e5cd-31c4-4373-9fbe-5438db16a54f",
+      "name": "Lake whitefish",
+      "image": "/fish/US/Lake-whitefish.webp",
+      "location": "US"
+    },
+    {
+      "id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+      "name": "Largemouth black bass",
+      "image": "/fish/US/Largemouth-black-bass.webp",
+      "location": "US"
+    },
+    {
+      "id": "f5f199b8-f404-4906-925f-ecf3756e85c2",
+      "name": "Longnose gar",
+      "image": "/fish/US/Longnose-gar.webp",
+      "location": "US"
+    },
+    {
+      "id": "120be832-900c-4e81-a2ff-25ab177a450a",
+      "name": "Longnose sucker",
+      "image": "/fish/US/Longnose-sucker.webp",
+      "location": "US"
+    },
+    {
+      "id": "b9184d74-f4bd-4361-a8cc-3d828f07d2aa",
+      "name": "Mountain whitefish",
+      "image": "/fish/US/Mountain-whitefish.webp",
+      "location": "US"
+    },
+    {
+      "id": "382614ad-604b-4dd0-a572-2ab6fd6e916e",
+      "name": "Mutton snapper",
+      "image": "/fish/US/Mutton-snapper.webp",
+      "location": "US"
+    },
+    {
+      "id": "7aad07f0-0dcd-40c3-a11a-68c090cd3ea0",
+      "name": "Permit",
+      "image": "/fish/US/Permit.webp",
+      "location": "US"
+    },
+    {
+      "id": "85a3c2c2-e62e-47e4-90c6-9abce7874f7a",
+      "name": "Pumpkinseed",
+      "image": "/fish/US/Pumpkinseed.webp",
+      "location": "US"
+    },
+    {
+      "id": "3b47d3d4-ace4-4fcd-a8cb-626e15a62de8",
+      "name": "Red drum",
+      "image": "/fish/US/Red-drum.webp",
+      "location": "US"
+    },
+    {
+      "id": "31e62272-0303-478f-a47f-700daa6eef28",
+      "name": "Red grouper",
+      "image": "/fish/US/Red-grouper.webp",
+      "location": "US"
+    },
+    {
+      "id": "97714df7-c676-4f16-b6a8-2a4e62909a95",
+      "name": "Redear sunfish",
+      "image": "/fish/US/Redear-sunfish.webp",
+      "location": "US"
+    },
+    {
+      "id": "582163f1-d6b1-4477-946e-a6ae62d9a0fd",
+      "name": "Round whitefish",
+      "image": "/fish/US/Round-whitefish.webp",
+      "location": "US"
+    },
+    {
+      "id": "ea07a7e7-14aa-4b22-911d-16de629d94e5",
+      "name": "Slimy sculpin",
+      "image": "/fish/US/Slimy-sculpin.webp",
+      "location": "US"
+    },
+    {
+      "id": "6812edd3-10aa-4831-b5b5-38bb288dc7b3",
+      "name": "Smallmouth bass",
+      "image": "/fish/US/Smallmouth-bass.webp",
+      "location": "US"
+    },
+    {
+      "id": "950793cc-5b2b-4c4a-807c-bf9705bcba3a",
+      "name": "Spot croaker",
+      "image": "/fish/US/Spot-croaker.webp",
+      "location": "US"
+    },
+    {
+      "id": "f254c910-8a9e-4746-a1c8-11f0434078e5",
+      "name": "Spotted weakfish",
+      "image": "/fish/US/Spotted-weakfish.webp",
+      "location": "US"
+    },
+    {
+      "id": "91bdbf20-8a92-4b4c-bdc8-e5e41459ac83",
+      "name": "Stenodus nelma",
+      "image": "/fish/US/Stenodus-nelma.webp",
+      "location": "US"
+    },
+    {
+      "id": "f8a2cadf-0a6e-4a78-8901-cc21a040fed5",
+      "name": "Striped bass",
+      "image": "/fish/US/Striped-bass.webp",
+      "location": "US"
+    },
+    {
+      "id": "0263224d-5720-4522-a3d4-c951eed2e8d3",
+      "name": "Summer flounder",
+      "image": "/fish/US/Summer-flounder.webp",
+      "location": "US"
+    },
+    {
+      "id": "e3e761bb-e318-4fd5-adfb-e74c8c736d4c",
+      "name": "Tarpon",
+      "image": "/fish/US/Tarpon.webp",
+      "location": "US"
+    },
+    {
+      "id": "9fe0023c-3165-4937-8ecf-9da08ea546ec",
+      "name": "Walleye",
+      "image": "/fish/US/Walleye.webp",
+      "location": "US"
+    },
+    {
+      "id": "2f48cb68-8253-468f-b7ae-07b4d0665c1b",
+      "name": "Warmouth",
+      "image": "/fish/US/Warmouth.webp",
+      "location": "US"
+    },
+    {
+      "id": "dce401f0-3be1-4d14-97e0-400a01bb0364",
+      "name": "White catfish",
+      "image": "/fish/US/White-catfish.webp",
+      "location": "US"
+    },
+    {
+      "id": "43cd3c4b-52b2-47ac-8fb4-c45e1792c162",
+      "name": "White crappie",
+      "image": "/fish/US/White-crappie.webp",
+      "location": "US"
+    },
+    {
+      "id": "f0f521b0-7fc2-4603-b39d-87da612d9689",
+      "name": "White perch",
+      "image": "/fish/US/White-perch.webp",
+      "location": "US"
+    },
+    {
+      "id": "130ccdd9-9ad7-424d-a939-d8a1ddb8ed08",
+      "name": "White sturgeon",
+      "image": "/fish/US/White-sturgeon.webp",
+      "location": "US"
+    },
+    {
+      "id": "ab612708-e14d-419c-81e0-b1ddfa25e58d",
+      "name": "Yellow bullhead",
+      "image": "/fish/US/Yellow-bullhead.webp",
+      "location": "US"
+    },
+    {
+      "id": "ca3b88ce-e288-4d75-b5ab-7975c143a96d",
+      "name": "Arctic grayling",
+      "image": "/fish/US/Arctic-grayling.webp",
+      "location": "US,CN"
+    },
+    {
+      "id": "11b2b16a-b3bc-45c1-9725-75858c8f7bdf",
+      "name": "Burbot",
+      "image": "/fish/US/Burbot.webp",
+      "location": "US,CN,RU"
+    },
+    {
+      "id": "36f38380-5f0d-4980-88bd-4eb4fbbfdce9",
+      "name": "Atlantic salmon",
+      "image": "/fish/US/Atlantic-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+      "name": "Bluefish",
+      "image": "/fish/US/Bluefish.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+      "name": "Chum salmon",
+      "image": "/fish/US/Chum-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "24db0667-76b2-4275-ac3e-086a0bf608a8",
+      "name": "Northern pike",
+      "image": "/fish/US/Northern-pike.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "f3942dfc-eef9-47c1-88d5-6a719bb5e023",
+      "name": "Pink salmon",
+      "image": "/fish/US/Pink-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+      "name": "Rainbow trout",
+      "image": "/fish/US/Rainbow-trout.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+      "name": "Sea trout",
+      "image": "/fish/US/Sea-trout.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "b5be3280-2ec6-4598-9d99-dc1b17e708ca",
+      "name": "Sockeye salmon",
+      "image": "/fish/US/Sockeye-salmon.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp",
+      "location": "US,CN,RU"
+    },
+    {
+      "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "name": "Flathead grey mullet",
+      "image": "/fish/US/Flathead-grey-mullet.webp",
+      "location": "US,CN,RU"
+    }
+  ]
+}

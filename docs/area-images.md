@@ -1,5 +1,63 @@
 # Area scene images
 
+## Canada content (2026-12-02)
+
+`public/area/CA/` uses the ten requested location names as directory names:
+Great Bear Lake, Great Slave Lake, Lake of the Woods, Lake Nipigon, Lake
+Simcoe, Campbell River, Skeena River, Fraser River, Miramichi River, and
+St. Lawrence River. Each scene uses `dawn.webp`, `day.webp`, `dusk.webp`,
+and `night.webp` at 1664 x 936 (16:9). These are generated photorealistic
+interpretations; the day image is the fixed-camera reference for the other
+three phases. The casting rectangle is x=15-85%, y=55-80%, keeping the
+opposite bank outside the casting region even in the narrower river scenes.
+
+The representative allocation in `output/ca/species-distribution.json`
+contains 110 memberships and 46 distinct species: 15 vault promotions and
+31 existing shared species. This is a game roster rather than an exhaustive
+fauna inventory. Encounter weights are gameplay choices, not measured
+abundance. Northern lakes use cold-water assemblages, Pacific salmonids
+are restricted to western rivers, and Atlantic salmon/striped bass to
+Miramichi. St. Lawrence represents the freshwater Thousand Islands reach.
+Coordinates are representative viewpoints rather than surveyed access points.
+
+Promotions preserve original UUIDs and all gameplay fields. Their 15 new
+transparent portraits use `public/fish/CA/<hyphenated-name>.webp`, with
+matching `species.image` paths. Shared species retain canonical portraits
+and gain a CA location tag. Area timezones follow local civil time; depth
+tools, survival mode, and depth settings retain table defaults.
+
+The transaction is `scripts/supabase/seed-ca-content.sql`, targeting verified
+project `qxgiisntmkiehpptjsud`. Original promotion and shared records are
+backed up under `output/ca/`. Run `node output/ca/validate-sql.mjs` to check
+the actual seed twice, including source-field preservation, memberships,
+and idempotency. `node output/ca/verify-assets.mjs` checks decoded WebP
+dimensions, fish alpha, night/day luminance, and produces contact sheets.
+The importer preserves generated source PNGs and refuses overwrites.
+
+Remote status: applied and verified on 2026-12-02 in a single transaction.
+Verification confirmed ten available areas, 15 promotions with image paths,
+zero remaining selected vault records, 31 shared species with their original
+portraits and fields preserved, and 110 memberships. Full record comparisons
+passed with `node output/ca/verify-remote.mjs`. All 55 new WebP files and
+31 canonical shared paths validated; `npm.cmd run build` passed. Image
+generation used the built-in tool; prompts are in `output/ca/prompts.json`
+and source/destination provenance in `output/ca/images.json`.
+
+Distribution references:
+
+- [Great Bear Lake cisco diversity, DFO](https://nwtdiscoveryportal.enr.gov.nt.ca/geoportaldocuments/Howland%20et%20al.%202013%20CSAS%20Res%20Doc%202013-106%20GBL%20Cisco%20Diversity.pdf)
+- [Great Slave Lake fish surveys, DFO](https://nwtdiscoveryportal.enr.gov.nt.ca/geoportaldocuments/DFO%20Technical%20Report_GSL-CIMP.pdf)
+- [Goldeye distribution, Northwest Territories](https://www.gov.nt.ca/species-search/hiodon-alosoides)
+- [Lake of the Woods fisheries, Minnesota DNR](https://www.dnr.state.mn.us/lakeofthewoods/index.html)
+- [Lake Nipigon fisheries plan, Ontario](https://ero.ontario.ca/notice/019-2366)
+- [Lake Simcoe monitoring report](https://lsrca.on.ca/wp-content/uploads/2023/07/moecc-lake-simcoe-monitoring-opt.pdf)
+- [Campbell River fish inventory, British Columbia](https://a100.gov.bc.ca/pub/acat/public/viewReport.do?reportId=14767)
+- [Skeena River salmonid study, UC Davis](https://cwseducation.ucdavis.edu/class/26/ecology-and-geomorphology-streams-skeena-river-study-salmonid-aquatic-invertebrate-habitat)
+- [Fraser sturgeon and river salmon fisheries, DFO](https://www.pac.dfo-mpo.gc.ca/analyses-econom-analysis/fisheries-peches/rec/fresh-douce-2024-eng.html)
+- [Miramichi striped bass and salmon, DFO](https://www.glf.dfo-mpo.gc.ca/en/frequently-asked-questions-faq-about-striped-bass)
+- [Miramichi estuary fish sampling](https://www.facetsjournal.com/doi/10.1139/facets-2025-0012)
+- [St. Lawrence fish distribution, NOAA](https://www.fisheries.noaa.gov/inport/item/64956/full-list)
+
 `public/area/` stores WebP scenes (`dawn.webp`, `day.webp`, `dusk.webp`,
 `night.webp`, and available weather variants). Keep scene directory names
 unchanged when replacing images; `scene_path` identifies the directory.

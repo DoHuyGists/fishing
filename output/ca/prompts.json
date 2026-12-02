@@ -1,0 +1,74 @@
+{
+  "mode": "Built-in image_gen; one call per image; PNG sources converted to WebP using browser canvas.",
+  "sceneDayTemplate": "Use case: photorealistic-natural. ONE full-bleed 16:9 realistic photograph fishing game background of {name}, Canada, {scene}. Daylight, late summer or early autumn. Camera standing at bank eye level looking out across water. Shore only bottom 8%, horizon upper third; central rectangle x15-85% y45-80% entirely unobstructed water for casting. Realistic ripples, natural texture, atmospheric distance. No people, equipment, boats, text, watermark or collage. Ideally 1664x936. Fixed camera reference for subsequent time variants.",
+  "sceneDescriptions": [
+    [
+      "Great Slave Lake",
+      "a sheltered rocky Canadian Shield shore near the East Arm, dark spruce on side margins, broad deep blue water, distant low granite islands"
+    ],
+    [
+      "Lake of the Woods",
+      "a low granite shoreline with red pine framing the left edge, maze of distant pine-covered Canadian Shield islands, calm green-blue open lake"
+    ],
+    [
+      "Lake Nipigon",
+      "a rugged basalt shoreline in northern Ontario, dark boreal spruce, distant flat-topped diabase cliffs, cold clear blue open lake"
+    ],
+    [
+      "Lake Simcoe",
+      "a low pebble shoreline in southern Ontario, a few reeds only at right edge, distant low leafy shoreline, broad calm blue lake"
+    ],
+    [
+      "Campbell River",
+      "a gravel bank on Vancouver Island facing a broad clear emerald river pool, towering Douglas fir and cedar on distant bank, wooded low hills, subtle current"
+    ],
+    [
+      "Skeena River",
+      "a gravel bar near Terrace British Columbia facing a wide turquoise-grey river, forested mountains and distant snowy peaks, open flowing water"
+    ],
+    [
+      "Fraser River",
+      "a low stony shore in lower Fraser Valley British Columbia facing a wide silt-brown river, distant Coast Mountains, cottonwood trees along opposite bank"
+    ],
+    [
+      "Miramichi River",
+      "a gravel shore on New Brunswick's lower freshwater Miramichi River, broad tea-colored clear river pool, mixed maple birch and conifer forest, early autumn touches"
+    ],
+    [
+      "St. Lawrence River",
+      "a low granite shore in the Thousand Islands reach of Ontario, immense blue river with distant small wooded granite islands, leafy trees framing far left"
+    ]
+  ],
+  "greatBearDayPrompt": "Use case: photorealistic-natural. Create ONE 16:9 landscape fishing game background, Great Bear Lake, Northwest Territories, Canada. Daylight in late summer. Fixed eye-level camera standing on a low rocky shore facing the vast clear cold blue lake. Weathered pale stones only along bottom 8%, sparse dwarf spruce and low tundra on side margins, low distant hills, immense open water occupying central x15-85% y45-80%, horizon upper third. Realistic natural photograph, fine water ripples and reflections, crisp detailed landscape, no people, no fishing equipment, no boats, no text or watermark. Output a single full-bleed image, ideally 1664x936. This camera geometry will serve as reference for dawn dusk and night variants.",
+  "sceneVariantTemplate": "Use case: lighting-weather. Edit this reference photograph of {name}, Canada into {lighting}. Keep the exact same camera position, lens, crop, mountains, trees, islands, shoreline, rocks, vegetation and central open water layout. Change only illumination, sky and corresponding reflections. ONE full-bleed 16:9 photorealistic fishing game background. No text, people, fishing equipment or boats.",
+  "lighting": {
+    "dawn": "dawn, cool morning with a soft pink sunrise glow near horizon and faint low mist",
+    "dusk": "dusk, a warm amber and rose sunset with fading blue sky",
+    "night": "night, genuinely dark navy sky with sparse stars, subtle dim moonlight on water, naturally dark shadows but readable shoreline"
+  },
+  "greatBearVariantTemplate": "Use case: lighting-weather. Edit this Great Bear Lake reference photograph into {lighting}. Preserve exact camera position, crop, rocks, trees, hills, shoreline and central open water geometry. Change only illumination, sky colors and corresponding reflections. ONE 16:9 full-bleed realistic photograph, no text, people or equipment.",
+  "greatBearLighting": {
+    "dawn": "dawn, soft pink sunrise light and low mist",
+    "dusk": "dusk, warm orange sunset fading into blue sky",
+    "night": "night, dark navy sky with a few stars, dim moonlight on lake, realistically dark yet readable"
+  },
+  "fishTemplate": "Use case: photorealistic-natural. Asset: transparent fish portrait for fishing game. ONE anatomically accurate {name}: {details}. Full body strict side profile, head pointing LEFT, tail RIGHT, centered horizontally, entire tail and all fins visible with 5% clear margin, occupies 88% canvas width. Realistic natural specimen photograph with sharp scales and fins, neutral studio illumination, horizontal relaxed pose. Match the reference Carp.webp layout concept: isolated single fish only. GENUINELY TRANSPARENT alpha background, no water, floor, shadows, labels, text, border or checkerboard pattern. Landscape 16:9 canvas.",
+  "fishDetails": {
+    "Spottail shiner": "slender silver minnow, small mouth, dark distinct black spot at base of forked tail, olive back",
+    "Lake sturgeon": "Acipenser fulvescens, elongated grey-brown armored body, five rows of bony scutes, pointed snout, four barbels, heterocercal tail",
+    "Mooneye": "Hiodon tergisus, deep compressed bright silver body, very large silvery eye, forked tail, single small dorsal fin",
+    "Cisco": "Coregonus artedi, slim silver salmonid, blue-grey back, small head and mouth, forked tail, small adipose fin",
+    "American eel": "Anguilla rostrata, long snake-like olive-brown body, pale belly, continuous dorsal and caudal and anal fin, small pectoral fins",
+    "Bull trout": "Salvelinus confluentus, olive grey back with small pale yellow and pink spots, no black spots, pale belly, white leading edges on lower fins",
+    "Sauger": "Sander canadensis, elongate olive-gold perch with dark saddle blotches, two separate dorsal fins, rows of black spots on spiny dorsal, large eye",
+    "Shorthead redhorse": "Moxostoma macrolepidotum, bronze large scales, small head with downturned sucker mouth, red-orange lower and tail fins",
+    "Rainbow smelt": "Osmerus mordax, slender translucent silver body, iridescent lateral stripe, pointed head and toothed mouth, adipose fin",
+    "Brook trout": "Salvelinus fontinalis, olive body with cream vermiculated back, red spots with blue halos on flanks, orange belly and white-leading black-bordered lower fins",
+    "Muskellunge": "Esox masquinongy, long olive brown torpedo body, dark vertical bars on light flanks, broad duckbill snout, dorsal and anal fins set far back",
+    "White sucker": "Catostomus commersonii, elongated bronze-grey scaled body, white belly, fleshy downturned sucker mouth, grey fins",
+    "Goldeye": "Hiodon alosoides, compressed silver body with bronze back, conspicuous golden iris, deeply forked tail, dorsal fin starts behind pelvic fin",
+    "Emerald shiner": "Notropis atherinoides, small slim minnow with emerald green dorsal sheen and bright silver stripe, translucent fins, forked tail",
+    "Silver redhorse": "Moxostoma anisurum, robust silvery large scaled sucker fish, arched back, downturned fleshy mouth, tall mildly falcate dorsal, grey-orange tail"
+  },
+  "note": "All phase edits use the corresponding generated day PNG as their sole image reference. The final casting boundary was moved to y55-80% after inspecting the day scenes."
+}
