@@ -1,0 +1,492 @@
+{
+  "mode": "built-in image_gen",
+  "transparent_background": true,
+  "size": [
+    768,
+    768
+  ],
+  "classification": "body",
+  "isDisabled": false,
+  "jobs": [
+    {
+      "category": "head",
+      "slug": "neck-flap-hat",
+      "name": "Mũ chống nắng che gáy",
+      "price": 50000,
+      "icon": "👒",
+      "information": "Mũ chống nắng che gáy, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "morale": 15,
+          "vitality": 10
+        }
+      },
+      "image": "/items/head/neck-flap-hat.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Khaki nylon sun hat with wide soft brim and long neck flap. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "head",
+      "slug": "rain-sou-wester",
+      "name": "Mũ đi mưa vành sau dài",
+      "price": 50000,
+      "icon": "👒",
+      "information": "Mũ đi mưa vành sau dài, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "morale": 15,
+          "vitality": 10
+        }
+      },
+      "image": "/items/head/rain-sou-wester.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Yellow waterproof fisherman sou'wester rain hat, broad rear brim. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "head",
+      "slug": "mesh-bug-hat",
+      "name": "Mũ lưới chống côn trùng",
+      "price": 50000,
+      "icon": "👒",
+      "information": "Mũ lưới chống côn trùng, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "morale": 15,
+          "vitality": 10
+        }
+      },
+      "image": "/items/head/mesh-bug-hat.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Olive bucket hat with fine black mosquito mesh veil hanging below brim, no head inside. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "head",
+      "slug": "neoprene-hood",
+      "name": "Mũ trùm neoprene",
+      "price": 50000,
+      "icon": "👒",
+      "information": "Mũ trùm neoprene, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "morale": 15,
+          "vitality": 10
+        }
+      },
+      "image": "/items/head/neoprene-hood.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Black charcoal neoprene fishing hood with empty face opening and short shoulder bib. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "head",
+      "slug": "straw-conical",
+      "name": "Nón lá đi câu",
+      "price": 50000,
+      "icon": "👒",
+      "information": "Nón lá đi câu, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "morale": 15,
+          "vitality": 10
+        }
+      },
+      "image": "/items/head/straw-conical.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Vietnamese conical palm leaf hat, woven natural straw, thin chin cord, three quarter view. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "torso",
+      "slug": "fishing-pocket-vest",
+      "name": "Áo ghi lê nhiều túi",
+      "price": 80000,
+      "icon": "🦺",
+      "information": "Áo ghi lê nhiều túi, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 10,
+          "vitality": 40
+        }
+      },
+      "image": "/items/torso/fishing-pocket-vest.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Olive canvas fly fishing vest with numerous box pockets and zip front. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "torso",
+      "slug": "waterproof-shell",
+      "name": "Áo khoác chống mưa",
+      "price": 80000,
+      "icon": "🦺",
+      "information": "Áo khoác chống mưa, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 10,
+          "vitality": 40
+        }
+      },
+      "image": "/items/torso/waterproof-shell.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Teal waterproof hooded shell jacket, sealed seams, long sleeves slightly spread. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "torso",
+      "slug": "sun-hoodie",
+      "name": "Áo chống nắng có mũ",
+      "price": 80000,
+      "icon": "🦺",
+      "information": "Áo chống nắng có mũ, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 10,
+          "vitality": 40
+        }
+      },
+      "image": "/items/torso/sun-hoodie.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Pale blue lightweight long sleeve hooded sun fishing shirt, no zipper. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "torso",
+      "slug": "flannel-shirt",
+      "name": "Áo sơ mi dạ kẻ",
+      "price": 80000,
+      "icon": "🦺",
+      "information": "Áo sơ mi dạ kẻ, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 10,
+          "vitality": 40
+        }
+      },
+      "image": "/items/torso/flannel-shirt.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Red and black plaid flannel button shirt, long sleeves and two chest pockets. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "torso",
+      "slug": "fleece-pullover",
+      "name": "Áo nỉ chui đầu",
+      "price": 80000,
+      "icon": "🦺",
+      "information": "Áo nỉ chui đầu, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 10,
+          "vitality": 40
+        }
+      },
+      "image": "/items/torso/fleece-pullover.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Sand beige textured fleece half zip pullover, standing collar, long sleeves. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "legs",
+      "slug": "rain-overtrousers",
+      "name": "Quần phủ chống mưa",
+      "price": 60000,
+      "icon": "👖",
+      "information": "Quần phủ chống mưa, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 25,
+          "vitality": 15
+        }
+      },
+      "image": "/items/legs/rain-overtrousers.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Navy waterproof rain overtrousers with elastic waist and ankle snaps, two full legs. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "legs",
+      "slug": "convertible-trousers",
+      "name": "Quần tháo ống",
+      "price": 60000,
+      "icon": "👖",
+      "information": "Quần tháo ống, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 25,
+          "vitality": 15
+        }
+      },
+      "image": "/items/legs/convertible-trousers.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Sand nylon convertible hiking trousers, clearly visible zipper ring around both knees, full length assembled. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "legs",
+      "slug": "neoprene-trousers",
+      "name": "Quần neoprene",
+      "price": 60000,
+      "icon": "👖",
+      "information": "Quần neoprene, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 25,
+          "vitality": 15
+        }
+      },
+      "image": "/items/legs/neoprene-trousers.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Black neoprene fishing trousers, gray reinforced knee pads, full length, no boots attached. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "legs",
+      "slug": "bib-overtrousers",
+      "name": "Quần yếm chống nước",
+      "price": 60000,
+      "icon": "👖",
+      "information": "Quần yếm chống nước, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 25,
+          "vitality": 15
+        }
+      },
+      "image": "/items/legs/bib-overtrousers.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Orange waterproof fishing bib trousers with black shoulder suspenders, full length without boots. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "legs",
+      "slug": "knee-breeches",
+      "name": "Quần lửng qua gối",
+      "price": 60000,
+      "icon": "👖",
+      "information": "Quần lửng qua gối, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 25,
+          "vitality": 15
+        }
+      },
+      "image": "/items/legs/knee-breeches.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Olive lightweight fishing three quarter breeches, below knee cuffs, simple slit pockets, no cargo pockets. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "feet",
+      "slug": "rubber-wellingtons",
+      "name": "Ủng cao su đi mưa",
+      "price": 65000,
+      "icon": "🥾",
+      "information": "Ủng cao su đi mưa, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 30,
+          "morale": 10
+        }
+      },
+      "image": "/items/feet/rubber-wellingtons.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Pair of forest green knee high rubber wellington boots with tan soles. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "feet",
+      "slug": "felt-wading-boots",
+      "name": "Giày lội suối đế nỉ",
+      "price": 65000,
+      "icon": "🥾",
+      "information": "Giày lội suối đế nỉ, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 30,
+          "morale": 10
+        }
+      },
+      "image": "/items/feet/felt-wading-boots.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Pair of gray ankle high lace up wading boots with thick pale felt soles, mesh panels. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "feet",
+      "slug": "deck-boots",
+      "name": "Ủng ngắn đi thuyền",
+      "price": 65000,
+      "icon": "🥾",
+      "information": "Ủng ngắn đi thuyền, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 30,
+          "morale": 10
+        }
+      },
+      "image": "/items/feet/deck-boots.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Pair of white ankle rubber deck boots with navy elastic side panels and non marking soles. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "feet",
+      "slug": "water-sandals",
+      "name": "Dép rọ lội nước",
+      "price": 65000,
+      "icon": "🥾",
+      "information": "Dép rọ lội nước, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 30,
+          "morale": 10
+        }
+      },
+      "image": "/items/feet/water-sandals.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Pair of brown closed toe water sandals with open strap sides, grippy rubber soles. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "feet",
+      "slug": "neoprene-water-shoes",
+      "name": "Giày nước neoprene",
+      "price": 65000,
+      "icon": "🥾",
+      "information": "Giày nước neoprene, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 30,
+          "morale": 10
+        }
+      },
+      "image": "/items/feet/neoprene-water-shoes.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Pair of blue low slip on neoprene water shoes, flexible black rubber soles. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "hands",
+      "slug": "rubber-gauntlets",
+      "name": "Găng cao su dài tay",
+      "price": 35000,
+      "icon": "🧤",
+      "information": "Găng cao su dài tay, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 15,
+          "vitality": 10
+        }
+      },
+      "image": "/items/hands/rubber-gauntlets.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Pair of bright yellow full finger waterproof rubber gauntlet gloves, long cuffs. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "hands",
+      "slug": "neoprene-gloves",
+      "name": "Găng neoprene đi câu",
+      "price": 35000,
+      "icon": "🧤",
+      "information": "Găng neoprene đi câu, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 15,
+          "vitality": 10
+        }
+      },
+      "image": "/items/hands/neoprene-gloves.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Pair of dark teal full finger neoprene fishing gloves with textured black palms. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "hands",
+      "slug": "sun-sleeve-gloves",
+      "name": "Găng chống nắng liền ống tay",
+      "price": 35000,
+      "icon": "🧤",
+      "information": "Găng chống nắng liền ống tay, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 15,
+          "vitality": 10
+        }
+      },
+      "image": "/items/hands/sun-sleeve-gloves.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Pair of light gray sun protection full finger gloves integrated with long fabric forearm sleeves. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "hands",
+      "slug": "casting-finger-guard",
+      "name": "Bao ngón tay ném cần",
+      "price": 35000,
+      "icon": "🧤",
+      "information": "Bao ngón tay ném cần, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 15,
+          "vitality": 10
+        }
+      },
+      "image": "/items/hands/casting-finger-guard.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Single brown leather surf casting index finger guard connected by a narrow leather strap to wrist cuff, not a full glove. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "hands",
+      "slug": "mesh-grip-gloves",
+      "name": "Găng lưới phủ cao su",
+      "price": 35000,
+      "icon": "🧤",
+      "information": "Găng lưới phủ cao su, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 15,
+          "vitality": 10
+        }
+      },
+      "image": "/items/hands/mesh-grip-gloves.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Pair of orange breathable knitted mesh full finger gloves with black rubber coated palms, short cuffs. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "accessory",
+      "slug": "insulated-flask",
+      "name": "Bình giữ nhiệt",
+      "price": 45000,
+      "icon": "🎒",
+      "information": "Bình giữ nhiệt, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "hydration": 50,
+          "morale": 10
+        }
+      },
+      "image": "/items/accessory/insulated-flask.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Single brushed stainless steel insulated flask with dark green screw cap and carry loop. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "accessory",
+      "slug": "hydration-pack",
+      "name": "Túi nước đeo lưng",
+      "price": 65000,
+      "icon": "🎒",
+      "information": "Túi nước đeo lưng, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "hydration": 50,
+          "energy": 10
+        }
+      },
+      "image": "/items/accessory/hydration-pack.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Compact blue hydration backpack with one drinking hose over shoulder strap, no person. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "accessory",
+      "slug": "lunch-tin",
+      "name": "Hộp cơm dã ngoại",
+      "price": 45000,
+      "icon": "🎒",
+      "information": "Hộp cơm dã ngoại, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "nutrition": 50,
+          "morale": 10
+        }
+      },
+      "image": "/items/accessory/lunch-tin.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Closed rectangular stainless steel camping lunch tin with olive carry handle and two side latches. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "accessory",
+      "slug": "fishing-waist-pack",
+      "name": "Túi đeo hông câu cá",
+      "price": 60000,
+      "icon": "🎒",
+      "information": "Túi đeo hông câu cá, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "energy": 20,
+          "morale": 10
+        }
+      },
+      "image": "/items/accessory/fishing-waist-pack.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Olive fishing waist pack with broad adjustable belt, two zipped compartments, no accessories hanging. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    },
+    {
+      "category": "accessory",
+      "slug": "waterproof-drybag",
+      "name": "Túi khô chống nước",
+      "price": 55000,
+      "icon": "🎒",
+      "information": "Túi khô chống nước, phù hợp mang theo trong những chuyến câu ngoài trời.",
+      "data": {
+        "health_bonuses": {
+          "vitality": 15,
+          "morale": 10
+        }
+      },
+      "image": "/items/accessory/waterproof-drybag.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory cutout. Subject: Orange roll top waterproof dry bag with buckled black top and simple shoulder strap. Realistic premium product catalog photography, crisp fabric or material detail, soft even studio lighting. Entire item centered and isolated on genuinely transparent background with generous margin on all sides, square composition. Front view for clothing, three quarter product view for headwear, footwear and bags. For pairs show exactly two matching items side by side. Empty clothing with natural volume; no human, body parts, mannequin, stand, hanger, scenery, floor, cast shadow, text, logo, watermark, frame or additional objects. Keep the complete silhouette inside the frame."
+    }
+  ]
+}
