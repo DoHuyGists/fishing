@@ -1,0 +1,216 @@
+{
+  "mode": "built-in image_gen",
+  "transparent_background": true,
+  "size": [
+    768,
+    768
+  ],
+  "classification": "reward",
+  "isDisabled": true,
+  "storage_type": "unique",
+  "quantity": 1,
+  "rpc": null,
+  "data": null,
+  "jobs": [
+    {
+      "slug": "ribbon-gift-box",
+      "name": "Hộp quà thắt nơ",
+      "category": "selection",
+      "subject": "a closed square ruby red gift box wrapped with ivory satin ribbon and a large bow",
+      "price": 25000,
+      "image": "/items/reward/ribbon-gift-box.webp",
+      "information": "Hộp quà thắt nơ, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a closed square ruby red gift box wrapped with ivory satin ribbon and a large bow. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "round-gift-box",
+      "name": "Hộp quà tròn",
+      "category": "selection",
+      "subject": "a closed round navy blue hatbox gift container with a gold ribbon around it",
+      "price": 25000,
+      "image": "/items/reward/round-gift-box.webp",
+      "information": "Hộp quà tròn, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a closed round navy blue hatbox gift container with a gold ribbon around it. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "hexagonal-gift-box",
+      "name": "Hộp quà lục giác",
+      "category": "selection",
+      "subject": "a closed emerald green hexagonal gift box with a fitted gold-edged lid",
+      "price": 30000,
+      "image": "/items/reward/hexagonal-gift-box.webp",
+      "information": "Hộp quà lục giác, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a closed emerald green hexagonal gift box with a fitted gold-edged lid. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "wicker-gift-basket",
+      "name": "Giỏ quà đan",
+      "category": "selection",
+      "subject": "an empty oval honey wicker gift basket with one tall arch handle and a teal ribbon tied on its side",
+      "price": 20000,
+      "image": "/items/reward/wicker-gift-basket.webp",
+      "information": "Giỏ quà đan, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: an empty oval honey wicker gift basket with one tall arch handle and a teal ribbon tied on its side. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "velvet-reward-pouch",
+      "name": "Túi thưởng nhung",
+      "category": "selection",
+      "subject": "a full closed burgundy velvet drawstring reward pouch cinched with braided gold cord and tassels",
+      "price": 15000,
+      "image": "/items/reward/velvet-reward-pouch.webp",
+      "information": "Túi thưởng nhung, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a full closed burgundy velvet drawstring reward pouch cinched with braided gold cord and tassels. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "leather-coin-purse",
+      "name": "Túi thưởng da",
+      "category": "selection",
+      "subject": "a closed caramel leather coin purse with antique brass kiss-lock clasp and stitched seams",
+      "price": 18000,
+      "image": "/items/reward/leather-coin-purse.webp",
+      "information": "Túi thưởng da, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a closed caramel leather coin purse with antique brass kiss-lock clasp and stitched seams. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "pearl-casket",
+      "name": "Hộp thưởng khảm trai",
+      "category": "selection",
+      "subject": "a small closed rectangular mother-of-pearl inlaid jewelry casket with silver frame and tiny front latch",
+      "price": 40000,
+      "image": "/items/reward/pearl-casket.webp",
+      "information": "Hộp thưởng khảm trai, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a small closed rectangular mother-of-pearl inlaid jewelry casket with silver frame and tiny front latch. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "bamboo-reward-tube",
+      "name": "Ống thưởng tre",
+      "category": "selection",
+      "subject": "a short sealed bamboo cylindrical reward container with fitted bamboo lid and natural hemp cord loop, upright",
+      "price": 15000,
+      "image": "/items/reward/bamboo-reward-tube.webp",
+      "information": "Ống thưởng tre, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a short sealed bamboo cylindrical reward container with fitted bamboo lid and natural hemp cord loop, upright. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "sealed-reward-crate",
+      "name": "Thùng thưởng niêm phong",
+      "category": "selection",
+      "subject": "a small sealed square pine shipping crate with diagonal slats, rope handle, and plain red wax seal without markings",
+      "price": 20000,
+      "image": "/items/reward/sealed-reward-crate.webp",
+      "information": "Thùng thưởng niêm phong, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a small sealed square pine shipping crate with diagonal slats, rope handle, and plain red wax seal without markings. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "metal-reward-case",
+      "name": "Vali thưởng kim loại",
+      "category": "selection",
+      "subject": "a closed compact brushed aluminum reward briefcase with black corners, top handle and two metal latches",
+      "price": 35000,
+      "image": "/items/reward/metal-reward-case.webp",
+      "information": "Vali thưởng kim loại, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a closed compact brushed aluminum reward briefcase with black corners, top handle and two metal latches. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "lacquer-reward-box",
+      "name": "Hộp thưởng sơn mài",
+      "category": "selection",
+      "subject": "a closed low rectangular black lacquer gift box with delicate gold fish motif on its lid and rounded corners",
+      "price": 35000,
+      "image": "/items/reward/lacquer-reward-box.webp",
+      "information": "Hộp thưởng sơn mài, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a closed low rectangular black lacquer gift box with delicate gold fish motif on its lid and rounded corners. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "shell-reward-case",
+      "name": "Hộp thưởng vỏ sò",
+      "category": "selection",
+      "subject": "a closed large scallop-shell-shaped ivory jewelry gift case with a gold hinge and blue pearl-like front clasp",
+      "price": 40000,
+      "image": "/items/reward/shell-reward-case.webp",
+      "information": "Hộp thưởng vỏ sò, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a closed large scallop-shell-shaped ivory jewelry gift case with a gold hinge and blue pearl-like front clasp. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "gold-fish-trophy",
+      "name": "Cúp cá vàng",
+      "category": "trophy",
+      "subject": "a polished gold leaping fish trophy on a tall narrow dark stone pedestal, no inscription or plate",
+      "price": 100000,
+      "image": "/items/reward/gold-fish-trophy.webp",
+      "information": "Cúp cá vàng, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a polished gold leaping fish trophy on a tall narrow dark stone pedestal, no inscription or plate. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "silver-cup-trophy",
+      "name": "Cúp bạc hai quai",
+      "category": "trophy",
+      "subject": "a polished silver two-handled trophy cup on a square black marble plinth, no engraving or plate",
+      "price": 75000,
+      "image": "/items/reward/silver-cup-trophy.webp",
+      "information": "Cúp bạc hai quai, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a polished silver two-handled trophy cup on a square black marble plinth, no engraving or plate. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "bronze-angler-trophy",
+      "name": "Cúp người câu cá đồng",
+      "category": "trophy",
+      "subject": "a cast bronze statuette of a standing angler holding a fishing rod, on a circular dark wooden base, no inscription",
+      "price": 50000,
+      "image": "/items/reward/bronze-angler-trophy.webp",
+      "information": "Cúp người câu cá đồng, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a cast bronze statuette of a standing angler holding a fishing rod, on a circular dark wooden base, no inscription. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "crystal-wave-trophy",
+      "name": "Cúp pha lê sóng biển",
+      "category": "trophy",
+      "subject": "a translucent pale turquoise crystal trophy shaped like a curling ocean wave on a clear rectangular glass base, no writing",
+      "price": 90000,
+      "image": "/items/reward/crystal-wave-trophy.webp",
+      "information": "Cúp pha lê sóng biển, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a translucent pale turquoise crystal trophy shaped like a curling ocean wave on a clear rectangular glass base, no writing. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "gold-fish-medal",
+      "name": "Huy chương cá vàng",
+      "category": "medal",
+      "subject": "a single round gold medal embossed with a fish and laurel branches, hanging from a folded red satin neck ribbon, no letters or numbers",
+      "price": 30000,
+      "image": "/items/reward/gold-fish-medal.webp",
+      "information": "Huy chương cá vàng, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a single round gold medal embossed with a fish and laurel branches, hanging from a folded red satin neck ribbon, no letters or numbers. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "silver-anchor-medal",
+      "name": "Huy chương neo bạc",
+      "category": "medal",
+      "subject": "a single round silver medal embossed with an anchor and rope border, hanging from a folded blue satin neck ribbon, no letters or numbers",
+      "price": 22000,
+      "image": "/items/reward/silver-anchor-medal.webp",
+      "information": "Huy chương neo bạc, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a single round silver medal embossed with an anchor and rope border, hanging from a folded blue satin neck ribbon, no letters or numbers. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "bronze-wave-medal",
+      "name": "Huy chương sóng đồng",
+      "category": "medal",
+      "subject": "a single bronze hexagonal medal embossed with three ocean waves, hanging from a folded forest green neck ribbon, no letters or numbers",
+      "price": 15000,
+      "image": "/items/reward/bronze-wave-medal.webp",
+      "information": "Huy chương sóng đồng, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a single bronze hexagonal medal embossed with three ocean waves, hanging from a folded forest green neck ribbon, no letters or numbers. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    },
+    {
+      "slug": "enamel-angler-badge",
+      "name": "Huy hiệu cần thủ",
+      "category": "medal",
+      "subject": "a single shield-shaped navy enamel and gold metal award badge with a raised crossed fishing rods and fish emblem, no text, no ribbon",
+      "price": 12000,
+      "image": "/items/reward/enamel-angler-badge.webp",
+      "information": "Huy hiệu cần thủ, vật phẩm phần thưởng sưu tầm trong trò chơi.",
+      "prompt": "Use case: product-mockup. Create one premium fishing-game inventory reward asset: a single shield-shaped navy enamel and gold metal award badge with a raised crossed fishing rods and fish emblem, no text, no ribbon. Realistic finely detailed 3D catalog cutout with believable materials and restrained highlights, three-quarter front view, whole object visible centered in a square composition with generous transparent margins. Match the polished realistic treasure-chest inventory aesthetic. Exactly one reward object, no contents spilling out. Genuine transparent alpha background, no scenery, no floor, no cast shadow outside object, no text, letters, numbers, logo, watermark, frame or checkerboard."
+    }
+  ]
+}
