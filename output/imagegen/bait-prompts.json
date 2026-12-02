@@ -1,0 +1,186 @@
+{
+  "mode": "built-in image_gen",
+  "transparent_background": true,
+  "jobs": [
+    {
+      "slug": "maggots",
+      "name": "Mồi dòi trắng",
+      "price": 900,
+      "fishType": "fresh_water",
+      "information": "Dòi trắng mềm, dùng làm mồi tự nhiên cho cá nước ngọt.",
+      "path": "public/items/bait/maggots.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: three plump ivory fishing maggots with segmented bodies, naturally grouped. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "mealworm",
+      "name": "Mồi sâu gạo",
+      "price": 1000,
+      "fishType": "fresh_water",
+      "information": "Sâu gạo vàng có thân đốt, dùng câu cá nước ngọt.",
+      "path": "public/items/bait/mealworm.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: one golden amber mealworm larva gently curved with tiny legs and brown head. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "bloodworms",
+      "name": "Mồi trùn huyết",
+      "price": 1200,
+      "fishType": "fresh_water",
+      "information": "Trùn huyết đỏ nhỏ, phù hợp làm mồi ở ao hồ nước ngọt.",
+      "path": "public/items/bait/bloodworms.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: a small loose cluster of three thin vivid dark red bloodworms, elegant curves. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "ragworm",
+      "name": "Mồi giun biển",
+      "price": 1800,
+      "fishType": "salt_water",
+      "information": "Giun biển có lông tơ hai bên thân, dùng làm mồi câu biển.",
+      "path": "public/items/bait/ragworm.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: one reddish brown marine ragworm curled in a broad C, paired bristles visible along its segmented body. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "leech",
+      "name": "Mồi đỉa",
+      "price": 1500,
+      "fishType": "fresh_water",
+      "information": "Đỉa nước ngọt thân mềm, dùng làm mồi tự nhiên.",
+      "path": "public/items/bait/leech.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: one glossy dark olive brown freshwater leech in a broad curved pose, both suckers visible. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "silkworm-pupae",
+      "name": "Mồi nhộng tằm",
+      "price": 1400,
+      "fishType": "fresh_water",
+      "information": "Nhộng tằm màu vàng nâu, dùng làm mồi câu nước ngọt.",
+      "path": "public/items/bait/silkworm-pupae.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: three golden brown silkworm pupae with smooth segmented oval shells. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "ant-eggs",
+      "name": "Mồi trứng kiến",
+      "price": 1300,
+      "fishType": "fresh_water",
+      "information": "Trứng kiến trắng ngà, dùng làm mồi tự nhiên ở ao hồ.",
+      "path": "public/items/bait/ant-eggs.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: a compact small pile of plump ivory ant eggs and pupae, detailed rice-like ovals, no ants. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "freshwater-snail",
+      "name": "Mồi ốc nước ngọt",
+      "price": 1600,
+      "fishType": "fresh_water",
+      "information": "Ốc nước ngọt vỏ xoắn, dùng làm mồi câu cá ăn đáy.",
+      "path": "public/items/bait/freshwater-snail.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: one small freshwater snail with spiral olive brown shell and soft beige foot partly extended, three quarter view. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "mussel",
+      "name": "Mồi thịt vẹm",
+      "price": 1900,
+      "fishType": "salt_water",
+      "information": "Thịt vẹm mềm màu cam, dùng làm mồi câu biển.",
+      "path": "public/items/bait/mussel.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: one opened blue-black mussel shell showing plump orange flesh with a separate morsel beside it. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "clam",
+      "name": "Mồi nghêu",
+      "price": 1700,
+      "fishType": "salt_water",
+      "information": "Thịt nghêu trong vỏ có gân, dùng làm mồi câu biển.",
+      "path": "public/items/bait/clam.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: one opened ridged pale beige clam shell with fresh cream flesh inside, three quarter view. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "krill",
+      "name": "Mồi nhuyễn thể krill",
+      "price": 2000,
+      "fishType": "salt_water",
+      "information": "Nhuyễn thể krill nhỏ màu hồng, dùng làm mồi câu biển.",
+      "path": "public/items/bait/krill.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: three small translucent pink krill with tiny eyes, curved bodies and fine antennae, neatly grouped. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "sweetcorn",
+      "name": "Mồi bắp ngọt",
+      "price": 1000,
+      "fishType": "fresh_water",
+      "information": "Hạt bắp ngọt vàng, dùng làm mồi câu cá nước ngọt.",
+      "path": "public/items/bait/sweetcorn.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: a small loose pile of seven glossy golden yellow sweetcorn kernels. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "bread",
+      "name": "Mồi ruột bánh mì",
+      "price": 700,
+      "fishType": "fresh_water",
+      "information": "Ruột bánh mì trắng mềm, dùng làm mồi câu nước ngọt.",
+      "path": "public/items/bait/bread.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: one torn fluffy white bread crumb piece with a tiny golden crust edge, no whole loaf. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "dough",
+      "name": "Mồi bột nhào",
+      "price": 1100,
+      "fishType": "fresh_water",
+      "information": "Bột nhào kết dính thành viên nhỏ, dùng làm mồi câu nước ngọt.",
+      "path": "public/items/bait/dough.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: three small irregular beige fishing dough balls with fine grain texture and tiny corn flecks. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "boilies",
+      "name": "Mồi boilie",
+      "price": 2200,
+      "fishType": "fresh_water",
+      "information": "Mồi boilie dạng viên tròn, dùng câu cá nước ngọt.",
+      "path": "public/items/bait/boilies.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: five round reddish brown carp fishing boilies, matte porous grain texture, one cut in half showing dense center. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "tiger-nuts",
+      "name": "Mồi củ chufa",
+      "price": 1800,
+      "fishType": "fresh_water",
+      "information": "Củ chufa ngâm có vỏ nhăn, dùng làm mồi câu nước ngọt.",
+      "path": "public/items/bait/tiger-nuts.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: a small group of five soaked tiger nuts, golden brown wrinkled oval tubers, one halved showing cream interior. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "cheese",
+      "name": "Mồi phô mai",
+      "price": 1400,
+      "fishType": "fresh_water",
+      "information": "Phô mai cắt khối nhỏ, dùng làm mồi câu nước ngọt.",
+      "path": "public/items/bait/cheese.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: three small pale yellow cheese cubes with slightly crumbly edges, no plate. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "chicken-liver",
+      "name": "Mồi gan gà",
+      "price": 1600,
+      "fishType": "fresh_water",
+      "information": "Gan gà cắt miếng mềm, dùng làm mồi câu cá nước ngọt.",
+      "path": "public/items/bait/chicken-liver.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: two small intact glossy dark burgundy chicken liver lobes, food ingredient photography, no blood puddle, no wounds. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "waxworm",
+      "name": "Mồi sâu sáp",
+      "price": 1100,
+      "fishType": "fresh_water",
+      "information": "Sâu sáp trắng kem, dùng làm mồi tự nhiên ở ao hồ.",
+      "path": "public/items/bait/waxworm.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: one plump creamy white waxworm larva in a shallow C shape, honey brown head and subtle translucent segments. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    },
+    {
+      "slug": "caddisfly-larva",
+      "name": "Mồi ấu trùng bọ cánh lông",
+      "price": 1500,
+      "fishType": "fresh_water",
+      "information": "Ấu trùng bọ cánh lông trong tổ vụn cát, dùng làm mồi nước ngọt.",
+      "path": "public/items/bait/caddisfly-larva.webp",
+      "prompt": "Use case: product-mockup. Asset type: realistic fishing game inventory bait icon. Subject: one caddisfly larva partly emerging from its short cylindrical case made of tiny sand grains and twig fragments. Style: photorealistic macro studio cutout, crisp natural textures matching existing realistic bait assets. Composition: square canvas, subject centered and fully visible with 10 percent clear padding, fills about 80 percent frame, softly lit from upper left. Background: actual transparent alpha. No ground, no cast shadow, no text, labels, packaging, hooks, tackle, hands, watermark or checkerboard. Only the specified bait."
+    }
+  ]
+}
