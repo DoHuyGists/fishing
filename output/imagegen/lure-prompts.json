@@ -1,0 +1,153 @@
+{
+  "mode": "built-in image_gen",
+  "transparent_background": true,
+  "size": [
+    768,
+    768
+  ],
+  "category": "lure",
+  "isDisabled": true,
+  "data": null,
+  "jobs": [
+    {
+      "slug": "popper-cupped",
+      "name": "Mồi popper miệng lõm 7cm",
+      "price": 9500,
+      "information": "Mồi nổi thân ngắn màu đỏ trắng, có miệng lõm và hai móc ba.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 7cm topwater popper, red deeply cupped open mouth facing left, white short tapered hard body, two treble hooks beneath and at tail. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "walking-pencil",
+      "name": "Mồi pencil đi zíc zắc 11cm",
+      "price": 11000,
+      "information": "Mồi pencil thân thuôn màu xanh bạc, không có lưỡi nhựa phía trước.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 11cm walk-the-dog pencil stickbait, slim cigar-shaped blue silver hard body pointing left, no diving lip, two treble hooks. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "twin-prop",
+      "name": "Mồi cánh quạt hai đầu 8cm",
+      "price": 10500,
+      "information": "Mồi nổi màu vàng đen, có cánh quạt kim loại ở đầu và đuôi.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 8cm yellow black topwater propbait, small silver propeller on nose and on tail, short hard body, two hanging treble hooks. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "crawler-wings",
+      "name": "Mồi crawler cánh kim loại 6cm",
+      "price": 12000,
+      "information": "Mồi crawler thân bầu màu đen tím, có hai cánh kim loại dang ngang.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 6cm topwater crawler lure, bulbous black purple body, two broad polished metal articulated wings extending sideways, belly treble hook. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "buzzbait",
+      "name": "Mồi buzzbait cánh quạt 14g",
+      "price": 10000,
+      "information": "Mồi buzzbait khung dây chữ V, có cánh quạt nhôm và tua silicone trắng.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 14g buzzbait, bent V-shaped wire frame, large aluminum delta propeller on upper arm, white silicone skirt around weighted head and one upward single hook on lower arm. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "spinnerbait-tandem",
+      "name": "Mồi spinnerbait hai lá 18g",
+      "price": 12500,
+      "information": "Mồi spinnerbait khung chữ V, có hai lá kim loại và tua vàng xanh.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 18g tandem spinnerbait, V-shaped steel wire frame with gold willow blade and small silver Colorado blade on upper arm, chartreuse silicone skirt on lower weighted fish head, one single hook. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "bladed-jig",
+      "name": "Mồi rung lá lục giác 12g",
+      "price": 11500,
+      "information": "Mồi thân tua màu nâu xanh, có lá kim loại lục giác gắn trước đầu chì.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 12g bladed jig fishing lure, hexagonal silver metal chatter blade attached directly to painted weighted head, brown green silicone skirt, one upward single hook. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "inline-spinner",
+      "name": "Mồi spinner trục thẳng 7g",
+      "price": 6500,
+      "information": "Mồi spinner trục thẳng bằng đồng, có lá xoay bầu dục và đuôi lông đỏ.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 7g inline spinner lure, central straight metal shaft, oval copper rotating blade alongside brass bead body, one rear treble hook dressed with small red feathers. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "lipless-crank",
+      "name": "Mồi cá rung không lưỡi 6cm",
+      "price": 8500,
+      "information": "Mồi cá thân dẹt màu cam sọc đen, có khoen nối trên lưng và hai móc ba.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 6cm lipless vibration crankbait, flattened tall orange tiger-striped fish body, line tie on top of head, no plastic lip, two treble hooks. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "deep-diving-crank",
+      "name": "Mồi crank lặn sâu 5cm",
+      "price": 10000,
+      "information": "Mồi crank thân tròn xanh vàng, có lưỡi nhựa trong dài và hai móc ba.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 5cm deep-diving crankbait, chunky round chartreuse blue hard body pointing left, very long clear angled diving bill, two hanging treble hooks. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "suspending-jerkbait",
+      "name": "Mồi jerkbait lơ lửng 12cm",
+      "price": 13500,
+      "information": "Mồi jerkbait thân dài màu bạc hồng, có lưỡi ngắn và ba móc ba.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 12cm suspending jerkbait, long narrow pearl silver pink fish body facing left, short transparent diving lip, three treble hooks evenly spaced beneath and rear. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "jointed-swimbait",
+      "name": "Mồi cá nhiều khớp 15cm",
+      "price": 18000,
+      "information": "Mồi cá bằng nhựa cứng gồm sáu đốt, có màu xanh lục và vây đuôi mềm.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 15cm six-segment jointed hard swimbait, realistic green perch pattern, five visible articulated hinges, soft tail fin, two belly treble hooks, head left tail gently curved. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "glidebait",
+      "name": "Mồi glide hai đốt 18cm",
+      "price": 22000,
+      "information": "Mồi glide thân dày màu bạc xám, gồm hai đốt lớn nối bằng khớp.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 18cm two-piece glidebait, thick silver gray gizzard shad-shaped body, one prominent central articulated hinge, no lip, two belly treble hooks, broad tail. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "soft-paddle-tail",
+      "name": "Mồi cá mềm đuôi mái chèo 10cm",
+      "price": 7500,
+      "information": "Mồi cá silicone xanh trong ánh nhũ, có đuôi mái chèo lớn, chưa gắn móc.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 10cm soft silicone paddle-tail swimbait, translucent blue glitter fish body pointing left, narrow tail wrist with large flat paddle at right, unrigged no hook. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "curly-tail-grub",
+      "name": "Mồi grub đuôi xoắn 5cm",
+      "price": 4500,
+      "information": "Mồi grub silicone màu vàng cam, có thân đốt ngắn và đuôi cong hình lưỡi liềm.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 5cm soft plastic grub, amber orange ribbed short plump body with long thin crescent curly tail, unrigged no hook. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "soft-crawfish",
+      "name": "Mồi tôm càng mềm 8cm",
+      "price": 7000,
+      "information": "Mồi tôm càng silicone màu nâu đỏ, có hai càng lớn và nhiều chân nhỏ.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 8cm soft silicone crayfish lure, reddish brown segmented body, two large flattened claw paddles, small side legs, realistic soft plastic material, unrigged no hook. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "soft-shrimp",
+      "name": "Mồi tôm mềm 7cm",
+      "price": 6500,
+      "information": "Mồi tôm silicone trong màu hồng, có thân đốt, râu và quạt đuôi.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 7cm translucent pink soft silicone shrimp lure, curved segmented abdomen, slender antennae, small legs and fan tail, tiny glitter flecks, unrigged no hook. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "squid-skirt",
+      "name": "Mồi mực tua trolling 13cm",
+      "price": 14000,
+      "information": "Mồi mực trolling màu tím hồng, có đầu resin và chùm tua dài.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 13cm offshore trolling squid skirt lure, rounded clear purple resin bullet head with large eyes, long pink purple silicone tentacle skirt flowing right, no hook visible. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "metal-blade",
+      "name": "Mồi blade kim loại 10g",
+      "price": 6000,
+      "information": "Mồi blade kim loại thân dẹt màu xanh bạc, có ba lỗ chỉnh trên lưng.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 10g metal blade vibration bait, thin flat blue silver fish-shaped stamped metal plate, weighted belly, three small line-tie holes along back, two small treble hooks. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    },
+    {
+      "slug": "mouse-topwater",
+      "name": "Mồi chuột nổi 6cm",
+      "price": 10500,
+      "information": "Mồi chuột nổi màu xám nâu, có tai tròn, đuôi mềm và móc kép ôm lưng.",
+      "prompt": "Use case: product-mockup. Asset: fishing game inventory cutout. Create exactly one 6cm hollow-body topwater mouse lure, gray brown rubber mouse body with round ears, black eyes, long thin curved soft tail, weedless double hook hugging back, unmistakably fishing tackle. Realistic polished 3D product render with crisp material texture and soft studio lighting. Three-quarter side view, horizontal composition, complete lure with all hooks, blades, appendages fully in frame; center on square transparent canvas with generous margins, longest dimension about 80 percent of canvas. True transparent background. No fishing rod, line, hands, packaging, ground plane, cast shadow, text, logos or watermark. Show only one finished fishing lure."
+    }
+  ]
+}
