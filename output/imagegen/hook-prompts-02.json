@@ -1,0 +1,166 @@
+{
+  "mode": "built-in image_gen",
+  "transparent_background": true,
+  "jobs": [
+    {
+      "slug": "spade-end",
+      "name": "Lưỡi câu đầu dẹp không khoen",
+      "price": 1300,
+      "information": "Móc thép mảnh màu bạc, đầu dẹp để buộc dây trực tiếp.",
+      "path": "/items/hook/spade-end.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a silver fine-wire spade-end fishing hook, flattened tiny paddle at top instead of an eye, straight shank and compact round bend. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "crystal",
+      "name": "Lưỡi câu Crystal mảnh",
+      "price": 1500,
+      "information": "Móc thép mảnh mạ niken với khúc uốn góc hẹp.",
+      "path": "/items/hook/crystal.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a fine-wire bright nickel Crystal fishing hook, very narrow gape and distinctive sharply angular V-shaped lower bend, tiny circular eye. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "kirby",
+      "name": "Lưỡi câu Kirby lệch mũi",
+      "price": 1700,
+      "information": "Móc thép phủ đồng, mũi lệch sang bên so với thân.",
+      "path": "/items/hook/kirby.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a bronze Kirby fishing hook with clearly side-offset twisted point, straight shank and round bend, slight three-quarter view showing the offset. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "kendal",
+      "name": "Lưỡi câu Kendal tròn sâu",
+      "price": 1900,
+      "information": "Móc thép đen thân dài và lòng uốn tròn sâu.",
+      "path": "/items/hook/kendal.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a black steel Kendal round fishing hook with very long shank, deep circular round bend and straight point parallel to shank. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "beak",
+      "name": "Lưỡi câu mũi quặp Beak",
+      "price": 2000,
+      "information": "Móc phủ đồng có mũi quặp vào trong và thân ngắn.",
+      "path": "/items/hook/beak.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a bronze beak-point bait fishing hook with short straight shank and distinctive strongly inward-curving beaked point, medium-wide round gape. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "inline-single",
+      "name": "Lưỡi câu đơn thay mồi giả",
+      "price": 2400,
+      "information": "Móc thép không gỉ có mắt lớn nằm cùng mặt phẳng thân để thay lưỡi mồi giả.",
+      "path": "/items/hook/inline-single.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a heavy polished stainless inline single replacement lure hook with oversized eye aligned in the same plane as hook bend, short shank and broad deep bend. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "screw-lock",
+      "name": "Lưỡi câu khóa xoắn không chì",
+      "price": 2900,
+      "information": "Móc thép đen lòng rộng, gắn lò xo giữ mồi và không có chì.",
+      "path": "/items/hook/screw-lock.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a matte black unweighted wide-gap swimbait hook with silver corkscrew bait keeper attached at eye, large rounded belly, no lead weight. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "frog-double",
+      "name": "Lưỡi câu đôi cho mồi ếch",
+      "price": 3100,
+      "information": "Móc đôi thân ngắn, hai mũi ngửa, dùng lắp trong mồi ếch mềm.",
+      "path": "/items/hook/frog-double.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a black nickel hollow-body frog double hook, one shared round eye, short joined stem splitting into exactly two very wide outward bows and two upward sharp points, no frog lure. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "micro-treble",
+      "name": "Lưỡi câu ba siêu nhỏ không ngạnh",
+      "price": 2300,
+      "information": "Móc ba bằng thép mảnh, ba mũi không ngạnh cho mồi giả nhỏ.",
+      "path": "/items/hook/micro-treble.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a tiny fine-wire silver barbless treble fishing hook with exactly three smooth sharp points radiating from a single central stem and shared eye, no barbs, three-quarter view. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "siwash-open-eye",
+      "name": "Lưỡi câu Siwash khoen hở",
+      "price": 2500,
+      "information": "Móc thép không gỉ có khoen hở để lắp vào mồi thìa.",
+      "path": "/items/hook/siwash-open-eye.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a stainless steel open-eye Siwash replacement hook, long straight shank and deep bend, prominent circular eye with visible small opening gap. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items. Critical geometry: the attachment eye must be an OPEN C-shaped loop with a very clear wide gap at upper right, roughly 20 percent of the circle missing. The gap must remain plainly visible at icon size; do not close the eye into an O."
+    },
+    {
+      "slug": "jig-ball",
+      "name": "Lưỡi jig đầu chì tròn",
+      "price": 3000,
+      "information": "Móc jig màu đen gắn đầu chì tròn màu xám.",
+      "path": "/items/hook/jig-ball.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a single black jig fishing hook with plain round gray lead ball jig head molded at its front, upright line eye above ball, bare hook extending behind, no soft bait. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "jig-football",
+      "name": "Lưỡi jig đầu chì bầu dục",
+      "price": 3400,
+      "information": "Móc jig gắn đầu chì bầu dục nằm ngang.",
+      "path": "/items/hook/jig-football.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a single black steel football jig hook with broad horizontal oval gray lead football-shaped head and raised eye, no skirt no bait no weedguard. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "jig-ned",
+      "name": "Lưỡi jig đầu nấm Ned",
+      "price": 3200,
+      "information": "Móc jig nhỏ gắn đầu chì dạng nấm có mặt phẳng.",
+      "path": "/items/hook/jig-ned.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a small black Ned rig jig hook with flat-topped mushroom-shaped dull gray lead head and upright line eye, slim straight shank and round bend, no bait. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "jig-dart",
+      "name": "Lưỡi jig đầu nhọn Dart",
+      "price": 3500,
+      "information": "Móc jig thép có đầu chì dạng nêm thuôn nhọn.",
+      "path": "/items/hook/jig-dart.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a single silver fishing jig hook with pointed wedge-shaped angular unpainted lead dart head, top line eye and exposed hook, no lure body. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "jig-swimbait",
+      "name": "Lưỡi jig đầu cá",
+      "price": 3900,
+      "information": "Móc jig gắn đầu chì hình cá nhỏ, phủ bạc và có mắt.",
+      "path": "/items/hook/jig-swimbait.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a single strong black jig hook attached to a silver fish-shaped jig head with small realistic black eye and short pointed snout, no soft plastic body. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "jig-tungsten",
+      "name": "Lưỡi jig tungsten câu băng",
+      "price": 4200,
+      "information": "Móc nhỏ gắn đầu tungsten tròn màu vàng, dùng câu băng.",
+      "path": "/items/hook/jig-tungsten.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a tiny ice fishing jig hook with dense gold tungsten spherical head, small top eye and delicate dark hook extending horizontally then curving upward, no bait. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "fly-jig-barbless",
+      "name": "Lưỡi fly jig không ngạnh",
+      "price": 2200,
+      "information": "Móc fly thép đen, mắt nghiêng và mũi không ngạnh.",
+      "path": "/items/hook/fly-jig-barbless.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a bare black nickel barbless jig fly hook with short shank, distinct 60-degree angled eye segment, wide round bend and perfectly smooth barbless point, no bead no dressing. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "salmon-iron",
+      "name": "Lưỡi fly salmon thân dài",
+      "price": 2800,
+      "information": "Móc fly thép đen thân dài, mắt vòng ngửa và khúc uốn sâu.",
+      "path": "/items/hook/salmon-iron.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a bare black japanned salmon fly single hook, elegant long shank, long tapered upturned loop eye, deep sweeping bend, no feathers no thread. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "sabiki-fly",
+      "name": "Lưỡi câu Sabiki da cá",
+      "price": 2600,
+      "information": "Móc nhỏ màu vàng gắn sợi da cá óng ánh và chỉ đỏ.",
+      "path": "/items/hook/sabiki-fly.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a single small gold sabiki fishing hook dressed with a narrow translucent iridescent fish-skin strip and a small red thread wrap near eye, exposed gold curved point, no multiple-hook rig. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    },
+    {
+      "slug": "squid-crown",
+      "name": "Lưỡi vương miện câu mực",
+      "price": 4500,
+      "information": "Chùm kim thép không ngạnh xếp vòng quanh trục, dùng cho mồi câu mực.",
+      "path": "/items/hook/squid-crown.webp",
+      "prompt": "Use case: product-mockup. Asset type: fishing game inventory item. Subject: a single stainless steel squid jig crown hook assembly, short central metal stem with top attachment loop and two circular tiers of slender smooth barbless needle hooks radiating outward and pointing upward, no lure body. Photorealistic macro studio product render, realistic metallic texture, mechanically plausible tackle geometry. One complete tackle item centered, full silhouette visible with transparent margins, square canvas. Soft bright studio lighting, crisp edges. Genuine transparent alpha background. No ground, no cast shadow, no hands, no packaging, no text, no watermark. No extra items."
+    }
+  ]
+}
