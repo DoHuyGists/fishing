@@ -21,7 +21,7 @@ const lessonConfig: TutorialSessionConfig = {
       get name() {
         return tr("newPlayerFishing.can_cau_tap_luyen");
       },
-      image: "/items/rod/fishing-rob.png",
+      image: "/items/rod/fishing-rob.webp",
     },
     {
       id: "practice-line",
@@ -29,7 +29,7 @@ const lessonConfig: TutorialSessionConfig = {
       get name() {
         return tr("newPlayerFishing.day_cau_tap_luyen");
       },
-      image: "/items/line/Fishing Line.png",
+      image: "/items/line/Fishing Line.webp",
     },
     {
       id: "practice-reel",
@@ -37,7 +37,7 @@ const lessonConfig: TutorialSessionConfig = {
       get name() {
         return tr("newPlayerFishing.may_cau_tap_luyen");
       },
-      image: "/items/reel/Gold Spinning Reel.png",
+      image: "/items/reel/Gold Spinning Reel.webp",
     },
     {
       id: "practice-hook",
@@ -45,7 +45,7 @@ const lessonConfig: TutorialSessionConfig = {
       get name() {
         return tr("newPlayerFishing.luoi_cau_tap_luyen");
       },
-      image: "/items/hook/Metallic Fishing Hook.png",
+      image: "/items/hook/Metallic Fishing Hook.webp",
     },
     {
       id: "practice-bait",
@@ -53,7 +53,7 @@ const lessonConfig: TutorialSessionConfig = {
       get name() {
         return tr("newPlayerFishing.moi_giun_dat");
       },
-      image: "/items/bait/Earthworm.png",
+      image: "/items/bait/Earthworm.webp",
     },
   ],
   fish: {

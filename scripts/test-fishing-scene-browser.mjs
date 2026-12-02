@@ -52,7 +52,7 @@ const server = await createServer({
           rejectCast() { window.rejected = true; },
         });
         const context = computed(() => ({ state, sceneImage: override.value || scene.sceneImage,
-          fallbackSceneImage: scene.fallbackSceneImage, sceneKey: scene.sceneKey, rodImage: '/items/rod/fishing-rob.png' }));
+          fallbackSceneImage: scene.fallbackSceneImage, sceneKey: scene.sceneKey, rodImage: '/items/rod/fishing-rob.webp' }));
         window.sceneTest = { day, weather, scene, state, setSource(src) { override.value = src; } };
         createApp({ render: () => h(FishingScene, { context: context.value, style: 'width:100vw;height:500px' }) })
           .use(pinia).use(i18n).mount('#app');

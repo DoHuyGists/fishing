@@ -66,7 +66,7 @@ export const useTutorialSessionStore = defineStore("tutorial-session", () => {
       get tensionStartedAt() { return tensionStartedAt.value; }, get tensionReeling() { return tensionReeling.value; },
       get currentArea() { return currentArea.value; }, castTo, rejectCast },
     sceneImage: config.value?.sceneImage ?? "",
-    rodImage: selectedRod.value?.image ?? "/items/rod/fishing-rob.png",
+    rodImage: selectedRod.value?.image ?? "/items/rod/fishing-rob.webp",
   }));
 
   function clearTimers() {

@@ -7,7 +7,7 @@ const props = withDefaults(defineProps<{
   maxBend?: number;
   bendDirection?: -1 | 1;
   showLine?: boolean;
-}>(), { src: "/items/rod/fishing-rob.png", maxBend: 75, bendDirection: -1, showLine: true });
+}>(), { src: "/items/rod/fishing-rob.webp", maxBend: 75, bendDirection: -1, showLine: true });
 
 const emit = defineEmits<{ "tip-change": [position: MapPoint] }>();
 const canvasRef = ref<HTMLCanvasElement | null>(null);
@@ -122,7 +122,7 @@ function loadImage(src: string) {
     draw(current, performance.now());
   };
   nextImage.onerror = () => {
-    if (src !== "/items/rod/fishing-rob.png") loadImage("/items/rod/fishing-rob.png");
+    if (src !== "/items/rod/fishing-rob.webp") loadImage("/items/rod/fishing-rob.webp");
   };
   nextImage.src = src;
 }
