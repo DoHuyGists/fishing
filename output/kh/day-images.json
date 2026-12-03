@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Tonle Sap Lake",
+    "prompt": "Use case: photorealistic-natural. Create one realistic fishing game environment image, 16:9 landscape. Location: Tonle Sap Lake, Cambodia. low grassy silty shoreline looking over a vast warm brown freshwater lake, sparse flooded trees at far left, flat distant flooded forest horizon, broad calm rippling water. Camera: standing at shore, eye level, looking out across water, no aerial angle. Clear open water must cover central casting rectangle x20-80%,y55-73%; shoreline foreground only along bottom and side edges. Natural sunny DAY late morning light, detailed believable tropical landscape photography, broad water foreground and horizon near upper third. No people, fishing gear, HUD, text, logos, borders, collage or visible fish. This image is a fixed camera master for dawn/dusk/night edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b6289c09-c97a-45d5-bd6a-e3bf83517df2.png",
+    "destination": "/area/KH/Tonle Sap Lake/day.webp"
+  },
+  {
+    "title": "Mekong River",
+    "prompt": "Use case: photorealistic-natural. Create one realistic fishing game environment image, 16:9 landscape. Location: Mekong River, Cambodia. natural sandy riverbank near Kratie, broad sediment green-brown Mekong channel, distant elongated tree-covered sand island, a few rounded river stones at lower left. Camera: standing at shore, eye level, looking out across water, no aerial angle. Clear open water must cover central casting rectangle x20-80%,y55-73%; shoreline foreground only along bottom and side edges. Natural sunny DAY late morning light, detailed believable tropical landscape photography, broad water foreground and horizon near upper third. No people, fishing gear, HUD, text, logos, borders, collage or visible fish. This image is a fixed camera master for dawn/dusk/night edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-fbff6747-465f-4b40-aa34-39c24a270350.png",
+    "destination": "/area/KH/Mekong River/day.webp"
+  },
+  {
+    "title": "Sesan River",
+    "prompt": "Use case: photorealistic-natural. Create one realistic fishing game environment image, 16:9 landscape. Location: Sesan River, Cambodia. smooth exposed tan riverbank near northeastern Cambodia, broad quiet green river, forest-covered low rolling hills beyond opposite shore, pale boulders at lower right. Camera: standing at shore, eye level, looking out across water, no aerial angle. Clear open water must cover central casting rectangle x20-80%,y55-73%; shoreline foreground only along bottom and side edges. Natural sunny DAY late morning light, detailed believable tropical landscape photography, broad water foreground and horizon near upper third. No people, fishing gear, HUD, text, logos, borders, collage or visible fish. This image is a fixed camera master for dawn/dusk/night edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-c38ccd62-c465-455e-b6c8-5b8535e6796f.png",
+    "destination": "/area/KH/Sesan River/day.webp"
+  },
+  {
+    "title": "Koh Rong Archipelago",
+    "prompt": "Use case: photorealistic-natural. Create one realistic fishing game environment image, 16:9 landscape. Location: Koh Rong Archipelago, Cambodia. white sand beach under coastal trees looking over clear turquoise seawater toward rounded densely forested Cambodian islands, small weathered rocks at lower right. Camera: standing at shore, eye level, looking out across water, no aerial angle. Clear open water must cover central casting rectangle x20-80%,y55-73%; shoreline foreground only along bottom and side edges. Natural sunny DAY late morning light, detailed believable tropical landscape photography, broad water foreground and horizon near upper third. No people, fishing gear, HUD, text, logos, borders, collage or visible fish. This image is a fixed camera master for dawn/dusk/night edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-dc12d138-81ed-4dc0-b2b2-e82e6b2cc53c.png",
+    "destination": "/area/KH/Koh Rong Archipelago/day.webp"
+  },
+  {
+    "title": "Srepok River",
+    "prompt": "Use case: photorealistic-natural. Create one realistic fishing game environment image, 16:9 landscape. Location: Srepok River, Cambodia. dark basalt shelf on the riverbank in northeastern Cambodia, wide gently flowing river beyond a few foreground rounded basalt rocks, dense dry tropical woodland on far bank. Camera: standing at shore, eye level, looking out across water, no aerial angle. Clear open water must cover central casting rectangle x20-80%,y55-73%; shoreline foreground only along bottom and side edges. Natural sunny DAY late morning light, detailed believable tropical landscape photography, broad water foreground and horizon near upper third. No people, fishing gear, HUD, text, logos, borders, collage or visible fish. This image is a fixed camera master for dawn/dusk/night edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-2deeb19c-a3e3-4b9d-86b9-2039e74311fc.png",
+    "destination": "/area/KH/Srepok River/day.webp"
+  },
+  {
+    "title": "Kep Coast",
+    "prompt": "Use case: photorealistic-natural. Create one realistic fishing game environment image, 16:9 landscape. Location: Kep Coast, Cambodia. natural sandy and rocky shore looking over shallow green-blue Gulf of Thailand water, low mangroves at left, distant soft tropical islands and hazy coastal hills. Camera: standing at shore, eye level, looking out across water, no aerial angle. Clear open water must cover central casting rectangle x20-80%,y55-73%; shoreline foreground only along bottom and side edges. Natural sunny DAY late morning light, detailed believable tropical landscape photography, broad water foreground and horizon near upper third. No people, fishing gear, HUD, text, logos, borders, collage or visible fish. This image is a fixed camera master for dawn/dusk/night edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-a54f9939-1055-4c10-81f0-7fe3780cb3bf.png",
+    "destination": "/area/KH/Kep Coast/day.webp"
+  },
+  {
+    "title": "Koh Sdach Archipelago",
+    "prompt": "Use case: photorealistic-natural. Create one realistic fishing game environment image, 16:9 landscape. Location: Koh Sdach Archipelago, Cambodia. small granite shoreline cove looking over calm jade-blue seawater, low forested islands and a distant tiny fishing village tucked at the extreme left edge, pale sand at lower edge. Camera: standing at shore, eye level, looking out across water, no aerial angle. Clear open water must cover central casting rectangle x20-80%,y55-73%; shoreline foreground only along bottom and side edges. Natural sunny DAY late morning light, detailed believable tropical landscape photography, broad water foreground and horizon near upper third. No people, fishing gear, HUD, text, logos, borders, collage or visible fish. This image is a fixed camera master for dawn/dusk/night edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-29cd9c6e-db91-4788-b361-10a7620a36b2.png",
+    "destination": "/area/KH/Koh Sdach Archipelago/day.webp"
+  },
+  {
+    "title": "Sekong River",
+    "prompt": "Use case: photorealistic-natural. Create one realistic fishing game environment image, 16:9 landscape. Location: Sekong River, Cambodia. ochre sand bank near Siem Pang, green-brown wide river with a gentle bend and tall tropical forest on opposite bank, sparse grass at lower left. Camera: standing at shore, eye level, looking out across water, no aerial angle. Clear open water must cover central casting rectangle x20-80%,y55-73%; shoreline foreground only along bottom and side edges. Natural sunny DAY late morning light, detailed believable tropical landscape photography, broad water foreground and horizon near upper third. No people, fishing gear, HUD, text, logos, borders, collage or visible fish. This image is a fixed camera master for dawn/dusk/night edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b941f26e-5038-457b-a809-f1363e940c32.png",
+    "destination": "/area/KH/Sekong River/day.webp"
+  },
+  {
+    "title": "Kampot River",
+    "prompt": "Use case: photorealistic-natural. Create one realistic fishing game environment image, 16:9 landscape. Location: Kampot River, Cambodia. grassy natural riverbank upstream of Kampot, broad tranquil green tidal river with nipa palms along opposite bank and distant Bokor massif, a few pebbles at lower right. Camera: standing at shore, eye level, looking out across water, no aerial angle. Clear open water must cover central casting rectangle x20-80%,y55-73%; shoreline foreground only along bottom and side edges. Natural sunny DAY late morning light, detailed believable tropical landscape photography, broad water foreground and horizon near upper third. No people, fishing gear, HUD, text, logos, borders, collage or visible fish. This image is a fixed camera master for dawn/dusk/night edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-8d21f1f6-2337-48ad-abb3-6e50cd8de86e.png",
+    "destination": "/area/KH/Kampot River/day.webp"
+  },
+  {
+    "title": "Tatai River",
+    "prompt": "Use case: photorealistic-natural. Create one realistic fishing game environment image, 16:9 landscape. Location: Tatai River, Cambodia. rocky shoreline on quiet lower Tatai River Cambodia, deep green calm river framed by lush Cardamom rainforest and mangroves, distant forested slopes, no waterfall. Camera: standing at shore, eye level, looking out across water, no aerial angle. Clear open water must cover central casting rectangle x20-80%,y55-73%; shoreline foreground only along bottom and side edges. Natural sunny DAY late morning light, detailed believable tropical landscape photography, broad water foreground and horizon near upper third. No people, fishing gear, HUD, text, logos, borders, collage or visible fish. This image is a fixed camera master for dawn/dusk/night edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-d684ef47-70e5-4658-8fa4-d7ee3da8d90d.png",
+    "destination": "/area/KH/Tatai River/day.webp"
+  }
+]

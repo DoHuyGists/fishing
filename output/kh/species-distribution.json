@@ -1,0 +1,1036 @@
+{
+  "country_id": "dfec6c56-e880-4399-8b78-be6d08c61e37",
+  "country_code": "KH",
+  "promoted": [
+    {
+      "id": "091bcf95-44ee-4246-8cb8-345d372b2af4",
+      "name": "Siamese mud carp",
+      "information": "Scientific name: Henicorhynchus siamensis",
+      "image": "/fish/KH/Siamese-mud-carp.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "1666b6c2-91ec-4139-bde6-d0e56cbf8c1b",
+      "name": "Russell's snapper",
+      "information": "Scientific name: Lutjanus russellii",
+      "image": "/fish/KH/Russells-snapper.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "1e54ec0c-f0af-4163-ba40-487d4af715bd",
+      "name": "Puntioplites proctozystron",
+      "information": "Scientific name: Puntioplites proctozystron",
+      "image": "/fish/KH/Puntioplites-proctozystron.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "21bb531f-5ec9-47c7-b963-8e0266c5cd67",
+      "name": "Climbing perch",
+      "information": "Scientific name: Anabas testudineus",
+      "image": "/fish/KH/Climbing-perch.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "589522dc-0125-49b6-b2dd-608a73fbea00",
+      "name": "Silver sillago",
+      "information": "Scientific name: Sillago sihama",
+      "image": "/fish/KH/Silver-sillago.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "7705dfbb-69e1-4ff8-b851-2f1adadaa19b",
+      "name": "Spot pangasius",
+      "information": "Scientific name: Pangasius larnaudii",
+      "image": "/fish/KH/Spot-pangasius.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "7d5375d2-5f78-40e9-88f5-073d7f203bf7",
+      "name": "Spotted scat",
+      "information": "Scientific name: Scatophagus argus",
+      "image": "/fish/KH/Spotted-scat.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+      "name": "Orange-spotted grouper",
+      "information": "Scientific name: Epinephelus coioides",
+      "image": "/fish/KH/Orange-spotted-grouper.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "8c8f4a26-3948-4edc-a0e4-92d79f40ad98",
+      "name": "Spotted archerfish",
+      "information": "Scientific name: Toxotes chatareus",
+      "image": "/fish/KH/Spotted-archerfish.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "94e6b48f-3099-48f2-ab78-1f28b4b2cd47",
+      "name": "Goldfin tinfoil barb",
+      "information": "Scientific name: Hypsibarbus malcolmi",
+      "image": "/fish/KH/Goldfin-tinfoil-barb.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+      "name": "Striped snakehead",
+      "information": "Scientific name: Channa striata",
+      "image": "/fish/KH/Striped-snakehead.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "ef39c846-74b8-4924-995f-d92a9611141d",
+      "name": "Small scale mud carp",
+      "information": "Scientific name: Cirrhinus microlepis",
+      "image": "/fish/KH/Small-scale-mud-carp.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "ef83082e-3f08-4319-87dd-d93f45acc86e",
+      "name": "Mystus mysticetus",
+      "information": "Scientific name: Mystus mysticetus",
+      "image": "/fish/KH/Mystus-mysticetus.webp",
+      "fish_type": "fresh_water"
+    }
+  ],
+  "shared": [
+    {
+      "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+      "name": "Bigeye trevally",
+      "image": "/fish/ID/Bigeye-trevally.webp",
+      "location": "ID",
+      "information": "Scientific name: Caranx sexfasciatus"
+    },
+    {
+      "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+      "name": "Common bluestripe snapper",
+      "image": "/fish/ID/Common-bluestripe-snapper.webp",
+      "location": "ID",
+      "information": "Scientific name: Lutjanus kasmira"
+    },
+    {
+      "id": "44122e65-2e0b-48d3-a410-4df33037e25b",
+      "name": "Three spot gourami",
+      "image": "/fish/VN/Trichopodus-trichopterus.webp",
+      "location": "VN,ID",
+      "information": "Scientific name: Trichopodus trichopterus"
+    },
+    {
+      "id": "2bc7e1db-9be9-4f2b-aeec-d41875acfeb9",
+      "name": "Hampala barb",
+      "image": "/fish/LA/Hampala-barb.webp",
+      "location": "LA,TH,ID",
+      "information": "Scientific name: Hampala macrolepidota"
+    },
+    {
+      "id": "5d9bc732-4951-44a5-8819-4bc76c9d57d8",
+      "name": "Tinfoil barb",
+      "image": "/fish/LA/Tinfoil-barb.webp",
+      "location": "LA,TH,ID",
+      "information": "Scientific name: Barbonymus schwanefeldii"
+    },
+    {
+      "id": "d667fe1d-3f6c-404a-a402-45fcc70c72a1",
+      "name": "Silver barb",
+      "image": "/fish/LA/Silver-barb.webp",
+      "location": "LA,TH,ID",
+      "information": "Scientific name: Barbonymus gonionotus"
+    },
+    {
+      "id": "d3cce580-b2ea-457c-816c-b78c70729bb4",
+      "name": "Indonesian snakehead",
+      "image": "/fish/TH/Indonesian-snakehead.webp",
+      "location": "TH,ID",
+      "information": "Scientific name: Channa micropeltes"
+    },
+    {
+      "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+      "name": "Mangrove red snapper",
+      "image": "/fish/AU/Mangrove-red-snapper.webp",
+      "location": "AU,ID",
+      "information": "Scientific name: Lutjanus argentimaculatus"
+    },
+    {
+      "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+      "name": "Talang queenfish",
+      "image": "/fish/AU/Talang-queenfish.webp",
+      "location": "AU,ID",
+      "information": "Scientific name: Scomberoides commersonnianus"
+    },
+    {
+      "id": "c001b4a8-d0dc-4bc4-92e4-a9ec06878fb4",
+      "name": "Bronze featherback",
+      "image": "/fish/LA/Bronze-featherback.webp",
+      "location": "LA,TH,VN",
+      "information": "Scientific name: Notopterus notopterus"
+    },
+    {
+      "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+      "name": "Giant trevally",
+      "image": "/fish/AU/Giant-trevally.webp",
+      "location": "AU,ID",
+      "information": "Scientific name: Caranx ignobilis"
+    },
+    {
+      "id": "24cbcbbf-4cbc-471a-a17a-d038cc5c7bfa",
+      "name": "Hemibagrus spilopterus",
+      "image": "/fish/LA/Hemibagrus-spilopterus.webp",
+      "location": "LA",
+      "information": "Scientific name: Hemibagrus spilopterus"
+    },
+    {
+      "id": "0556b581-db15-4921-a73d-f6bc4711172b",
+      "name": "Hampala dispar",
+      "image": "/fish/LA/Hampala-dispar.webp",
+      "location": "LA,TH",
+      "information": "Scientific name: Hampala dispar"
+    },
+    {
+      "id": "472b57a3-27d0-42a0-b667-573b8013810f",
+      "name": "Cyclocheilichthys enoplos",
+      "image": "/fish/LA/Cyclocheilichthys-enoplos.webp",
+      "location": "LA",
+      "information": "Scientific name: Cyclocheilichthys enoplos"
+    },
+    {
+      "id": "5c3d364a-b880-4d86-a72c-e33e56c20587",
+      "name": "Mekongina erythrospila",
+      "image": "/fish/LA/Mekongina-erythrospila.webp",
+      "location": "LA",
+      "information": "Scientific name: Mekongina erythrospila"
+    },
+    {
+      "id": "d5676986-a13c-4c92-829c-3f75175fcce2",
+      "name": "Bonylip barb",
+      "image": "/fish/LA/Bonylip-barb.webp",
+      "location": "LA,TH,ID",
+      "information": "Scientific name: Osteochilus vittatus"
+    },
+    {
+      "id": "f2bce8f4-2f2c-4abc-9d4a-e4bca0d8437c",
+      "name": "Clown featherback",
+      "image": "/fish/LA/Clown-featherback.webp",
+      "location": "LA,TH",
+      "information": "Scientific name: Chitala ornata"
+    },
+    {
+      "id": "01ab6d1c-e918-4e03-97a6-5878729e1436",
+      "name": "Snakeskin gourami",
+      "image": "/fish/LA/Snakeskin-gourami.webp",
+      "location": "LA,TH,VN",
+      "information": "Scientific name: Trichopodus pectoralis"
+    },
+    {
+      "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "name": "Flathead grey mullet",
+      "image": "/fish/US/Flathead-grey-mullet.webp",
+      "location": "US,CN,RU,AU",
+      "information": "Scientific name: Mugil cephalus"
+    },
+    {
+      "id": "d00cbd6f-d2d3-4a5c-8b2b-135f4014e803",
+      "name": "Barramundi",
+      "image": "/fish/AU/Barramundi.webp",
+      "location": "AU",
+      "information": "Scientific name: Lates calcarifer"
+    }
+  ],
+  "areas": [
+    {
+      "title": "Tonle Sap Lake",
+      "scene_path": "/area/KH/Tonle Sap Lake",
+      "location": {
+        "lat": 12.82,
+        "lon": 104.05,
+        "k": 10
+      },
+      "timezone": "Asia/Phnom_Penh",
+      "zone_code": "LAKES",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "091bcf95-44ee-4246-8cb8-345d372b2af4",
+          "name": "Siamese mud carp",
+          "weight_rate": 100
+        },
+        {
+          "id": "ef39c846-74b8-4924-995f-d92a9611141d",
+          "name": "Small scale mud carp",
+          "weight_rate": 94
+        },
+        {
+          "id": "1e54ec0c-f0af-4163-ba40-487d4af715bd",
+          "name": "Puntioplites proctozystron",
+          "weight_rate": 88
+        },
+        {
+          "id": "7705dfbb-69e1-4ff8-b851-2f1adadaa19b",
+          "name": "Spot pangasius",
+          "weight_rate": 82
+        },
+        {
+          "id": "21bb531f-5ec9-47c7-b963-8e0266c5cd67",
+          "name": "Climbing perch",
+          "weight_rate": 76
+        },
+        {
+          "id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+          "name": "Striped snakehead",
+          "weight_rate": 70
+        },
+        {
+          "id": "ef83082e-3f08-4319-87dd-d93f45acc86e",
+          "name": "Mystus mysticetus",
+          "weight_rate": 64
+        },
+        {
+          "id": "d667fe1d-3f6c-404a-a402-45fcc70c72a1",
+          "name": "Silver barb",
+          "weight_rate": 58
+        },
+        {
+          "id": "472b57a3-27d0-42a0-b667-573b8013810f",
+          "name": "Cyclocheilichthys enoplos",
+          "weight_rate": 52
+        },
+        {
+          "id": "c001b4a8-d0dc-4bc4-92e4-a9ec06878fb4",
+          "name": "Bronze featherback",
+          "weight_rate": 46
+        },
+        {
+          "id": "f2bce8f4-2f2c-4abc-9d4a-e4bca0d8437c",
+          "name": "Clown featherback",
+          "weight_rate": 40
+        },
+        {
+          "id": "01ab6d1c-e918-4e03-97a6-5878729e1436",
+          "name": "Snakeskin gourami",
+          "weight_rate": 34
+        },
+        {
+          "id": "44122e65-2e0b-48d3-a410-4df33037e25b",
+          "name": "Three spot gourami",
+          "weight_rate": 30
+        },
+        {
+          "id": "d3cce580-b2ea-457c-816c-b78c70729bb4",
+          "name": "Indonesian snakehead",
+          "weight_rate": 30
+        }
+      ]
+    },
+    {
+      "title": "Mekong River",
+      "scene_path": "/area/KH/Mekong River",
+      "location": {
+        "lat": 12.5,
+        "lon": 106.02,
+        "k": 10
+      },
+      "timezone": "Asia/Phnom_Penh",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "ef39c846-74b8-4924-995f-d92a9611141d",
+          "name": "Small scale mud carp",
+          "weight_rate": 100
+        },
+        {
+          "id": "091bcf95-44ee-4246-8cb8-345d372b2af4",
+          "name": "Siamese mud carp",
+          "weight_rate": 94
+        },
+        {
+          "id": "94e6b48f-3099-48f2-ab78-1f28b4b2cd47",
+          "name": "Goldfin tinfoil barb",
+          "weight_rate": 88
+        },
+        {
+          "id": "7705dfbb-69e1-4ff8-b851-2f1adadaa19b",
+          "name": "Spot pangasius",
+          "weight_rate": 82
+        },
+        {
+          "id": "1e54ec0c-f0af-4163-ba40-487d4af715bd",
+          "name": "Puntioplites proctozystron",
+          "weight_rate": 76
+        },
+        {
+          "id": "ef83082e-3f08-4319-87dd-d93f45acc86e",
+          "name": "Mystus mysticetus",
+          "weight_rate": 70
+        },
+        {
+          "id": "2bc7e1db-9be9-4f2b-aeec-d41875acfeb9",
+          "name": "Hampala barb",
+          "weight_rate": 64
+        },
+        {
+          "id": "24cbcbbf-4cbc-471a-a17a-d038cc5c7bfa",
+          "name": "Hemibagrus spilopterus",
+          "weight_rate": 58
+        },
+        {
+          "id": "472b57a3-27d0-42a0-b667-573b8013810f",
+          "name": "Cyclocheilichthys enoplos",
+          "weight_rate": 52
+        },
+        {
+          "id": "5c3d364a-b880-4d86-a72c-e33e56c20587",
+          "name": "Mekongina erythrospila",
+          "weight_rate": 46
+        },
+        {
+          "id": "f2bce8f4-2f2c-4abc-9d4a-e4bca0d8437c",
+          "name": "Clown featherback",
+          "weight_rate": 40
+        },
+        {
+          "id": "d5676986-a13c-4c92-829c-3f75175fcce2",
+          "name": "Bonylip barb",
+          "weight_rate": 34
+        }
+      ]
+    },
+    {
+      "title": "Koh Rong Archipelago",
+      "scene_path": "/area/KH/Koh Rong Archipelago",
+      "location": {
+        "lat": 10.7,
+        "lon": 103.25,
+        "k": 10
+      },
+      "timezone": "Asia/Phnom_Penh",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+          "name": "Orange-spotted grouper",
+          "weight_rate": 100
+        },
+        {
+          "id": "1666b6c2-91ec-4139-bde6-d0e56cbf8c1b",
+          "name": "Russell's snapper",
+          "weight_rate": 94
+        },
+        {
+          "id": "589522dc-0125-49b6-b2dd-608a73fbea00",
+          "name": "Silver sillago",
+          "weight_rate": 88
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 82
+        },
+        {
+          "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+          "name": "Bigeye trevally",
+          "weight_rate": 76
+        },
+        {
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "name": "Giant trevally",
+          "weight_rate": 70
+        },
+        {
+          "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+          "name": "Talang queenfish",
+          "weight_rate": 64
+        },
+        {
+          "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+          "name": "Common bluestripe snapper",
+          "weight_rate": 58
+        }
+      ]
+    },
+    {
+      "title": "Sekong River",
+      "scene_path": "/area/KH/Sekong River",
+      "location": {
+        "lat": 14.1,
+        "lon": 106.38,
+        "k": 10
+      },
+      "timezone": "Asia/Phnom_Penh",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "ef39c846-74b8-4924-995f-d92a9611141d",
+          "name": "Small scale mud carp",
+          "weight_rate": 100
+        },
+        {
+          "id": "091bcf95-44ee-4246-8cb8-345d372b2af4",
+          "name": "Siamese mud carp",
+          "weight_rate": 94
+        },
+        {
+          "id": "94e6b48f-3099-48f2-ab78-1f28b4b2cd47",
+          "name": "Goldfin tinfoil barb",
+          "weight_rate": 88
+        },
+        {
+          "id": "1e54ec0c-f0af-4163-ba40-487d4af715bd",
+          "name": "Puntioplites proctozystron",
+          "weight_rate": 82
+        },
+        {
+          "id": "2bc7e1db-9be9-4f2b-aeec-d41875acfeb9",
+          "name": "Hampala barb",
+          "weight_rate": 76
+        },
+        {
+          "id": "0556b581-db15-4921-a73d-f6bc4711172b",
+          "name": "Hampala dispar",
+          "weight_rate": 70
+        },
+        {
+          "id": "24cbcbbf-4cbc-471a-a17a-d038cc5c7bfa",
+          "name": "Hemibagrus spilopterus",
+          "weight_rate": 64
+        },
+        {
+          "id": "5c3d364a-b880-4d86-a72c-e33e56c20587",
+          "name": "Mekongina erythrospila",
+          "weight_rate": 58
+        },
+        {
+          "id": "472b57a3-27d0-42a0-b667-573b8013810f",
+          "name": "Cyclocheilichthys enoplos",
+          "weight_rate": 52
+        },
+        {
+          "id": "d5676986-a13c-4c92-829c-3f75175fcce2",
+          "name": "Bonylip barb",
+          "weight_rate": 46
+        }
+      ]
+    },
+    {
+      "title": "Sesan River",
+      "scene_path": "/area/KH/Sesan River",
+      "location": {
+        "lat": 13.57,
+        "lon": 106.55,
+        "k": 10
+      },
+      "timezone": "Asia/Phnom_Penh",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "ef39c846-74b8-4924-995f-d92a9611141d",
+          "name": "Small scale mud carp",
+          "weight_rate": 100
+        },
+        {
+          "id": "091bcf95-44ee-4246-8cb8-345d372b2af4",
+          "name": "Siamese mud carp",
+          "weight_rate": 94
+        },
+        {
+          "id": "94e6b48f-3099-48f2-ab78-1f28b4b2cd47",
+          "name": "Goldfin tinfoil barb",
+          "weight_rate": 88
+        },
+        {
+          "id": "7705dfbb-69e1-4ff8-b851-2f1adadaa19b",
+          "name": "Spot pangasius",
+          "weight_rate": 82
+        },
+        {
+          "id": "2bc7e1db-9be9-4f2b-aeec-d41875acfeb9",
+          "name": "Hampala barb",
+          "weight_rate": 76
+        },
+        {
+          "id": "24cbcbbf-4cbc-471a-a17a-d038cc5c7bfa",
+          "name": "Hemibagrus spilopterus",
+          "weight_rate": 70
+        },
+        {
+          "id": "5c3d364a-b880-4d86-a72c-e33e56c20587",
+          "name": "Mekongina erythrospila",
+          "weight_rate": 64
+        },
+        {
+          "id": "f2bce8f4-2f2c-4abc-9d4a-e4bca0d8437c",
+          "name": "Clown featherback",
+          "weight_rate": 58
+        },
+        {
+          "id": "5d9bc732-4951-44a5-8819-4bc76c9d57d8",
+          "name": "Tinfoil barb",
+          "weight_rate": 52
+        },
+        {
+          "id": "d667fe1d-3f6c-404a-a402-45fcc70c72a1",
+          "name": "Silver barb",
+          "weight_rate": 46
+        }
+      ]
+    },
+    {
+      "title": "Srepok River",
+      "scene_path": "/area/KH/Srepok River",
+      "location": {
+        "lat": 13.36,
+        "lon": 106.92,
+        "k": 10
+      },
+      "timezone": "Asia/Phnom_Penh",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "ef39c846-74b8-4924-995f-d92a9611141d",
+          "name": "Small scale mud carp",
+          "weight_rate": 100
+        },
+        {
+          "id": "94e6b48f-3099-48f2-ab78-1f28b4b2cd47",
+          "name": "Goldfin tinfoil barb",
+          "weight_rate": 94
+        },
+        {
+          "id": "1e54ec0c-f0af-4163-ba40-487d4af715bd",
+          "name": "Puntioplites proctozystron",
+          "weight_rate": 88
+        },
+        {
+          "id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+          "name": "Striped snakehead",
+          "weight_rate": 82
+        },
+        {
+          "id": "2bc7e1db-9be9-4f2b-aeec-d41875acfeb9",
+          "name": "Hampala barb",
+          "weight_rate": 76
+        },
+        {
+          "id": "0556b581-db15-4921-a73d-f6bc4711172b",
+          "name": "Hampala dispar",
+          "weight_rate": 70
+        },
+        {
+          "id": "24cbcbbf-4cbc-471a-a17a-d038cc5c7bfa",
+          "name": "Hemibagrus spilopterus",
+          "weight_rate": 64
+        },
+        {
+          "id": "5c3d364a-b880-4d86-a72c-e33e56c20587",
+          "name": "Mekongina erythrospila",
+          "weight_rate": 58
+        },
+        {
+          "id": "472b57a3-27d0-42a0-b667-573b8013810f",
+          "name": "Cyclocheilichthys enoplos",
+          "weight_rate": 52
+        },
+        {
+          "id": "d5676986-a13c-4c92-829c-3f75175fcce2",
+          "name": "Bonylip barb",
+          "weight_rate": 46
+        }
+      ]
+    },
+    {
+      "title": "Koh Sdach Archipelago",
+      "scene_path": "/area/KH/Koh Sdach Archipelago",
+      "location": {
+        "lat": 11.1,
+        "lon": 103.14,
+        "k": 10
+      },
+      "timezone": "Asia/Phnom_Penh",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+          "name": "Orange-spotted grouper",
+          "weight_rate": 100
+        },
+        {
+          "id": "1666b6c2-91ec-4139-bde6-d0e56cbf8c1b",
+          "name": "Russell's snapper",
+          "weight_rate": 94
+        },
+        {
+          "id": "589522dc-0125-49b6-b2dd-608a73fbea00",
+          "name": "Silver sillago",
+          "weight_rate": 88
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 82
+        },
+        {
+          "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+          "name": "Bigeye trevally",
+          "weight_rate": 76
+        },
+        {
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "name": "Giant trevally",
+          "weight_rate": 70
+        },
+        {
+          "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+          "name": "Talang queenfish",
+          "weight_rate": 64
+        },
+        {
+          "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+          "name": "Common bluestripe snapper",
+          "weight_rate": 58
+        },
+        {
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "name": "Flathead grey mullet",
+          "weight_rate": 52
+        }
+      ]
+    },
+    {
+      "title": "Kep Coast",
+      "scene_path": "/area/KH/Kep Coast",
+      "location": {
+        "lat": 10.48,
+        "lon": 104.3,
+        "k": 10
+      },
+      "timezone": "Asia/Phnom_Penh",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "589522dc-0125-49b6-b2dd-608a73fbea00",
+          "name": "Silver sillago",
+          "weight_rate": 100
+        },
+        {
+          "id": "7d5375d2-5f78-40e9-88f5-073d7f203bf7",
+          "name": "Spotted scat",
+          "weight_rate": 94
+        },
+        {
+          "id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+          "name": "Orange-spotted grouper",
+          "weight_rate": 88
+        },
+        {
+          "id": "1666b6c2-91ec-4139-bde6-d0e56cbf8c1b",
+          "name": "Russell's snapper",
+          "weight_rate": 82
+        },
+        {
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "name": "Flathead grey mullet",
+          "weight_rate": 76
+        },
+        {
+          "id": "d00cbd6f-d2d3-4a5c-8b2b-135f4014e803",
+          "name": "Barramundi",
+          "weight_rate": 70
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 64
+        },
+        {
+          "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+          "name": "Talang queenfish",
+          "weight_rate": 58
+        }
+      ]
+    },
+    {
+      "title": "Kampot River",
+      "scene_path": "/area/KH/Kampot River",
+      "location": {
+        "lat": 10.65,
+        "lon": 104.18,
+        "k": 10
+      },
+      "timezone": "Asia/Phnom_Penh",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "8c8f4a26-3948-4edc-a0e4-92d79f40ad98",
+          "name": "Spotted archerfish",
+          "weight_rate": 100
+        },
+        {
+          "id": "7d5375d2-5f78-40e9-88f5-073d7f203bf7",
+          "name": "Spotted scat",
+          "weight_rate": 94
+        },
+        {
+          "id": "589522dc-0125-49b6-b2dd-608a73fbea00",
+          "name": "Silver sillago",
+          "weight_rate": 88
+        },
+        {
+          "id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+          "name": "Orange-spotted grouper",
+          "weight_rate": 82
+        },
+        {
+          "id": "d00cbd6f-d2d3-4a5c-8b2b-135f4014e803",
+          "name": "Barramundi",
+          "weight_rate": 76
+        },
+        {
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "name": "Flathead grey mullet",
+          "weight_rate": 70
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 64
+        },
+        {
+          "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+          "name": "Bigeye trevally",
+          "weight_rate": 58
+        }
+      ]
+    },
+    {
+      "title": "Tatai River",
+      "scene_path": "/area/KH/Tatai River",
+      "location": {
+        "lat": 11.57,
+        "lon": 103.13,
+        "k": 10
+      },
+      "timezone": "Asia/Phnom_Penh",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "8c8f4a26-3948-4edc-a0e4-92d79f40ad98",
+          "name": "Spotted archerfish",
+          "weight_rate": 100
+        },
+        {
+          "id": "7d5375d2-5f78-40e9-88f5-073d7f203bf7",
+          "name": "Spotted scat",
+          "weight_rate": 94
+        },
+        {
+          "id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+          "name": "Orange-spotted grouper",
+          "weight_rate": 88
+        },
+        {
+          "id": "d00cbd6f-d2d3-4a5c-8b2b-135f4014e803",
+          "name": "Barramundi",
+          "weight_rate": 82
+        },
+        {
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "name": "Flathead grey mullet",
+          "weight_rate": 76
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 70
+        },
+        {
+          "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+          "name": "Bigeye trevally",
+          "weight_rate": 64
+        },
+        {
+          "id": "1666b6c2-91ec-4139-bde6-d0e56cbf8c1b",
+          "name": "Russell's snapper",
+          "weight_rate": 58
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "title": "Tonle Sap Lake",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Tonle Sap Lake, Cambodia into DAWN just before sunrise, soft pale pink and peach horizon fading into cool pale blue sky, dim cool ambient light and light river haze, early golden reflection, distinctly less bright than daytime. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b6289c09-c97a-45d5-bd6a-e3bf83517df2.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b230941d-6744-45d6-af0e-1aa033833577.png",
+    "destination": "/area/KH/Tonle Sap Lake/dawn.webp"
+  },
+  {
+    "title": "Tonle Sap Lake",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Tonle Sap Lake, Cambodia into DUSK after sunset, warm orange rose horizon under mauve purple twilight sky, last warm reflections across water, land darker but legible. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b6289c09-c97a-45d5-bd6a-e3bf83517df2.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-c1ac1049-63cc-4268-9a6b-1b69ac65359d.png",
+    "destination": "/area/KH/Tonle Sap Lake/dusk.webp"
+  },
+  {
+    "title": "Mekong River",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Mekong River, Cambodia into DUSK after sunset, warm orange rose horizon under mauve purple twilight sky, last warm reflections across water, land darker but legible. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-fbff6747-465f-4b40-aa34-39c24a270350.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-47440dba-04ce-49b3-9174-dcb617f8ed1a.png",
+    "destination": "/area/KH/Mekong River/dusk.webp"
+  },
+  {
+    "title": "Mekong River",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Mekong River, Cambodia into DAWN just before sunrise, soft pale pink and peach horizon fading into cool pale blue sky, dim cool ambient light and light river haze, early golden reflection, distinctly less bright than daytime. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-fbff6747-465f-4b40-aa34-39c24a270350.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-57318626-8435-4d3f-a691-259854a5fad6.png",
+    "destination": "/area/KH/Mekong River/dawn.webp"
+  },
+  {
+    "title": "Mekong River",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Mekong River, Cambodia into NIGHT well after dark, deep navy starry sky, subtle natural moonlight from outside frame, dark cool blue reflections, realistic low illumination with land silhouettes and readable shoreline details; much darker than day, no glowing daytime clouds. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-fbff6747-465f-4b40-aa34-39c24a270350.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-27c7b385-dc33-400f-a693-1edcd3e49603.png",
+    "destination": "/area/KH/Mekong River/night.webp"
+  },
+  {
+    "title": "Tonle Sap Lake",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Tonle Sap Lake, Cambodia into NIGHT well after dark, deep navy starry sky, subtle natural moonlight from outside frame, dark cool blue reflections, realistic low illumination with land silhouettes and readable shoreline details; much darker than day, no glowing daytime clouds. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b6289c09-c97a-45d5-bd6a-e3bf83517df2.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-426b00b7-6681-4534-b3f6-17e81d23f32d.png",
+    "destination": "/area/KH/Tonle Sap Lake/night.webp"
+  },
+  {
+    "title": "Sesan River",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Sesan River, Cambodia into DUSK after sunset, warm orange rose horizon under mauve purple twilight sky, last warm reflections across water, land darker but legible. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-c38ccd62-c465-455e-b6c8-5b8535e6796f.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b2002e0a-fa89-4553-b958-93f913b966e8.png",
+    "destination": "/area/KH/Sesan River/dusk.webp"
+  },
+  {
+    "title": "Sesan River",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Sesan River, Cambodia into DAWN just before sunrise, soft pale pink and peach horizon fading into cool pale blue sky, dim cool ambient light and light river haze, early golden reflection, distinctly less bright than daytime. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-c38ccd62-c465-455e-b6c8-5b8535e6796f.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-de8a98c9-40bf-47f6-92f5-ac4d443b8a3c.png",
+    "destination": "/area/KH/Sesan River/dawn.webp"
+  },
+  {
+    "title": "Sesan River",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Sesan River, Cambodia into NIGHT well after dark, deep navy starry sky, subtle natural moonlight from outside frame, dark cool blue reflections, realistic low illumination with land silhouettes and readable shoreline details; much darker than day, no glowing daytime clouds. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-c38ccd62-c465-455e-b6c8-5b8535e6796f.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-2ba1883c-f805-4334-9898-9a0844d04f78.png",
+    "destination": "/area/KH/Sesan River/night.webp"
+  },
+  {
+    "title": "Koh Rong Archipelago",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Koh Rong Archipelago, Cambodia into DAWN just before sunrise, soft pale pink and peach horizon fading into cool pale blue sky, dim cool ambient light and light river haze, early golden reflection, distinctly less bright than daytime. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-dc12d138-81ed-4dc0-b2b2-e82e6b2cc53c.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-871d97aa-dcb8-4788-941c-858875cdf555.png",
+    "destination": "/area/KH/Koh Rong Archipelago/dawn.webp"
+  },
+  {
+    "title": "Srepok River",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Srepok River, Cambodia into DUSK after sunset, warm orange rose horizon under mauve purple twilight sky, last warm reflections across water, land darker but legible. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-2deeb19c-a3e3-4b9d-86b9-2039e74311fc.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b98704ca-80d6-4b70-91f2-b94038b9ca7f.png",
+    "destination": "/area/KH/Srepok River/dusk.webp"
+  },
+  {
+    "title": "Koh Rong Archipelago",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Koh Rong Archipelago, Cambodia into DUSK after sunset, warm orange rose horizon under mauve purple twilight sky, last warm reflections across water, land darker but legible. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-dc12d138-81ed-4dc0-b2b2-e82e6b2cc53c.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ed6e6d18-325e-4fb4-82e4-d061773d8152.png",
+    "destination": "/area/KH/Koh Rong Archipelago/dusk.webp"
+  },
+  {
+    "title": "Koh Rong Archipelago",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Koh Rong Archipelago, Cambodia into NIGHT well after dark, deep navy starry sky, subtle natural moonlight from outside frame, dark cool blue reflections, realistic low illumination with land silhouettes and readable shoreline details; much darker than day, no glowing daytime clouds. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-dc12d138-81ed-4dc0-b2b2-e82e6b2cc53c.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-34f97082-8ee8-420d-a49b-31c61ff55bf8.png",
+    "destination": "/area/KH/Koh Rong Archipelago/night.webp"
+  },
+  {
+    "title": "Srepok River",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Srepok River, Cambodia into NIGHT well after dark, deep navy starry sky, subtle natural moonlight from outside frame, dark cool blue reflections, realistic low illumination with land silhouettes and readable shoreline details; much darker than day, no glowing daytime clouds. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-2deeb19c-a3e3-4b9d-86b9-2039e74311fc.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-88c1f899-1aa5-4ef9-9dd5-04ce51fb9cf9.png",
+    "destination": "/area/KH/Srepok River/night.webp"
+  },
+  {
+    "title": "Kep Coast",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Kep Coast, Cambodia into DAWN just before sunrise, soft pale pink and peach horizon fading into cool pale blue sky, dim cool ambient light and light river haze, early golden reflection, distinctly less bright than daytime. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-a54f9939-1055-4c10-81f0-7fe3780cb3bf.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-f55a0dcd-5999-440b-b2f5-185bd12a2e61.png",
+    "destination": "/area/KH/Kep Coast/dawn.webp"
+  },
+  {
+    "title": "Srepok River",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Srepok River, Cambodia into DAWN just before sunrise, soft pale pink and peach horizon fading into cool pale blue sky, dim cool ambient light and light river haze, early golden reflection, distinctly less bright than daytime. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-2deeb19c-a3e3-4b9d-86b9-2039e74311fc.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-bdf57edb-d604-4730-987d-cf9d8244809f.png",
+    "destination": "/area/KH/Srepok River/dawn.webp"
+  },
+  {
+    "title": "Kep Coast",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Kep Coast, Cambodia into DUSK after sunset, warm orange rose horizon under mauve purple twilight sky, last warm reflections across water, land darker but legible. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-a54f9939-1055-4c10-81f0-7fe3780cb3bf.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-4003dd5e-fad1-4902-b293-6c76cb3b5aed.png",
+    "destination": "/area/KH/Kep Coast/dusk.webp"
+  },
+  {
+    "title": "Koh Sdach Archipelago",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Koh Sdach Archipelago, Cambodia into DAWN just before sunrise, soft pale pink and peach horizon fading into cool pale blue sky, dim cool ambient light and light river haze, early golden reflection, distinctly less bright than daytime. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-29cd9c6e-db91-4788-b361-10a7620a36b2.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-3b16dc0f-8cf0-45b0-826e-97adda389bc4.png",
+    "destination": "/area/KH/Koh Sdach Archipelago/dawn.webp"
+  },
+  {
+    "title": "Koh Sdach Archipelago",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Koh Sdach Archipelago, Cambodia into NIGHT well after dark, deep navy starry sky, subtle natural moonlight from outside frame, dark cool blue reflections, realistic low illumination with land silhouettes and readable shoreline details; much darker than day, no glowing daytime clouds. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-29cd9c6e-db91-4788-b361-10a7620a36b2.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-77adf696-ccc0-4392-8e3f-55c2b20587b9.png",
+    "destination": "/area/KH/Koh Sdach Archipelago/night.webp"
+  },
+  {
+    "title": "Kep Coast",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Kep Coast, Cambodia into NIGHT well after dark, deep navy starry sky, subtle natural moonlight from outside frame, dark cool blue reflections, realistic low illumination with land silhouettes and readable shoreline details; much darker than day, no glowing daytime clouds. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-a54f9939-1055-4c10-81f0-7fe3780cb3bf.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-868c3608-3f43-495c-838a-ccfb0bd2605d.png",
+    "destination": "/area/KH/Kep Coast/night.webp"
+  },
+  {
+    "title": "Sekong River",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Sekong River, Cambodia into DAWN just before sunrise, soft pale pink and peach horizon fading into cool pale blue sky, dim cool ambient light and light river haze, early golden reflection, distinctly less bright than daytime. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b941f26e-5038-457b-a809-f1363e940c32.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-bc32ded1-830c-4387-bc6d-c483e12762f0.png",
+    "destination": "/area/KH/Sekong River/dawn.webp"
+  },
+  {
+    "title": "Koh Sdach Archipelago",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Koh Sdach Archipelago, Cambodia into DUSK after sunset, warm orange rose horizon under mauve purple twilight sky, last warm reflections across water, land darker but legible. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-29cd9c6e-db91-4788-b361-10a7620a36b2.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-27fc0338-4d86-437f-bff2-060bfc90af18.png",
+    "destination": "/area/KH/Koh Sdach Archipelago/dusk.webp"
+  },
+  {
+    "title": "Sekong River",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Sekong River, Cambodia into DUSK after sunset, warm orange rose horizon under mauve purple twilight sky, last warm reflections across water, land darker but legible. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b941f26e-5038-457b-a809-f1363e940c32.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-78b34817-868d-4bf8-a07a-a8920000fec9.png",
+    "destination": "/area/KH/Sekong River/dusk.webp"
+  },
+  {
+    "title": "Sekong River",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Sekong River, Cambodia into NIGHT well after dark, deep navy starry sky, subtle natural moonlight from outside frame, dark cool blue reflections, realistic low illumination with land silhouettes and readable shoreline details; much darker than day, no glowing daytime clouds. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b941f26e-5038-457b-a809-f1363e940c32.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-6c94ad2d-98a8-4555-942d-00cb9fea9c93.png",
+    "destination": "/area/KH/Sekong River/night.webp"
+  },
+  {
+    "title": "Kampot River",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Kampot River, Cambodia into DAWN just before sunrise, soft pale pink and peach horizon fading into cool pale blue sky, dim cool ambient light and light river haze, early golden reflection, distinctly less bright than daytime. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-8d21f1f6-2337-48ad-abb3-6e50cd8de86e.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-cb29f134-197e-40ea-87a0-2207d4f83755.png",
+    "destination": "/area/KH/Kampot River/dawn.webp"
+  },
+  {
+    "title": "Tatai River",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Tatai River, Cambodia into DAWN just before sunrise, soft pale pink and peach horizon fading into cool pale blue sky, dim cool ambient light and light river haze, early golden reflection, distinctly less bright than daytime. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-d684ef47-70e5-4658-8fa4-d7ee3da8d90d.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-4c3fb5ab-d0ec-492d-81b4-426a519246ce.png",
+    "destination": "/area/KH/Tatai River/dawn.webp"
+  },
+  {
+    "title": "Kampot River",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Kampot River, Cambodia into DUSK after sunset, warm orange rose horizon under mauve purple twilight sky, last warm reflections across water, land darker but legible. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-8d21f1f6-2337-48ad-abb3-6e50cd8de86e.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-bb356fb4-374d-40ee-93dd-d89b69ae82b9.png",
+    "destination": "/area/KH/Kampot River/dusk.webp"
+  },
+  {
+    "title": "Tatai River",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Tatai River, Cambodia into DUSK after sunset, warm orange rose horizon under mauve purple twilight sky, last warm reflections across water, land darker but legible. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-d684ef47-70e5-4658-8fa4-d7ee3da8d90d.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b19903d2-15f2-47ad-a913-da149c82aae4.png",
+    "destination": "/area/KH/Tatai River/dusk.webp"
+  },
+  {
+    "title": "Tatai River",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Tatai River, Cambodia into NIGHT well after dark, deep navy starry sky, subtle natural moonlight from outside frame, dark cool blue reflections, realistic low illumination with land silhouettes and readable shoreline details; much darker than day, no glowing daytime clouds. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-d684ef47-70e5-4658-8fa4-d7ee3da8d90d.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-6770c53d-5824-45e5-8c93-121c3ae3a4a4.png",
+    "destination": "/area/KH/Tatai River/night.webp"
+  },
+  {
+    "title": "Kampot River",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit the supplied day photograph of Kampot River, Cambodia into NIGHT well after dark, deep navy starry sky, subtle natural moonlight from outside frame, dark cool blue reflections, realistic low illumination with land silhouettes and readable shoreline details; much darker than day, no glowing daytime clouds. Change ONLY time of day, sky lighting and matching reflections/shadows. Preserve the exact camera, perspective, horizon, island and hill outlines, tree shapes, buildings, shoreline and foreground rocks in exactly the same positions. Keep open casting water x20-80%,y55-73% unobstructed. Photorealistic landscape, 16:9 single image, no labels, UI, people, fishing equipment, watermarks, border, collage.",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-8d21f1f6-2337-48ad-abb3-6e50cd8de86e.png",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-29bdfc76-282f-4a57-802c-72b4fbbdcbeb.png",
+    "destination": "/area/KH/Kampot River/night.webp"
+  }
+]

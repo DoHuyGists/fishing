@@ -1,5 +1,61 @@
 # Area scene images
 
+## Cambodia content (2026-12-03)
+
+The exact ten requested location names are under `public/area/KH/`: Tonle Sap
+Lake, Mekong River, Koh Rong Archipelago, Sekong River, Sesan River, Srepok
+River, Koh Sdach Archipelago, Kep Coast, Kampot River and Tatai River.
+Each uses `dawn.webp`, `day.webp`, `dusk.webp`, `night.webp` at 1664 x 936
+(16:9), following CaMau's phase convention. Built-in imagegen creates realistic
+shoreline interpretations. The day master fixes camera and landscape geometry
+for the three lighting edits. The central casting rectangle is x=20-80%,
+y=55-73%, over unobstructed water. These are generated interpretations rather
+than photographs of surveyed fishing access points.
+
+`output/kh/species-distribution.json` specifies 97 memberships across 33 species:
+13 vault promotions and 20 existing shared species. Eight promotions are
+freshwater fish and five are coastal or estuarine fish. All 13 source portraits
+were missing; new left-facing full-body alpha-transparent WebP portraits go
+under `public/fish/KH/`, referenced by `species.image`. Shared species retain
+their canonical portraits and receive KH once in their country tags.
+Source UUIDs, timestamps, information and gameplay values are preserved.
+
+Tonle Sap uses floodplain and lake fauna, while the northeastern rivers use
+Mekong and 3S river fauna. Kampot and Tatai depict lower tidal reaches and
+use estuarine rosters; their lists should not be interpreted as upper-river
+freshwater inventories. Spotted scat and spotted archerfish use `salt_water`
+to match these estuarine viewpoints; no brackish-water enum exists. The three
+island/coastal viewpoints use Cambodian Gulf of Thailand fauna. Encounter
+weights are game design values rather than measured abundance. Rosters are
+representative, with distribution inferred at habitat and regional scale.
+All ten areas use Asia/Phnom_Penh and existing zone/depth/survival defaults.
+The existing scene resolver automatically uses the four phase files.
+
+The guarded transaction is `scripts/supabase/seed-kh-content.sql`. Relevant
+schema, constraints, RLS policies, catalog revision triggers and selected
+source records are retained in `output/kh/database-backup.json`. Only project
+`qxgiisntmkiehpptjsud`, verified against VITE_SUPABASE_URL, is used. The user
+explicitly requested these content writes. No schema or RLS changes are made.
+Prompts and source images are retained in `output/kh/`; WebP conversion
+preserves generated alpha and leaves original PNGs in place.
+
+Completed validation: all 53 WebP assets passed decoding, dimensions, alpha,
+night/day luminance and shared-image checks (14,712,066 bytes total). Both
+contact sheets were visually reviewed. The actual SQL passed two PGlite runs.
+The remote transaction was applied successfully and read-back matched all ten
+areas, thirteen preserved promotions, twenty shared species and 97 memberships;
+zero selected vault rows remain. Results are in
+`output/kh/database-verification.json`. The production build passed.
+
+Distribution references:
+
+- [Cambodian Fisheries Administration species and habitat lists](https://fia.maff.gov.kh/storage/publications/01HYMA724FBB79BDA4GNXR2ZG7.pdf)
+- [Mekong River Commission fisheries and 3S coverage](https://www.mrcmekong.org/fisheries/)
+- [MRC riverine fish distribution and ecology](https://www.mrcmekong.org/?document_id=01BMXYOABQQBR5FY7EAZFZRXEKJEP6NRZM&download_document=1&name=Distribution-and-Ecology-of-Some-Important-Riverine-Fish-Species-of-the-Mekong-River-Basin.pdf)
+- [Cambodian Fisheries Administration marine catch monitoring](https://serv.maff.gov.kh/parse/files/maff/6eeaa2c31e479f085e91edcfd1d16ede_1725443631.pdf)
+- [Cambodian fisheries catch records for mud carp and Mystus](https://serv.maff.gov.kh/parse/files/maff/a17b9c782878033d839d8001bd67f97f_1725961959.pdf)
+- [Cambodian estuarine fish survey, Cambodian Journal of Natural History](https://rupp.edu.kh/cjnh/journal/CJNH-2019-1/CJNH%202019%281%29%20Neal%20et%20al.%2C%20p7-23_fp1.pdf)
+
 ## Indonesia content (2026-12-03)
 
 The exact requested location names under `public/area/ID/` are Raja Ampat,
