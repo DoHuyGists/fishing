@@ -1,0 +1,9 @@
+{
+  "name": "Mahakam River",
+  "phase": "night",
+  "prompt": "Use case: lighting-weather. Edit target: reference day photo of Mahakam River, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-5a8066f9-c328-43fc-84a6-295c84fab77c.png",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b20d126b-d021-464a-997b-43c804433f30.png",
+  "destination": "/area/ID/Mahakam River/night.webp",
+  "tool": "built-in image_gen"
+}

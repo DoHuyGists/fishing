@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Raja Ampat",
+    "prompt": "Use case: photorealistic-natural. Asset: realistic fishing-game environment. Create one photorealistic 16:9 landscape at 1664x936. Standing eye-level camera on the shoreline looking out over water, normal 28mm lens, level horizon. Water occupies lower 60 percent; continuous unobstructed castable open water throughout central x20-80%, y55-73%. Foreground bank only at bottom corners and outer edges. Natural fine surface ripples, credible geographic ecology, detailed photographic textures, no stylization. Midday clear daylight with softly scattered tropical clouds. No people, boats, fishing tackle, buildings, lettering, logos, frames or collage. Location: Raja Ampat, Indonesia. Waigeo limestone karst bay, steep mushroom shaped jungle-covered karst islets in distance, clear turquoise lagoon, small pale coral rubble beach beneath feet.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-0006193b-d0b1-4d86-8b5c-ad216b20a684.png",
+    "destination": "/area/ID/Raja Ampat/day.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Komodo Archipelago",
+    "prompt": "Use case: photorealistic-natural. Asset: realistic fishing-game environment. Create one photorealistic 16:9 landscape at 1664x936. Standing eye-level camera on the shoreline looking out over water, normal 28mm lens, level horizon. Water occupies lower 60 percent; continuous unobstructed castable open water throughout central x20-80%, y55-73%. Foreground bank only at bottom corners and outer edges. Natural fine surface ripples, credible geographic ecology, detailed photographic textures, no stylization. Midday clear daylight with softly scattered tropical clouds. No people, boats, fishing tackle, buildings, lettering, logos, frames or collage. Location: Komodo Archipelago, Indonesia. sheltered Flores Sea cove near Rinca, tawny dry savanna hills with scattered lontar palms, layered rugged islands, turquoise water, weathered volcanic rocks on shoreline.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-fd1a8ebc-95c4-44e4-9e12-39c080023d16.png",
+    "destination": "/area/ID/Komodo Archipelago/day.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Bali Strait",
+    "prompt": "Use case: photorealistic-natural. Asset: realistic fishing-game environment. Create one photorealistic 16:9 landscape at 1664x936. Standing eye-level camera on the shoreline looking out over water, normal 28mm lens, level horizon. Water occupies lower 60 percent; continuous unobstructed castable open water throughout central x20-80%, y55-73%. Foreground bank only at bottom corners and outer edges. Natural fine surface ripples, credible geographic ecology, detailed photographic textures, no stylization. Midday clear daylight with softly scattered tropical clouds. No people, boats, fishing tackle, buildings, lettering, logos, frames or collage. Location: Bali Strait, Indonesia. sheltered shore of western Bali looking across narrow strait towards East Java's distant volcanic silhouette, dark volcanic pebbles and sparse coastal trees, deep blue water.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b1042941-0c8a-47be-b5ee-522a37a13d1b.png",
+    "destination": "/area/ID/Bali Strait/day.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Mentawai Islands",
+    "prompt": "Use case: photorealistic-natural. Asset: realistic fishing-game environment. Create one photorealistic 16:9 landscape at 1664x936. Standing eye-level camera on the shoreline looking out over water, normal 28mm lens, level horizon. Water occupies lower 60 percent; continuous unobstructed castable open water throughout central x20-80%, y55-73%. Foreground bank only at bottom corners and outer edges. Natural fine surface ripples, credible geographic ecology, detailed photographic textures, no stylization. Midday clear daylight with softly scattered tropical clouds. No people, boats, fishing tackle, buildings, lettering, logos, frames or collage. Location: Mentawai Islands, Indonesia. quiet west Sumatran tropical island lagoon, dense coconut palms and lush rainforest on distant headland, pale sand and scattered driftwood at shoreline, emerald turquoise water with distant reef surf.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-29824441-04ea-46f4-865a-7219a3eccefb.png",
+    "destination": "/area/ID/Mentawai Islands/day.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Wakatobi",
+    "prompt": "Use case: photorealistic-natural. Asset: realistic fishing-game environment. Create one photorealistic 16:9 landscape at 1664x936. Standing eye-level camera on the shoreline looking out over water, normal 28mm lens, level horizon. Water occupies lower 60 percent; continuous unobstructed castable open water throughout central x20-80%, y55-73%. Foreground bank only at bottom corners and outer edges. Natural fine surface ripples, credible geographic ecology, detailed photographic textures, no stylization. Midday clear daylight with softly scattered tropical clouds. No people, boats, fishing tackle, buildings, lettering, logos, frames or collage. Location: Wakatobi, Indonesia. low raised coral limestone shore on Tomia, crystal clear cyan water shading deep blue, distant low tropical reef islands, sparse pandanus on side edge, coral rock ledge underfoot.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ac4d14ad-6737-4854-b8f6-cc4d7f541c24.png",
+    "destination": "/area/ID/Wakatobi/day.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Halmahera",
+    "prompt": "Use case: photorealistic-natural. Asset: realistic fishing-game environment. Create one photorealistic 16:9 landscape at 1664x936. Standing eye-level camera on the shoreline looking out over water, normal 28mm lens, level horizon. Water occupies lower 60 percent; continuous unobstructed castable open water throughout central x20-80%, y55-73%. Foreground bank only at bottom corners and outer edges. Natural fine surface ripples, credible geographic ecology, detailed photographic textures, no stylization. Midday clear daylight with softly scattered tropical clouds. No people, boats, fishing tackle, buildings, lettering, logos, frames or collage. Location: Halmahera, Indonesia. remote sheltered Moluccan bay, dense rainforest headlands backed by distant conical volcanic mountains, dark basalt shoreline and turquoise green water.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-d88a728a-996b-4ab5-bff2-83783598e7e2.png",
+    "destination": "/area/ID/Halmahera/day.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Lake Toba",
+    "prompt": "Use case: photorealistic-natural. Asset: realistic fishing-game environment. Create one photorealistic 16:9 landscape at 1664x936. Standing eye-level camera on the shoreline looking out over water, normal 28mm lens, level horizon. Water occupies lower 60 percent; continuous unobstructed castable open water throughout central x20-80%, y55-73%. Foreground bank only at bottom corners and outer edges. Natural fine surface ripples, credible geographic ecology, detailed photographic textures, no stylization. Midday clear daylight with softly scattered tropical clouds. No people, boats, fishing tackle, buildings, lettering, logos, frames or collage. Location: Lake Toba, Indonesia. freshwater caldera lake in North Sumatra, enormous tranquil blue lake with long high forested caldera rim and Samosir ridge in distance, weathered stones and a little lakeside grass underfoot.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-9559341e-d852-4b53-b86e-03328ad9f9f7.png",
+    "destination": "/area/ID/Lake Toba/day.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Mahakam River",
+    "prompt": "Use case: photorealistic-natural. Asset: realistic fishing-game environment. Create one photorealistic 16:9 landscape at 1664x936. Standing eye-level camera on the shoreline looking out over water, normal 28mm lens, level horizon. Water occupies lower 60 percent; continuous unobstructed castable open water throughout central x20-80%, y55-73%. Foreground bank only at bottom corners and outer edges. Natural fine surface ripples, credible geographic ecology, detailed photographic textures, no stylization. Midday clear daylight with softly scattered tropical clouds. No people, boats, fishing tackle, buildings, lettering, logos, frames or collage. Location: Mahakam River, Indonesia. broad middle Mahakam freshwater river in East Kalimantan, gently flowing tea-brown water, low opposite bank with dense Bornean tropical rainforest and palms, muddy shore and exposed roots at side.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b20d126b-d021-464a-997b-43c804433f30.png",
+    "destination": "/area/ID/Mahakam River/day.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Kapuas River",
+    "prompt": "Use case: photorealistic-natural. Asset: realistic fishing-game environment. Create one photorealistic 16:9 landscape at 1664x936. Standing eye-level camera on the shoreline looking out over water, normal 28mm lens, level horizon. Water occupies lower 60 percent; continuous unobstructed castable open water throughout central x20-80%, y55-73%. Foreground bank only at bottom corners and outer edges. Natural fine surface ripples, credible geographic ecology, detailed photographic textures, no stylization. Midday clear daylight with softly scattered tropical clouds. No people, boats, fishing tackle, buildings, lettering, logos, frames or collage. Location: Kapuas River, Indonesia. broad upper Kapuas freshwater river near Putussibau West Kalimantan, green-brown water reflecting equatorial rainforest opposite, distant misty rounded hills, small gravel and sand bank with woody roots along edge.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ebea3587-8911-4bac-af5f-0fa1930b5805.png",
+    "destination": "/area/ID/Kapuas River/day.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Alor Archipelago",
+    "prompt": "Use case: photorealistic-natural. Asset: realistic fishing-game environment. Create one photorealistic 16:9 landscape at 1664x936. Standing eye-level camera on the shoreline looking out over water, normal 28mm lens, level horizon. Water occupies lower 60 percent; continuous unobstructed castable open water throughout central x20-80%, y55-73%. Foreground bank only at bottom corners and outer edges. Natural fine surface ripples, credible geographic ecology, detailed photographic textures, no stylization. Midday clear daylight with softly scattered tropical clouds. No people, boats, fishing tackle, buildings, lettering, logos, frames or collage. Location: Alor Archipelago, Indonesia. sheltered Pantar Strait cove in eastern Indonesia, rugged dry green-brown volcanic ridges and distant island cones, very clear azure and turquoise water, dark rock and pale coral gravel shoreline.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b31c4585-34c9-4634-9286-5f87c68336cf.png",
+    "destination": "/area/ID/Alor Archipelago/day.webp",
+    "tool": "built-in image_gen"
+  }
+]

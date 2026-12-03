@@ -1,0 +1,9 @@
+{
+  "name": "Raja Ampat",
+  "phase": "dusk",
+  "prompt": "Use case: lighting-weather. Edit target: reference day photo of Raja Ampat, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-382b20a2-38d6-4031-8d38-cd714f261170.png",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-0006193b-d0b1-4d86-8b5c-ad216b20a684.png",
+  "destination": "/area/ID/Raja Ampat/dusk.webp",
+  "tool": "built-in image_gen"
+}

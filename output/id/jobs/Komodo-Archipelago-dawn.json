@@ -1,0 +1,9 @@
+{
+  "name": "Komodo Archipelago",
+  "phase": "dawn",
+  "prompt": "Use case: lighting-weather. Edit target: reference day photo of Komodo Archipelago, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-4aa517a8-7be1-4f40-b87d-af9c0b20e113.png",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-fd1a8ebc-95c4-44e4-9e12-39c080023d16.png",
+  "destination": "/area/ID/Komodo Archipelago/dawn.webp",
+  "tool": "built-in image_gen"
+}

@@ -1,5 +1,78 @@
 # Area scene images
 
+## Indonesia content (2026-12-03)
+
+The exact requested location names under `public/area/ID/` are Raja Ampat,
+Komodo Archipelago, Bali Strait, Mentawai Islands, Wakatobi, Halmahera,
+Lake Toba, Mahakam River, Kapuas River, and Alor Archipelago.
+Each uses `dawn.webp`, `day.webp`, `dusk.webp` and `night.webp` at
+1664 x 936 (16:9), following CaMau's phase convention. These are generated
+photorealistic interpretations, viewed from a standing shoreline camera.
+The day master is the fixed geometry reference for the other three phases.
+The central casting rectangle is x=20-80%, y=55-73%.
+
+`output/id/species-distribution.json` specifies 97 memberships across
+33 species: 15 vault promotions and 18 existing shared species. Nine new
+marine species use `salt_water`; six freshwater species use `fresh_water`.
+Promotions preserve source UUIDs, timestamps, information and gameplay fields;
+only country, missing portrait and habitat type change. Shared species retain
+their existing canonical portraits, with ID appended once to country tags.
+Fifteen missing portraits are generated as true alpha-transparent WebP files
+under `public/fish/ID/`, full body facing left, with paths in `species.image`.
+The portrait layout follows `public/fish/VN/Carp.webp`.
+
+Seven coastal rosters represent tropical reef and channel fauna; occasional
+tuna represent the wider archipelago ecosystem. Lake Toba uses documented
+lake fauna, including introduced tilapia and carp. The Mahakam and Kapuas
+rosters use freshwater Bornean river and connected floodplain fauna.
+`Common bluestripe snapper` is `Lutjanus kasmira`; the similarly named
+vault record `Bluestriped snapper` (`Lutjanus notatus`) is excluded.
+`Indonesian snakehead` is the existing `Channa micropeltes` record.
+Encounter weights are game design choices, not measured abundance.
+The lists are representative rather than exhaustive inventories.
+
+Coordinates are representative viewpoints rather than surveyed access points.
+Bali Strait is viewed from western Bali and uses Asia/Makassar. Sumatra
+uses Asia/Jakarta; Kapuas uses Asia/Pontianak; Mahakam, Komodo, Wakatobi
+and Alor use Asia/Makassar; Raja Ampat and Halmahera use Asia/Jayapura.
+Areas use existing COASTAL, LAKES and RIVERLANDS zones and existing depth
+and survival defaults. The current scene resolver consumes phase WebP
+files automatically; no frontend code changes are required.
+
+Database seed: `scripts/supabase/seed-id-content.sql`. Only project
+`qxgiisntmkiehpptjsud` is used, verified against VITE_SUPABASE_URL.
+The user's request explicitly authorizes the content writes. Relevant schema,
+constraints, RLS policies, triggers, revision function and complete selected
+source rows are backed up in `output/id/database-backup.json`.
+No schema or policy changes are needed. The seed uses one guarded transaction,
+verifies field preservation before removing source vault records, and is
+idempotent. The actual SQL passed two local PGlite runs.
+
+Built-in imagegen prompts, original PNG paths and edit references are retained
+in `output/id/day-images.json`, `output/id/jobs/` and the final image manifest.
+The importer preserves original sources, encodes WebP at quality 0.9 and
+refuses overwrites. Asset validation checks decoding, dimensions, alpha,
+night/day luminance and canonical shared portraits, and creates contact sheets.
+Remote verification compares every preserved source field and membership.
+
+The remote transaction was applied successfully on 2026-12-03. Read-back
+verification passed for all ten available areas, fifteen preserved promotions,
+eighteen shared species, 97 memberships and image paths, with zero selected
+vault rows remaining. Results are in `output/id/database-verification.json`.
+All 55 WebP assets passed validation (15,981,556 bytes total), and both contact
+sheets were visually reviewed. The production build passed.
+
+Distribution references:
+
+- [Lake Toba fauna, Indonesian inland fisheries research](https://www.ppbri.or.id/14/Buku%20Danau%20Toba.pdf)
+- [Lake Toba, International Lake Environment Committee](https://wldb.ilec.or.jp/Display/html/3527)
+- [Mahakam and Kapuas catfish samples, Gadjah Mada University](https://etd.repository.ugm.ac.id/penelitian/detail/187558)
+- [Bornean Hampala revision, Raffles Bulletin of Zoology](https://lkcnhm.nus.edu.sg/wp-content/uploads/sites/11/2025/06/RBZ-2025-0018.pdf)
+- [Kapuas Hulu fauna, district tourism working group and WWF](https://wwfeu.awsassets.panda.org/downloads/travel_guide_ecotourism_kapuas_hulu.pdf)
+- [Indonesian fisheries species identification, The Nature Conservancy](https://www.nature.org/content/dam/tnc/nature/en/documents/TNC_FishID.pdf)
+- [Common bluestripe snapper Indonesian records, FishBase](https://www.fishbase.se/country/CountrySummary.php?ctry=Indonesia&genusname=Lutjanus&id=170&speciesname=kasmira&vc_code=360)
+
+
 ## Australia content (2026-12-03)
 
 The ten requested directories in `public/area/AU/` use the exact location

@@ -1,0 +1,1018 @@
+{
+  "country_id": "d38e8ec4-4fda-4e91-9066-44311723b15e",
+  "country_code": "ID",
+  "promoted": [
+    {
+      "id": "01627d7f-46ef-49f6-b8ec-fc77c5ffba3e",
+      "name": "Dogtooth tuna",
+      "scientific_name": "Gymnosarda unicolor",
+      "image": "/fish/ID/Dogtooth-tuna.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "0f00202b-ddc5-4ef7-a740-171797e8f1c2",
+      "name": "Hampala bimaculata",
+      "scientific_name": "Hampala bimaculata",
+      "image": "/fish/ID/Hampala-bimaculata.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "0fd37244-f5b8-48f9-ae82-94ed9b3f8724",
+      "name": "Skipjack tuna",
+      "scientific_name": "Katsuwonus pelamis",
+      "image": "/fish/ID/Skipjack-tuna.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "0ff4aaf1-200b-450d-90c5-0e667975dc70",
+      "name": "Asian redtail catfish",
+      "scientific_name": "Hemibagrus nemurus",
+      "image": "/fish/ID/Asian-redtail-catfish.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "350617d4-3f47-49c4-b0de-cf491e6c91ad",
+      "name": "Tor tambra",
+      "scientific_name": "Tor tambra",
+      "image": "/fish/ID/Tor-tambra.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+      "name": "Brown-marbled grouper",
+      "scientific_name": "Epinephelus fuscoguttatus",
+      "image": "/fish/ID/Brown-marbled-grouper.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "5ca03430-4d49-44b6-b769-c88b0224a284",
+      "name": "Narrow-barred Spanish mackerel",
+      "scientific_name": "Scomberomorus commerson",
+      "image": "/fish/ID/Narrow-barred-Spanish-mackerel.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "60c2340d-6bf3-4a65-ba96-051d179183b0",
+      "name": "Clown loach",
+      "scientific_name": "Chromobotia macracanthus",
+      "image": "/fish/ID/Clown-loach.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "74bcb261-3344-4334-9893-7929c22132b7",
+      "name": "Longface emperor",
+      "scientific_name": "Lethrinus olivaceus",
+      "image": "/fish/ID/Longface-emperor.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "7f839584-87cf-48ae-b8ca-ced54b79819a",
+      "name": "Kissing gourami",
+      "scientific_name": "Helostoma temminckii",
+      "image": "/fish/ID/Kissing-gourami.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "98b1aa80-759d-4acc-8340-28ac575ead41",
+      "name": "Green jobfish",
+      "scientific_name": "Aprion virescens",
+      "image": "/fish/ID/Green-jobfish.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "9e1213e3-bf1b-4338-8fbe-11c32dc3eccb",
+      "name": "Giant grouper",
+      "scientific_name": "Epinephelus lanceolatus",
+      "image": "/fish/ID/Giant-grouper.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "b1bd33eb-8a21-46cd-b49d-69226472bf8a",
+      "name": "Silver rasbora",
+      "scientific_name": "Rasbora argyrotaenia",
+      "image": "/fish/ID/Silver-rasbora.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+      "name": "Bigeye trevally",
+      "scientific_name": "Caranx sexfasciatus",
+      "image": "/fish/ID/Bigeye-trevally.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+      "name": "Common bluestripe snapper",
+      "scientific_name": "Lutjanus kasmira",
+      "image": "/fish/ID/Common-bluestripe-snapper.webp",
+      "fish_type": "salt_water"
+    }
+  ],
+  "shared": [
+    {
+      "id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+      "name": "Great barracuda",
+      "image": "/fish/BR/Sphyraena-barracuda.webp",
+      "location": "BR,AU"
+    },
+    {
+      "id": "44122e65-2e0b-48d3-a410-4df33037e25b",
+      "name": "Three spot gourami",
+      "image": "/fish/VN/Trichopodus-trichopterus.webp",
+      "location": "VN"
+    },
+    {
+      "id": "7fe5bf04-8962-42b5-bbcc-5f62f01ae4be",
+      "name": "Cobia",
+      "image": "/fish/US/Cobia.webp",
+      "location": "US,AU"
+    },
+    {
+      "id": "2bc7e1db-9be9-4f2b-aeec-d41875acfeb9",
+      "name": "Hampala barb",
+      "image": "/fish/LA/Hampala-barb.webp",
+      "location": "LA,TH"
+    },
+    {
+      "id": "3019ca13-e02f-4e90-ad7b-941ea4d1dfaf",
+      "name": "Giant gourami",
+      "image": "/fish/TH/Giant-gourami.webp",
+      "location": "TH"
+    },
+    {
+      "id": "5d9bc732-4951-44a5-8819-4bc76c9d57d8",
+      "name": "Tinfoil barb",
+      "image": "/fish/LA/Tinfoil-barb.webp",
+      "location": "LA,TH"
+    },
+    {
+      "id": "87e5865c-fd87-48fc-ae1c-5b985e068871",
+      "name": "Nile tilapia",
+      "image": "/fish/LA/Nile-tilapia.webp",
+      "location": "LA,TH"
+    },
+    {
+      "id": "d5676986-a13c-4c92-829c-3f75175fcce2",
+      "name": "Bonylip barb",
+      "image": "/fish/LA/Bonylip-barb.webp",
+      "location": "LA,TH"
+    },
+    {
+      "id": "d667fe1d-3f6c-404a-a402-45fcc70c72a1",
+      "name": "Silver barb",
+      "image": "/fish/LA/Silver-barb.webp",
+      "location": "LA,TH"
+    },
+    {
+      "id": "d3cce580-b2ea-457c-816c-b78c70729bb4",
+      "name": "Indonesian snakehead",
+      "image": "/fish/TH/Indonesian-snakehead.webp",
+      "location": "TH"
+    },
+    {
+      "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+      "name": "Bluefin trevally",
+      "image": "/fish/AU/Bluefin-trevally.webp",
+      "location": "AU"
+    },
+    {
+      "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+      "name": "Mangrove red snapper",
+      "image": "/fish/AU/Mangrove-red-snapper.webp",
+      "location": "AU"
+    },
+    {
+      "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+      "name": "Talang queenfish",
+      "image": "/fish/AU/Talang-queenfish.webp",
+      "location": "AU"
+    },
+    {
+      "id": "868999a3-9305-45f5-b036-c37b373f2b85",
+      "name": "Spangled emperor",
+      "image": "/fish/AU/Spangled-emperor.webp",
+      "location": "AU"
+    },
+    {
+      "id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+      "name": "Leopard coralgrouper",
+      "image": "/fish/AU/Leopard-coralgrouper.webp",
+      "location": "AU"
+    },
+    {
+      "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+      "name": "Giant trevally",
+      "image": "/fish/AU/Giant-trevally.webp",
+      "location": "AU"
+    },
+    {
+      "id": "ddac2177-76a0-4b8c-93ae-2a336e7c7856",
+      "name": "Golden trevally",
+      "image": "/fish/AU/Golden-trevally.webp",
+      "location": "AU"
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp",
+      "location": "US,CN,RU,CA,AU"
+    }
+  ],
+  "areas": [
+    {
+      "title": "Raja Ampat",
+      "scene_path": "/area/ID/Raja Ampat",
+      "location": {
+        "lat": -0.45,
+        "lon": 130.65,
+        "k": 10
+      },
+      "timezone": "Asia/Jayapura",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "name": "Giant trevally",
+          "weight_rate": 100
+        },
+        {
+          "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+          "name": "Bluefin trevally",
+          "weight_rate": 93
+        },
+        {
+          "id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+          "name": "Leopard coralgrouper",
+          "weight_rate": 86
+        },
+        {
+          "id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+          "name": "Brown-marbled grouper",
+          "weight_rate": 79
+        },
+        {
+          "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+          "name": "Common bluestripe snapper",
+          "weight_rate": 72
+        },
+        {
+          "id": "74bcb261-3344-4334-9893-7929c22132b7",
+          "name": "Longface emperor",
+          "weight_rate": 65
+        },
+        {
+          "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+          "name": "Bigeye trevally",
+          "weight_rate": 58
+        },
+        {
+          "id": "98b1aa80-759d-4acc-8340-28ac575ead41",
+          "name": "Green jobfish",
+          "weight_rate": 51
+        },
+        {
+          "id": "01627d7f-46ef-49f6-b8ec-fc77c5ffba3e",
+          "name": "Dogtooth tuna",
+          "weight_rate": 10
+        },
+        {
+          "id": "9e1213e3-bf1b-4338-8fbe-11c32dc3eccb",
+          "name": "Giant grouper",
+          "weight_rate": 10
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 30
+        }
+      ]
+    },
+    {
+      "title": "Komodo Archipelago",
+      "scene_path": "/area/ID/Komodo Archipelago",
+      "location": {
+        "lat": -8.62,
+        "lon": 119.71,
+        "k": 10
+      },
+      "timezone": "Asia/Makassar",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "name": "Giant trevally",
+          "weight_rate": 100
+        },
+        {
+          "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+          "name": "Bluefin trevally",
+          "weight_rate": 93
+        },
+        {
+          "id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+          "name": "Leopard coralgrouper",
+          "weight_rate": 86
+        },
+        {
+          "id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+          "name": "Brown-marbled grouper",
+          "weight_rate": 79
+        },
+        {
+          "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+          "name": "Common bluestripe snapper",
+          "weight_rate": 72
+        },
+        {
+          "id": "868999a3-9305-45f5-b036-c37b373f2b85",
+          "name": "Spangled emperor",
+          "weight_rate": 65
+        },
+        {
+          "id": "98b1aa80-759d-4acc-8340-28ac575ead41",
+          "name": "Green jobfish",
+          "weight_rate": 58
+        },
+        {
+          "id": "01627d7f-46ef-49f6-b8ec-fc77c5ffba3e",
+          "name": "Dogtooth tuna",
+          "weight_rate": 10
+        },
+        {
+          "id": "5ca03430-4d49-44b6-b769-c88b0224a284",
+          "name": "Narrow-barred Spanish mackerel",
+          "weight_rate": 44
+        },
+        {
+          "id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+          "name": "Great barracuda",
+          "weight_rate": 37
+        },
+        {
+          "id": "0fd37244-f5b8-48f9-ae82-94ed9b3f8724",
+          "name": "Skipjack tuna",
+          "weight_rate": 20
+        }
+      ]
+    },
+    {
+      "title": "Bali Strait",
+      "scene_path": "/area/ID/Bali Strait",
+      "location": {
+        "lat": -8.18,
+        "lon": 114.43,
+        "k": 10
+      },
+      "timezone": "Asia/Makassar",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+          "name": "Bigeye trevally",
+          "weight_rate": 100
+        },
+        {
+          "id": "ddac2177-76a0-4b8c-93ae-2a336e7c7856",
+          "name": "Golden trevally",
+          "weight_rate": 93
+        },
+        {
+          "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+          "name": "Common bluestripe snapper",
+          "weight_rate": 86
+        },
+        {
+          "id": "5ca03430-4d49-44b6-b769-c88b0224a284",
+          "name": "Narrow-barred Spanish mackerel",
+          "weight_rate": 79
+        },
+        {
+          "id": "0fd37244-f5b8-48f9-ae82-94ed9b3f8724",
+          "name": "Skipjack tuna",
+          "weight_rate": 20
+        },
+        {
+          "id": "7fe5bf04-8962-42b5-bbcc-5f62f01ae4be",
+          "name": "Cobia",
+          "weight_rate": 65
+        },
+        {
+          "id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+          "name": "Great barracuda",
+          "weight_rate": 58
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 51
+        }
+      ]
+    },
+    {
+      "title": "Mentawai Islands",
+      "scene_path": "/area/ID/Mentawai Islands",
+      "location": {
+        "lat": -2.14,
+        "lon": 99.62,
+        "k": 10
+      },
+      "timezone": "Asia/Jakarta",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "name": "Giant trevally",
+          "weight_rate": 100
+        },
+        {
+          "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+          "name": "Bluefin trevally",
+          "weight_rate": 93
+        },
+        {
+          "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+          "name": "Talang queenfish",
+          "weight_rate": 86
+        },
+        {
+          "id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+          "name": "Brown-marbled grouper",
+          "weight_rate": 79
+        },
+        {
+          "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+          "name": "Common bluestripe snapper",
+          "weight_rate": 72
+        },
+        {
+          "id": "74bcb261-3344-4334-9893-7929c22132b7",
+          "name": "Longface emperor",
+          "weight_rate": 65
+        },
+        {
+          "id": "01627d7f-46ef-49f6-b8ec-fc77c5ffba3e",
+          "name": "Dogtooth tuna",
+          "weight_rate": 10
+        },
+        {
+          "id": "5ca03430-4d49-44b6-b769-c88b0224a284",
+          "name": "Narrow-barred Spanish mackerel",
+          "weight_rate": 51
+        },
+        {
+          "id": "7fe5bf04-8962-42b5-bbcc-5f62f01ae4be",
+          "name": "Cobia",
+          "weight_rate": 44
+        }
+      ]
+    },
+    {
+      "title": "Wakatobi",
+      "scene_path": "/area/ID/Wakatobi",
+      "location": {
+        "lat": -5.76,
+        "lon": 123.9,
+        "k": 10
+      },
+      "timezone": "Asia/Makassar",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+          "name": "Bluefin trevally",
+          "weight_rate": 100
+        },
+        {
+          "id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+          "name": "Leopard coralgrouper",
+          "weight_rate": 93
+        },
+        {
+          "id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+          "name": "Brown-marbled grouper",
+          "weight_rate": 86
+        },
+        {
+          "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+          "name": "Common bluestripe snapper",
+          "weight_rate": 79
+        },
+        {
+          "id": "868999a3-9305-45f5-b036-c37b373f2b85",
+          "name": "Spangled emperor",
+          "weight_rate": 72
+        },
+        {
+          "id": "74bcb261-3344-4334-9893-7929c22132b7",
+          "name": "Longface emperor",
+          "weight_rate": 65
+        },
+        {
+          "id": "98b1aa80-759d-4acc-8340-28ac575ead41",
+          "name": "Green jobfish",
+          "weight_rate": 58
+        },
+        {
+          "id": "01627d7f-46ef-49f6-b8ec-fc77c5ffba3e",
+          "name": "Dogtooth tuna",
+          "weight_rate": 10
+        },
+        {
+          "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+          "name": "Bigeye trevally",
+          "weight_rate": 44
+        }
+      ]
+    },
+    {
+      "title": "Halmahera",
+      "scene_path": "/area/ID/Halmahera",
+      "location": {
+        "lat": 0.77,
+        "lon": 127.77,
+        "k": 10
+      },
+      "timezone": "Asia/Jayapura",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "name": "Giant trevally",
+          "weight_rate": 100
+        },
+        {
+          "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+          "name": "Bigeye trevally",
+          "weight_rate": 93
+        },
+        {
+          "id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+          "name": "Leopard coralgrouper",
+          "weight_rate": 86
+        },
+        {
+          "id": "9e1213e3-bf1b-4338-8fbe-11c32dc3eccb",
+          "name": "Giant grouper",
+          "weight_rate": 10
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 72
+        },
+        {
+          "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+          "name": "Common bluestripe snapper",
+          "weight_rate": 65
+        },
+        {
+          "id": "98b1aa80-759d-4acc-8340-28ac575ead41",
+          "name": "Green jobfish",
+          "weight_rate": 58
+        },
+        {
+          "id": "5ca03430-4d49-44b6-b769-c88b0224a284",
+          "name": "Narrow-barred Spanish mackerel",
+          "weight_rate": 51
+        },
+        {
+          "id": "0fd37244-f5b8-48f9-ae82-94ed9b3f8724",
+          "name": "Skipjack tuna",
+          "weight_rate": 20
+        },
+        {
+          "id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+          "name": "Great barracuda",
+          "weight_rate": 37
+        }
+      ]
+    },
+    {
+      "title": "Lake Toba",
+      "scene_path": "/area/ID/Lake Toba",
+      "location": {
+        "lat": 2.67,
+        "lon": 98.94,
+        "k": 10
+      },
+      "timezone": "Asia/Jakarta",
+      "zone_code": "LAKES",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "87e5865c-fd87-48fc-ae1c-5b985e068871",
+          "name": "Nile tilapia",
+          "weight_rate": 100
+        },
+        {
+          "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+          "name": "Common carp",
+          "weight_rate": 93
+        },
+        {
+          "id": "d5676986-a13c-4c92-829c-3f75175fcce2",
+          "name": "Bonylip barb",
+          "weight_rate": 86
+        },
+        {
+          "id": "d667fe1d-3f6c-404a-a402-45fcc70c72a1",
+          "name": "Silver barb",
+          "weight_rate": 79
+        },
+        {
+          "id": "3019ca13-e02f-4e90-ad7b-941ea4d1dfaf",
+          "name": "Giant gourami",
+          "weight_rate": 72
+        },
+        {
+          "id": "44122e65-2e0b-48d3-a410-4df33037e25b",
+          "name": "Three spot gourami",
+          "weight_rate": 65
+        },
+        {
+          "id": "d3cce580-b2ea-457c-816c-b78c70729bb4",
+          "name": "Indonesian snakehead",
+          "weight_rate": 58
+        }
+      ]
+    },
+    {
+      "title": "Mahakam River",
+      "scene_path": "/area/ID/Mahakam River",
+      "location": {
+        "lat": -0.3,
+        "lon": 116.2,
+        "k": 10
+      },
+      "timezone": "Asia/Makassar",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "0ff4aaf1-200b-450d-90c5-0e667975dc70",
+          "name": "Asian redtail catfish",
+          "weight_rate": 100
+        },
+        {
+          "id": "2bc7e1db-9be9-4f2b-aeec-d41875acfeb9",
+          "name": "Hampala barb",
+          "weight_rate": 93
+        },
+        {
+          "id": "0f00202b-ddc5-4ef7-a740-171797e8f1c2",
+          "name": "Hampala bimaculata",
+          "weight_rate": 86
+        },
+        {
+          "id": "350617d4-3f47-49c4-b0de-cf491e6c91ad",
+          "name": "Tor tambra",
+          "weight_rate": 20
+        },
+        {
+          "id": "60c2340d-6bf3-4a65-ba96-051d179183b0",
+          "name": "Clown loach",
+          "weight_rate": 72
+        },
+        {
+          "id": "b1bd33eb-8a21-46cd-b49d-69226472bf8a",
+          "name": "Silver rasbora",
+          "weight_rate": 65
+        },
+        {
+          "id": "5d9bc732-4951-44a5-8819-4bc76c9d57d8",
+          "name": "Tinfoil barb",
+          "weight_rate": 58
+        },
+        {
+          "id": "d3cce580-b2ea-457c-816c-b78c70729bb4",
+          "name": "Indonesian snakehead",
+          "weight_rate": 51
+        },
+        {
+          "id": "3019ca13-e02f-4e90-ad7b-941ea4d1dfaf",
+          "name": "Giant gourami",
+          "weight_rate": 44
+        },
+        {
+          "id": "7f839584-87cf-48ae-b8ca-ced54b79819a",
+          "name": "Kissing gourami",
+          "weight_rate": 37
+        }
+      ]
+    },
+    {
+      "title": "Kapuas River",
+      "scene_path": "/area/ID/Kapuas River",
+      "location": {
+        "lat": 0.85,
+        "lon": 112.93,
+        "k": 10
+      },
+      "timezone": "Asia/Pontianak",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "0ff4aaf1-200b-450d-90c5-0e667975dc70",
+          "name": "Asian redtail catfish",
+          "weight_rate": 100
+        },
+        {
+          "id": "2bc7e1db-9be9-4f2b-aeec-d41875acfeb9",
+          "name": "Hampala barb",
+          "weight_rate": 93
+        },
+        {
+          "id": "0f00202b-ddc5-4ef7-a740-171797e8f1c2",
+          "name": "Hampala bimaculata",
+          "weight_rate": 86
+        },
+        {
+          "id": "350617d4-3f47-49c4-b0de-cf491e6c91ad",
+          "name": "Tor tambra",
+          "weight_rate": 20
+        },
+        {
+          "id": "60c2340d-6bf3-4a65-ba96-051d179183b0",
+          "name": "Clown loach",
+          "weight_rate": 72
+        },
+        {
+          "id": "b1bd33eb-8a21-46cd-b49d-69226472bf8a",
+          "name": "Silver rasbora",
+          "weight_rate": 65
+        },
+        {
+          "id": "5d9bc732-4951-44a5-8819-4bc76c9d57d8",
+          "name": "Tinfoil barb",
+          "weight_rate": 58
+        },
+        {
+          "id": "d3cce580-b2ea-457c-816c-b78c70729bb4",
+          "name": "Indonesian snakehead",
+          "weight_rate": 51
+        },
+        {
+          "id": "3019ca13-e02f-4e90-ad7b-941ea4d1dfaf",
+          "name": "Giant gourami",
+          "weight_rate": 44
+        },
+        {
+          "id": "44122e65-2e0b-48d3-a410-4df33037e25b",
+          "name": "Three spot gourami",
+          "weight_rate": 37
+        },
+        {
+          "id": "7f839584-87cf-48ae-b8ca-ced54b79819a",
+          "name": "Kissing gourami",
+          "weight_rate": 30
+        },
+        {
+          "id": "d667fe1d-3f6c-404a-a402-45fcc70c72a1",
+          "name": "Silver barb",
+          "weight_rate": 30
+        }
+      ]
+    },
+    {
+      "title": "Alor Archipelago",
+      "scene_path": "/area/ID/Alor Archipelago",
+      "location": {
+        "lat": -8.22,
+        "lon": 124.39,
+        "k": 10
+      },
+      "timezone": "Asia/Makassar",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "name": "Giant trevally",
+          "weight_rate": 100
+        },
+        {
+          "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+          "name": "Bluefin trevally",
+          "weight_rate": 93
+        },
+        {
+          "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+          "name": "Bigeye trevally",
+          "weight_rate": 86
+        },
+        {
+          "id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+          "name": "Leopard coralgrouper",
+          "weight_rate": 79
+        },
+        {
+          "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+          "name": "Common bluestripe snapper",
+          "weight_rate": 72
+        },
+        {
+          "id": "74bcb261-3344-4334-9893-7929c22132b7",
+          "name": "Longface emperor",
+          "weight_rate": 65
+        },
+        {
+          "id": "98b1aa80-759d-4acc-8340-28ac575ead41",
+          "name": "Green jobfish",
+          "weight_rate": 58
+        },
+        {
+          "id": "01627d7f-46ef-49f6-b8ec-fc77c5ffba3e",
+          "name": "Dogtooth tuna",
+          "weight_rate": 10
+        },
+        {
+          "id": "5ca03430-4d49-44b6-b769-c88b0224a284",
+          "name": "Narrow-barred Spanish mackerel",
+          "weight_rate": 44
+        },
+        {
+          "id": "0fd37244-f5b8-48f9-ae82-94ed9b3f8724",
+          "name": "Skipjack tuna",
+          "weight_rate": 20
+        }
+      ]
+    }
+  ]
+}

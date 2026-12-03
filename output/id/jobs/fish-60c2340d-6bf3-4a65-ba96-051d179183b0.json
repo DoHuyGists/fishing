@@ -1,0 +1,7 @@
+{
+  "name": "Clown loach",
+  "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Clown loach (Chromobotia macracanthus). orange-yellow laterally compressed loach, three broad jet-black vertical bands including one through eye, orange-red fins, small downward mouth with short barbels, forked tail. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-9e8715ef-0cb8-4661-8556-31260ff925d7.png",
+  "destination": "/fish/ID/Clown-loach.webp",
+  "tool": "built-in image_gen"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Common bluestripe snapper",
+  "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Common bluestripe snapper (Lutjanus kasmira). bright yellow dorsal and upper flanks, four vivid electric blue longitudinal stripes extending head to tail, pale white lower belly with fine grayish lines, yellow forked tail, typical snapper body. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-c7ff3790-2d6a-4a43-9568-ac78bc6751af.png",
+  "destination": "/fish/ID/Common-bluestripe-snapper.webp",
+  "tool": "built-in image_gen"
+}

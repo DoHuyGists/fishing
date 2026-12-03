@@ -1,0 +1,9 @@
+{
+  "name": "Bali Strait",
+  "phase": "dawn",
+  "prompt": "Use case: lighting-weather. Edit target: reference day photo of Bali Strait, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-12ef0811-8dfb-453d-af9f-22c0f87f5ff8.png",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b1042941-0c8a-47be-b5ee-522a37a13d1b.png",
+  "destination": "/area/ID/Bali Strait/dawn.webp",
+  "tool": "built-in image_gen"
+}

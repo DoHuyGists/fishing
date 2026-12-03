@@ -1,0 +1,7 @@
+{
+  "name": "Brown-marbled grouper",
+  "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Brown-marbled grouper (Epinephelus fuscoguttatus). stout large-mouthed grouper, tan body with irregular dark brown marbled blotches and dense small dark spots, rounded caudal fin, continuous spiny dorsal. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-160d14ac-f2a4-499f-b0d0-518d2e1f4b99.png",
+  "destination": "/fish/ID/Brown-marbled-grouper.webp",
+  "tool": "built-in image_gen"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Narrow-barred Spanish mackerel",
+  "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Narrow-barred Spanish mackerel (Scomberomorus commerson). extremely elongated silver mackerel, blue-gray back, many narrow wavy dark vertical bars on flanks, pointed jaws with teeth, finlets, deeply forked tail. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-0981b20a-b57d-4133-a797-6282c5d4c63a.png",
+  "destination": "/fish/ID/Narrow-barred-Spanish-mackerel.webp",
+  "tool": "built-in image_gen"
+}

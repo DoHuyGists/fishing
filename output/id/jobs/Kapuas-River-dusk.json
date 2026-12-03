@@ -1,0 +1,9 @@
+{
+  "name": "Kapuas River",
+  "phase": "dusk",
+  "prompt": "Use case: lighting-weather. Edit target: reference day photo of Kapuas River, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-76a83c64-15a1-4d9a-8dae-bea8f4106fe5.png",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ebea3587-8911-4bac-af5f-0fa1930b5805.png",
+  "destination": "/area/ID/Kapuas River/dusk.webp",
+  "tool": "built-in image_gen"
+}

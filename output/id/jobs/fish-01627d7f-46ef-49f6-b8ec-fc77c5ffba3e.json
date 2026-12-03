@@ -1,0 +1,7 @@
+{
+  "name": "Dogtooth tuna",
+  "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Dogtooth tuna (Gymnosarda unicolor). elongated powerful metallic blue-gray back, silver flanks, large mouth with visible conical canine teeth, short separated first dorsal spines, small finlets, deeply forked dark tail, no yellowfin elongated fins. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-90053654-a2c8-49b4-ba9e-4b1e24024e83.png",
+  "destination": "/fish/ID/Dogtooth-tuna.webp",
+  "tool": "built-in image_gen"
+}

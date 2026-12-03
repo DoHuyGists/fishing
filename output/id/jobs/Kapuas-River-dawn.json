@@ -1,0 +1,9 @@
+{
+  "name": "Kapuas River",
+  "phase": "dawn",
+  "prompt": "Use case: lighting-weather. Edit target: reference day photo of Kapuas River, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-317e2ab3-7730-45a9-b25e-6956146560db.png",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ebea3587-8911-4bac-af5f-0fa1930b5805.png",
+  "destination": "/area/ID/Kapuas River/dawn.webp",
+  "tool": "built-in image_gen"
+}

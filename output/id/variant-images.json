@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Raja Ampat",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Raja Ampat, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-45c47019-7f4e-4243-8b43-e1fd92a4aa80.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-0006193b-d0b1-4d86-8b5c-ad216b20a684.png",
+    "destination": "/area/ID/Raja Ampat/dawn.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Raja Ampat",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Raja Ampat, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-382b20a2-38d6-4031-8d38-cd714f261170.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-0006193b-d0b1-4d86-8b5c-ad216b20a684.png",
+    "destination": "/area/ID/Raja Ampat/dusk.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Raja Ampat",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Raja Ampat, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-5132e48f-de43-4e05-a612-a2bcda9937f8.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-0006193b-d0b1-4d86-8b5c-ad216b20a684.png",
+    "destination": "/area/ID/Raja Ampat/night.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Komodo Archipelago",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Komodo Archipelago, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-4aa517a8-7be1-4f40-b87d-af9c0b20e113.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-fd1a8ebc-95c4-44e4-9e12-39c080023d16.png",
+    "destination": "/area/ID/Komodo Archipelago/dawn.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Komodo Archipelago",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Komodo Archipelago, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-7df56c58-9db7-4f24-aace-5587d304e02f.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-fd1a8ebc-95c4-44e4-9e12-39c080023d16.png",
+    "destination": "/area/ID/Komodo Archipelago/dusk.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Komodo Archipelago",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Komodo Archipelago, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-f4b8ec8a-d930-4e2b-9f78-1861b36b23bd.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-fd1a8ebc-95c4-44e4-9e12-39c080023d16.png",
+    "destination": "/area/ID/Komodo Archipelago/night.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Bali Strait",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Bali Strait, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-12ef0811-8dfb-453d-af9f-22c0f87f5ff8.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b1042941-0c8a-47be-b5ee-522a37a13d1b.png",
+    "destination": "/area/ID/Bali Strait/dawn.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Bali Strait",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Bali Strait, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-beb60952-beed-40be-a2c9-61dc5ef2d2f2.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b1042941-0c8a-47be-b5ee-522a37a13d1b.png",
+    "destination": "/area/ID/Bali Strait/dusk.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Bali Strait",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Bali Strait, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-6d100ade-edf2-4fb5-af23-6cb94cf95566.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b1042941-0c8a-47be-b5ee-522a37a13d1b.png",
+    "destination": "/area/ID/Bali Strait/night.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Mentawai Islands",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Mentawai Islands, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-130eba85-2a15-4fa6-826f-7685396cd920.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-29824441-04ea-46f4-865a-7219a3eccefb.png",
+    "destination": "/area/ID/Mentawai Islands/dawn.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Mentawai Islands",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Mentawai Islands, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-d26644fd-4d4c-4742-8d86-bc0765a90f01.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-29824441-04ea-46f4-865a-7219a3eccefb.png",
+    "destination": "/area/ID/Mentawai Islands/dusk.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Mentawai Islands",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Mentawai Islands, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-58c5db4b-5f0d-48d7-a3c6-d1265b2b59d5.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-29824441-04ea-46f4-865a-7219a3eccefb.png",
+    "destination": "/area/ID/Mentawai Islands/night.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Wakatobi",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Wakatobi, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-6cf7e9c5-da65-4bee-9184-7b1dcd6229e6.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ac4d14ad-6737-4854-b8f6-cc4d7f541c24.png",
+    "destination": "/area/ID/Wakatobi/dawn.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Wakatobi",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Wakatobi, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-f2e784d2-758a-4d23-8dc0-3d0b0e9140b3.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ac4d14ad-6737-4854-b8f6-cc4d7f541c24.png",
+    "destination": "/area/ID/Wakatobi/dusk.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Wakatobi",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Wakatobi, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-8fc32f7c-6762-4709-af3b-0589b00b2933.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ac4d14ad-6737-4854-b8f6-cc4d7f541c24.png",
+    "destination": "/area/ID/Wakatobi/night.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Halmahera",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Halmahera, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-707b9cb5-f96f-4247-ab23-cfc6342b9906.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-d88a728a-996b-4ab5-bff2-83783598e7e2.png",
+    "destination": "/area/ID/Halmahera/dawn.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Halmahera",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Halmahera, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-9ee3e2ae-176d-4b1c-a689-0c433e579e4e.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-d88a728a-996b-4ab5-bff2-83783598e7e2.png",
+    "destination": "/area/ID/Halmahera/dusk.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Halmahera",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Halmahera, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-74487c37-9b89-4acf-b70f-7afee2950ca2.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-d88a728a-996b-4ab5-bff2-83783598e7e2.png",
+    "destination": "/area/ID/Halmahera/night.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Lake Toba",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Lake Toba, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-2421dc8f-3f15-47dc-9dd2-af8ceedfb20a.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-9559341e-d852-4b53-b86e-03328ad9f9f7.png",
+    "destination": "/area/ID/Lake Toba/dawn.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Lake Toba",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Lake Toba, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-a57e511c-379c-489e-815d-92aaa2d3d87e.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-9559341e-d852-4b53-b86e-03328ad9f9f7.png",
+    "destination": "/area/ID/Lake Toba/dusk.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Lake Toba",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Lake Toba, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-3547c836-9103-456c-a8ff-f8de83d74fb4.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-9559341e-d852-4b53-b86e-03328ad9f9f7.png",
+    "destination": "/area/ID/Lake Toba/night.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Mahakam River",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Mahakam River, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-35217a6f-b10a-488f-b7eb-7eeb3c5133cf.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b20d126b-d021-464a-997b-43c804433f30.png",
+    "destination": "/area/ID/Mahakam River/dawn.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Mahakam River",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Mahakam River, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-2bbbf003-662e-424e-a7bf-c076deca760f.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b20d126b-d021-464a-997b-43c804433f30.png",
+    "destination": "/area/ID/Mahakam River/dusk.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Mahakam River",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Mahakam River, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-5a8066f9-c328-43fc-84a6-295c84fab77c.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b20d126b-d021-464a-997b-43c804433f30.png",
+    "destination": "/area/ID/Mahakam River/night.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Kapuas River",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Kapuas River, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-317e2ab3-7730-45a9-b25e-6956146560db.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ebea3587-8911-4bac-af5f-0fa1930b5805.png",
+    "destination": "/area/ID/Kapuas River/dawn.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Kapuas River",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Kapuas River, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-76a83c64-15a1-4d9a-8dae-bea8f4106fe5.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ebea3587-8911-4bac-af5f-0fa1930b5805.png",
+    "destination": "/area/ID/Kapuas River/dusk.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Kapuas River",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Kapuas River, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-3a1c299b-2679-463d-9b5e-27c3ab91505d.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ebea3587-8911-4bac-af5f-0fa1930b5805.png",
+    "destination": "/area/ID/Kapuas River/night.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Alor Archipelago",
+    "phase": "dawn",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Alor Archipelago, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-f1a84e06-8b5d-420a-8a11-096496c7a7a2.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b31c4585-34c9-4634-9286-5f87c68336cf.png",
+    "destination": "/area/ID/Alor Archipelago/dawn.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Alor Archipelago",
+    "phase": "dusk",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Alor Archipelago, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-e00258b2-ee98-4c7f-8baf-0df062aab173.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b31c4585-34c9-4634-9286-5f87c68336cf.png",
+    "destination": "/area/ID/Alor Archipelago/dusk.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Alor Archipelago",
+    "phase": "night",
+    "prompt": "Use case: lighting-weather. Edit target: reference day photo of Alor Archipelago, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b606b569-57fd-4d82-be52-0c0c4843c011.png",
+    "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b31c4585-34c9-4634-9286-5f87c68336cf.png",
+    "destination": "/area/ID/Alor Archipelago/night.webp",
+    "tool": "built-in image_gen"
+  }
+]

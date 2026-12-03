@@ -1,0 +1,9 @@
+{
+  "name": "Raja Ampat",
+  "phase": "dawn",
+  "prompt": "Use case: lighting-weather. Edit target: reference day photo of Raja Ampat, Indonesia. Create the dawn variant of this EXACT scene. Dawn just before sunrise, warm peach-pink band near horizon, cool gentle blue sky, soft dim early morning light and subtle natural haze. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-45c47019-7f4e-4243-8b43-e1fd92a4aa80.png",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-0006193b-d0b1-4d86-8b5c-ad216b20a684.png",
+  "destination": "/area/ID/Raja Ampat/dawn.webp",
+  "tool": "built-in image_gen"
+}

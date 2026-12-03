@@ -1,0 +1,9 @@
+{
+  "name": "Lake Toba",
+  "phase": "night",
+  "prompt": "Use case: lighting-weather. Edit target: reference day photo of Lake Toba, Indonesia. Create the night variant of this EXACT scene. True tropical night several hours after sunset, dark navy sky with a few stars and subtle moonlight from outside frame. Overall substantially darker than day, cool blue low luminance reflections, shore and distant terrain readable as dark silhouettes. No daylight or orange sunset glow. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-3547c836-9103-456c-a8ff-f8de83d74fb4.png",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-9559341e-d852-4b53-b86e-03328ad9f9f7.png",
+  "destination": "/area/ID/Lake Toba/night.webp",
+  "tool": "built-in image_gen"
+}

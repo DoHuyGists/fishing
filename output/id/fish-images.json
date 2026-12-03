@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Dogtooth tuna",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Dogtooth tuna (Gymnosarda unicolor). elongated powerful metallic blue-gray back, silver flanks, large mouth with visible conical canine teeth, short separated first dorsal spines, small finlets, deeply forked dark tail, no yellowfin elongated fins. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-90053654-a2c8-49b4-ba9e-4b1e24024e83.png",
+    "destination": "/fish/ID/Dogtooth-tuna.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Hampala bimaculata",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Hampala bimaculata (Hampala bimaculata). streamlined silver-bronze large scaled Bornean barb, two distinct dark blotches on flank one under dorsal and one near caudal peduncle, orange-red fins, small mouth barbels. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-628b4a20-6173-4c11-a56e-6632604c82ed.png",
+    "destination": "/fish/ID/Hampala-bimaculata.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Skipjack tuna",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Skipjack tuna (Katsuwonus pelamis). compact torpedo tuna, dark blue back, bright silver sides, four to six dark longitudinal stripes along lower flanks and belly, small finlets, deeply forked tail. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-bf052bf9-aa07-421c-84be-d709885746fb.png",
+    "destination": "/fish/ID/Skipjack-tuna.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Asian redtail catfish",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Asian redtail catfish (Hemibagrus nemurus). Hemibagrus nemurus, long scaleless olive-brown body with cream underside, broad flattened head, long slender barbels, short dorsal spine and adipose fin, reddish caudal fin; no huge white horizontal band. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-a8954a65-b376-42eb-9928-fb53afa39859.png",
+    "destination": "/fish/ID/Asian-redtail-catfish.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Tor tambra",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Tor tambra (Tor tambra). large-scaled bronze-silver mahseer, robust streamlined body, blunt downward fleshy-lipped mouth with two pairs of barbels, subdued reddish gray fins, forked tail. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-d14cdc3c-4105-456c-97ec-44ac63035bee.png",
+    "destination": "/fish/ID/Tor-tambra.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Brown-marbled grouper",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Brown-marbled grouper (Epinephelus fuscoguttatus). stout large-mouthed grouper, tan body with irregular dark brown marbled blotches and dense small dark spots, rounded caudal fin, continuous spiny dorsal. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-160d14ac-f2a4-499f-b0d0-518d2e1f4b99.png",
+    "destination": "/fish/ID/Brown-marbled-grouper.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Narrow-barred Spanish mackerel",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Narrow-barred Spanish mackerel (Scomberomorus commerson). extremely elongated silver mackerel, blue-gray back, many narrow wavy dark vertical bars on flanks, pointed jaws with teeth, finlets, deeply forked tail. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-0981b20a-b57d-4133-a797-6282c5d4c63a.png",
+    "destination": "/fish/ID/Narrow-barred-Spanish-mackerel.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Clown loach",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Clown loach (Chromobotia macracanthus). orange-yellow laterally compressed loach, three broad jet-black vertical bands including one through eye, orange-red fins, small downward mouth with short barbels, forked tail. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-9e8715ef-0cb8-4661-8556-31260ff925d7.png",
+    "destination": "/fish/ID/Clown-loach.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Longface emperor",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Longface emperor (Lethrinus olivaceus). Lethrinus olivaceus, silvery olive robust emperor fish, distinctly long sloping pointed snout, reddish bronze facial markings, clear pale reddish-gray fins, forked tail. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-1bfa95c9-2551-4460-89ba-f81c09a42033.png",
+    "destination": "/fish/ID/Longface-emperor.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Kissing gourami",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Kissing gourami (Helostoma temminckii). wild green morph Helostoma temminckii, deep laterally compressed silvery olive-green body, protrusible thick pale lips, small scales, long spiny dorsal and anal fins, rounded tail; no pink ornamental color. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-e9608d8f-6fcc-42ff-ab8b-5b7e5060e920.png",
+    "destination": "/fish/ID/Kissing-gourami.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Green jobfish",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Green jobfish (Aprion virescens). elongated robust blue-green silver marine snapper, large pointed head, large mouth, dark horizontal groove in front of eye, continuous dorsal fin, deeply forked tail. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-44fe744e-3a73-4264-bb56-8d7d2f630b1d.png",
+    "destination": "/fish/ID/Green-jobfish.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Giant grouper",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Giant grouper (Epinephelus lanceolatus). Epinephelus lanceolatus adult, massive stout olive-brown body mottled darker, enormous mouth, rounded tail, thick rounded pectoral fins, low continuous dorsal; whole fish fitting canvas. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-044d1ae4-34c9-453e-bf5b-9b039b066f73.png",
+    "destination": "/fish/ID/Giant-grouper.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Silver rasbora",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Silver rasbora (Rasbora argyrotaenia). small slender silvery translucent rasbora, dark narrow horizontal midlateral stripe strongest on rear flank and caudal base, transparent pale yellow fins, forked tail. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-2da7c67c-7e30-4712-8791-471808361ce9.png",
+    "destination": "/fish/ID/Silver-rasbora.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Bigeye trevally",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Bigeye trevally (Caranx sexfasciatus). deep compressed silver jack, dark blue-gray back, conspicuously large eye, dark spot on upper gill cover, long sickle-shaped second dorsal and anal lobes, deeply forked dark tail with lateral scutes. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-7acfbd04-7f06-4017-aa55-a36f0f35e3d8.png",
+    "destination": "/fish/ID/Bigeye-trevally.webp",
+    "tool": "built-in image_gen"
+  },
+  {
+    "name": "Common bluestripe snapper",
+    "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Common bluestripe snapper (Lutjanus kasmira). bright yellow dorsal and upper flanks, four vivid electric blue longitudinal stripes extending head to tail, pale white lower belly with fine grayish lines, yellow forked tail, typical snapper body. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-c7ff3790-2d6a-4a43-9568-ac78bc6751af.png",
+    "destination": "/fish/ID/Common-bluestripe-snapper.webp",
+    "tool": "built-in image_gen"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "name": "Wakatobi",
+  "phase": "dusk",
+  "prompt": "Use case: lighting-weather. Edit target: reference day photo of Wakatobi, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-f2e784d2-758a-4d23-8dc0-3d0b0e9140b3.png",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-ac4d14ad-6737-4854-b8f6-cc4d7f541c24.png",
+  "destination": "/area/ID/Wakatobi/dusk.webp",
+  "tool": "built-in image_gen"
+}

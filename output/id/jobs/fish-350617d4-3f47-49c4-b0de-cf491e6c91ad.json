@@ -1,0 +1,7 @@
+{
+  "name": "Tor tambra",
+  "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Tor tambra (Tor tambra). large-scaled bronze-silver mahseer, robust streamlined body, blunt downward fleshy-lipped mouth with two pairs of barbels, subdued reddish gray fins, forked tail. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-d14cdc3c-4105-456c-97ec-44ac63035bee.png",
+  "destination": "/fish/ID/Tor-tambra.webp",
+  "tool": "built-in image_gen"
+}

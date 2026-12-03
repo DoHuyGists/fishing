@@ -1,0 +1,9 @@
+{
+  "name": "Mahakam River",
+  "phase": "dusk",
+  "prompt": "Use case: lighting-weather. Edit target: reference day photo of Mahakam River, Indonesia. Create the dusk variant of this EXACT scene. Dusk at sunset, warm amber-orange and rose sky near horizon, soft purple clouds, warm reflections across water and subdued shore details. Change only illumination, sky and corresponding water reflections. Keep camera position, lens, framing, shoreline, trees, branches, rocks, mountains, islands, land contours and water level unchanged. Preserve the same geometry and castable central water. Photorealistic 16:9 1664x936. One image only. No people, boats, equipment, structures, text, collage, frame or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-2bbbf003-662e-424e-a7bf-c076deca760f.png",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-b20d126b-d021-464a-997b-43c804433f30.png",
+  "destination": "/area/ID/Mahakam River/dusk.webp",
+  "tool": "built-in image_gen"
+}

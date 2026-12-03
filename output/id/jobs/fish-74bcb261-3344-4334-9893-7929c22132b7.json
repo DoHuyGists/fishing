@@ -1,0 +1,7 @@
+{
+  "name": "Longface emperor",
+  "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Longface emperor (Lethrinus olivaceus). Lethrinus olivaceus, silvery olive robust emperor fish, distinctly long sloping pointed snout, reddish bronze facial markings, clear pale reddish-gray fins, forked tail. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-1bfa95c9-2551-4460-89ba-f81c09a42033.png",
+  "destination": "/fish/ID/Longface-emperor.webp",
+  "tool": "built-in image_gen"
+}

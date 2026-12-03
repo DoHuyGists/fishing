@@ -1,0 +1,7 @@
+{
+  "name": "Hampala bimaculata",
+  "prompt": "Use case: scientific-educational. Asset: photorealistic fishing-game species cutout matching a catalog fish portrait. One anatomically accurate Hampala bimaculata (Hampala bimaculata). streamlined silver-bronze large scaled Bornean barb, two distinct dark blotches on flank one under dorsal and one near caudal peduncle, orange-red fins, small mouth barbels. Full body strictly lateral side view, head facing left and tail right, centered horizontally, 1536x1024 canvas. Fish occupies about 85% width, all fins and tail fully visible with generous clear margin. Realistic wet scales or skin, crisp fine fin rays, neutral soft studio lighting, natural adult coloration. Genuinely transparent alpha background, no scene, no water, no ground, no cast shadow, no checkerboard, no labels, no text, no hook, no human, no frame.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-628b4a20-6173-4c11-a56e-6632604c82ed.png",
+  "destination": "/fish/ID/Hampala-bimaculata.webp",
+  "tool": "built-in image_gen"
+}
