@@ -1,0 +1,807 @@
+{
+  "vault": [
+    {
+      "id": "0c0fb2f5-557b-4be3-87ba-7ddfca871331",
+      "name": "Capelin",
+      "image": null,
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": null,
+      "strength": 30.21,
+      "alertness": 6.19,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 18.93,
+      "weight_min": 0.21,
+      "active_time": "DAY",
+      "information": "Scientific name: Mallotus villosus\nNotes: Oceanic species found in schools (Ref. 2850).  Nerito-pelagic (Ref. 58426); however, reported at 1086 m Davis Strait to southern Baffin Bay (Ref. 120413). Adults feed on planktonic crustaceans, copepods, euphausiids, amphipods, marine worms, and small fishes (Ref. 6885, 35388).  Mature individuals move inshore in large schools to spawn (Ref. 2850).  In the spring large spawning shoals migrate toward the coasts, males usually arrive first.  Often entering brackish and freshwater (Ref. 37812).  Semelparous (Ref. 51846).  Produces 6,000-12,000 adhesive eggs.  Females are valued for their roe, males are utilized as fishmeal.  Marketed canned and frozen; eaten fried  and dried (Ref. 9988).  Possibly to 725 m depth (Ref. 6793).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.68,
+      "experience_point": 2
+    },
+    {
+      "id": "1fcd614d-493d-4518-817e-f2e6fcec6af4",
+      "name": "Spotted wolffish",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 14.17,
+      "alertness": 0.85,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 4.77,
+      "weight_min": 0.74,
+      "active_time": "DAY",
+      "information": "Scientific name: Anarhichas minor\nNotes: Inhabits offshore waters over soft bottoms, often with boulders, from 25-590 m, but most common from 100-400 m (Ref. 4694).  Benthic (Ref. 58426).  Feeds mainly on echinoderms, but also crustaceans, mollusks, fishes (Ref. 4694) and worms (Ref. 58426).  In Barents sea, it reached at least 80 cm, age 9 years.  Marketed fresh or as frozen fillets.  Leather can be made of the skin (Ref. 35388).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.22,
+      "experience_point": 1
+    },
+    {
+      "id": "2a58eb25-57a5-4c15-922d-be1b7146f1bf",
+      "name": "Golden redfish",
+      "image": null,
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 39.16,
+      "alertness": 9.67,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 18.69,
+      "weight_min": 0.9,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Sebastes norvegicus\nNotes: Found off the coast from 100-1000 m; juveniles found in fjords, bays and inshore waters.  Normally trawled in deep water (Ref. 9988).  Benthic (Ref. 5951).  Feed mostly on euphausiids in summer; herrings in autumn and winter; capelins, herrings, euphausiids and ctenophores in spring.  Gregarious throughout life.  A slow growing species (Ref. 9988).  Ovoviviparous, gonads of male and female do not mature at the same time.  The spermatozoa are kept in the ovary of the female after copulation until such time that the eggs ripen paving the way for fertilization (Ref. 74488). Copulation takes place in late summer or early autumn (Ref. 35388, 34817); in winter females give birth to 50,000-350,000 pelagic larvae of 8 mm length (Ref. 35388).  Utilized fresh and frozen; eaten fried, broiled, microwaved and baked (Ref. 9988).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.37,
+      "experience_point": 1
+    },
+    {
+      "id": "356c7405-6006-4e9e-a5b4-a9a89574298b",
+      "name": "Polar cod",
+      "image": null,
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 70.46,
+      "alertness": 7.87,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 6.64,
+      "weight_min": 0.39,
+      "active_time": "DAY",
+      "information": "Scientific name: Boreogadus saida\nNotes: Occurs in coastal habitats during summer and winter (Ref. 1371).  Cryopelagic or epontic, from surface down to 1383 m (Ref. 58426).  In the Beaufort Sea, it may also be found in brackish lagoons and in almost fresh water in river mouths (Ref. 1371).  Although associated with the occurrence of ice (White Sea), it is present in ice-free near-shore waters (Alaska) (Ref. 1371).  Onshore-offshore movements are associated with spawning and movements of the ice (Ref. 27547).  Feeds mostly on epibenthic mysids, also amphipods, copepods and fishes (Ref. 1371).  Also caught with mid-water trawls (Ref. 1371).  Utilized as fishmeal and source of oil (Ref. 1371).  Euryhaline and eurythermic.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.54,
+      "experience_point": 1
+    },
+    {
+      "id": "3e25dfa8-4a82-4303-8154-d1dde8a50bd4",
+      "name": "Arctic char",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 27.84,
+      "alertness": 9.15,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 1.81,
+      "weight_min": 0.23,
+      "active_time": "DAY",
+      "information": "Scientific name: Salvelinus alpinus\nNotes: Nerito-pelagic (Ref. 58426).  Occurs in the sea along coasts, estuaries, rivers, and lakes with cold, clear water (Ref. 59043). Found in deep runs and pools of medium to large rivers (Ref. 5723, 86798). Anadromous forms spend a considerable time of their lives at sea; non-migratory populations remain in lakes and rivers (Ref. 4779).  Anadromous populations enter rivers to breed during fall and winter (Ref. 86798). Freshwater populations feed on planktonic crustaceans, amphipods, mollusks, insects and fishes (Ref. 4479).  Anadromous individuals feed little in freshwater and never feed during migrations.  Spawning usually takes place on pebble to stone bottom in lakes.  Riverine stocks spawn in rivers with slow current (02.-0.8 m/s), but there are some riverine anadromous stocks (in Norway) which spawn yearly in fast-flowing waters of riffles (Ref. 59043).  Extremely sensitive to water pollution (cold water and oxygen oriented) (Ref. 2163).  Marketed fresh, smoked, canned (Ref. 27547), and frozen.  Eaten sautéed, broiled, fried, microwaved and baked (Ref. 9988).  Parasitized by tapeworm (Ref. 37032).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.03,
+      "experience_point": 2
+    },
+    {
+      "id": "403d85a1-7e93-489e-bb8c-8f9ef1b5ece8",
+      "name": "Shorthorn sculpin",
+      "image": null,
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": null,
+      "strength": 41.75,
+      "alertness": 2.88,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10.93,
+      "weight_min": 0.5,
+      "active_time": "ALL",
+      "information": "Scientific name: Myoxocephalus scorpius\nNotes: Found on rocky bottoms with sand or mud, or among seaweeds (Ref. 4698).  Benthic (Ref. 58426).  Feeds on fishes, large crustaceans, occasionally polychaetes and amphipods (Ref. 4698).  During the spawning season, the male's underside becomes deep red with white spots.",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.29,
+      "experience_point": 3
+    },
+    {
+      "id": "4173eaa0-736e-4616-8604-e9f182b83f52",
+      "name": "Greenland halibut",
+      "image": null,
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": null,
+      "strength": 66.35,
+      "alertness": 7.61,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.42,
+      "weight_min": 0.2,
+      "active_time": "ALL",
+      "information": "Scientific name: Reinhardtius hippoglossoides\nNotes: Often caught pelagically (Ref. 4705). Adults prefer bottom temperatures of -0.5°C to 6.0°C (Ref. 5951).  Epibenthic (Ref. 58426).  Feed on crustaceans, fishes (Ref. 4705, 6885), eelpouts, capelin, redfishes, deep sea prawns and other bottom invertebrates (Ref. 35388).  Batch spawner (Ref. 51846).  Utilized dried or salted and frozen; can be steamed and fried (Ref. 9988). Size of the Greenland halibut collected from 400-599 m deep in eastern Bering Sea, ranged from 9 to 99 cm FL with a mean of 56 cm (Ref. 55110).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.03,
+      "experience_point": 2
+    },
+    {
+      "id": "55324571-c375-487c-956b-8c896b61e589",
+      "name": "Greenland shark",
+      "image": null,
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": null,
+      "strength": 31.73,
+      "alertness": 1.09,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 9.07,
+      "weight_min": 0.82,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Somniosus microcephalus\nNotes: Found on continental and insular shelves and upper slopes down to at least 1,200 m (Ref. 247) and to as deep as 2,200  m (Ref. 55584).  Epibenthic-pelagic (Ref. 58426).  In the  Arctic and boreal Atlantic, it occurs inshore in the  intertidal and at the surface in shallow bays and river mouths during colder months, retreating to depths of 180-550 m when the temperature rises (Ref. 247).  Reported to be found in temperatures from -1.8° to 17.2°C but commonly below 5°C  at with salinity range of 29.4-35.5.  It is capable of undertaking long migrations (Ref. 119696).  Feeds on  pelagic and bottom fishes (herring, Atlantic salmon, Arctic char, capelin, redfish, sculpins, lumpfish, cod, haddock,  Atlantic halibut, Greenland halibut and skates (Ref. \n5951)), sharks and skates (Ref. 5578), seals and small cetaceans, sea birds, squids, crabs, amphipods, marine snails, brittle stars, sea urchins, and jellyfish (Ref. 247, 58240).  Radiocarbon dating of eye lens nuclei from 28 caught female Greenland sharks (81-502 cm TL) revealed a  life span of at least 272 years, the oldest being nearly 400 years; age of sexual maturity is about 150 years.  This  large species is slow-growing (Ref. 110949).  \n<i>Petromyzon marinus</i> was reported to have been attached to <i>S. microcephalus</i> (Ref. 58185).  Ovoviviparous (Ref. 205).  Utilized fresh and dried for human and sled-dog food (flesh is said to be toxic when fresh); Inuit also used the skin to make boots, and the \nsharp lower dental bands as knives for cutting hair (Ref. 247).  A very sluggish shark (Ref. 28609). Reports in literature of lengths exceeding 640 cm TL (e.g. up to 730 cm TL in Ref. 247) remain unverified. Common length  244-427 cm TL (Ref. 119696).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.46,
+      "experience_point": 1
+    },
+    {
+      "id": "6aa20421-3e6e-4d7c-a8f3-f3381b929fc1",
+      "name": "Three-spined stickleback",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": null,
+      "strength": 55.88,
+      "alertness": 2.85,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 19.83,
+      "weight_min": 0.6,
+      "active_time": "ALL",
+      "information": "Scientific name: Gasterosteus aculeatus\nNotes: Adults occur in fresh waters, estuaries and coastal seas (Ref. 4119).  Anadromous, with numerous non-anadromous populations in brackish or pure freshwater, rarely in marine waters.  In the sea, confined to coastal waters.  In freshwater, adults prefer to live in small stream but may occur in a variety of habitats including lakes and large rivers (Ref. 59043).  Inhabit shallow vegetated areas, usually over mud or sand (Ref. 5723).  Form schools.  Young associated with drifting seaweed (Ref. 12114, 12115).  Juveniles move to the sea (anadromous populations) or to deeper, larger water bodies (freshwater populations) in July-August, forming large feeding schools (Ref. 59043).  Feed on worms, crustaceans, larvae and adult aquatic insects, drowned aerial insects, and small fishes; has also been reported to feed on their own fry and eggs (Ref. 1998).  Eggs are found in nests constructed from plant material (Ref. 41678).  Males build, guard and aerate the nest where the eggs are deposited (Ref. 205).  Maximum length in freshwater is 8 cm while in saltwater is 11 cm (Ref. 35388).  Occasionally taken commercially in Scandinavia and processed into fishmeal and oil (Ref. 28219, 28964).  Commonly used as a laboratory animal (Ref. 1998).  A large bibliography is available at www.geocities.com/CapeCanaveral/Hall/1345/stickbibl.html.",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.26,
+      "experience_point": 1
+    },
+    {
+      "id": "8136a1a1-7edb-4859-9b00-b1ddbddc8c01",
+      "name": "Atlantic wolffish",
+      "image": null,
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": null,
+      "strength": 66.17,
+      "alertness": 3.42,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 4,
+      "weight_min": 0.7,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Anarhichas lupus\nNotes: Inhabit rocky bottoms, sometimes over sand or mud, from 1-500 m (Ref. 9988).  Benthic (Ref. 58426).  Feeds on fishes (Ref. 58426), hard-shelled mollusks, crabs, lobsters, sea urchins and other echinoderms.  Solitary in habit (Ref. 9988).  Marketed fresh and frozen; eaten steamed, fried, broiled, boiled, microwaved and baked (Ref. 9988).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.36,
+      "experience_point": 1
+    },
+    {
+      "id": "91a68dcb-e05f-439b-9d05-cf0638132c00",
+      "name": "Atlantic halibut",
+      "image": null,
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": null,
+      "strength": 48.38,
+      "alertness": 0.16,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 12.51,
+      "weight_min": 0.61,
+      "active_time": "ALL",
+      "information": "Scientific name: Hippoglossus hippoglossus\nNotes: Adults are benthic but occasionally pelagic (Ref. 4705).  Feed mainly on other fishes (cod, haddock, pogge, sand-eels, herring, capelin), but also takes cephalopods, large crustaceans and other bottom-living animals.  Batch spawner (Ref. 51846).  Growth rate varies according to density, competition and availability of food.  Slow growth rate and late onset of sexual maturity, halibut populations can be seriously affected by overfishing (Ref. 35388). Utilized fresh, dried or salted, smoked and frozen; can be steamed, fried, broiled, boiled, microwaved and baked (Ref. 9988).  Also Ref. 58426.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.26,
+      "experience_point": 2
+    },
+    {
+      "id": "ab11487d-2563-421c-99cf-a3642db1705f",
+      "name": "Northern wolffish",
+      "image": null,
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": null,
+      "strength": 71.04,
+      "alertness": 6.07,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 9.05,
+      "weight_min": 0.16,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Anarhichas denticulatus\nNotes: Inhabits offshore waters in midwater; adults also near bottom from 60-970 m, mainly 100-900 m (Ref. 4694).  Epibenthic (Ref. 58426).  Feeds on sea gooseberries, medusas, small fishes, also echinoderms, crustaceans and mollusks (not so hard-shelled) (Ref. 4694).  Spawns at great depths (Ref. 44162).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.13,
+      "experience_point": 4
+    },
+    {
+      "id": "c44b0ca0-f9c6-4011-8dc0-f4ab154b25ce",
+      "name": "Atlantic cod",
+      "image": null,
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": null,
+      "strength": 38.27,
+      "alertness": 6.83,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 1.88,
+      "weight_min": 0.65,
+      "active_time": "DAY",
+      "information": "Scientific name: Gadus morhua\nNotes: Widely distributed in a variety of habitats, from the shoreline down to the continental shelf. Juveniles prefer shallow (less than 10-30 m depth) sublittoral waters with complex habitats, such as seagrass beds, areas with gravel, rocks, or boulder, which provide protection from predators (Refs. 89383, 89384). Adults are usually found in deeper, colder waters. During the day, form schools and swim about 30-80 m above the bottom, dispersing at night to feed (Ref. 1371, 89385). Omnivorous; feed at dawn or dusk on invertebrates and fish, including young cod. (Ref. 1371). Migrate between spawning, feeding and overwintering areas, mostly within the boundaries of the respective stocks. Migrations >200 km are rare occurrences (Refs. 89386, 89387). Marketed fresh, dried or salted, smoked and frozen; eaten steamed, fried, broiled, boiled, microwaved and baked (Ref. 9988).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.84,
+      "experience_point": 3
+    },
+    {
+      "id": "ed285b69-2e3e-41e4-9fef-58c1adcc517a",
+      "name": "Lumpfish",
+      "image": null,
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": null,
+      "strength": 22.81,
+      "alertness": 0.87,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 19.78,
+      "weight_min": 0.71,
+      "active_time": "ALL",
+      "information": "Scientific name: Cyclopterus lumpus\nNotes: Basically solitary rather than a schooling fish.  They exhibit a homing instinct (Ref. 9737).  Adults inhabit rocky bottoms but may occur among floating seaweed.  They migrate considerable distances in an annual cycle between deeper waters in winter and shallower waters in summer (Ref. 26141).  Maximum depth reported at 868 m (Ref. 58426).  Epibenthic-pelagic (Ref. 58426).  Juveniles are found among algal clumps in bays and fjords moving offshore as they mature (Ref. 96431).  During the spawning season the males become reddish in color on the underside, whereas females turn blue-green.  Adults feed on ctenophores, medusas, small crustaceans, polychaetes, jelly fish and  small fishes.  Valued for their eggs, which make an inexpensive caviar (Ref. 9988).  Eaten in Nordic countries, marketed fresh or smoked.  Male flesh is most demanded and roe is sold fresh (Ref. 35388).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.33,
+      "experience_point": 3
+    }
+  ],
+  "columns": [
+    {
+      "data_type": "uuid",
+      "table_name": "fishing_areas",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "data_type": "timestamp with time zone",
+      "table_name": "fishing_areas",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "fishing_areas",
+      "column_name": "country_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "boolean",
+      "table_name": "fishing_areas",
+      "column_name": "is_available",
+      "is_nullable": "NO",
+      "column_default": "false"
+    },
+    {
+      "data_type": "text",
+      "table_name": "fishing_areas",
+      "column_name": "title",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "jsonb",
+      "table_name": "fishing_areas",
+      "column_name": "location",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "fishing_areas",
+      "column_name": "scene_path",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "jsonb",
+      "table_name": "fishing_areas",
+      "column_name": "fishing_boundary",
+      "is_nullable": "NO",
+      "column_default": "'[]'::jsonb"
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "fishing_areas",
+      "column_name": "zone_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "bigint",
+      "table_name": "fishing_areas",
+      "column_name": "max_depth",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "fishing_areas",
+      "column_name": "timezone",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "boolean",
+      "table_name": "fishing_areas",
+      "column_name": "allow_depth_tool",
+      "is_nullable": "YES",
+      "column_default": "false"
+    },
+    {
+      "data_type": "boolean",
+      "table_name": "fishing_areas",
+      "column_name": "survival_mode",
+      "is_nullable": "YES",
+      "column_default": "false"
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "data_type": "timestamp with time zone",
+      "table_name": "species",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "information",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "location",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "name",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "image",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "rarity",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "weight_min",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "weight_max",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "base_catch_rate",
+      "is_nullable": "YES",
+      "column_default": "0.50"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "active_time",
+      "is_nullable": "YES",
+      "column_default": "'ALL'::text"
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "rare_weight",
+      "is_nullable": "NO",
+      "column_default": "1"
+    },
+    {
+      "data_type": "bigint",
+      "table_name": "species",
+      "column_name": "experience_point",
+      "is_nullable": "NO",
+      "column_default": "'1'::bigint"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "fish_type",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "strength",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "alertness",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "burst_multiplier",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species",
+      "column_name": "season_weight",
+      "is_nullable": "NO",
+      "column_default": "1"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species",
+      "column_name": "classify",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species_in_area",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species_in_area",
+      "column_name": "area_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species_in_area",
+      "column_name": "species_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "data_type": "integer",
+      "table_name": "species_in_area",
+      "column_name": "weight_rate",
+      "is_nullable": "NO",
+      "column_default": "100"
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species_in_area",
+      "column_name": "depth_scope_id",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "jsonb",
+      "table_name": "species_in_area",
+      "column_name": "boundary",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "uuid",
+      "table_name": "species_in_vault",
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "data_type": "timestamp with time zone",
+      "table_name": "species_in_vault",
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "information",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "location",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "name",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "image",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "rarity",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "weight_min",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "weight_max",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "base_catch_rate",
+      "is_nullable": "YES",
+      "column_default": "0.50"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "active_time",
+      "is_nullable": "YES",
+      "column_default": "'ALL'::text"
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "rare_weight",
+      "is_nullable": "NO",
+      "column_default": "1"
+    },
+    {
+      "data_type": "bigint",
+      "table_name": "species_in_vault",
+      "column_name": "experience_point",
+      "is_nullable": "NO",
+      "column_default": "'1'::bigint"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "fish_type",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "strength",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "alertness",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "burst_multiplier",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "data_type": "numeric",
+      "table_name": "species_in_vault",
+      "column_name": "season_weight",
+      "is_nullable": "NO",
+      "column_default": "1"
+    },
+    {
+      "data_type": "text",
+      "table_name": "species_in_vault",
+      "column_name": "classify",
+      "is_nullable": "YES",
+      "column_default": null
+    }
+  ],
+  "country": {
+    "id": "a069e3d1-0348-4b26-93fb-a24ddedcf961",
+    "code": "GL",
+    "name": "Greenland",
+    "location": {
+      "k": 8,
+      "lat": 72,
+      "lon": -40
+    },
+    "created_at": "2026-10-19T16:27:17.977402+00:00",
+    "updated_at": "2026-11-11T08:30:06.615154+00:00",
+    "information": "\"Greenland chủ yếu là băng và lãnh nguyên, với sông băng tan theo mùa, hồ nhỏ và vùng biển Bắc Đại Tây Dương lạnh. Cá hồi Bắc Cực, cá tuyết, cá bơn Greenland và cá capelin là những nhóm quan trọng; sinh cảnh nước ngọt ngắn và lạnh giới hạn phân bố của cá.\"",
+    "default_timezone": "America/Nuuk"
+  },
+  "triggers": [
+    {
+      "trigger_name": "game_catalog_revision",
+      "action_statement": "EXECUTE FUNCTION catalog_control.bump_revision('areas')",
+      "event_object_table": "fishing_areas"
+    },
+    {
+      "trigger_name": "game_catalog_revision",
+      "action_statement": "EXECUTE FUNCTION catalog_control.bump_revision('areas')",
+      "event_object_table": "fishing_areas"
+    },
+    {
+      "trigger_name": "game_catalog_revision",
+      "action_statement": "EXECUTE FUNCTION catalog_control.bump_revision('areas')",
+      "event_object_table": "fishing_areas"
+    },
+    {
+      "trigger_name": "game_catalog_revision",
+      "action_statement": "EXECUTE FUNCTION catalog_control.bump_revision('species', 'aquaculture')",
+      "event_object_table": "species"
+    },
+    {
+      "trigger_name": "game_catalog_revision",
+      "action_statement": "EXECUTE FUNCTION catalog_control.bump_revision('species', 'aquaculture')",
+      "event_object_table": "species"
+    },
+    {
+      "trigger_name": "game_catalog_revision",
+      "action_statement": "EXECUTE FUNCTION catalog_control.bump_revision('species', 'aquaculture')",
+      "event_object_table": "species"
+    }
+  ],
+  "constraints": [
+    {
+      "tab": "fishing_areas",
+      "definition": "FOREIGN KEY (country_id) REFERENCES countries(id) ON DELETE CASCADE"
+    },
+    {
+      "tab": "fishing_areas",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "tab": "fishing_areas",
+      "definition": "FOREIGN KEY (zone_id) REFERENCES zones(id)"
+    },
+    {
+      "tab": "species",
+      "definition": "CHECK (((burst_multiplier >= (1)::numeric) AND (burst_multiplier <= (10)::numeric)))"
+    },
+    {
+      "tab": "species",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "tab": "species",
+      "definition": "CHECK (((rare_weight > (0)::numeric) AND (rare_weight <= (1000000)::numeric)))"
+    },
+    {
+      "tab": "species",
+      "definition": "CHECK (((season_weight > (0)::numeric) AND (season_weight <= (1000000)::numeric)))"
+    },
+    {
+      "tab": "species_in_area",
+      "definition": "FOREIGN KEY (area_id) REFERENCES fishing_areas(id) ON DELETE CASCADE"
+    },
+    {
+      "tab": "species_in_area",
+      "definition": "FOREIGN KEY (depth_scope_id) REFERENCES depth_scope(id)"
+    },
+    {
+      "tab": "species_in_area",
+      "definition": "PRIMARY KEY (area_id, species_id)"
+    },
+    {
+      "tab": "species_in_area",
+      "definition": "FOREIGN KEY (species_id) REFERENCES species(id) ON DELETE CASCADE"
+    },
+    {
+      "tab": "species_in_vault",
+      "definition": "CHECK (((burst_multiplier >= (1)::numeric) AND (burst_multiplier <= (10)::numeric)))"
+    },
+    {
+      "tab": "species_in_vault",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "tab": "species_in_vault",
+      "definition": "CHECK (((rare_weight > (0)::numeric) AND (rare_weight <= (1000000)::numeric)))"
+    },
+    {
+      "tab": "species_in_vault",
+      "definition": "CHECK (((season_weight > (0)::numeric) AND (season_weight <= (1000000)::numeric)))"
+    }
+  ]
+}

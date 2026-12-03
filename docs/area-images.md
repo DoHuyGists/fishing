@@ -1,5 +1,62 @@
 # Area scene images
 
+## Greenland content (2026-12-03)
+
+`public/area/GL/` contains Erfalik River, Kangia River, Ilulissat Icefjord,
+Nuup Kangerlua, Sisimiut Fjords, Eqaluit River, Kangerlussuaq Fjord,
+Narsarsuaq Fjords, Disko Bay, and Tasermiut Fjord. Each directory has
+`dawn.webp`, `day.webp`, `dusk.webp`, and `night.webp` at 1664 x 936 (16:9).
+These are generated photorealistic interpretations with a standing shoreline
+viewpoint. The day image is the reference for all three lighting variants.
+The open-water casting rectangle is x=15-85%, y=55-80%.
+
+The allocation in `output/gl/species-distribution.json` contains 66 memberships
+and 14 distinct species, all promoted from the vault with their original UUIDs,
+timestamps and gameplay fields. Twelve marine species have the vault's generic
+`fresh_water` classification corrected to `salt_water`. Arctic char and
+three-spined stickleback retain `fresh_water` and populate the three river
+scenes. Anadromous char and stickleback also occur in selected coastal scenes.
+Atlantic salmon is excluded because the selected rivers do not represent the
+Kapisillit population. Fjord assemblages vary by habitat, with polar cod and
+Greenland shark concentrated around Ilulissat/Disko, and Atlantic halibut and
+golden redfish in southern fjords. This is a representative game roster;
+deep-water species represent the broader fjord ecosystem rather than measured
+shore-angling catches. Encounter weights are gameplay choices, not abundance.
+
+All 14 new portraits are real alpha-transparent WebP files at 1536 x 1024 in
+`public/fish/GL/`; `species.image` stores `/fish/GL/<hyphenated-name>.webp`.
+Areas use `America/Nuuk` and representative map coordinates, not surveyed
+access points. Eqaluit represents a southern Greenland char river; Kangia
+River represents the western Greenland char-fishing river, separately from
+the identically named Ilulissat icefjord. Area depth tools, maximum depth,
+and survival mode retain table defaults. The ten areas are available.
+
+Remote status: applied and verified on project `qxgiisntmkiehpptjsud`, matched
+to `VITE_SUPABASE_URL`, in one transaction using
+`scripts/supabase/seed-gl-content.sql`. Verification confirms ten areas,
+14 promotions and image paths, 66 memberships and no selected vault rows.
+Complete source fields were compared against `output/gl/database-backup.json`.
+Run `node output/gl/verify-remote.mjs` against the saved verification snapshot.
+The existing catalog revision triggers handle cache invalidation.
+
+Validation: `node output/gl/validate-sql.mjs` runs the actual seed twice in
+PGlite and checks idempotency, field preservation and all membership weights.
+`node output/gl/verify-assets.mjs` decodes all 54 assets, validates dimensions,
+fish alpha and night/day luminance, and produces area/fish contact sheets.
+All assets passed; their total size is 14,005,878 bytes. `npm.cmd run build`
+passed. Exact built-in generation prompts, reference paths and source/output
+provenance are in `output/gl/images.json`. The importer preserves generated sources
+and refuses to overwrite existing assets. No frontend changes were required.
+
+Distribution references:
+
+- [Greenland fish overview, Visit Greenland](https://visitgreenland.com/articles/fish/)
+- [Ilulissat icefjord ecosystem, GEUS](https://eng.geus.dk/explore-geology/learning-about-geology/explore-ilulissat-icefjord/the-nutrient-rich-icefjord/)
+- [Western Greenland sensitivity atlas, Aarhus University](https://ecos.au.dk/fileadmin/ecos/Temasider/WestGrenlandSensitivityAtlas_62-68_Chapter1-8.pdf)
+- [Southern Greenland freshwater and marine fauna, Nalunaq EIA](https://naalakkersuisut.gl/-/media/horinger/2024/01/0501_nalunaq_guldmineprojekt/endeligt-materiale/3---vvm-eng.pdf)
+- [Greenland halibut, Greenland Institute of Natural Resources](https://natur.gl/arter/the-greenland-halibut/?lang=en)
+- [Wolffish distribution, Fisheries and Oceans Canada](https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/recovery/wolffish-northern-spotted-atlantic-strategy-management-plan-2020.html)
+
 ## Canada content (2026-12-02)
 
 `public/area/CA/` uses the ten requested location names as directory names:

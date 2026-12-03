@@ -1,0 +1,733 @@
+{
+  "project_ref": "qxgiisntmkiehpptjsud",
+  "country_id": "a069e3d1-0348-4b26-93fb-a24ddedcf961",
+  "promoted": [
+    {
+      "id": "0c0fb2f5-557b-4be3-87ba-7ddfca871331",
+      "name": "Capelin",
+      "image": "/fish/GL/Capelin.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "1fcd614d-493d-4518-817e-f2e6fcec6af4",
+      "name": "Spotted wolffish",
+      "image": "/fish/GL/Spotted-wolffish.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "2a58eb25-57a5-4c15-922d-be1b7146f1bf",
+      "name": "Golden redfish",
+      "image": "/fish/GL/Golden-redfish.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "356c7405-6006-4e9e-a5b4-a9a89574298b",
+      "name": "Polar cod",
+      "image": "/fish/GL/Polar-cod.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "3e25dfa8-4a82-4303-8154-d1dde8a50bd4",
+      "name": "Arctic char",
+      "image": "/fish/GL/Arctic-char.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "403d85a1-7e93-489e-bb8c-8f9ef1b5ece8",
+      "name": "Shorthorn sculpin",
+      "image": "/fish/GL/Shorthorn-sculpin.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "4173eaa0-736e-4616-8604-e9f182b83f52",
+      "name": "Greenland halibut",
+      "image": "/fish/GL/Greenland-halibut.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "55324571-c375-487c-956b-8c896b61e589",
+      "name": "Greenland shark",
+      "image": "/fish/GL/Greenland-shark.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "6aa20421-3e6e-4d7c-a8f3-f3381b929fc1",
+      "name": "Three-spined stickleback",
+      "image": "/fish/GL/Three-spined-stickleback.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "8136a1a1-7edb-4859-9b00-b1ddbddc8c01",
+      "name": "Atlantic wolffish",
+      "image": "/fish/GL/Atlantic-wolffish.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "91a68dcb-e05f-439b-9d05-cf0638132c00",
+      "name": "Atlantic halibut",
+      "image": "/fish/GL/Atlantic-halibut.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "ab11487d-2563-421c-99cf-a3642db1705f",
+      "name": "Northern wolffish",
+      "image": "/fish/GL/Northern-wolffish.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "c44b0ca0-f9c6-4011-8dc0-f4ab154b25ce",
+      "name": "Atlantic cod",
+      "image": "/fish/GL/Atlantic-cod.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "ed285b69-2e3e-41e4-9fef-58c1adcc517a",
+      "name": "Lumpfish",
+      "image": "/fish/GL/Lumpfish.webp",
+      "fish_type": "salt_water"
+    }
+  ],
+  "shared": [],
+  "areas": [
+    {
+      "title": "Erfalik River",
+      "scene_path": "/area/GL/Erfalik River",
+      "location": {
+        "lat": 66.48,
+        "lon": -53.05,
+        "k": 10
+      },
+      "timezone": "America/Nuuk",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Arctic char",
+          "id": "3e25dfa8-4a82-4303-8154-d1dde8a50bd4",
+          "weight_rate": 100
+        },
+        {
+          "name": "Three-spined stickleback",
+          "id": "6aa20421-3e6e-4d7c-a8f3-f3381b929fc1",
+          "weight_rate": 25
+        }
+      ]
+    },
+    {
+      "title": "Kangia River",
+      "scene_path": "/area/GL/Kangia River",
+      "location": {
+        "lat": 65.45,
+        "lon": -52.1,
+        "k": 10
+      },
+      "timezone": "America/Nuuk",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Arctic char",
+          "id": "3e25dfa8-4a82-4303-8154-d1dde8a50bd4",
+          "weight_rate": 100
+        },
+        {
+          "name": "Three-spined stickleback",
+          "id": "6aa20421-3e6e-4d7c-a8f3-f3381b929fc1",
+          "weight_rate": 18
+        }
+      ]
+    },
+    {
+      "title": "Ilulissat Icefjord",
+      "scene_path": "/area/GL/Ilulissat Icefjord",
+      "location": {
+        "lat": 69.18,
+        "lon": -51.08,
+        "k": 10
+      },
+      "timezone": "America/Nuuk",
+      "zone_code": "ICE",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Greenland halibut",
+          "id": "4173eaa0-736e-4616-8604-e9f182b83f52",
+          "weight_rate": 100
+        },
+        {
+          "name": "Polar cod",
+          "id": "356c7405-6006-4e9e-a5b4-a9a89574298b",
+          "weight_rate": 70
+        },
+        {
+          "name": "Greenland shark",
+          "id": "55324571-c375-487c-956b-8c896b61e589",
+          "weight_rate": 3
+        },
+        {
+          "name": "Shorthorn sculpin",
+          "id": "403d85a1-7e93-489e-bb8c-8f9ef1b5ece8",
+          "weight_rate": 45
+        },
+        {
+          "name": "Capelin",
+          "id": "0c0fb2f5-557b-4be3-87ba-7ddfca871331",
+          "weight_rate": 45
+        },
+        {
+          "name": "Atlantic cod",
+          "id": "c44b0ca0-f9c6-4011-8dc0-f4ab154b25ce",
+          "weight_rate": 50
+        },
+        {
+          "name": "Spotted wolffish",
+          "id": "1fcd614d-493d-4518-817e-f2e6fcec6af4",
+          "weight_rate": 15
+        }
+      ]
+    },
+    {
+      "title": "Nuup Kangerlua",
+      "scene_path": "/area/GL/Nuup Kangerlua",
+      "location": {
+        "lat": 64.3,
+        "lon": -51.43,
+        "k": 10
+      },
+      "timezone": "America/Nuuk",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Atlantic cod",
+          "id": "c44b0ca0-f9c6-4011-8dc0-f4ab154b25ce",
+          "weight_rate": 100
+        },
+        {
+          "name": "Arctic char",
+          "id": "3e25dfa8-4a82-4303-8154-d1dde8a50bd4",
+          "weight_rate": 55
+        },
+        {
+          "name": "Capelin",
+          "id": "0c0fb2f5-557b-4be3-87ba-7ddfca871331",
+          "weight_rate": 75
+        },
+        {
+          "name": "Lumpfish",
+          "id": "ed285b69-2e3e-41e4-9fef-58c1adcc517a",
+          "weight_rate": 40
+        },
+        {
+          "name": "Shorthorn sculpin",
+          "id": "403d85a1-7e93-489e-bb8c-8f9ef1b5ece8",
+          "weight_rate": 55
+        },
+        {
+          "name": "Atlantic wolffish",
+          "id": "8136a1a1-7edb-4859-9b00-b1ddbddc8c01",
+          "weight_rate": 25
+        },
+        {
+          "name": "Greenland halibut",
+          "id": "4173eaa0-736e-4616-8604-e9f182b83f52",
+          "weight_rate": 35
+        },
+        {
+          "name": "Spotted wolffish",
+          "id": "1fcd614d-493d-4518-817e-f2e6fcec6af4",
+          "weight_rate": 15
+        },
+        {
+          "name": "Northern wolffish",
+          "id": "ab11487d-2563-421c-99cf-a3642db1705f",
+          "weight_rate": 6
+        },
+        {
+          "name": "Three-spined stickleback",
+          "id": "6aa20421-3e6e-4d7c-a8f3-f3381b929fc1",
+          "weight_rate": 20
+        }
+      ]
+    },
+    {
+      "title": "Sisimiut Fjords",
+      "scene_path": "/area/GL/Sisimiut Fjords",
+      "location": {
+        "lat": 66.92,
+        "lon": -53.52,
+        "k": 10
+      },
+      "timezone": "America/Nuuk",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Atlantic cod",
+          "id": "c44b0ca0-f9c6-4011-8dc0-f4ab154b25ce",
+          "weight_rate": 100
+        },
+        {
+          "name": "Arctic char",
+          "id": "3e25dfa8-4a82-4303-8154-d1dde8a50bd4",
+          "weight_rate": 65
+        },
+        {
+          "name": "Capelin",
+          "id": "0c0fb2f5-557b-4be3-87ba-7ddfca871331",
+          "weight_rate": 70
+        },
+        {
+          "name": "Lumpfish",
+          "id": "ed285b69-2e3e-41e4-9fef-58c1adcc517a",
+          "weight_rate": 45
+        },
+        {
+          "name": "Shorthorn sculpin",
+          "id": "403d85a1-7e93-489e-bb8c-8f9ef1b5ece8",
+          "weight_rate": 55
+        },
+        {
+          "name": "Atlantic wolffish",
+          "id": "8136a1a1-7edb-4859-9b00-b1ddbddc8c01",
+          "weight_rate": 25
+        },
+        {
+          "name": "Greenland halibut",
+          "id": "4173eaa0-736e-4616-8604-e9f182b83f52",
+          "weight_rate": 45
+        },
+        {
+          "name": "Spotted wolffish",
+          "id": "1fcd614d-493d-4518-817e-f2e6fcec6af4",
+          "weight_rate": 25
+        },
+        {
+          "name": "Atlantic halibut",
+          "id": "91a68dcb-e05f-439b-9d05-cf0638132c00",
+          "weight_rate": 15
+        }
+      ]
+    },
+    {
+      "title": "Eqaluit River",
+      "scene_path": "/area/GL/Eqaluit River",
+      "location": {
+        "lat": 60.92,
+        "lon": -46.38,
+        "k": 10
+      },
+      "timezone": "America/Nuuk",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Arctic char",
+          "id": "3e25dfa8-4a82-4303-8154-d1dde8a50bd4",
+          "weight_rate": 100
+        },
+        {
+          "name": "Three-spined stickleback",
+          "id": "6aa20421-3e6e-4d7c-a8f3-f3381b929fc1",
+          "weight_rate": 35
+        }
+      ]
+    },
+    {
+      "title": "Kangerlussuaq Fjord",
+      "scene_path": "/area/GL/Kangerlussuaq Fjord",
+      "location": {
+        "lat": 66.83,
+        "lon": -51.03,
+        "k": 10
+      },
+      "timezone": "America/Nuuk",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Arctic char",
+          "id": "3e25dfa8-4a82-4303-8154-d1dde8a50bd4",
+          "weight_rate": 70
+        },
+        {
+          "name": "Atlantic cod",
+          "id": "c44b0ca0-f9c6-4011-8dc0-f4ab154b25ce",
+          "weight_rate": 90
+        },
+        {
+          "name": "Capelin",
+          "id": "0c0fb2f5-557b-4be3-87ba-7ddfca871331",
+          "weight_rate": 80
+        },
+        {
+          "name": "Shorthorn sculpin",
+          "id": "403d85a1-7e93-489e-bb8c-8f9ef1b5ece8",
+          "weight_rate": 60
+        },
+        {
+          "name": "Three-spined stickleback",
+          "id": "6aa20421-3e6e-4d7c-a8f3-f3381b929fc1",
+          "weight_rate": 30
+        },
+        {
+          "name": "Lumpfish",
+          "id": "ed285b69-2e3e-41e4-9fef-58c1adcc517a",
+          "weight_rate": 35
+        },
+        {
+          "name": "Greenland halibut",
+          "id": "4173eaa0-736e-4616-8604-e9f182b83f52",
+          "weight_rate": 20
+        }
+      ]
+    },
+    {
+      "title": "Narsarsuaq Fjords",
+      "scene_path": "/area/GL/Narsarsuaq Fjords",
+      "location": {
+        "lat": 61.14,
+        "lon": -45.47,
+        "k": 10
+      },
+      "timezone": "America/Nuuk",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Atlantic cod",
+          "id": "c44b0ca0-f9c6-4011-8dc0-f4ab154b25ce",
+          "weight_rate": 100
+        },
+        {
+          "name": "Arctic char",
+          "id": "3e25dfa8-4a82-4303-8154-d1dde8a50bd4",
+          "weight_rate": 70
+        },
+        {
+          "name": "Capelin",
+          "id": "0c0fb2f5-557b-4be3-87ba-7ddfca871331",
+          "weight_rate": 65
+        },
+        {
+          "name": "Atlantic halibut",
+          "id": "91a68dcb-e05f-439b-9d05-cf0638132c00",
+          "weight_rate": 25
+        },
+        {
+          "name": "Atlantic wolffish",
+          "id": "8136a1a1-7edb-4859-9b00-b1ddbddc8c01",
+          "weight_rate": 30
+        },
+        {
+          "name": "Lumpfish",
+          "id": "ed285b69-2e3e-41e4-9fef-58c1adcc517a",
+          "weight_rate": 45
+        },
+        {
+          "name": "Shorthorn sculpin",
+          "id": "403d85a1-7e93-489e-bb8c-8f9ef1b5ece8",
+          "weight_rate": 50
+        },
+        {
+          "name": "Golden redfish",
+          "id": "2a58eb25-57a5-4c15-922d-be1b7146f1bf",
+          "weight_rate": 15
+        },
+        {
+          "name": "Three-spined stickleback",
+          "id": "6aa20421-3e6e-4d7c-a8f3-f3381b929fc1",
+          "weight_rate": 30
+        }
+      ]
+    },
+    {
+      "title": "Disko Bay",
+      "scene_path": "/area/GL/Disko Bay",
+      "location": {
+        "lat": 69.22,
+        "lon": -51.47,
+        "k": 10
+      },
+      "timezone": "America/Nuuk",
+      "zone_code": "ICE",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Greenland halibut",
+          "id": "4173eaa0-736e-4616-8604-e9f182b83f52",
+          "weight_rate": 100
+        },
+        {
+          "name": "Polar cod",
+          "id": "356c7405-6006-4e9e-a5b4-a9a89574298b",
+          "weight_rate": 75
+        },
+        {
+          "name": "Atlantic cod",
+          "id": "c44b0ca0-f9c6-4011-8dc0-f4ab154b25ce",
+          "weight_rate": 65
+        },
+        {
+          "name": "Capelin",
+          "id": "0c0fb2f5-557b-4be3-87ba-7ddfca871331",
+          "weight_rate": 60
+        },
+        {
+          "name": "Greenland shark",
+          "id": "55324571-c375-487c-956b-8c896b61e589",
+          "weight_rate": 4
+        },
+        {
+          "name": "Shorthorn sculpin",
+          "id": "403d85a1-7e93-489e-bb8c-8f9ef1b5ece8",
+          "weight_rate": 50
+        },
+        {
+          "name": "Spotted wolffish",
+          "id": "1fcd614d-493d-4518-817e-f2e6fcec6af4",
+          "weight_rate": 25
+        },
+        {
+          "name": "Northern wolffish",
+          "id": "ab11487d-2563-421c-99cf-a3642db1705f",
+          "weight_rate": 8
+        },
+        {
+          "name": "Lumpfish",
+          "id": "ed285b69-2e3e-41e4-9fef-58c1adcc517a",
+          "weight_rate": 35
+        }
+      ]
+    },
+    {
+      "title": "Tasermiut Fjord",
+      "scene_path": "/area/GL/Tasermiut Fjord",
+      "location": {
+        "lat": 60.28,
+        "lon": -44.7,
+        "k": 10
+      },
+      "timezone": "America/Nuuk",
+      "zone_code": "MOUNTAINS",
+      "fishing_boundary": [
+        {
+          "x": 15,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 55
+        },
+        {
+          "x": 85,
+          "y": 80
+        },
+        {
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "species": [
+        {
+          "name": "Arctic char",
+          "id": "3e25dfa8-4a82-4303-8154-d1dde8a50bd4",
+          "weight_rate": 80
+        },
+        {
+          "name": "Atlantic cod",
+          "id": "c44b0ca0-f9c6-4011-8dc0-f4ab154b25ce",
+          "weight_rate": 100
+        },
+        {
+          "name": "Capelin",
+          "id": "0c0fb2f5-557b-4be3-87ba-7ddfca871331",
+          "weight_rate": 70
+        },
+        {
+          "name": "Atlantic halibut",
+          "id": "91a68dcb-e05f-439b-9d05-cf0638132c00",
+          "weight_rate": 25
+        },
+        {
+          "name": "Atlantic wolffish",
+          "id": "8136a1a1-7edb-4859-9b00-b1ddbddc8c01",
+          "weight_rate": 30
+        },
+        {
+          "name": "Golden redfish",
+          "id": "2a58eb25-57a5-4c15-922d-be1b7146f1bf",
+          "weight_rate": 20
+        },
+        {
+          "name": "Shorthorn sculpin",
+          "id": "403d85a1-7e93-489e-bb8c-8f9ef1b5ece8",
+          "weight_rate": 55
+        },
+        {
+          "name": "Lumpfish",
+          "id": "ed285b69-2e3e-41e4-9fef-58c1adcc517a",
+          "weight_rate": 40
+        },
+        {
+          "name": "Three-spined stickleback",
+          "id": "6aa20421-3e6e-4d7c-a8f3-f3381b929fc1",
+          "weight_rate": 25
+        }
+      ]
+    }
+  ]
+}
