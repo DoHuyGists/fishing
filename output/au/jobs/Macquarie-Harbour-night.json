@@ -1,0 +1,6 @@
+{
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-f415c829-c468-4311-b149-e655e2d4b3dc.png",
+  "destination": "/area/AU/Macquarie Harbour/night.webp",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-705a4050-eac6-486d-b186-2646b6a75aac.png",
+  "prompt": "Use case: lighting-weather. Edit the provided /area/AU/Macquarie Harbour/day.webp daytime master into night: true night several hours after sunset, deep navy sky and subtle stars with dim moonlight, subdued cool reflections, shadows genuinely dark while shore and water remain legible, no sunset glow, no aurora. Preserve the EXACT shoreline scene, camera position, lens, horizon height, all rocks, trees, branches, mountains, waterline and spatial composition. Change only sky/illumination, natural reflections and exposure. Same realistic photograph, same wide 16:9 image. Keep open casting water unobstructed at x15-85% y55-80%. No people, boats, objects, text, frames, collage."
+}

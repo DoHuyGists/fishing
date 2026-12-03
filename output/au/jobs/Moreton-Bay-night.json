@@ -1,0 +1,6 @@
+{
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-57f41ec0-aac6-4e6e-a62b-a2826abbc320.png",
+  "destination": "/area/AU/Moreton Bay/night.webp",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-e7de61ba-bd09-4078-a5d8-3bc141801354.png",
+  "prompt": "Use case: lighting-weather. Edit the provided /area/AU/Moreton Bay/day.webp daytime master into night: true night several hours after sunset, deep navy sky and subtle stars with dim moonlight, subdued cool reflections, shadows genuinely dark while shore and water remain legible, no sunset glow, no aurora. Preserve the EXACT shoreline scene, camera position, lens, horizon height, all rocks, trees, branches, mountains, waterline and spatial composition. Change only sky/illumination, natural reflections and exposure. Same realistic photograph, same wide 16:9 image. Keep open casting water unobstructed at x15-85% y55-80%. No people, boats, objects, text, frames, collage."
+}

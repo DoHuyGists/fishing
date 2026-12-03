@@ -1,0 +1,6 @@
+{
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-9221d54a-4619-4085-bc3b-ac244d298ea7.png",
+  "destination": "/area/AU/Ningaloo Coast/night.webp",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a2397b-d982-7f82-b8fe-ddfd3a6c758f\\exec-651a9a9b-3d58-48ea-ba11-d89109def38b.png",
+  "prompt": "Use case: lighting-weather. Edit the provided /area/AU/Ningaloo Coast/day.webp daytime master into night: true night several hours after sunset, deep navy sky and subtle stars with dim moonlight, subdued cool reflections, shadows genuinely dark while shore and water remain legible, no sunset glow, no aurora. Preserve the EXACT shoreline scene, camera position, lens, horizon height, all rocks, trees, branches, mountains, waterline and spatial composition. Change only sky/illumination, natural reflections and exposure. Same realistic photograph, same wide 16:9 image. Keep open casting water unobstructed at x15-85% y55-80%. No people, boats, objects, text, frames, collage."
+}

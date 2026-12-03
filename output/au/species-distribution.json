@@ -1,0 +1,919 @@
+{
+  "country_id": "071d259a-2999-4141-b221-ec88729a9084",
+  "country_code": "AU",
+  "promoted": [
+    {
+      "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+      "name": "Bluefin trevally",
+      "scientific_name": "Caranx melampygus",
+      "image": "/fish/AU/Bluefin-trevally.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "0967138e-6f77-40ae-bc70-20c2111d8289",
+      "name": "Murray cod",
+      "scientific_name": "Maccullochella peelii",
+      "image": "/fish/AU/Murray-cod.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "14774000-771d-4ea9-b9a1-9c18131fa58d",
+      "name": "Western sooty grunter",
+      "scientific_name": "Hephaestus jenkinsi",
+      "image": "/fish/AU/Western-sooty-grunter.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+      "name": "Mangrove red snapper",
+      "scientific_name": "Lutjanus argentimaculatus",
+      "image": "/fish/AU/Mangrove-red-snapper.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "211438d2-bb9e-4117-b9e9-1ddc82ab4a07",
+      "name": "Gummy shark",
+      "scientific_name": "Mustelus antarcticus",
+      "image": "/fish/AU/Gummy-shark.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "232f79bf-0b6f-4be9-bdbd-1cb82ef7559d",
+      "name": "Silver cobbler",
+      "scientific_name": "Neoarius midgleyorum",
+      "image": "/fish/AU/Silver-cobbler.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "2d9950ad-a462-4ab2-8686-49c8d9f15133",
+      "name": "Yellow-eye mullet",
+      "scientific_name": "Aldrichetta forsteri",
+      "image": "/fish/AU/Yellow-eye-mullet.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "3a443c30-946d-4cfa-b6eb-57759c779176",
+      "name": "Dusky flathead",
+      "scientific_name": "Platycephalus fuscus",
+      "image": "/fish/AU/Dusky-flathead.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+      "name": "Talang queenfish",
+      "scientific_name": "Scomberoides commersonnianus",
+      "image": "/fish/AU/Talang-queenfish.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "53002272-5ba1-4a02-800b-7e5eddd4c011",
+      "name": "Golden perch",
+      "scientific_name": "Macquaria ambigua",
+      "image": "/fish/AU/Golden-perch.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "6dde853f-3a58-4219-93ed-1031676be74f",
+      "name": "Barred grunter",
+      "scientific_name": "Amniataba percoides",
+      "image": "/fish/AU/Barred-grunter.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "868999a3-9305-45f5-b036-c37b373f2b85",
+      "name": "Spangled emperor",
+      "scientific_name": "Lethrinus nebulosus",
+      "image": "/fish/AU/Spangled-emperor.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "8c7f0856-4522-4c9e-b4d2-ec783f91c400",
+      "name": "Black bream",
+      "scientific_name": "Acanthopagrus butcheri",
+      "image": "/fish/AU/Black-bream.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "a36cef76-9b3b-4372-8e69-25fad2f1fdaf",
+      "name": "Short-finned eel",
+      "scientific_name": "Anguilla australis",
+      "image": "/fish/AU/Short-finned-eel.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "a6a61560-5d69-4120-9a15-008b4b77bca6",
+      "name": "Yellowfin bream",
+      "scientific_name": "Acanthopagrus australis",
+      "image": "/fish/AU/Yellowfin-bream.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+      "name": "Leopard coralgrouper",
+      "scientific_name": "Plectropomus leopardus",
+      "image": "/fish/AU/Leopard-coralgrouper.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "adcb5052-b348-4615-8731-1447e2ae9420",
+      "name": "Sleepy cod",
+      "scientific_name": "Oxyeleotris lineolata",
+      "image": "/fish/AU/Sleepy-cod.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+      "name": "Giant trevally",
+      "scientific_name": "Caranx ignobilis",
+      "image": "/fish/AU/Giant-trevally.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "c10dee25-c49b-4426-abf3-2587acc22284",
+      "name": "Estuary perch",
+      "scientific_name": "Percalates colonorum",
+      "image": "/fish/AU/Estuary-perch.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "d00cbd6f-d2d3-4a5c-8b2b-135f4014e803",
+      "name": "Barramundi",
+      "scientific_name": "Lates calcarifer",
+      "image": "/fish/AU/Barramundi.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "d3f8f80f-f444-4d9d-8475-f46a3ca263b8",
+      "name": "Southern sand flathead",
+      "scientific_name": "Platycephalus bassensis",
+      "image": "/fish/AU/Southern-sand-flathead.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "ddac2177-76a0-4b8c-93ae-2a336e7c7856",
+      "name": "Golden trevally",
+      "scientific_name": "Gnathanodon speciosus",
+      "image": "/fish/AU/Golden-trevally.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "de9236b2-d407-4c66-818d-658deef7959a",
+      "name": "Australian salmon",
+      "scientific_name": "Arripis trutta",
+      "image": "/fish/AU/Australian-salmon.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "e5debad9-be9c-48e2-8816-b6362ed5b37d",
+      "name": "Silver perch",
+      "scientific_name": "Bidyanus bidyanus",
+      "image": "/fish/AU/Silver-perch.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "f11ba239-a553-4367-b512-58401657d61d",
+      "name": "King threadfin",
+      "scientific_name": "Polydactylus macrochir",
+      "image": "/fish/AU/King-threadfin.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "f2ea4ad0-325b-486d-a3e8-6f1e275bc834",
+      "name": "Silver seabream",
+      "scientific_name": "Pagrus auratus",
+      "image": "/fish/AU/Silver-seabream.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "fd6b7bf4-b743-4cae-82df-231c63672ec6",
+      "name": "King George whiting",
+      "scientific_name": "Sillaginodes punctatus",
+      "image": "/fish/AU/King-George-whiting.webp",
+      "fish_type": "salt_water"
+    }
+  ],
+  "shared": [
+    {
+      "id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+      "name": "Great barracuda",
+      "image": "/fish/BR/Sphyraena-barracuda.webp"
+    },
+    {
+      "id": "7fe5bf04-8962-42b5-bbcc-5f62f01ae4be",
+      "name": "Cobia",
+      "image": "/fish/US/Cobia.webp"
+    },
+    {
+      "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "name": "Goldfish",
+      "image": "/fish/CN/Goldfish.webp"
+    },
+    {
+      "id": "fb4d3c26-e074-4ba8-90a4-7b0474215ef3",
+      "name": "European perch",
+      "image": "/fish/RU/European-perch.webp"
+    },
+    {
+      "id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+      "name": "Sea trout",
+      "image": "/fish/US/Sea-trout.webp"
+    },
+    {
+      "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "name": "Flathead grey mullet",
+      "image": "/fish/US/Flathead-grey-mullet.webp"
+    },
+    {
+      "id": "36f38380-5f0d-4980-88bd-4eb4fbbfdce9",
+      "name": "Atlantic salmon",
+      "image": "/fish/US/Atlantic-salmon.webp"
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp"
+    }
+  ],
+  "areas": [
+    {
+      "title": "Great Barrier Reef",
+      "scene_path": "/area/AU/Great Barrier Reef",
+      "location": {
+        "lat": -16.85,
+        "lon": 146,
+        "k": 10
+      },
+      "timezone": "Australia/Brisbane",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+          "name": "Leopard coralgrouper",
+          "weight_rate": 75
+        },
+        {
+          "id": "868999a3-9305-45f5-b036-c37b373f2b85",
+          "name": "Spangled emperor",
+          "weight_rate": 100
+        },
+        {
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "name": "Giant trevally",
+          "weight_rate": 45
+        },
+        {
+          "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+          "name": "Bluefin trevally",
+          "weight_rate": 55
+        },
+        {
+          "id": "ddac2177-76a0-4b8c-93ae-2a336e7c7856",
+          "name": "Golden trevally",
+          "weight_rate": 45
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 30
+        },
+        {
+          "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+          "name": "Talang queenfish",
+          "weight_rate": 35
+        },
+        {
+          "id": "7fe5bf04-8962-42b5-bbcc-5f62f01ae4be",
+          "name": "Cobia",
+          "weight_rate": 15
+        },
+        {
+          "id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+          "name": "Great barracuda",
+          "weight_rate": 20
+        }
+      ]
+    },
+    {
+      "title": "Ningaloo Coast",
+      "scene_path": "/area/AU/Ningaloo Coast",
+      "location": {
+        "lat": -22.11,
+        "lon": 113.91,
+        "k": 10
+      },
+      "timezone": "Australia/Perth",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "868999a3-9305-45f5-b036-c37b373f2b85",
+          "name": "Spangled emperor",
+          "weight_rate": 100
+        },
+        {
+          "id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+          "name": "Leopard coralgrouper",
+          "weight_rate": 65
+        },
+        {
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "name": "Giant trevally",
+          "weight_rate": 45
+        },
+        {
+          "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+          "name": "Bluefin trevally",
+          "weight_rate": 40
+        },
+        {
+          "id": "ddac2177-76a0-4b8c-93ae-2a336e7c7856",
+          "name": "Golden trevally",
+          "weight_rate": 60
+        },
+        {
+          "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+          "name": "Talang queenfish",
+          "weight_rate": 45
+        },
+        {
+          "id": "7fe5bf04-8962-42b5-bbcc-5f62f01ae4be",
+          "name": "Cobia",
+          "weight_rate": 20
+        },
+        {
+          "id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+          "name": "Great barracuda",
+          "weight_rate": 15
+        }
+      ]
+    },
+    {
+      "title": "Murray River",
+      "scene_path": "/area/AU/Murray River",
+      "location": {
+        "lat": -36.13,
+        "lon": 144.75,
+        "k": 10
+      },
+      "timezone": "Australia/Sydney",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "0967138e-6f77-40ae-bc70-20c2111d8289",
+          "name": "Murray cod",
+          "weight_rate": 65
+        },
+        {
+          "id": "53002272-5ba1-4a02-800b-7e5eddd4c011",
+          "name": "Golden perch",
+          "weight_rate": 100
+        },
+        {
+          "id": "e5debad9-be9c-48e2-8816-b6362ed5b37d",
+          "name": "Silver perch",
+          "weight_rate": 15
+        },
+        {
+          "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+          "name": "Common carp",
+          "weight_rate": 90
+        },
+        {
+          "id": "fb4d3c26-e074-4ba8-90a4-7b0474215ef3",
+          "name": "European perch",
+          "weight_rate": 65
+        },
+        {
+          "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+          "name": "Goldfish",
+          "weight_rate": 30
+        }
+      ]
+    },
+    {
+      "title": "Lake Argyle",
+      "scene_path": "/area/AU/Lake Argyle",
+      "location": {
+        "lat": -16.12,
+        "lon": 128.75,
+        "k": 10
+      },
+      "timezone": "Australia/Perth",
+      "zone_code": "LAKES",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "232f79bf-0b6f-4be9-bdbd-1cb82ef7559d",
+          "name": "Silver cobbler",
+          "weight_rate": 100
+        },
+        {
+          "id": "14774000-771d-4ea9-b9a1-9c18131fa58d",
+          "name": "Western sooty grunter",
+          "weight_rate": 70
+        },
+        {
+          "id": "6dde853f-3a58-4219-93ed-1031676be74f",
+          "name": "Barred grunter",
+          "weight_rate": 55
+        },
+        {
+          "id": "adcb5052-b348-4615-8731-1447e2ae9420",
+          "name": "Sleepy cod",
+          "weight_rate": 45
+        },
+        {
+          "id": "d00cbd6f-d2d3-4a5c-8b2b-135f4014e803",
+          "name": "Barramundi",
+          "weight_rate": 8
+        }
+      ]
+    },
+    {
+      "title": "Daintree River",
+      "scene_path": "/area/AU/Daintree River",
+      "location": {
+        "lat": -16.26,
+        "lon": 145.4,
+        "k": 10
+      },
+      "timezone": "Australia/Brisbane",
+      "zone_code": "JUNGLE",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "d00cbd6f-d2d3-4a5c-8b2b-135f4014e803",
+          "name": "Barramundi",
+          "weight_rate": 100
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 80
+        },
+        {
+          "id": "f11ba239-a553-4367-b512-58401657d61d",
+          "name": "King threadfin",
+          "weight_rate": 40
+        },
+        {
+          "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+          "name": "Talang queenfish",
+          "weight_rate": 45
+        },
+        {
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "name": "Giant trevally",
+          "weight_rate": 35
+        },
+        {
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "name": "Flathead grey mullet",
+          "weight_rate": 65
+        },
+        {
+          "id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+          "name": "Great barracuda",
+          "weight_rate": 20
+        }
+      ]
+    },
+    {
+      "title": "Port Phillip Bay",
+      "scene_path": "/area/AU/Port Phillip Bay",
+      "location": {
+        "lat": -38.13,
+        "lon": 145.12,
+        "k": 10
+      },
+      "timezone": "Australia/Melbourne",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "f2ea4ad0-325b-486d-a3e8-6f1e275bc834",
+          "name": "Silver seabream",
+          "weight_rate": 100
+        },
+        {
+          "id": "fd6b7bf4-b743-4cae-82df-231c63672ec6",
+          "name": "King George whiting",
+          "weight_rate": 90
+        },
+        {
+          "id": "d3f8f80f-f444-4d9d-8475-f46a3ca263b8",
+          "name": "Southern sand flathead",
+          "weight_rate": 80
+        },
+        {
+          "id": "de9236b2-d407-4c66-818d-658deef7959a",
+          "name": "Australian salmon",
+          "weight_rate": 65
+        },
+        {
+          "id": "211438d2-bb9e-4117-b9e9-1ddc82ab4a07",
+          "name": "Gummy shark",
+          "weight_rate": 15
+        },
+        {
+          "id": "2d9950ad-a462-4ab2-8686-49c8d9f15133",
+          "name": "Yellow-eye mullet",
+          "weight_rate": 55
+        },
+        {
+          "id": "8c7f0856-4522-4c9e-b4d2-ec783f91c400",
+          "name": "Black bream",
+          "weight_rate": 35
+        },
+        {
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "name": "Flathead grey mullet",
+          "weight_rate": 45
+        }
+      ]
+    },
+    {
+      "title": "Moreton Bay",
+      "scene_path": "/area/AU/Moreton Bay",
+      "location": {
+        "lat": -27.39,
+        "lon": 153.2,
+        "k": 10
+      },
+      "timezone": "Australia/Brisbane",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "a6a61560-5d69-4120-9a15-008b4b77bca6",
+          "name": "Yellowfin bream",
+          "weight_rate": 100
+        },
+        {
+          "id": "3a443c30-946d-4cfa-b6eb-57759c779176",
+          "name": "Dusky flathead",
+          "weight_rate": 90
+        },
+        {
+          "id": "f2ea4ad0-325b-486d-a3e8-6f1e275bc834",
+          "name": "Silver seabream",
+          "weight_rate": 70
+        },
+        {
+          "id": "f11ba239-a553-4367-b512-58401657d61d",
+          "name": "King threadfin",
+          "weight_rate": 30
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 40
+        },
+        {
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "name": "Giant trevally",
+          "weight_rate": 30
+        },
+        {
+          "id": "ddac2177-76a0-4b8c-93ae-2a336e7c7856",
+          "name": "Golden trevally",
+          "weight_rate": 35
+        },
+        {
+          "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+          "name": "Talang queenfish",
+          "weight_rate": 35
+        },
+        {
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "name": "Flathead grey mullet",
+          "weight_rate": 65
+        },
+        {
+          "id": "7fe5bf04-8962-42b5-bbcc-5f62f01ae4be",
+          "name": "Cobia",
+          "weight_rate": 12
+        }
+      ]
+    },
+    {
+      "title": "Gippsland Lakes",
+      "scene_path": "/area/AU/Gippsland Lakes",
+      "location": {
+        "lat": -37.9,
+        "lon": 147.75,
+        "k": 10
+      },
+      "timezone": "Australia/Melbourne",
+      "zone_code": "LAKES",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "8c7f0856-4522-4c9e-b4d2-ec783f91c400",
+          "name": "Black bream",
+          "weight_rate": 100
+        },
+        {
+          "id": "3a443c30-946d-4cfa-b6eb-57759c779176",
+          "name": "Dusky flathead",
+          "weight_rate": 80
+        },
+        {
+          "id": "c10dee25-c49b-4426-abf3-2587acc22284",
+          "name": "Estuary perch",
+          "weight_rate": 45
+        },
+        {
+          "id": "fd6b7bf4-b743-4cae-82df-231c63672ec6",
+          "name": "King George whiting",
+          "weight_rate": 45
+        },
+        {
+          "id": "de9236b2-d407-4c66-818d-658deef7959a",
+          "name": "Australian salmon",
+          "weight_rate": 50
+        },
+        {
+          "id": "2d9950ad-a462-4ab2-8686-49c8d9f15133",
+          "name": "Yellow-eye mullet",
+          "weight_rate": 65
+        },
+        {
+          "id": "a36cef76-9b3b-4372-8e69-25fad2f1fdaf",
+          "name": "Short-finned eel",
+          "weight_rate": 35
+        },
+        {
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "name": "Flathead grey mullet",
+          "weight_rate": 50
+        }
+      ]
+    },
+    {
+      "title": "Fitzroy River",
+      "scene_path": "/area/AU/Fitzroy River",
+      "location": {
+        "lat": -23.4,
+        "lon": 150.53,
+        "k": 10
+      },
+      "timezone": "Australia/Brisbane",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "d00cbd6f-d2d3-4a5c-8b2b-135f4014e803",
+          "name": "Barramundi",
+          "weight_rate": 100
+        },
+        {
+          "id": "f11ba239-a553-4367-b512-58401657d61d",
+          "name": "King threadfin",
+          "weight_rate": 85
+        },
+        {
+          "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+          "name": "Mangrove red snapper",
+          "weight_rate": 45
+        },
+        {
+          "id": "a6a61560-5d69-4120-9a15-008b4b77bca6",
+          "name": "Yellowfin bream",
+          "weight_rate": 55
+        },
+        {
+          "id": "3a443c30-946d-4cfa-b6eb-57759c779176",
+          "name": "Dusky flathead",
+          "weight_rate": 45
+        },
+        {
+          "id": "46c7d1c2-a53d-4940-bc31-febffb4b2f95",
+          "name": "Talang queenfish",
+          "weight_rate": 30
+        },
+        {
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "name": "Flathead grey mullet",
+          "weight_rate": 60
+        }
+      ]
+    },
+    {
+      "title": "Macquarie Harbour",
+      "scene_path": "/area/AU/Macquarie Harbour",
+      "location": {
+        "lat": -42.19,
+        "lon": 145.27,
+        "k": 10
+      },
+      "timezone": "Australia/Hobart",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "id": "de9236b2-d407-4c66-818d-658deef7959a",
+          "name": "Australian salmon",
+          "weight_rate": 100
+        },
+        {
+          "id": "36f38380-5f0d-4980-88bd-4eb4fbbfdce9",
+          "name": "Atlantic salmon",
+          "weight_rate": 35
+        },
+        {
+          "id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+          "name": "Sea trout",
+          "weight_rate": 70
+        },
+        {
+          "id": "2d9950ad-a462-4ab2-8686-49c8d9f15133",
+          "name": "Yellow-eye mullet",
+          "weight_rate": 55
+        },
+        {
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "name": "Flathead grey mullet",
+          "weight_rate": 45
+        },
+        {
+          "id": "a36cef76-9b3b-4372-8e69-25fad2f1fdaf",
+          "name": "Short-finned eel",
+          "weight_rate": 25
+        }
+      ]
+    }
+  ]
+}

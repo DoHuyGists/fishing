@@ -1,5 +1,84 @@
 # Area scene images
 
+## Australia content (2026-12-03)
+
+The ten requested directories in `public/area/AU/` use the exact location
+names: Great Barrier Reef, Ningaloo Coast, Murray River, Lake Argyle,
+Daintree River, Port Phillip Bay, Moreton Bay, Gippsland Lakes, Fitzroy River,
+and Macquarie Harbour. Each has `dawn.webp`, `day.webp`, `dusk.webp`, and
+`night.webp` at 1664 x 936 (16:9), following the CaMau phase names.
+They are generated photorealistic shoreline interpretations. Each day image
+is the fixed-camera reference for the other three phases. The casting
+rectangle is x=20-80%, y=55-73%, inside open water.
+
+`output/au/species-distribution.json` specifies 74 memberships and 35 distinct
+species: 27 vault promotions and eight existing shared species. Promotions
+preserve their UUIDs, timestamps, information and gameplay values; only
+location, missing image path and the generic vault fish-type classification
+are set for Australia. Seventeen marine/estuarine promotions use `salt_water`;
+the ten freshwater/euryhaline species retain `fresh_water`. There is no
+brackish-water enum, so fish type describes the main ecological grouping.
+All 27 promoted records had no image. Their new alpha-transparent portraits
+are saved to `public/fish/AU/<hyphenated-name>.webp` and referenced by
+`species.image`. Shared species retain all fields and canonical portraits,
+with AU appended once to their existing country tags.
+
+The roster varies by habitat. Tropical reef assemblages are restricted to
+Great Barrier Reef and Ningaloo; Murray River uses Murray-Darling freshwater
+fish and established introduced carp, redfin and goldfish. Lake Argyle uses
+silver cobbler, western sooty grunter (`Hephaestus jenkinsi`), barred grunter,
+sleepy cod and rare barramundi. The vault's `Silver seabream` is snapper
+(`Pagrus auratus`), and `Leopard coralgrouper` is common coral trout
+(`Plectropomus leopardus`); their original catalog names are preserved.
+Fitzroy River represents the tidal Queensland river near Rockhampton,
+rather than the Kimberley river of the same name. Macquarie Harbour uses
+Australian salmon, sea trout, escaped Atlantic salmon, mullet and eel.
+Silver perch is included as local fauna; weights are game encounter choices,
+not measured abundance or permission to target/retain protected fish.
+The roster is representative rather than an exhaustive species inventory.
+
+Coordinates identify representative viewpoints, not surveyed access points.
+Civil timezones follow Queensland, Western Australia, Victoria, New South
+Wales and Tasmania as appropriate. Existing table defaults are retained for
+depth tools, maximum depth and survival mode. Areas are available.
+The existing scene resolver automatically selects phase WebP files, so no
+frontend code changes are required.
+
+Database transaction: `scripts/supabase/seed-au-content.sql`, targeting only
+project `qxgiisntmkiehpptjsud`, verified against `VITE_SUPABASE_URL`.
+The user's request explicitly authorizes these content changes. The source
+records, relevant columns, constraints, policies and triggers are backed up
+in `output/au/database-backup.json`. No schema or RLS changes are needed;
+existing catalog revision triggers invalidate the catalog cache.
+Remote status: applied and verified in one transaction. Read-back checks
+confirm ten available areas, all 27 promotions and image paths, eight shared
+species country tags, 74 memberships and zero selected vault rows remaining.
+Every preserved field was compared against the source backup.
+
+Validation: `node output/au/validate-sql.mjs` runs the actual SQL twice in
+PGlite and checks idempotency, field preservation and all membership weights.
+`node output/au/verify-assets.mjs` decodes every WebP, checks scene dimensions,
+fish alpha and night/day luminance, and produces area/fish contact sheets.
+`node output/au/verify-remote.mjs` checks the saved post-apply snapshot.
+Built-in imagegen prompts, PNG source paths, references and WebP destinations
+are preserved in `output/au/images.json` and per-job provenance files.
+The importer converts at WebP quality 0.9, preserves original PNG sources,
+and refuses overwrites; `--resume` skips already imported files. All 67 assets
+passed validation, totaling 20,292,630 bytes. The build check passed.
+
+Distribution references:
+
+- [Murray River fauna, Victorian Fisheries Authority](https://vfa.vic.gov.au/recreational-fishing/fishing-locations/inland-angling-guide/special-articles/the-murray-river)
+- [Port Phillip target species, Victorian Fisheries Authority](https://vfa.vic.gov.au/recreational-fishing/victorias-top-fishing-destinations/port-phillip/what-to-catch-port-phillip)
+- [Gippsland Lakes, Victorian Fisheries Authority](https://vfa.vic.gov.au/recreational-fishing/victorias-top-fishing-destinations/east-gippsland/where-to-fish-east-gippsland/gippsland-lakes)
+- [Lake Argyle ecological character, Australian Government](https://www.dcceew.gov.au/sites/default/files/documents/32-ecd.pdf)
+- [Ningaloo species, Shire of Exmouth Ningaloo Centre](https://www.ningaloocentre.com.au/visitor-centre/things-to-do-see/fishing.aspx)
+- [Daintree river estuary, local fishing operator](https://daintreefishing.com.au/river-fishing-share-charters/)
+- [Moreton Bay tagging data, Suntag](https://suntag.org.au/wp-content/uploads/2025/12/Moreton-Bay-estuaries-June-2025.pdf)
+- [Fitzroy River species, Rockhampton Regional Council](https://www.explorerockhampton.com.au/Explore/Fishing-the-Fitzroy/What-to-catch)
+- [Macquarie Harbour fauna, Fishing Tasmania](https://fishing.tas.gov.au/recreational-fishing/fishing-tips/hot-fishing-spots/macquarie-harbour)
+
+
 ## Greenland content (2026-12-03)
 
 `public/area/GL/` contains Erfalik River, Kangia River, Ilulissat Icefjord,
