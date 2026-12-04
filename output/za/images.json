@@ -1,0 +1,448 @@
+[
+  {
+    "destination": "/area/ZA/Breede River/day.webp",
+    "prompt": "Use case: photorealistic-natural. Create one realistic 16:9 landscape fishing game background at Breede River, Western Cape, South Africa. Standing eye-level camera on a natural riverbank looking across a broad freshwater river bend, Cape folded mountains far away, fynbos shrubs and reeds along banks, a few rounded foreground stones at bottom corners. Midday clear natural sunlight. Water fills central lower frame, leave rectangle x20-80%, y55-73% entirely open water for casting. Horizon in upper third. No people, rods, boats, buildings, text, borders or watermark. Fine realistic natural textures, wide horizontal image. This day image will anchor identical-camera dawn dusk and night edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-3759e4af-f761-4124-911d-25bf251832d0.png"
+  },
+  {
+    "destination": "/area/ZA/Orange River/day.webp",
+    "prompt": "Use case: photorealistic-natural. One realistic 16:9 wide landscape fishing game background at Orange River, South Africa: broad green river through arid Northern Cape ochre rocky desert hills, sparse riparian reeds and willows. Standing eye-level fixed camera at shoreline looking out over water. Bright midday natural daylight. Horizon upper third; broad open water central and lower frame; casting rectangle x20-80%, y55-73% must be entirely unobstructed water. Shore visible only bottom corners, banks at side edges. Natural detailed textures. No people, animals, fishing equipment, boats, text, frame or watermark. This master anchors identical-camera time-of-day edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-066d08b5-45cf-4bcd-a3b9-588d46893fe6.png"
+  },
+  {
+    "destination": "/area/ZA/Vaal River/day.webp",
+    "prompt": "Use case: photorealistic-natural. One realistic 16:9 wide landscape fishing game background at Vaal River, South Africa: wide slow Highveld river, willow-lined distant bank, golden grassland and flat low hills. Standing eye-level fixed camera at shoreline looking out over water. Bright midday natural daylight. Horizon upper third; broad open water central and lower frame; casting rectangle x20-80%, y55-73% must be entirely unobstructed water. Shore visible only bottom corners, banks at side edges. Natural detailed textures. No people, animals, fishing equipment, boats, text, frame or watermark. This master anchors identical-camera time-of-day edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-1801782c-e580-4f9e-b00e-c0bc35e5ca7f.png"
+  },
+  {
+    "destination": "/area/ZA/Sodwana Bay/day.webp",
+    "prompt": "Use case: photorealistic-natural. One realistic 16:9 wide landscape fishing game background at Sodwana Bay, South Africa: Indian Ocean sandy shore with clear turquoise water, low coastal forest-covered dunes, distant offshore reef wave line. Standing eye-level fixed camera at shoreline looking out over water. Bright midday natural daylight. Horizon upper third; broad open water central and lower frame; casting rectangle x20-80%, y55-73% must be entirely unobstructed water. Shore visible only bottom corners, banks at side edges. Natural detailed textures. No people, animals, fishing equipment, boats, text, frame or watermark. This master anchors identical-camera time-of-day edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-e58594df-02ac-4343-a8bd-ab4d2689c179.png"
+  },
+  {
+    "destination": "/area/ZA/Pongolapoort Dam/day.webp",
+    "prompt": "Use case: photorealistic-natural. One realistic 16:9 wide landscape fishing game background at Pongolapoort Dam, South Africa: wide subtropical reservoir, distant Lebombo mountain ridges, acacia savanna and rocky dry shoreline. Standing eye-level fixed camera at shoreline looking out over water. Bright midday natural daylight. Horizon upper third; broad open water central and lower frame; casting rectangle x20-80%, y55-73% must be entirely unobstructed water. Shore visible only bottom corners, banks at side edges. Natural detailed textures. No people, animals, fishing equipment, boats, text, frame or watermark. This master anchors identical-camera time-of-day edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-6b9a9ee9-4562-4c80-bfc8-c791a100f25c.png"
+  },
+  {
+    "destination": "/area/ZA/St. Lucia Estuary/day.webp",
+    "prompt": "Use case: photorealistic-natural. One realistic 16:9 wide landscape fishing game background at St. Lucia Estuary, South Africa: broad sheltered tidal estuary channel, subtropical dune forest, reeds and mangrove edges, sandy shoreline. Standing eye-level fixed camera at shoreline looking out over water. Bright midday natural daylight. Horizon upper third; broad open water central and lower frame; casting rectangle x20-80%, y55-73% must be entirely unobstructed water. Shore visible only bottom corners, banks at side edges. Natural detailed textures. No people, animals, fishing equipment, boats, text, frame or watermark. This master anchors identical-camera time-of-day edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-9e126d18-1685-4e75-a48d-fd5a2eed3b6e.png"
+  },
+  {
+    "destination": "/area/ZA/Sterkfontein Dam/day.webp",
+    "prompt": "Use case: photorealistic-natural. One realistic 16:9 wide landscape fishing game background at Sterkfontein Dam, South Africa: very clear blue high-altitude reservoir with golden grassy hills and distant Drakensberg ridges, pale rocky shore. Standing eye-level fixed camera at shoreline looking out over water. Bright midday natural daylight. Horizon upper third; broad open water central and lower frame; casting rectangle x20-80%, y55-73% must be entirely unobstructed water. Shore visible only bottom corners, banks at side edges. Natural detailed textures. No people, animals, fishing equipment, boats, text, frame or watermark. This master anchors identical-camera time-of-day edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-4e20b779-f9a3-42d4-8081-25d6d9e28acb.png"
+  },
+  {
+    "destination": "/area/ZA/Aliwal Shoal/day.webp",
+    "prompt": "Use case: photorealistic-natural. One realistic 16:9 wide landscape fishing game background at Aliwal Shoal, South Africa: view from KwaZulu-Natal rocky shoreline near Umkomaas facing Indian Ocean offshore reef waters, gentle surf and distant coastal green headland. Standing eye-level fixed camera at shoreline looking out over water. Bright midday natural daylight. Horizon upper third; broad open water central and lower frame; casting rectangle x20-80%, y55-73% must be entirely unobstructed water. Shore visible only bottom corners, banks at side edges. Natural detailed textures. No people, animals, fishing equipment, boats, text, frame or watermark. This master anchors identical-camera time-of-day edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-e53b93f2-e492-42b7-80e9-9cf2c7ad8d4d.png"
+  },
+  {
+    "destination": "/area/ZA/Cape Point/day.webp",
+    "prompt": "Use case: photorealistic-natural. One realistic 16:9 wide landscape fishing game background at Cape Point, South Africa: rugged Cape Peninsula shore, Atlantic turquoise bay, dramatic rocky promontory and fynbos slopes, few kelp fronds at frame edges. Standing eye-level fixed camera at shoreline looking out over water. Bright midday natural daylight. Horizon upper third; broad open water central and lower frame; casting rectangle x20-80%, y55-73% must be entirely unobstructed water. Shore visible only bottom corners, banks at side edges. Natural detailed textures. No people, animals, fishing equipment, boats, text, frame or watermark. This master anchors identical-camera time-of-day edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-2df22d0f-c30d-4d34-9ac6-4acaeddf7dab.png"
+  },
+  {
+    "destination": "/area/ZA/Wild Coast/day.webp",
+    "prompt": "Use case: photorealistic-natural. One realistic 16:9 wide landscape fishing game background at Wild Coast, South Africa: Eastern Cape rugged coastal cove, green rolling hills, dark rocky headlands, Indian Ocean surf beyond calmer nearshore water. Standing eye-level fixed camera at shoreline looking out over water. Bright midday natural daylight. Horizon upper third; broad open water central and lower frame; casting rectangle x20-80%, y55-73% must be entirely unobstructed water. Shore visible only bottom corners, banks at side edges. Natural detailed textures. No people, animals, fishing equipment, boats, text, frame or watermark. This master anchors identical-camera time-of-day edits.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-bbfab7b4-a317-4ffb-8d84-5e4327aea598.png"
+  },
+  {
+    "destination": "/area/ZA/Breede River/dawn.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-3759e4af-f761-4124-911d-25bf251832d0.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Breede River day master into early dawn before sunrise, pale peach-pink horizon, soft cool blue ambient light and a little natural mist over water, no bright daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-8c30f74e-d447-4bfb-9710-5960e614622e.png"
+  },
+  {
+    "destination": "/area/ZA/Breede River/dusk.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-3759e4af-f761-4124-911d-25bf251832d0.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Breede River day master into sunset twilight, low warm orange-pink glow along horizon, purple-blue shadows, sunset reflections on water. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-30ef5ef3-f6e9-43c0-8b6a-e4c4a8fedee7.png"
+  },
+  {
+    "destination": "/area/ZA/Breede River/night.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-3759e4af-f761-4124-911d-25bf251832d0.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Breede River day master into deep genuine nighttime, dark navy sky with subtle stars and cool moonlight, very dim but readable shoreline silhouettes and silver-blue ripples; no sun, no warm daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-b506de74-2661-425a-8b78-de7c5a981173.png"
+  },
+  {
+    "destination": "/area/ZA/Orange River/dawn.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-066d08b5-45cf-4bcd-a3b9-588d46893fe6.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Orange River day master into early dawn before sunrise, pale peach-pink horizon, soft cool blue ambient light and a little natural mist over water, no bright daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-22521bbd-cf2c-4b27-af5d-f3904ed5d5da.png"
+  },
+  {
+    "destination": "/area/ZA/Orange River/dusk.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-066d08b5-45cf-4bcd-a3b9-588d46893fe6.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Orange River day master into sunset twilight, low warm orange-pink glow along horizon, purple-blue shadows, sunset reflections on water. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-af2ed2d1-4937-4241-b554-28560a833c76.png"
+  },
+  {
+    "destination": "/area/ZA/Orange River/night.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-066d08b5-45cf-4bcd-a3b9-588d46893fe6.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Orange River day master into deep genuine nighttime, dark navy sky with subtle stars and cool moonlight, very dim but readable shoreline silhouettes and silver-blue ripples; no sun, no warm daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-7b35f7e0-33f9-4a39-84d8-f2c0d4ee9503.png"
+  },
+  {
+    "destination": "/area/ZA/Vaal River/dawn.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-1801782c-e580-4f9e-b00e-c0bc35e5ca7f.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Vaal River day master into early dawn before sunrise, pale peach-pink horizon, soft cool blue ambient light and a little natural mist over water, no bright daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-ed5dd712-6a84-4676-9ad7-eff28ca1fc74.png"
+  },
+  {
+    "destination": "/area/ZA/Vaal River/dusk.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-1801782c-e580-4f9e-b00e-c0bc35e5ca7f.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Vaal River day master into sunset twilight, low warm orange-pink glow along horizon, purple-blue shadows, sunset reflections on water. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-d8c5304c-ea9b-4904-b682-28f59af31bdf.png"
+  },
+  {
+    "destination": "/area/ZA/Vaal River/night.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-1801782c-e580-4f9e-b00e-c0bc35e5ca7f.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Vaal River day master into deep genuine nighttime, dark navy sky with subtle stars and cool moonlight, very dim but readable shoreline silhouettes and silver-blue ripples; no sun, no warm daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-fccae198-3a8d-407e-ae2d-baa666d66788.png"
+  },
+  {
+    "destination": "/area/ZA/Sodwana Bay/dawn.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-e58594df-02ac-4343-a8bd-ab4d2689c179.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Sodwana Bay day master into early dawn before sunrise, pale peach-pink horizon, soft cool blue ambient light and a little natural mist over water, no bright daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-d98afea2-d684-4df7-8b3d-76e6206ed979.png"
+  },
+  {
+    "destination": "/area/ZA/Sodwana Bay/dusk.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-e58594df-02ac-4343-a8bd-ab4d2689c179.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Sodwana Bay day master into sunset twilight, low warm orange-pink glow along horizon, purple-blue shadows, sunset reflections on water. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-38982d90-d2ca-44e5-bb15-1df1a1043be4.png"
+  },
+  {
+    "destination": "/area/ZA/Sodwana Bay/night.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-e58594df-02ac-4343-a8bd-ab4d2689c179.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Sodwana Bay day master into deep genuine nighttime, dark navy sky with subtle stars and cool moonlight, very dim but readable shoreline silhouettes and silver-blue ripples; no sun, no warm daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-473356a8-9847-4f44-84d3-36439af4fd35.png"
+  },
+  {
+    "destination": "/area/ZA/Pongolapoort Dam/dawn.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-6b9a9ee9-4562-4c80-bfc8-c791a100f25c.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Pongolapoort Dam day master into early dawn before sunrise, pale peach-pink horizon, soft cool blue ambient light and a little natural mist over water, no bright daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-11c544c7-910f-4def-8a5b-d8528d8a1a46.png"
+  },
+  {
+    "destination": "/area/ZA/Pongolapoort Dam/dusk.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-6b9a9ee9-4562-4c80-bfc8-c791a100f25c.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Pongolapoort Dam day master into sunset twilight, low warm orange-pink glow along horizon, purple-blue shadows, sunset reflections on water. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-079a461b-077e-4902-93b2-6245083ac8d1.png"
+  },
+  {
+    "destination": "/area/ZA/Pongolapoort Dam/night.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-6b9a9ee9-4562-4c80-bfc8-c791a100f25c.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Pongolapoort Dam day master into deep genuine nighttime, dark navy sky with subtle stars and cool moonlight, very dim but readable shoreline silhouettes and silver-blue ripples; no sun, no warm daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-6c7964fc-a4fc-4c2a-9411-c9690dfee635.png"
+  },
+  {
+    "destination": "/area/ZA/St. Lucia Estuary/dawn.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-9e126d18-1685-4e75-a48d-fd5a2eed3b6e.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied St. Lucia Estuary day master into early dawn before sunrise, pale peach-pink horizon, soft cool blue ambient light and a little natural mist over water, no bright daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-8e6a7a80-489d-4337-a54d-a3ce67848c82.png"
+  },
+  {
+    "destination": "/area/ZA/St. Lucia Estuary/dusk.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-9e126d18-1685-4e75-a48d-fd5a2eed3b6e.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied St. Lucia Estuary day master into sunset twilight, low warm orange-pink glow along horizon, purple-blue shadows, sunset reflections on water. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-ddade95e-f732-4f07-9c0a-e0a72540675d.png"
+  },
+  {
+    "destination": "/area/ZA/St. Lucia Estuary/night.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-9e126d18-1685-4e75-a48d-fd5a2eed3b6e.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied St. Lucia Estuary day master into deep genuine nighttime, dark navy sky with subtle stars and cool moonlight, very dim but readable shoreline silhouettes and silver-blue ripples; no sun, no warm daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-2f48b99b-96d5-4fd2-9fd0-e086953fe127.png"
+  },
+  {
+    "destination": "/area/ZA/Sterkfontein Dam/dawn.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-4e20b779-f9a3-42d4-8081-25d6d9e28acb.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Sterkfontein Dam day master into early dawn before sunrise, pale peach-pink horizon, soft cool blue ambient light and a little natural mist over water, no bright daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-c7d84cfd-fe1f-4612-83d8-79b0ff910873.png"
+  },
+  {
+    "destination": "/area/ZA/Sterkfontein Dam/dusk.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-4e20b779-f9a3-42d4-8081-25d6d9e28acb.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Sterkfontein Dam day master into sunset twilight, low warm orange-pink glow along horizon, purple-blue shadows, sunset reflections on water. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-e9956770-76ed-4f15-86ea-60f6bd55d997.png"
+  },
+  {
+    "destination": "/area/ZA/Sterkfontein Dam/night.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-4e20b779-f9a3-42d4-8081-25d6d9e28acb.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Sterkfontein Dam day master into deep genuine nighttime, dark navy sky with subtle stars and cool moonlight, very dim but readable shoreline silhouettes and silver-blue ripples; no sun, no warm daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-558cfc27-9526-40c4-b5a9-dea6f91585f2.png"
+  },
+  {
+    "destination": "/area/ZA/Aliwal Shoal/dawn.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-e53b93f2-e492-42b7-80e9-9cf2c7ad8d4d.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Aliwal Shoal day master into early dawn before sunrise, pale peach-pink horizon, soft cool blue ambient light and a little natural mist over water, no bright daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-a94b74a5-5c93-4690-bece-9ad06a42eaa1.png"
+  },
+  {
+    "destination": "/area/ZA/Aliwal Shoal/dusk.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-e53b93f2-e492-42b7-80e9-9cf2c7ad8d4d.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Aliwal Shoal day master into sunset twilight, low warm orange-pink glow along horizon, purple-blue shadows, sunset reflections on water. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-26cfb706-9baf-451c-b7de-d426f410b801.png"
+  },
+  {
+    "destination": "/area/ZA/Aliwal Shoal/night.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-e53b93f2-e492-42b7-80e9-9cf2c7ad8d4d.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Aliwal Shoal day master into deep genuine nighttime, dark navy sky with subtle stars and cool moonlight, very dim but readable shoreline silhouettes and silver-blue ripples; no sun, no warm daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-8ca458b0-f27a-4b33-9196-70ca9e876084.png"
+  },
+  {
+    "destination": "/area/ZA/Cape Point/dawn.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-2df22d0f-c30d-4d34-9ac6-4acaeddf7dab.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Cape Point day master into early dawn before sunrise, pale peach-pink horizon, soft cool blue ambient light and a little natural mist over water, no bright daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-82090027-c412-49b4-8bae-7d3df1866755.png"
+  },
+  {
+    "destination": "/area/ZA/Cape Point/dusk.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-2df22d0f-c30d-4d34-9ac6-4acaeddf7dab.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Cape Point day master into sunset twilight, low warm orange-pink glow along horizon, purple-blue shadows, sunset reflections on water. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-e5b27aa1-57c2-4fb1-9c3e-1b83aba7e55c.png"
+  },
+  {
+    "destination": "/area/ZA/Cape Point/night.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-2df22d0f-c30d-4d34-9ac6-4acaeddf7dab.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Cape Point day master into deep genuine nighttime, dark navy sky with subtle stars and cool moonlight, very dim but readable shoreline silhouettes and silver-blue ripples; no sun, no warm daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-1b905b88-a5fc-41a3-8b25-24acb7c8927c.png"
+  },
+  {
+    "destination": "/area/ZA/Wild Coast/dawn.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-bbfab7b4-a317-4ffb-8d84-5e4327aea598.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Wild Coast day master into early dawn before sunrise, pale peach-pink horizon, soft cool blue ambient light and a little natural mist over water, no bright daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-5ca1bd6c-75ec-44fd-8871-4e65b0b9cdde.png"
+  },
+  {
+    "destination": "/area/ZA/Wild Coast/dusk.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-bbfab7b4-a317-4ffb-8d84-5e4327aea598.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Wild Coast day master into sunset twilight, low warm orange-pink glow along horizon, purple-blue shadows, sunset reflections on water. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-324dc56a-9b0a-4c82-843b-438e9a434f83.png"
+  },
+  {
+    "destination": "/area/ZA/Wild Coast/night.webp",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-bbfab7b4-a317-4ffb-8d84-5e4327aea598.png"
+    ],
+    "prompt": "Use case: lighting-weather. Edit the supplied Wild Coast day master into deep genuine nighttime, dark navy sky with subtle stars and cool moonlight, very dim but readable shoreline silhouettes and silver-blue ripples; no sun, no warm daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-88a1dab3-a14a-460a-9582-6f107b03e2bf.png"
+  },
+  {
+    "destination": "/fish/ZA/Orange-river-mudfish.webp",
+    "prompt": "Use case: background-extraction. Edit the provided fish image: completely remove the entire white background and the grey cast shadow around the fish. Output a clean fish cutout with TRUE TRANSPARENT alpha background, all pixels outside the fish fully transparent, no white matte, no checkerboard painted into the image. Preserve the fish's exact shape, scale texture, colors, entire fins and tail, and horizontal left-facing pose. Leave transparent margins. This is a PNG cutout asset for compositing.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-50a09290-de3e-493b-bcb2-836b63cb90ce.png",
+    "referenced_image_paths": [
+      "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-014eb294-5e56-4120-afb5-184a652bbec8.png"
+    ]
+  },
+  {
+    "destination": "/fish/ZA/Black-musselcracker.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Black musselcracker, scientific name Cymatoceps nasutus, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-9d296980-3fca-455f-86b0-9aa27fcda2be.png"
+  },
+  {
+    "destination": "/fish/ZA/Japanese-meagre.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Japanese meagre, scientific name Argyrosomus japonicus, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-7d0aa75d-bbfa-4c36-9f6d-e1490fe8846c.png"
+  },
+  {
+    "destination": "/fish/ZA/White-steenbras.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult White steenbras, scientific name Lithognathus lithognathus, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-5bfd5abb-d8a2-417a-ae61-865cc54f3865.png"
+  },
+  {
+    "destination": "/fish/ZA/Hottentot-seabream.webp",
+    "prompt": "Use case: precise-object-edit. Correct this fish to adult Pachymetopon blochii (hottentot seabream). Remove ALL bold black vertical zebra bands. Its body must be uniformly bronze-grey with subtle darker scale edges and small dark grey fins; no stripes, bars, spots or bright colors. Preserve small mouth, deep oval bream shape and photorealistic scales. Keep full fish horizontal left-facing profile, complete fins and tail, realistic catalog cutout style and natural scale detail. Preserve genuine transparent alpha background. All pixels outside the fish must be transparent, no white matte, no cast shadow, no colored edge artifacts. Leave clear transparent margins.",
+    "referenced_image_paths": [
+      "D:/fishing/public/fish/ZA/Hottentot-seabream.webp"
+    ],
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-d2d74079-fc35-4c95-bfc2-38e8a2fcb40c.png",
+    "revision": true,
+    "previous_source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-65f09f5f-c0bc-4675-b8ae-529099714976.png"
+  },
+  {
+    "destination": "/fish/ZA/Snoek.webp",
+    "prompt": "Use case: precise-object-edit. Correct this fish to Thyrsites atun, South African snoek. Remove all dark mackerel-like vertical bars. Uniform dark steely blue-grey upper body shading to silvery pale belly, first dorsal fin membrane black, long slender strongly compressed body, pointed head, large toothed mouth and prominent eye. Preserve separated second dorsal, small finlets and deeply forked tail. This is NOT a barred Spanish mackerel. Keep full fish horizontal left-facing profile, complete fins and tail, realistic catalog cutout style and natural scale detail. Preserve genuine transparent alpha background. All pixels outside the fish must be transparent, no white matte, no cast shadow, no colored edge artifacts. Leave clear transparent margins.",
+    "referenced_image_paths": [
+      "D:/fishing/public/fish/ZA/Snoek.webp"
+    ],
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-eded824c-ed35-4a92-b80e-71516804b69a.png",
+    "revision": true,
+    "previous_source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-4c516fc1-d4a0-4a11-9447-b1b18d77848e.png"
+  },
+  {
+    "destination": "/fish/ZA/Leerfish.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Leerfish, scientific name Lichia amia, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-25147ab1-5676-4521-95cc-df3357d04c09.png"
+  },
+  {
+    "destination": "/fish/ZA/Smallspotted-grunter.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Smallspotted grunter, scientific name Pomadasys commersonnii, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-57abab49-87b0-4401-b73c-59a1c2d063c6.png"
+  },
+  {
+    "destination": "/fish/ZA/Santer-seabream.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Santer seabream, scientific name Cheimerius nufar, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-92342f9d-55e5-4e7d-b820-e5f00ca1694e.png"
+  },
+  {
+    "destination": "/fish/ZA/Roman-seabream.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Roman seabream, scientific name Chrysoblephus laticeps, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-baa61da2-b882-48ce-adbd-772083564e64.png"
+  },
+  {
+    "destination": "/fish/ZA/Burchells-redfin.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Burchell's redfin, scientific name Pseudobarbus burchelli, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-b9637a91-0b72-4f6b-b876-2f741db5b609.png"
+  },
+  {
+    "destination": "/fish/ZA/Musselcracker-seabream.webp",
+    "prompt": "Use case: precise-object-edit. Correct this fish to an ADULT Sparodon durbanensis, white musselcracker. Uniform pale silver-grey adult body, slightly darker grey back, whitish belly, grey fins. Remove the bold juvenile black bands entirely. Keep large blunt head, powerful thick lips, large molar-crushing jaw, robust deep body. No zebra stripes or black saddle. Photorealistic. Keep full fish horizontal left-facing profile, complete fins and tail, realistic catalog cutout style and natural scale detail. Preserve genuine transparent alpha background. All pixels outside the fish must be transparent, no white matte, no cast shadow, no colored edge artifacts. Leave clear transparent margins.",
+    "referenced_image_paths": [
+      "D:/fishing/public/fish/ZA/Musselcracker-seabream.webp"
+    ],
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-1a180128-988b-40e5-9046-0040bd0a0cbc.png",
+    "revision": true,
+    "previous_source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-65e7b460-a9ca-45db-b7b1-af24f67b7f96.png"
+  },
+  {
+    "destination": "/fish/ZA/Largemouth-yellowfish.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Largemouth yellowfish, scientific name Labeobarbus kimberleyensis, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-8a42c281-46ea-4a93-9f34-3b026ffa3500.png"
+  },
+  {
+    "destination": "/fish/ZA/Goldlined-seabream.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Goldlined seabream, scientific name Rhabdosargus sarba, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-3a6812c7-1f79-4122-a18f-cc948e43f2b9.png"
+  },
+  {
+    "destination": "/fish/ZA/Smallmouth-yellowfish.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Smallmouth yellowfish, scientific name Labeobarbus aeneus, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-b7713794-658f-4c2d-a66d-4c4287de233d.png"
+  },
+  {
+    "destination": "/fish/ZA/Tiger-fish.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Tiger fish, scientific name Hydrocynus vittatus, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-09f81805-ea8d-4228-a71d-f02621b35b60.png"
+  },
+  {
+    "destination": "/fish/ZA/Cape-stumpnose.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Cape stumpnose, scientific name Rhabdosargus holubi, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-ebd5a980-5af7-490d-a841-532727d2a86f.png"
+  },
+  {
+    "destination": "/fish/ZA/White-stumpnose.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult White stumpnose, scientific name Rhabdosargus globiceps, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-67d492dc-54be-484a-830b-dfc5881cba5d.png"
+  },
+  {
+    "destination": "/fish/ZA/North-African-catfish.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult North African catfish, scientific name Clarias gariepinus, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-73900b29-0b76-4d44-996b-a2e501cbb620.png"
+  },
+  {
+    "destination": "/fish/ZA/Galjoen.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Galjoen, scientific name Dichistius capensis, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-54401035-b400-4570-a973-63fbd3ba9001.png"
+  },
+  {
+    "destination": "/fish/ZA/Redbreast-tilapia.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Redbreast tilapia, scientific name Coptodon rendalli, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-cb681b08-c7bd-4f2e-a9e5-b3d1f84dbd8a.png"
+  },
+  {
+    "destination": "/fish/ZA/Mozambique-tilapia.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Mozambique tilapia, scientific name Oreochromis mossambicus, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-99e10d7b-af6f-4572-9fad-cb25f402e93c.png"
+  },
+  {
+    "destination": "/fish/ZA/Moggel.webp",
+    "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Moggel, scientific name Labeo umbratus, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+    "transparent_background": true,
+    "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-fb63cfc7-6e0a-4e6d-977d-8f4e0011ff61.png"
+  }
+]

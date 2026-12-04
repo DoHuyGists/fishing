@@ -1,0 +1,889 @@
+{
+  "country_id": "b2ae3838-c4b1-4328-982e-9b45119988e6",
+  "promoted": [
+    {
+      "id": "0335ea3b-0df0-4d00-9b50-ec621d7b0aa3",
+      "name": "Orange river mudfish",
+      "scientific_name": "Labeo capensis",
+      "image": "/fish/ZA/Orange-river-mudfish.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "05026fa0-502f-427d-b7f2-f3c11a1f197f",
+      "name": "Black musselcracker",
+      "scientific_name": "Cymatoceps nasutus",
+      "image": "/fish/ZA/Black-musselcracker.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "1a8492b1-7ea5-43ea-9d01-5d87226c7ae6",
+      "name": "Japanese meagre",
+      "scientific_name": "Argyrosomus japonicus",
+      "image": "/fish/ZA/Japanese-meagre.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "1be6e140-1cc0-4dfc-8370-c6bdb7d64ad7",
+      "name": "White steenbras",
+      "scientific_name": "Lithognathus lithognathus",
+      "image": "/fish/ZA/White-steenbras.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "28bee845-a9c3-499c-856f-f4869bed6ef1",
+      "name": "Hottentot seabream",
+      "scientific_name": "Pachymetopon blochii",
+      "image": "/fish/ZA/Hottentot-seabream.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "3395d78f-19e6-4d09-8107-0db11868a50d",
+      "name": "Snoek",
+      "scientific_name": "Thyrsites atun",
+      "image": "/fish/ZA/Snoek.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "3e1fa01f-bd5c-4c6a-bdc0-415e31bdfc13",
+      "name": "Leerfish",
+      "scientific_name": "Lichia amia",
+      "image": "/fish/ZA/Leerfish.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "3ec9ab0b-1b8c-4d38-be80-8ab6efcc08ed",
+      "name": "Smallspotted grunter",
+      "scientific_name": "Pomadasys commersonnii",
+      "image": "/fish/ZA/Smallspotted-grunter.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "5225a957-344d-441c-9ac2-df151306c50c",
+      "name": "Santer seabream",
+      "scientific_name": "Cheimerius nufar",
+      "image": "/fish/ZA/Santer-seabream.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "7a1a64c1-0990-4f51-80e6-d142d59609c1",
+      "name": "Roman seabream",
+      "scientific_name": "Chrysoblephus laticeps",
+      "image": "/fish/ZA/Roman-seabream.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "7da81fcc-b30b-4af0-b021-f327a6ac87c9",
+      "name": "Burchell's redfin",
+      "scientific_name": "Pseudobarbus burchelli",
+      "image": "/fish/ZA/Burchells-redfin.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "806e9cf3-2101-4f12-8bbd-0074ed6ddcfb",
+      "name": "Musselcracker seabream",
+      "scientific_name": "Sparodon durbanensis",
+      "image": "/fish/ZA/Musselcracker-seabream.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "870ccdb5-dc8c-4e0c-ba85-310d689d9d6f",
+      "name": "Largemouth yellowfish",
+      "scientific_name": "Labeobarbus kimberleyensis",
+      "image": "/fish/ZA/Largemouth-yellowfish.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "a36782a6-f583-41b0-b76e-b870a5e97d5e",
+      "name": "Goldlined seabream",
+      "scientific_name": "Rhabdosargus sarba",
+      "image": "/fish/ZA/Goldlined-seabream.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "abaf57b3-1fee-4ec9-bb11-a1f39b4618f1",
+      "name": "Smallmouth yellowfish",
+      "scientific_name": "Labeobarbus aeneus",
+      "image": "/fish/ZA/Smallmouth-yellowfish.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "adaf836f-d524-4e67-984a-b800f35a825f",
+      "name": "Tiger fish",
+      "scientific_name": "Hydrocynus vittatus",
+      "image": "/fish/ZA/Tiger-fish.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "b06d48b5-5490-489c-b9cf-e4155b4f772c",
+      "name": "Cape stumpnose",
+      "scientific_name": "Rhabdosargus holubi",
+      "image": "/fish/ZA/Cape-stumpnose.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "b1e9f73b-a5df-4e3b-b8dd-658173ad466f",
+      "name": "White stumpnose",
+      "scientific_name": "Rhabdosargus globiceps",
+      "image": "/fish/ZA/White-stumpnose.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "b376bb9b-616f-4587-b629-16ed6a717a9d",
+      "name": "North African catfish",
+      "scientific_name": "Clarias gariepinus",
+      "image": "/fish/ZA/North-African-catfish.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "cb39eded-55e3-4bcc-9ea7-e4b849ac4a2f",
+      "name": "Galjoen",
+      "scientific_name": "Dichistius capensis",
+      "image": "/fish/ZA/Galjoen.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "cf7689b0-3569-4187-8d49-4cf38c02d8be",
+      "name": "Redbreast tilapia",
+      "scientific_name": "Coptodon rendalli",
+      "image": "/fish/ZA/Redbreast-tilapia.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+      "name": "Mozambique tilapia",
+      "scientific_name": "Oreochromis mossambicus",
+      "image": "/fish/ZA/Mozambique-tilapia.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "f7929037-964d-4e25-a069-490c7954fc95",
+      "name": "Moggel",
+      "scientific_name": "Labeo umbratus",
+      "image": "/fish/ZA/Moggel.webp",
+      "fish_type": "fresh_water"
+    }
+  ],
+  "shared": [
+    {
+      "id": "5ca03430-4d49-44b6-b769-c88b0224a284",
+      "name": "Narrow-barred Spanish mackerel",
+      "image": "/fish/ID/Narrow-barred-Spanish-mackerel.webp",
+      "location": "ID"
+    },
+    {
+      "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+      "name": "Bluefin trevally",
+      "image": "/fish/AU/Bluefin-trevally.webp",
+      "location": "AU,ID"
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp",
+      "location": "US,CN,RU,CA,AU,ID"
+    },
+    {
+      "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+      "name": "Giant trevally",
+      "image": "/fish/AU/Giant-trevally.webp",
+      "location": "AU,ID,KH"
+    },
+    {
+      "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+      "name": "Bigeye trevally",
+      "image": "/fish/ID/Bigeye-trevally.webp",
+      "location": "ID,KH"
+    },
+    {
+      "id": "6812edd3-10aa-4831-b5b5-38bb288dc7b3",
+      "name": "Smallmouth bass",
+      "image": "/fish/US/Smallmouth-bass.webp",
+      "location": "US,CA"
+    },
+    {
+      "id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+      "name": "Bluefish",
+      "image": "/fish/US/Bluefish.webp",
+      "location": "US,RU"
+    },
+    {
+      "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "name": "Flathead grey mullet",
+      "image": "/fish/US/Flathead-grey-mullet.webp",
+      "location": "US,CN,RU,AU,KH"
+    },
+    {
+      "id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+      "name": "Largemouth black bass",
+      "image": "/fish/US/Largemouth-black-bass.webp",
+      "location": "US,CA"
+    }
+  ],
+  "areas": [
+    {
+      "title": "Breede River",
+      "scene_path": "/area/ZA/Breede River",
+      "location": {
+        "lat": -33.91,
+        "lon": 20.3,
+        "k": 10
+      },
+      "timezone": "Africa/Johannesburg",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Burchell's redfin",
+          "id": "7da81fcc-b30b-4af0-b021-f327a6ac87c9",
+          "weight_rate": 100
+        },
+        {
+          "name": "Common carp",
+          "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+          "weight_rate": 92
+        },
+        {
+          "name": "Smallmouth bass",
+          "id": "6812edd3-10aa-4831-b5b5-38bb288dc7b3",
+          "weight_rate": 84
+        },
+        {
+          "name": "Largemouth black bass",
+          "id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+          "weight_rate": 76
+        },
+        {
+          "name": "Moggel",
+          "id": "f7929037-964d-4e25-a069-490c7954fc95",
+          "weight_rate": 68
+        }
+      ]
+    },
+    {
+      "title": "Orange River",
+      "scene_path": "/area/ZA/Orange River",
+      "location": {
+        "lat": -28.74,
+        "lon": 21.02,
+        "k": 10
+      },
+      "timezone": "Africa/Johannesburg",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Smallmouth yellowfish",
+          "id": "abaf57b3-1fee-4ec9-bb11-a1f39b4618f1",
+          "weight_rate": 100
+        },
+        {
+          "name": "Orange river mudfish",
+          "id": "0335ea3b-0df0-4d00-9b50-ec621d7b0aa3",
+          "weight_rate": 92
+        },
+        {
+          "name": "North African catfish",
+          "id": "b376bb9b-616f-4587-b629-16ed6a717a9d",
+          "weight_rate": 84
+        },
+        {
+          "name": "Moggel",
+          "id": "f7929037-964d-4e25-a069-490c7954fc95",
+          "weight_rate": 76
+        },
+        {
+          "name": "Common carp",
+          "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+          "weight_rate": 68
+        },
+        {
+          "name": "Largemouth yellowfish",
+          "id": "870ccdb5-dc8c-4e0c-ba85-310d689d9d6f",
+          "weight_rate": 60
+        }
+      ]
+    },
+    {
+      "title": "Vaal River",
+      "scene_path": "/area/ZA/Vaal River",
+      "location": {
+        "lat": -26.9,
+        "lon": 27.42,
+        "k": 10
+      },
+      "timezone": "Africa/Johannesburg",
+      "zone_code": "RIVERLANDS",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Smallmouth yellowfish",
+          "id": "abaf57b3-1fee-4ec9-bb11-a1f39b4618f1",
+          "weight_rate": 100
+        },
+        {
+          "name": "Orange river mudfish",
+          "id": "0335ea3b-0df0-4d00-9b50-ec621d7b0aa3",
+          "weight_rate": 92
+        },
+        {
+          "name": "Common carp",
+          "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+          "weight_rate": 84
+        },
+        {
+          "name": "North African catfish",
+          "id": "b376bb9b-616f-4587-b629-16ed6a717a9d",
+          "weight_rate": 76
+        },
+        {
+          "name": "Moggel",
+          "id": "f7929037-964d-4e25-a069-490c7954fc95",
+          "weight_rate": 68
+        },
+        {
+          "name": "Largemouth black bass",
+          "id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+          "weight_rate": 60
+        },
+        {
+          "name": "Largemouth yellowfish",
+          "id": "870ccdb5-dc8c-4e0c-ba85-310d689d9d6f",
+          "weight_rate": 52
+        }
+      ]
+    },
+    {
+      "title": "Pongolapoort Dam",
+      "scene_path": "/area/ZA/Pongolapoort Dam",
+      "location": {
+        "lat": -27.42,
+        "lon": 31.99,
+        "k": 10
+      },
+      "timezone": "Africa/Johannesburg",
+      "zone_code": "LAKES",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Tiger fish",
+          "id": "adaf836f-d524-4e67-984a-b800f35a825f",
+          "weight_rate": 100
+        },
+        {
+          "name": "Mozambique tilapia",
+          "id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+          "weight_rate": 92
+        },
+        {
+          "name": "Redbreast tilapia",
+          "id": "cf7689b0-3569-4187-8d49-4cf38c02d8be",
+          "weight_rate": 84
+        },
+        {
+          "name": "North African catfish",
+          "id": "b376bb9b-616f-4587-b629-16ed6a717a9d",
+          "weight_rate": 76
+        }
+      ]
+    },
+    {
+      "title": "Sodwana Bay",
+      "scene_path": "/area/ZA/Sodwana Bay",
+      "location": {
+        "lat": -27.54,
+        "lon": 32.68,
+        "k": 10
+      },
+      "timezone": "Africa/Johannesburg",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Bluefin trevally",
+          "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+          "weight_rate": 100
+        },
+        {
+          "name": "Giant trevally",
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "weight_rate": 92
+        },
+        {
+          "name": "Goldlined seabream",
+          "id": "a36782a6-f583-41b0-b76e-b870a5e97d5e",
+          "weight_rate": 84
+        },
+        {
+          "name": "Bigeye trevally",
+          "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+          "weight_rate": 76
+        },
+        {
+          "name": "Narrow-barred Spanish mackerel",
+          "id": "5ca03430-4d49-44b6-b769-c88b0224a284",
+          "weight_rate": 68
+        },
+        {
+          "name": "Santer seabream",
+          "id": "5225a957-344d-441c-9ac2-df151306c50c",
+          "weight_rate": 60
+        },
+        {
+          "name": "Bluefish",
+          "id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+          "weight_rate": 52
+        },
+        {
+          "name": "Black musselcracker",
+          "id": "05026fa0-502f-427d-b7f2-f3c11a1f197f",
+          "weight_rate": 44
+        }
+      ]
+    },
+    {
+      "title": "St. Lucia Estuary",
+      "scene_path": "/area/ZA/St. Lucia Estuary",
+      "location": {
+        "lat": -28.38,
+        "lon": 32.42,
+        "k": 10
+      },
+      "timezone": "Africa/Johannesburg",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Smallspotted grunter",
+          "id": "3ec9ab0b-1b8c-4d38-be80-8ab6efcc08ed",
+          "weight_rate": 100
+        },
+        {
+          "name": "Goldlined seabream",
+          "id": "a36782a6-f583-41b0-b76e-b870a5e97d5e",
+          "weight_rate": 92
+        },
+        {
+          "name": "Flathead grey mullet",
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "weight_rate": 84
+        },
+        {
+          "name": "Japanese meagre",
+          "id": "1a8492b1-7ea5-43ea-9d01-5d87226c7ae6",
+          "weight_rate": 76
+        },
+        {
+          "name": "Leerfish",
+          "id": "3e1fa01f-bd5c-4c6a-bdc0-415e31bdfc13",
+          "weight_rate": 68
+        },
+        {
+          "name": "Cape stumpnose",
+          "id": "b06d48b5-5490-489c-b9cf-e4155b4f772c",
+          "weight_rate": 60
+        },
+        {
+          "name": "Bluefish",
+          "id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+          "weight_rate": 52
+        },
+        {
+          "name": "Mozambique tilapia",
+          "id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+          "weight_rate": 44
+        }
+      ]
+    },
+    {
+      "title": "Sterkfontein Dam",
+      "scene_path": "/area/ZA/Sterkfontein Dam",
+      "location": {
+        "lat": -28.48,
+        "lon": 29.03,
+        "k": 10
+      },
+      "timezone": "Africa/Johannesburg",
+      "zone_code": "LAKES",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Smallmouth yellowfish",
+          "id": "abaf57b3-1fee-4ec9-bb11-a1f39b4618f1",
+          "weight_rate": 100
+        },
+        {
+          "name": "Orange river mudfish",
+          "id": "0335ea3b-0df0-4d00-9b50-ec621d7b0aa3",
+          "weight_rate": 92
+        },
+        {
+          "name": "Common carp",
+          "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+          "weight_rate": 84
+        },
+        {
+          "name": "North African catfish",
+          "id": "b376bb9b-616f-4587-b629-16ed6a717a9d",
+          "weight_rate": 76
+        },
+        {
+          "name": "Largemouth yellowfish",
+          "id": "870ccdb5-dc8c-4e0c-ba85-310d689d9d6f",
+          "weight_rate": 68
+        }
+      ]
+    },
+    {
+      "title": "Aliwal Shoal",
+      "scene_path": "/area/ZA/Aliwal Shoal",
+      "location": {
+        "lat": -30.22,
+        "lon": 30.8,
+        "k": 10
+      },
+      "timezone": "Africa/Johannesburg",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Santer seabream",
+          "id": "5225a957-344d-441c-9ac2-df151306c50c",
+          "weight_rate": 100
+        },
+        {
+          "name": "Bluefish",
+          "id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+          "weight_rate": 92
+        },
+        {
+          "name": "Goldlined seabream",
+          "id": "a36782a6-f583-41b0-b76e-b870a5e97d5e",
+          "weight_rate": 84
+        },
+        {
+          "name": "Giant trevally",
+          "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+          "weight_rate": 76
+        },
+        {
+          "name": "Bluefin trevally",
+          "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+          "weight_rate": 68
+        },
+        {
+          "name": "Narrow-barred Spanish mackerel",
+          "id": "5ca03430-4d49-44b6-b769-c88b0224a284",
+          "weight_rate": 60
+        },
+        {
+          "name": "Black musselcracker",
+          "id": "05026fa0-502f-427d-b7f2-f3c11a1f197f",
+          "weight_rate": 52
+        },
+        {
+          "name": "Musselcracker seabream",
+          "id": "806e9cf3-2101-4f12-8bbd-0074ed6ddcfb",
+          "weight_rate": 44
+        },
+        {
+          "name": "Japanese meagre",
+          "id": "1a8492b1-7ea5-43ea-9d01-5d87226c7ae6",
+          "weight_rate": 36
+        }
+      ]
+    },
+    {
+      "title": "Cape Point",
+      "scene_path": "/area/ZA/Cape Point",
+      "location": {
+        "lat": -34.35,
+        "lon": 18.49,
+        "k": 10
+      },
+      "timezone": "Africa/Johannesburg",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Galjoen",
+          "id": "cb39eded-55e3-4bcc-9ea7-e4b849ac4a2f",
+          "weight_rate": 100
+        },
+        {
+          "name": "Hottentot seabream",
+          "id": "28bee845-a9c3-499c-856f-f4869bed6ef1",
+          "weight_rate": 92
+        },
+        {
+          "name": "White stumpnose",
+          "id": "b1e9f73b-a5df-4e3b-b8dd-658173ad466f",
+          "weight_rate": 84
+        },
+        {
+          "name": "Roman seabream",
+          "id": "7a1a64c1-0990-4f51-80e6-d142d59609c1",
+          "weight_rate": 76
+        },
+        {
+          "name": "White steenbras",
+          "id": "1be6e140-1cc0-4dfc-8370-c6bdb7d64ad7",
+          "weight_rate": 68
+        },
+        {
+          "name": "Bluefish",
+          "id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+          "weight_rate": 60
+        },
+        {
+          "name": "Flathead grey mullet",
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "weight_rate": 52
+        },
+        {
+          "name": "Musselcracker seabream",
+          "id": "806e9cf3-2101-4f12-8bbd-0074ed6ddcfb",
+          "weight_rate": 44
+        },
+        {
+          "name": "Snoek",
+          "id": "3395d78f-19e6-4d09-8107-0db11868a50d",
+          "weight_rate": 36
+        }
+      ]
+    },
+    {
+      "title": "Wild Coast",
+      "scene_path": "/area/ZA/Wild Coast",
+      "location": {
+        "lat": -32.04,
+        "lon": 29.13,
+        "k": 10
+      },
+      "timezone": "Africa/Johannesburg",
+      "zone_code": "COASTAL",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Bluefish",
+          "id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+          "weight_rate": 100
+        },
+        {
+          "name": "Japanese meagre",
+          "id": "1a8492b1-7ea5-43ea-9d01-5d87226c7ae6",
+          "weight_rate": 92
+        },
+        {
+          "name": "Leerfish",
+          "id": "3e1fa01f-bd5c-4c6a-bdc0-415e31bdfc13",
+          "weight_rate": 84
+        },
+        {
+          "name": "Smallspotted grunter",
+          "id": "3ec9ab0b-1b8c-4d38-be80-8ab6efcc08ed",
+          "weight_rate": 76
+        },
+        {
+          "name": "Cape stumpnose",
+          "id": "b06d48b5-5490-489c-b9cf-e4155b4f772c",
+          "weight_rate": 68
+        },
+        {
+          "name": "Galjoen",
+          "id": "cb39eded-55e3-4bcc-9ea7-e4b849ac4a2f",
+          "weight_rate": 60
+        },
+        {
+          "name": "White steenbras",
+          "id": "1be6e140-1cc0-4dfc-8370-c6bdb7d64ad7",
+          "weight_rate": 52
+        },
+        {
+          "name": "Black musselcracker",
+          "id": "05026fa0-502f-427d-b7f2-f3c11a1f197f",
+          "weight_rate": 44
+        },
+        {
+          "name": "Musselcracker seabream",
+          "id": "806e9cf3-2101-4f12-8bbd-0074ed6ddcfb",
+          "weight_rate": 36
+        },
+        {
+          "name": "Flathead grey mullet",
+          "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+          "weight_rate": 28
+        }
+      ]
+    }
+  ]
+}

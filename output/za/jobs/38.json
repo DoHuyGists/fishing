@@ -1,0 +1,6 @@
+{
+  "destination": "/fish/ZA/Santer-seabream.webp",
+  "prompt": "Use case: scientific-educational. Photorealistic natural-history fish catalog cutout of exactly one adult Santer seabream, scientific name Cheimerius nufar, anatomically accurate species-specific shape, markings, fin structure and coloration. Full body in strict horizontal left-facing side profile, head on left tail on right, centered occupying about 88% of image width with generous transparent margin around all fins. Entire tail and all fins visible, realistic fine scales and moist skin, neutral even studio lighting. Match the layout of a fishing game fish portrait. Genuinely transparent alpha background, no water, no ground, no shadows outside body, no other objects, text or labels. Wide landscape canvas.",
+  "transparent_background": true,
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-92342f9d-55e5-4e7d-b820-e5f00ca1694e.png"
+}

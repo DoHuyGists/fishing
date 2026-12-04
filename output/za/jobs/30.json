@@ -1,0 +1,9 @@
+{
+  "destination": "/fish/ZA/Orange-river-mudfish.webp",
+  "prompt": "Use case: background-extraction. Edit the provided fish image: completely remove the entire white background and the grey cast shadow around the fish. Output a clean fish cutout with TRUE TRANSPARENT alpha background, all pixels outside the fish fully transparent, no white matte, no checkerboard painted into the image. Preserve the fish's exact shape, scale texture, colors, entire fins and tail, and horizontal left-facing pose. Leave transparent margins. This is a PNG cutout asset for compositing.",
+  "transparent_background": true,
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-50a09290-de3e-493b-bcb2-836b63cb90ce.png",
+  "referenced_image_paths": [
+    "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-014eb294-5e56-4120-afb5-184a652bbec8.png"
+  ]
+}

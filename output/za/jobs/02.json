@@ -1,0 +1,8 @@
+{
+  "destination": "/area/ZA/Breede River/night.webp",
+  "referenced_image_paths": [
+    "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-3759e4af-f761-4124-911d-25bf251832d0.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit the supplied Breede River day master into deep genuine nighttime, dark navy sky with subtle stars and cool moonlight, very dim but readable shoreline silhouettes and silver-blue ripples; no sun, no warm daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-b506de74-2661-425a-8b78-de7c5a981173.png"
+}

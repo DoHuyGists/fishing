@@ -1,0 +1,11 @@
+{
+  "destination": "/fish/ZA/Snoek.webp",
+  "prompt": "Use case: precise-object-edit. Correct this fish to Thyrsites atun, South African snoek. Remove all dark mackerel-like vertical bars. Uniform dark steely blue-grey upper body shading to silvery pale belly, first dorsal fin membrane black, long slender strongly compressed body, pointed head, large toothed mouth and prominent eye. Preserve separated second dorsal, small finlets and deeply forked tail. This is NOT a barred Spanish mackerel. Keep full fish horizontal left-facing profile, complete fins and tail, realistic catalog cutout style and natural scale detail. Preserve genuine transparent alpha background. All pixels outside the fish must be transparent, no white matte, no cast shadow, no colored edge artifacts. Leave clear transparent margins.",
+  "referenced_image_paths": [
+    "D:/fishing/public/fish/ZA/Snoek.webp"
+  ],
+  "transparent_background": true,
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-eded824c-ed35-4a92-b80e-71516804b69a.png",
+  "revision": true,
+  "previous_source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-4c516fc1-d4a0-4a11-9447-b1b18d77848e.png"
+}

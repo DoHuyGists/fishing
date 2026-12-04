@@ -1,0 +1,11 @@
+{
+  "destination": "/fish/ZA/Hottentot-seabream.webp",
+  "prompt": "Use case: precise-object-edit. Correct this fish to adult Pachymetopon blochii (hottentot seabream). Remove ALL bold black vertical zebra bands. Its body must be uniformly bronze-grey with subtle darker scale edges and small dark grey fins; no stripes, bars, spots or bright colors. Preserve small mouth, deep oval bream shape and photorealistic scales. Keep full fish horizontal left-facing profile, complete fins and tail, realistic catalog cutout style and natural scale detail. Preserve genuine transparent alpha background. All pixels outside the fish must be transparent, no white matte, no cast shadow, no colored edge artifacts. Leave clear transparent margins.",
+  "referenced_image_paths": [
+    "D:/fishing/public/fish/ZA/Hottentot-seabream.webp"
+  ],
+  "transparent_background": true,
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-d2d74079-fc35-4c95-bfc2-38e8a2fcb40c.png",
+  "revision": true,
+  "previous_source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-65f09f5f-c0bc-4675-b8ae-529099714976.png"
+}

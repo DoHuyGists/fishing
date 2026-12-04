@@ -1,0 +1,11 @@
+{
+  "destination": "/fish/ZA/Musselcracker-seabream.webp",
+  "prompt": "Use case: precise-object-edit. Correct this fish to an ADULT Sparodon durbanensis, white musselcracker. Uniform pale silver-grey adult body, slightly darker grey back, whitish belly, grey fins. Remove the bold juvenile black bands entirely. Keep large blunt head, powerful thick lips, large molar-crushing jaw, robust deep body. No zebra stripes or black saddle. Photorealistic. Keep full fish horizontal left-facing profile, complete fins and tail, realistic catalog cutout style and natural scale detail. Preserve genuine transparent alpha background. All pixels outside the fish must be transparent, no white matte, no cast shadow, no colored edge artifacts. Leave clear transparent margins.",
+  "referenced_image_paths": [
+    "D:/fishing/public/fish/ZA/Musselcracker-seabream.webp"
+  ],
+  "transparent_background": true,
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-1a180128-988b-40e5-9046-0040bd0a0cbc.png",
+  "revision": true,
+  "previous_source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-65e7b460-a9ca-45db-b7b1-af24f67b7f96.png"
+}

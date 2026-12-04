@@ -1,5 +1,86 @@
 # Area scene images
 
+## South Africa content (2026-12-04)
+
+The ten requested directories under `public/area/ZA/` are Breede River,
+Orange River, Vaal River, Pongolapoort Dam, Sodwana Bay, St. Lucia Estuary,
+Sterkfontein Dam, Aliwal Shoal, Cape Point and Wild Coast. Each scene uses
+`dawn.webp`, `day.webp`, `dusk.webp`, and `night.webp` at 1664 x 936 (16:9),
+following CaMau's phase convention. Built-in imagegen creates realistic
+shoreline interpretations; each day master fixes the camera and landscape
+for its three lighting edits. These are generated interpretations, not
+photographs of surveyed access points. The casting rectangle is x=20-80%,
+y=55-73%, over unobstructed water.
+
+`output/za/species-distribution.json` defines 71 memberships across 32 species:
+23 vault promotions and nine existing shared species. All 23 promoted species
+have missing portraits and receive full-body, left-facing alpha-transparent
+WebP portraits under `public/fish/ZA/`. Source UUIDs, timestamps, information,
+names and gameplay fields are preserved. Only country, portrait path and
+habitat type are set for promotions. Shared species keep their canonical
+portraits and receive ZA once in their country tags.
+
+The five freshwater scenes use separate river/reservoir rosters. Breede River
+represents its freshwater catchment, including tributary redfin habitat;
+it does not use the estuarine kob/grunter roster. Orange, Vaal and Sterkfontein
+include Orange-Vaal yellowfish and mudfish. Pongolapoort uses tigerfish,
+Mozambique tilapia, redbreast tilapia and sharptooth catfish. Coastal rosters
+distinguish subtropical KwaZulu-Natal from the temperate Cape and Wild Coast.
+Aliwal Shoal represents the wider nearshore/offshore ecosystem as viewed from
+shore. St. Lucia represents an open, connected estuary phase. Its mixed roster
+includes Mozambique tilapia; salinity and mouth state affect real occurrence.
+Encounter weights are game design choices, not measured local abundance.
+Regional habitat inference is used where a point-specific survey is absent.
+
+Scientific names resolve misleading vault common names: `Tiger fish` is
+`Hydrocynus vittatus`, `Japanese meagre` is South Africa's dusky kob
+(`Argyrosomus japonicus`), `Leerfish` is garrick (`Lichia amia`),
+`Smallspotted grunter` is `Pomadasys commersonnii`, and `North African catfish`
+is sharptooth catfish (`Clarias gariepinus`). The unrelated vault records named
+`Garrick`, `Tigerfish`, `Dusky kob` and `Spotted grunter` are excluded.
+
+All ten areas use Africa/Johannesburg, representative map coordinates,
+existing RIVERLANDS/LAKES/COASTAL zones and existing depth/survival defaults.
+The existing scene resolver consumes these phase files without frontend changes.
+
+The guarded, idempotent transaction is `scripts/supabase/seed-za-content.sql`.
+Only project `qxgiisntmkiehpptjsud`, verified against VITE_SUPABASE_URL, is used.
+The user explicitly requested these content writes. Source records, columns
+and policies are in `output/za/database-backup.json`; constraints, catalog
+revision triggers and their function definitions are in `database-metadata.json`.
+No schema or RLS changes are needed. The actual SQL passed two local PGlite
+runs with the relevant constraints, preserving source fields and memberships.
+The transaction was applied successfully and read-back verification confirmed
+ten available areas, all 23 preserved promotions and image paths, nine shared
+species country tags, 71 memberships and zero selected vault rows remaining.
+Results are retained in `output/za/database-verification.json`.
+
+Prompts, edit references and original PNG paths are retained in
+`output/za/images.json` and `output/za/jobs/`. By default the importer refuses
+overwrites; an explicit flag can replace this task's marked generated revisions.
+It preserves generated alpha and leaves original PNGs in place. Asset validation
+checks WebP decoding, dimensions, alpha, shared-image paths and night/day
+luminance and creates contact sheets for visual review.
+The initial mudfish portrait failed alpha validation and was extracted again
+with imagegen. Hottentot, white musselcracker and snoek portraits received
+species-marking corrections before final validation. Both contact sheets were
+visually reviewed. All 63 WebP files passed validation (20,528,094 bytes total),
+UTF-8 integrity checks passed, and the production build succeeded.
+
+Distribution references:
+
+- [DFFE inland fisheries assessment, including Pongolapoort](https://www.dffe.gov.za/sites/default/files/reports/research/fisheries/inlandfisheriesicontribution_rurallivelihoods2021.pdf)
+- [FOSAF Orange-Vaal yellowfish distribution](https://www.fosaf.org.za/guide-yellowfish.php/report-lower-vaal.php)
+- [FOSAF Sterkfontein species](https://www.fosaf.org.za/GuideToSterkfontein.php)
+- [Two Oceans Aquarium Breede redfin](https://www.aquarium.co.za/animals/breede-river-redfin)
+- [St. Lucia fishery assessment](https://www.tandfonline.com/doi/pdf/10.2989/025776102784528330)
+- [SAAMBR fish identification sheets](https://saambr.org.za/fish-fact-sheets/)
+- [CapeNature coastal and reef fish assemblages](https://www.capenature.co.za/uploads/files/protected-area-management-plans/GOUKAMMA-NATURE-RESERVE-PAMP.pdf)
+- [Two Oceans Aquarium white stumpnose](https://www.aquarium.co.za/animals/white-stumpnose)
+- [Two Oceans Aquarium hottentot appearance](https://www.aquarium.co.za/animals/hottentot)
+- [Two Oceans Aquarium white musselcracker](https://www.aquarium.co.za/animals/white-musselcracker)
+- [EU species registry snoek morphology](https://fish-commercial-names.ec.europa.eu/fish-names/species/thyrsites-atun_en)
+
 ## Cambodia content (2026-12-03)
 
 The exact ten requested location names are under `public/area/KH/`: Tonle Sap

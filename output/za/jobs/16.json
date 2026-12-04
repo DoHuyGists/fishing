@@ -1,0 +1,8 @@
+{
+  "destination": "/area/ZA/St. Lucia Estuary/dusk.webp",
+  "referenced_image_paths": [
+    "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-9e126d18-1685-4e75-a48d-fd5a2eed3b6e.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit the supplied St. Lucia Estuary day master into sunset twilight, low warm orange-pink glow along horizon, purple-blue shadows, sunset reflections on water. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-ddade95e-f732-4f07-9c0a-e0a72540675d.png"
+}

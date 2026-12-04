@@ -1,0 +1,8 @@
+{
+  "destination": "/area/ZA/Sterkfontein Dam/dawn.webp",
+  "referenced_image_paths": [
+    "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-4e20b779-f9a3-42d4-8081-25d6d9e28acb.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit the supplied Sterkfontein Dam day master into early dawn before sunrise, pale peach-pink horizon, soft cool blue ambient light and a little natural mist over water, no bright daylight. Preserve the EXACT camera, perspective, horizon height, shoreline geometry, every rock, tree, hill and vegetation silhouette. Change only lighting, sky and water reflections for this time of day. Keep central casting water unobstructed, realistic natural photographic style, wide 16:9. No people, equipment, text, borders or watermark.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23e9e-cc74-79e1-bf46-41a5a7269a43\\exec-c7d84cfd-fe1f-4612-83d8-79b0ff910873.png"
+}
