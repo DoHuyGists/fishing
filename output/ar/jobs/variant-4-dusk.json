@@ -1,0 +1,6 @@
+{
+  "destination": "/area/AR/Esteros del Iberá/dusk.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-63ff29c4-2d20-43bf-b566-025582e37b0b.png",
+  "prompt": "Change ONLY time of day and lighting in this reference photograph to dusk. Evening sunset. Orange and mauve sky with copper reflections, dimmer land, warm low-angle light. Preserve identical camera position, composition, bank outline, rock positions, mountains, trees, horizon and water level. Photorealistic Argentine fishing scene in 16:9. Central x20-80%,y55-73% remains open water. No people, boats, rods, text or overlays. One image.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-2bdb2c18-597f-4e4e-97d6-ea7b6a60b7c3.png"
+}

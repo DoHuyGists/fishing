@@ -1,0 +1,6 @@
+{
+  "destination": "/area/AR/Río Grande/dusk.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-7f9cc2b9-044b-4478-8d31-99024a8f2555.png",
+  "prompt": "Edit the referenced Río Grande Argentine shore photograph ONLY by changing time and illumination. Late sunset around 20:00, warm orange and mauve sky, sun at horizon, copper reflections and dim land. Preserve exactly the same shoreline, rocks, trees, hills, horizon, camera, lens, framing and water level. Photorealistic 16:9 fishing background, no people, equipment or text. Keep central water unobstructed. Output one image.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-4701bc1d-d0ec-4038-a1d8-18593061d527.png"
+}

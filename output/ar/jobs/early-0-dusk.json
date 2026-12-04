@@ -1,0 +1,6 @@
+{
+  "destination": "/area/AR/Río Paraná/dusk.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-8a917d60-36c3-43c0-aa92-8a88f7db78c7.png",
+  "prompt": "Edit the referenced Río Paraná Argentine shore photograph ONLY by changing time and illumination. Late sunset around 20:00, warm orange and mauve sky, sun at horizon, copper reflections and dim land. Preserve exactly the same shoreline, rocks, trees, hills, horizon, camera, lens, framing and water level. Photorealistic 16:9 fishing background, no people, equipment or text. Keep central water unobstructed. Output one image.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-2fc07ec3-3ba9-4c27-b7d9-b7194e8213e2.png"
+}

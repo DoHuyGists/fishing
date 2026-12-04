@@ -1,0 +1,6 @@
+{
+  "destination": "/area/AR/Esteros del Iberá/night.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-d8713fb1-d613-4ac6-8179-1115d3246464.png",
+  "prompt": "Change ONLY time of day and lighting in this reference photograph to night. True deep night. Dark navy starry sky, subtle moonlight from outside frame reflecting on water, dark readable shore silhouettes. Exposure distinctly darker than dawn and day. Preserve identical camera position, composition, bank outline, rock positions, mountains, trees, horizon and water level. Photorealistic Argentine fishing scene in 16:9. Central x20-80%,y55-73% remains open water. No people, boats, rods, text or overlays. One image.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-2bdb2c18-597f-4e4e-97d6-ea7b6a60b7c3.png"
+}

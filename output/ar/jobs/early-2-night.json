@@ -1,0 +1,6 @@
+{
+  "destination": "/area/AR/Río Grande/night.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-60020613-b3f4-4730-95e7-4ab00b5956c8.png",
+  "prompt": "Edit the referenced Río Grande Argentine shore photograph ONLY by changing time and illumination. True night around 23:00, dark navy sky, sparse realistic stars, subtle off-frame moonlight reflected on water, dark silhouettes with just enough shore detail visible. Clearly much darker than daytime. Preserve exactly the same shoreline, rocks, trees, hills, horizon, camera, lens, framing and water level. Photorealistic 16:9 fishing background, no people, equipment or text. Keep central water unobstructed. Output one image.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-4701bc1d-d0ec-4038-a1d8-18593061d527.png"
+}

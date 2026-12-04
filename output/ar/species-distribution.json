@@ -1,0 +1,921 @@
+{
+  "country_id": "bcfb8ba6-abe2-4909-8d8b-75b0b72df911",
+  "promoted": [
+    {
+      "id": "b494037d-5685-4ff3-8876-0e74cfe25ea2",
+      "name": "Megaleporinus obtusidens",
+      "scientific_name": "Megaleporinus obtusidens",
+      "image": "/fish/AR/Megaleporinus-obtusidens.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "d84fde64-8972-4aac-88e4-84b5add9ba36",
+      "name": "Pati",
+      "scientific_name": "Luciopimelodus pati",
+      "image": "/fish/AR/Pati.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "300ad761-6a62-42f2-99db-2df1ca343d6e",
+      "name": "Pimelodus maculatus",
+      "scientific_name": "Pimelodus maculatus",
+      "image": "/fish/AR/Pimelodus-maculatus.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "92a90bb9-5036-4443-bdce-2f4761ab9e43",
+      "name": "Pimelodus albicans",
+      "scientific_name": "Pimelodus albicans",
+      "image": "/fish/AR/Pimelodus-albicans.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "cf25dbe5-d2f3-4932-9d0f-dc61a1938d78",
+      "name": "South American catfish",
+      "scientific_name": "Rhamdia quelen",
+      "image": "/fish/AR/South-American-catfish.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "fc92f457-8a56-4b89-8a4f-b05b902e0df3",
+      "name": "Argentinian silverside",
+      "scientific_name": "Odontesthes bonariensis",
+      "image": "/fish/AR/Argentinian-silverside.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "a189d70f-9e81-40b9-bd7b-ec3002e88d90",
+      "name": "Creole perch",
+      "scientific_name": "Percichthys trucha",
+      "image": "/fish/AR/Creole-perch.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "e87fe8c0-d1a8-4076-949d-3be8c1d0c4f4",
+      "name": "Odontesthes hatcheri",
+      "scientific_name": "Odontesthes hatcheri",
+      "image": "/fish/AR/Odontesthes-hatcheri.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "bfab9dcb-1cb0-4857-81a8-90548697abcd",
+      "name": "Inanga",
+      "scientific_name": "Galaxias maculatus",
+      "image": "/fish/AR/Inanga.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "ab96f34b-a7c3-4837-a5f1-3b633d2da7ae",
+      "name": "Galaxias platei",
+      "scientific_name": "Galaxias platei",
+      "image": "/fish/AR/Galaxias-platei.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "0c153e1f-bf9f-4641-8ca6-54a1b21f2615",
+      "name": "Buenos Aires tetra",
+      "scientific_name": "Psalidodon anisitsi",
+      "image": "/fish/AR/Buenos-Aires-tetra.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "a13c7948-9908-4b74-bd90-7bda46d436c6",
+      "name": "Serrasalmus maculatus",
+      "scientific_name": "Serrasalmus maculatus",
+      "image": "/fish/AR/Serrasalmus-maculatus.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "3e6abd48-3ee4-4636-aa8e-12ec6240fdbe",
+      "name": "Argentine humphead",
+      "scientific_name": "Gymnogeophagus balzanii",
+      "image": "/fish/AR/Argentine-humphead.webp",
+      "fish_type": "fresh_water"
+    },
+    {
+      "id": "872e2022-a5fd-427d-b8cc-3bee05ce2d83",
+      "name": "Whitemouth croaker",
+      "scientific_name": "Micropogonias furnieri",
+      "image": "/fish/AR/Whitemouth-croaker.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "4b035392-dac6-4e71-b92f-3f3f65e93470",
+      "name": "Stripped weakfish",
+      "scientific_name": "Cynoscion guatucupa",
+      "image": "/fish/AR/Stripped-weakfish.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "f0bfbd94-400f-4f75-8b50-2f1d9895a732",
+      "name": "Odontesthes argentinensis",
+      "scientific_name": "Odontesthes argentinensis",
+      "image": "/fish/AR/Odontesthes-argentinensis.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "59f55233-884c-433d-8a5c-7f6ff8a9e8da",
+      "name": "Brazilian flathead",
+      "scientific_name": "Percophis brasiliensis",
+      "image": "/fish/AR/Brazilian-flathead.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "5678c918-83de-4727-a31d-79cfc88daeb4",
+      "name": "Paralichthys orbignyanus",
+      "scientific_name": "Paralichthys orbignyanus",
+      "image": "/fish/AR/Paralichthys-orbignyanus.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "dc03896b-01f3-4220-b659-553f9c5575b3",
+      "name": "Patagonian flounder",
+      "scientific_name": "Paralichthys patagonicus",
+      "image": "/fish/AR/Patagonian-flounder.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "4b6a0cec-211b-48f4-97d7-2d952ada6825",
+      "name": "Red porgy",
+      "scientific_name": "Pagrus pagrus",
+      "image": "/fish/AR/Red-porgy.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "1e55a6ea-84b8-45ef-a052-c0ffe80b43fd",
+      "name": "Argentinian sandperch",
+      "scientific_name": "Pseudopercis semifasciata",
+      "image": "/fish/AR/Argentinian-sandperch.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "b430ddc0-dd80-4ea6-8c0f-6f1d3112b334",
+      "name": "Lebranche mullet",
+      "scientific_name": "Mugil liza",
+      "image": "/fish/AR/Lebranche-mullet.webp",
+      "fish_type": "salt_water"
+    },
+    {
+      "id": "93083e50-e483-4797-9a3b-f6e4a0d5f8da",
+      "name": "Narrownose smooth-hound",
+      "scientific_name": "Mustelus schmitti",
+      "image": "/fish/AR/Narrownose-smooth-hound.webp",
+      "fish_type": "salt_water"
+    }
+  ],
+  "shared": [
+    {
+      "id": "2cf0f17f-7ff9-4ab1-969f-f7186eb08d3b",
+      "name": "Dorado",
+      "image": "/fish/BR/Salminus-brasiliensis.webp",
+      "location": "BR"
+    },
+    {
+      "id": "444b0242-24b5-4199-b84a-ecdfa68e92f7",
+      "name": "Pacu",
+      "image": "/fish/BR/Piaractus-mesopotamicus.webp",
+      "location": "BR"
+    },
+    {
+      "id": "deacd19c-6db7-47ae-b879-e45040742e16",
+      "name": "Spotted sorubim",
+      "image": "/fish/BR/Pseudoplatystoma-corruscans.webp",
+      "location": "BR"
+    },
+    {
+      "id": "d35196f8-96f8-45e8-881a-07cbbdfa5056",
+      "name": "Pseudoplatystoma reticulatum",
+      "image": "/fish/BR/Pseudoplatystoma-reticulatum.webp",
+      "location": "BR"
+    },
+    {
+      "id": "8b3c2b3a-14c2-4e9d-a090-553e591d23f5",
+      "name": "Streaked prochilod",
+      "image": "/fish/BR/Prochilodus-lineatus.webp",
+      "location": "BR"
+    },
+    {
+      "id": "efea3833-0839-4a57-aeea-b1cf8908c7a7",
+      "name": "Trahira",
+      "image": "/fish/BR/Hoplias-malabaricus.webp",
+      "location": "BR"
+    },
+    {
+      "id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+      "name": "Rainbow trout",
+      "image": "/fish/US/Rainbow-trout.webp",
+      "location": "US,RU,CA"
+    },
+    {
+      "id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+      "name": "Sea trout",
+      "image": "/fish/US/Sea-trout.webp",
+      "location": "US,RU,AU"
+    },
+    {
+      "id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+      "name": "Brook trout",
+      "image": "/fish/CA/Brook-trout.webp",
+      "location": "CA"
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp",
+      "location": "US,CN,RU,CA,AU,ID,ZA"
+    },
+    {
+      "id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+      "name": "Bluefish",
+      "image": "/fish/US/Bluefish.webp",
+      "location": "US,RU,ZA"
+    }
+  ],
+  "areas": [
+    {
+      "title": "Río Paraná",
+      "location": {
+        "lat": -27.48,
+        "lon": -58.83,
+        "k": 10
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "America/Argentina/Cordoba",
+      "scene_path": "/area/AR/Río Paraná",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Dorado",
+          "species_id": "2cf0f17f-7ff9-4ab1-969f-f7186eb08d3b",
+          "weight_rate": 100
+        },
+        {
+          "name": "Pacu",
+          "species_id": "444b0242-24b5-4199-b84a-ecdfa68e92f7",
+          "weight_rate": 94
+        },
+        {
+          "name": "Spotted sorubim",
+          "species_id": "deacd19c-6db7-47ae-b879-e45040742e16",
+          "weight_rate": 88
+        },
+        {
+          "name": "Pseudoplatystoma reticulatum",
+          "species_id": "d35196f8-96f8-45e8-881a-07cbbdfa5056",
+          "weight_rate": 82
+        },
+        {
+          "name": "Streaked prochilod",
+          "species_id": "8b3c2b3a-14c2-4e9d-a090-553e591d23f5",
+          "weight_rate": 76
+        },
+        {
+          "name": "Trahira",
+          "species_id": "efea3833-0839-4a57-aeea-b1cf8908c7a7",
+          "weight_rate": 70
+        },
+        {
+          "name": "Megaleporinus obtusidens",
+          "species_id": "b494037d-5685-4ff3-8876-0e74cfe25ea2",
+          "weight_rate": 64
+        },
+        {
+          "name": "Pati",
+          "species_id": "d84fde64-8972-4aac-88e4-84b5add9ba36",
+          "weight_rate": 58
+        },
+        {
+          "name": "Pimelodus maculatus",
+          "species_id": "300ad761-6a62-42f2-99db-2df1ca343d6e",
+          "weight_rate": 52
+        },
+        {
+          "name": "Pimelodus albicans",
+          "species_id": "92a90bb9-5036-4443-bdce-2f4761ab9e43",
+          "weight_rate": 46
+        },
+        {
+          "name": "South American catfish",
+          "species_id": "cf25dbe5-d2f3-4932-9d0f-dc61a1938d78",
+          "weight_rate": 40
+        },
+        {
+          "name": "Buenos Aires tetra",
+          "species_id": "0c153e1f-bf9f-4641-8ca6-54a1b21f2615",
+          "weight_rate": 34
+        },
+        {
+          "name": "Serrasalmus maculatus",
+          "species_id": "a13c7948-9908-4b74-bd90-7bda46d436c6",
+          "weight_rate": 28
+        },
+        {
+          "name": "Argentine humphead",
+          "species_id": "3e6abd48-3ee4-4636-aa8e-12ec6240fdbe",
+          "weight_rate": 22
+        }
+      ]
+    },
+    {
+      "title": "Río Limay",
+      "location": {
+        "lat": -40.94,
+        "lon": -71.07,
+        "k": 10
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "America/Argentina/Salta",
+      "scene_path": "/area/AR/Río Limay",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Rainbow trout",
+          "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+          "weight_rate": 100
+        },
+        {
+          "name": "Sea trout",
+          "species_id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+          "weight_rate": 94
+        },
+        {
+          "name": "Creole perch",
+          "species_id": "a189d70f-9e81-40b9-bd7b-ec3002e88d90",
+          "weight_rate": 88
+        },
+        {
+          "name": "Odontesthes hatcheri",
+          "species_id": "e87fe8c0-d1a8-4076-949d-3be8c1d0c4f4",
+          "weight_rate": 82
+        },
+        {
+          "name": "Inanga",
+          "species_id": "bfab9dcb-1cb0-4857-81a8-90548697abcd",
+          "weight_rate": 76
+        }
+      ]
+    },
+    {
+      "title": "Río Chimehuín",
+      "location": {
+        "lat": -39.95,
+        "lon": -71.09,
+        "k": 10
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "America/Argentina/Salta",
+      "scene_path": "/area/AR/Río Chimehuín",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Rainbow trout",
+          "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+          "weight_rate": 100
+        },
+        {
+          "name": "Sea trout",
+          "species_id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+          "weight_rate": 94
+        },
+        {
+          "name": "Brook trout",
+          "species_id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+          "weight_rate": 88
+        },
+        {
+          "name": "Creole perch",
+          "species_id": "a189d70f-9e81-40b9-bd7b-ec3002e88d90",
+          "weight_rate": 82
+        },
+        {
+          "name": "Inanga",
+          "species_id": "bfab9dcb-1cb0-4857-81a8-90548697abcd",
+          "weight_rate": 76
+        }
+      ]
+    },
+    {
+      "title": "Río Grande",
+      "location": {
+        "lat": -53.79,
+        "lon": -67.75,
+        "k": 10
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "America/Argentina/Ushuaia",
+      "scene_path": "/area/AR/Río Grande",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Sea trout",
+          "species_id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+          "weight_rate": 100
+        },
+        {
+          "name": "Rainbow trout",
+          "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+          "weight_rate": 94
+        },
+        {
+          "name": "Brook trout",
+          "species_id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+          "weight_rate": 88
+        },
+        {
+          "name": "Inanga",
+          "species_id": "bfab9dcb-1cb0-4857-81a8-90548697abcd",
+          "weight_rate": 82
+        }
+      ]
+    },
+    {
+      "title": "Lago Nahuel Huapi",
+      "location": {
+        "lat": -41.1,
+        "lon": -71.36,
+        "k": 10
+      },
+      "zone_code": "LAKES",
+      "timezone": "America/Argentina/Salta",
+      "scene_path": "/area/AR/Lago Nahuel Huapi",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Rainbow trout",
+          "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+          "weight_rate": 100
+        },
+        {
+          "name": "Sea trout",
+          "species_id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+          "weight_rate": 94
+        },
+        {
+          "name": "Brook trout",
+          "species_id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+          "weight_rate": 88
+        },
+        {
+          "name": "Creole perch",
+          "species_id": "a189d70f-9e81-40b9-bd7b-ec3002e88d90",
+          "weight_rate": 82
+        },
+        {
+          "name": "Odontesthes hatcheri",
+          "species_id": "e87fe8c0-d1a8-4076-949d-3be8c1d0c4f4",
+          "weight_rate": 76
+        },
+        {
+          "name": "Inanga",
+          "species_id": "bfab9dcb-1cb0-4857-81a8-90548697abcd",
+          "weight_rate": 70
+        },
+        {
+          "name": "Galaxias platei",
+          "species_id": "ab96f34b-a7c3-4837-a5f1-3b633d2da7ae",
+          "weight_rate": 64
+        }
+      ]
+    },
+    {
+      "title": "Lago Strobel",
+      "location": {
+        "lat": -48.42,
+        "lon": -71.18,
+        "k": 10
+      },
+      "zone_code": "LAKES",
+      "timezone": "America/Argentina/Rio_Gallegos",
+      "scene_path": "/area/AR/Lago Strobel",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Rainbow trout",
+          "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+          "weight_rate": 100
+        }
+      ]
+    },
+    {
+      "title": "Río Dulce",
+      "location": {
+        "lat": -27.79,
+        "lon": -64.25,
+        "k": 10
+      },
+      "zone_code": "RIVERLANDS",
+      "timezone": "America/Argentina/Cordoba",
+      "scene_path": "/area/AR/Río Dulce",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Dorado",
+          "species_id": "2cf0f17f-7ff9-4ab1-969f-f7186eb08d3b",
+          "weight_rate": 100
+        },
+        {
+          "name": "Trahira",
+          "species_id": "efea3833-0839-4a57-aeea-b1cf8908c7a7",
+          "weight_rate": 94
+        },
+        {
+          "name": "Streaked prochilod",
+          "species_id": "8b3c2b3a-14c2-4e9d-a090-553e591d23f5",
+          "weight_rate": 88
+        },
+        {
+          "name": "Megaleporinus obtusidens",
+          "species_id": "b494037d-5685-4ff3-8876-0e74cfe25ea2",
+          "weight_rate": 82
+        },
+        {
+          "name": "Pimelodus maculatus",
+          "species_id": "300ad761-6a62-42f2-99db-2df1ca343d6e",
+          "weight_rate": 76
+        },
+        {
+          "name": "Pimelodus albicans",
+          "species_id": "92a90bb9-5036-4443-bdce-2f4761ab9e43",
+          "weight_rate": 70
+        },
+        {
+          "name": "South American catfish",
+          "species_id": "cf25dbe5-d2f3-4932-9d0f-dc61a1938d78",
+          "weight_rate": 64
+        },
+        {
+          "name": "Argentinian silverside",
+          "species_id": "fc92f457-8a56-4b89-8a4f-b05b902e0df3",
+          "weight_rate": 58
+        },
+        {
+          "name": "Common carp",
+          "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+          "weight_rate": 52
+        }
+      ]
+    },
+    {
+      "title": "Esteros del Iberá",
+      "location": {
+        "lat": -28.54,
+        "lon": -57.18,
+        "k": 10
+      },
+      "zone_code": "SWAMPLANDS",
+      "timezone": "America/Argentina/Cordoba",
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Dorado",
+          "species_id": "2cf0f17f-7ff9-4ab1-969f-f7186eb08d3b",
+          "weight_rate": 100
+        },
+        {
+          "name": "Trahira",
+          "species_id": "efea3833-0839-4a57-aeea-b1cf8908c7a7",
+          "weight_rate": 94
+        },
+        {
+          "name": "Streaked prochilod",
+          "species_id": "8b3c2b3a-14c2-4e9d-a090-553e591d23f5",
+          "weight_rate": 88
+        },
+        {
+          "name": "Megaleporinus obtusidens",
+          "species_id": "b494037d-5685-4ff3-8876-0e74cfe25ea2",
+          "weight_rate": 82
+        },
+        {
+          "name": "Pacu",
+          "species_id": "444b0242-24b5-4199-b84a-ecdfa68e92f7",
+          "weight_rate": 76
+        },
+        {
+          "name": "South American catfish",
+          "species_id": "cf25dbe5-d2f3-4932-9d0f-dc61a1938d78",
+          "weight_rate": 70
+        },
+        {
+          "name": "Buenos Aires tetra",
+          "species_id": "0c153e1f-bf9f-4641-8ca6-54a1b21f2615",
+          "weight_rate": 64
+        },
+        {
+          "name": "Serrasalmus maculatus",
+          "species_id": "a13c7948-9908-4b74-bd90-7bda46d436c6",
+          "weight_rate": 58
+        },
+        {
+          "name": "Argentine humphead",
+          "species_id": "3e6abd48-3ee4-4636-aa8e-12ec6240fdbe",
+          "weight_rate": 52
+        },
+        {
+          "name": "Pimelodus maculatus",
+          "species_id": "300ad761-6a62-42f2-99db-2df1ca343d6e",
+          "weight_rate": 46
+        }
+      ]
+    },
+    {
+      "title": "Bahía San Blas",
+      "location": {
+        "lat": -40.55,
+        "lon": -62.23,
+        "k": 10
+      },
+      "zone_code": "COASTAL",
+      "timezone": "America/Argentina/Buenos_Aires",
+      "scene_path": "/area/AR/Bahía San Blas",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Whitemouth croaker",
+          "species_id": "872e2022-a5fd-427d-b8cc-3bee05ce2d83",
+          "weight_rate": 100
+        },
+        {
+          "name": "Stripped weakfish",
+          "species_id": "4b035392-dac6-4e71-b92f-3f3f65e93470",
+          "weight_rate": 94
+        },
+        {
+          "name": "Odontesthes argentinensis",
+          "species_id": "f0bfbd94-400f-4f75-8b50-2f1d9895a732",
+          "weight_rate": 88
+        },
+        {
+          "name": "Brazilian flathead",
+          "species_id": "59f55233-884c-433d-8a5c-7f6ff8a9e8da",
+          "weight_rate": 82
+        },
+        {
+          "name": "Paralichthys orbignyanus",
+          "species_id": "5678c918-83de-4727-a31d-79cfc88daeb4",
+          "weight_rate": 76
+        },
+        {
+          "name": "Patagonian flounder",
+          "species_id": "dc03896b-01f3-4220-b659-553f9c5575b3",
+          "weight_rate": 70
+        },
+        {
+          "name": "Lebranche mullet",
+          "species_id": "b430ddc0-dd80-4ea6-8c0f-6f1d3112b334",
+          "weight_rate": 64
+        },
+        {
+          "name": "Narrownose smooth-hound",
+          "species_id": "93083e50-e483-4797-9a3b-f6e4a0d5f8da",
+          "weight_rate": 58
+        },
+        {
+          "name": "Bluefish",
+          "species_id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+          "weight_rate": 52
+        }
+      ]
+    },
+    {
+      "title": "Mar del Plata",
+      "location": {
+        "lat": -38.04,
+        "lon": -57.53,
+        "k": 10
+      },
+      "zone_code": "COASTAL",
+      "timezone": "America/Argentina/Buenos_Aires",
+      "scene_path": "/area/AR/Mar del Plata",
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ],
+      "species": [
+        {
+          "name": "Whitemouth croaker",
+          "species_id": "872e2022-a5fd-427d-b8cc-3bee05ce2d83",
+          "weight_rate": 100
+        },
+        {
+          "name": "Stripped weakfish",
+          "species_id": "4b035392-dac6-4e71-b92f-3f3f65e93470",
+          "weight_rate": 94
+        },
+        {
+          "name": "Odontesthes argentinensis",
+          "species_id": "f0bfbd94-400f-4f75-8b50-2f1d9895a732",
+          "weight_rate": 88
+        },
+        {
+          "name": "Brazilian flathead",
+          "species_id": "59f55233-884c-433d-8a5c-7f6ff8a9e8da",
+          "weight_rate": 82
+        },
+        {
+          "name": "Paralichthys orbignyanus",
+          "species_id": "5678c918-83de-4727-a31d-79cfc88daeb4",
+          "weight_rate": 76
+        },
+        {
+          "name": "Patagonian flounder",
+          "species_id": "dc03896b-01f3-4220-b659-553f9c5575b3",
+          "weight_rate": 70
+        },
+        {
+          "name": "Red porgy",
+          "species_id": "4b6a0cec-211b-48f4-97d7-2d952ada6825",
+          "weight_rate": 64
+        },
+        {
+          "name": "Argentinian sandperch",
+          "species_id": "1e55a6ea-84b8-45ef-a052-c0ffe80b43fd",
+          "weight_rate": 58
+        },
+        {
+          "name": "Lebranche mullet",
+          "species_id": "b430ddc0-dd80-4ea6-8c0f-6f1d3112b334",
+          "weight_rate": 52
+        },
+        {
+          "name": "Narrownose smooth-hound",
+          "species_id": "93083e50-e483-4797-9a3b-f6e4a0d5f8da",
+          "weight_rate": 46
+        },
+        {
+          "name": "Bluefish",
+          "species_id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+          "weight_rate": 40
+        }
+      ]
+    }
+  ]
+}

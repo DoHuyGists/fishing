@@ -1,0 +1,292 @@
+[
+  {
+    "title": "Río Paraná",
+    "location": {
+      "lat": -27.48,
+      "lon": -58.83,
+      "k": 10
+    },
+    "zone_code": "RIVERLANDS",
+    "timezone": "America/Argentina/Cordoba",
+    "scene_path": "/area/AR/Río Paraná",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Río Limay",
+    "location": {
+      "lat": -40.94,
+      "lon": -71.07,
+      "k": 10
+    },
+    "zone_code": "RIVERLANDS",
+    "timezone": "America/Argentina/Salta",
+    "scene_path": "/area/AR/Río Limay",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Río Chimehuín",
+    "location": {
+      "lat": -39.95,
+      "lon": -71.09,
+      "k": 10
+    },
+    "zone_code": "RIVERLANDS",
+    "timezone": "America/Argentina/Salta",
+    "scene_path": "/area/AR/Río Chimehuín",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Río Grande",
+    "location": {
+      "lat": -53.79,
+      "lon": -67.75,
+      "k": 10
+    },
+    "zone_code": "RIVERLANDS",
+    "timezone": "America/Argentina/Ushuaia",
+    "scene_path": "/area/AR/Río Grande",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Lago Nahuel Huapi",
+    "location": {
+      "lat": -41.1,
+      "lon": -71.36,
+      "k": 10
+    },
+    "zone_code": "LAKES",
+    "timezone": "America/Argentina/Salta",
+    "scene_path": "/area/AR/Lago Nahuel Huapi",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Lago Strobel",
+    "location": {
+      "lat": -48.42,
+      "lon": -71.18,
+      "k": 10
+    },
+    "zone_code": "LAKES",
+    "timezone": "America/Argentina/Rio_Gallegos",
+    "scene_path": "/area/AR/Lago Strobel",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Río Dulce",
+    "location": {
+      "lat": -27.79,
+      "lon": -64.25,
+      "k": 10
+    },
+    "zone_code": "RIVERLANDS",
+    "timezone": "America/Argentina/Cordoba",
+    "scene_path": "/area/AR/Río Dulce",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Esteros del Iberá",
+    "location": {
+      "lat": -28.54,
+      "lon": -57.18,
+      "k": 10
+    },
+    "zone_code": "SWAMPLANDS",
+    "timezone": "America/Argentina/Cordoba",
+    "scene_path": "/area/AR/Esteros del Iberá",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Bahía San Blas",
+    "location": {
+      "lat": -40.55,
+      "lon": -62.23,
+      "k": 10
+    },
+    "zone_code": "COASTAL",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "scene_path": "/area/AR/Bahía San Blas",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Mar del Plata",
+    "location": {
+      "lat": -38.04,
+      "lon": -57.53,
+      "k": 10
+    },
+    "zone_code": "COASTAL",
+    "timezone": "America/Argentina/Buenos_Aires",
+    "scene_path": "/area/AR/Mar del Plata",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  }
+]

@@ -1,5 +1,75 @@
 # Area scene images
 
+## Argentina content (2026-12-04)
+
+The ten requested directories under `public/area/AR/` preserve the location
+names and accents: Río Paraná, Río Limay, Río Chimehuín, Río Grande,
+Lago Nahuel Huapi, Lago Strobel, Río Dulce, Esteros del Iberá,
+Bahía San Blas and Mar del Plata. Each uses `dawn.webp`, `day.webp`,
+`dusk.webp` and `night.webp` at 1664 x 936 (16:9), following CaMau.
+Built-in imagegen creates realistic shoreline interpretations; each daytime
+master fixes the camera and landscape for its three time-of-day edits.
+These are generated interpretations, not photographs of surveyed access points.
+The casting rectangle is x=20-80%, y=55-73%, over unobstructed water.
+
+`output/ar/species-distribution.json` defines 75 memberships across 34 species:
+23 vault promotions and 11 existing shared species. Promotions preserve source
+UUIDs, timestamps, information and gameplay values. Only the country, missing
+portrait and habitat classification change. Shared species keep their canonical
+portraits, with AR appended once to their country tags. New full-body,
+left-facing alpha-transparent WebP portraits are under `public/fish/AR/`.
+Prompts and original PNG paths are retained in `output/ar/jobs/`.
+
+Paraná and Iberá use Plata-basin fauna; Río Dulce uses its own warm river roster.
+The northern Patagonian rivers and Nahuel Huapi combine introduced trout with
+native perch, silverside and galaxias. Río Grande represents the freshwater
+Tierra del Fuego river, including sea-run brown trout under the existing
+`Sea trout` record (`Salmo trutta`). Lago Strobel deliberately has only rainbow
+trout; species diversity elsewhere does not justify inventing lake fauna.
+The two Atlantic coasts use coastal croaker, weakfish, silversides, flatfish,
+mullet, bluefish and smoothhound, with porgy and sandperch at Mar del Plata.
+Coastal lists represent the surrounding coastal ecosystem, including adjacent
+deeper habitat, rather than a guarantee that every fish is caught at the pictured
+shore. Encounter weights are game design values, not measured abundance.
+Regional habitat inference supplements location-specific sources.
+
+Scientific names resolve misleading vault names: Argentine boga is
+`Megaleporinus obtusidens`, not the unrelated record `Boga` (`Haemulon vittatum`).
+Pescadilla uses the source name `Stripped weakfish` (`Cynoscion guatucupa`).
+`Argentine seabass` (`Acanthistius brasilianus`) is excluded rather than confused
+with the temperate Argentine mero (`Acanthistius patachonicus`).
+No brackish-water classification exists; coastal/estuarine species use
+`salt_water`. Areas use representative map coordinates, regional Argentina
+timezones and existing zone/depth/survival defaults. The current scene resolver
+and catalog revision triggers consume the content without frontend changes.
+
+Only Supabase project `qxgiisntmkiehpptjsud`, verified against
+`VITE_SUPABASE_URL`, is used. The user's request explicitly authorizes these
+content writes. Relevant schema, constraints and RLS policies are retained in
+`output/ar/database-metadata.json`; selected source rows and affected trigger
+definitions are retained in `output/ar/database-backup.json`.
+No schema or RLS changes are needed.
+
+The guarded transaction is `scripts/supabase/seed-ar-content.sql`. It passed
+two local PGlite runs, including idempotence, exact source-field preservation
+and membership checks. The remote transaction was applied successfully;
+read-back confirmed ten available areas, all 23 promotions and portrait paths,
+11 shared country tags, 75 memberships and zero selected vault rows remaining.
+Results are retained in `output/ar/database-verification.json`.
+All 63 WebP assets passed decoding, dimensions, alpha, shared-portrait and
+night/day luminance checks (19,577,978 bytes total). Both contact sheets were
+visually reviewed. UTF-8 integrity checks and the production build passed.
+
+Distribution references:
+
+- [Nahuel Huapi native fish identification](https://www.nahuelhuapi.gov.ar/img/mapa_folletos/Vertebrados.pdf)
+- [Nahuel Huapi species of special value](https://nahuelhuapi.gov.ar/wp-content/uploads/2024/02/EVES-ACTUALIZADA.pdf)
+- [Iberá provincial park fauna](https://parqueibera.corrientes.gob.ar/home/la-riqueza-de-la-vida-silvestre)
+- [Iberá tourism chamber fish fauna](https://www.camaraturismoibera.com.ar/Flora-Fauna)
+- [Río Dulce wetland management plan](https://repositorio.21.edu.ar/server/api/core/bitstreams/8289adb9-6470-4e16-b729-4a4f399d893a/content)
+- [CONICET Bahía San Blas management plan](https://ostras.iado-conicet.gob.ar/publicaciones/PropuestadePlandeManejoRNUMBahaSanBlas.pdf)
+- [Lago Strobel firsthand fishery description](https://philrowleyflyfishing.com/2023/10/02/lago-strobel-first-impressions/)
+
 ## South Africa content (2026-12-04)
 
 The ten requested directories under `public/area/ZA/` are Breede River,

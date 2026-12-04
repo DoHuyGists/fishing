@@ -1,0 +1,6 @@
+{
+  "destination": "/area/AR/Lago Nahuel Huapi/night.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-efd58d76-e893-43f7-afea-5e231b285dfe.png",
+  "prompt": "Change ONLY time of day and lighting in this reference photograph to night. True deep night. Dark navy starry sky, subtle moonlight from outside frame reflecting on water, dark readable shore silhouettes. Exposure distinctly darker than dawn and day. Preserve identical camera position, composition, bank outline, rock positions, mountains, trees, horizon and water level. Photorealistic Argentine fishing scene in 16:9. Central x20-80%,y55-73% remains open water. No people, boats, rods, text or overlays. One image.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-3c0af9cc-114c-49e8-b8eb-c49475aa3d41.png"
+}

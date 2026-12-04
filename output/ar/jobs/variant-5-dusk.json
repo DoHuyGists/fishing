@@ -1,0 +1,6 @@
+{
+  "destination": "/area/AR/Bahía San Blas/dusk.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-5d520a7e-b54c-492e-9036-1e5243685076.png",
+  "prompt": "Change ONLY time of day and lighting in this reference photograph to dusk. Evening sunset. Orange and mauve sky with copper reflections, dimmer land, warm low-angle light. Preserve identical camera position, composition, bank outline, rock positions, mountains, trees, horizon and water level. Photorealistic Argentine fishing scene in 16:9. Central x20-80%,y55-73% remains open water. No people, boats, rods, text or overlays. One image.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-80d6b857-4f28-4050-b7d2-7a7bceaf2f93.png"
+}

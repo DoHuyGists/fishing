@@ -1,0 +1,6 @@
+{
+  "destination": "/area/AR/Río Dulce/dusk.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-9a7ee749-55b5-4c4d-8d32-aafa30a70c07.png",
+  "prompt": "Change ONLY time of day and lighting in this reference photograph to dusk. Evening sunset. Orange and mauve sky with copper reflections, dimmer land, warm low-angle light. Preserve identical camera position, composition, bank outline, rock positions, mountains, trees, horizon and water level. Photorealistic Argentine fishing scene in 16:9. Central x20-80%,y55-73% remains open water. No people, boats, rods, text or overlays. One image.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a23ee4-ba1d-7ce2-a2dc-e8b14a022b9a\\exec-b45d7299-70fb-4ff9-aab3-d12e9554f795.png"
+}

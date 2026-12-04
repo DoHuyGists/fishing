@@ -1,0 +1,1759 @@
+{
+  "verified": true,
+  "areas": [
+    {
+      "id": "26ee266a-442a-4f50-afef-6ba94374205b",
+      "title": "Bahía San Blas",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 10,
+        "lat": -40.55,
+        "lon": -62.23
+      },
+      "timezone": "America/Argentina/Buenos_Aires",
+      "max_depth": null,
+      "country_id": "bcfb8ba6-abe2-4909-8d8b-75b0b72df911",
+      "created_at": "2026-12-04T02:49:58.172355+00:00",
+      "scene_path": "/area/AR/Bahía San Blas",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "2f70f124-700d-4981-a0f0-7f16ecadf63b",
+      "title": "Esteros del Iberá",
+      "zone_id": "6cb036b4-a191-4b2f-978d-2b91ec428cb6",
+      "location": {
+        "k": 10,
+        "lat": -28.54,
+        "lon": -57.18
+      },
+      "timezone": "America/Argentina/Cordoba",
+      "max_depth": null,
+      "country_id": "bcfb8ba6-abe2-4909-8d8b-75b0b72df911",
+      "created_at": "2026-12-04T02:49:58.172355+00:00",
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "d90e5600-9365-4689-8b23-2dbac60c7880",
+      "title": "Lago Nahuel Huapi",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 10,
+        "lat": -41.1,
+        "lon": -71.36
+      },
+      "timezone": "America/Argentina/Salta",
+      "max_depth": null,
+      "country_id": "bcfb8ba6-abe2-4909-8d8b-75b0b72df911",
+      "created_at": "2026-12-04T02:49:58.172355+00:00",
+      "scene_path": "/area/AR/Lago Nahuel Huapi",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "9a8decf3-0459-41a6-b5d3-68ccf3748c80",
+      "title": "Lago Strobel",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 10,
+        "lat": -48.42,
+        "lon": -71.18
+      },
+      "timezone": "America/Argentina/Rio_Gallegos",
+      "max_depth": null,
+      "country_id": "bcfb8ba6-abe2-4909-8d8b-75b0b72df911",
+      "created_at": "2026-12-04T02:49:58.172355+00:00",
+      "scene_path": "/area/AR/Lago Strobel",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "title": "Mar del Plata",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 10,
+        "lat": -38.04,
+        "lon": -57.53
+      },
+      "timezone": "America/Argentina/Buenos_Aires",
+      "max_depth": null,
+      "country_id": "bcfb8ba6-abe2-4909-8d8b-75b0b72df911",
+      "created_at": "2026-12-04T02:49:58.172355+00:00",
+      "scene_path": "/area/AR/Mar del Plata",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "694533cf-33b5-46f9-b488-1c93def37e5b",
+      "title": "Río Chimehuín",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 10,
+        "lat": -39.95,
+        "lon": -71.09
+      },
+      "timezone": "America/Argentina/Salta",
+      "max_depth": null,
+      "country_id": "bcfb8ba6-abe2-4909-8d8b-75b0b72df911",
+      "created_at": "2026-12-04T02:49:58.172355+00:00",
+      "scene_path": "/area/AR/Río Chimehuín",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "02d7f8d7-e5d3-40da-b570-34e42c43b155",
+      "title": "Río Dulce",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 10,
+        "lat": -27.79,
+        "lon": -64.25
+      },
+      "timezone": "America/Argentina/Cordoba",
+      "max_depth": null,
+      "country_id": "bcfb8ba6-abe2-4909-8d8b-75b0b72df911",
+      "created_at": "2026-12-04T02:49:58.172355+00:00",
+      "scene_path": "/area/AR/Río Dulce",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "99877a81-c1d2-47e8-b159-4e1c4f77ba61",
+      "title": "Río Grande",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 10,
+        "lat": -53.79,
+        "lon": -67.75
+      },
+      "timezone": "America/Argentina/Ushuaia",
+      "max_depth": null,
+      "country_id": "bcfb8ba6-abe2-4909-8d8b-75b0b72df911",
+      "created_at": "2026-12-04T02:49:58.172355+00:00",
+      "scene_path": "/area/AR/Río Grande",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "bfa43324-779d-4621-a9c5-069a112928ef",
+      "title": "Río Limay",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 10,
+        "lat": -40.94,
+        "lon": -71.07
+      },
+      "timezone": "America/Argentina/Salta",
+      "max_depth": null,
+      "country_id": "bcfb8ba6-abe2-4909-8d8b-75b0b72df911",
+      "created_at": "2026-12-04T02:49:58.172355+00:00",
+      "scene_path": "/area/AR/Río Limay",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "title": "Río Paraná",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 10,
+        "lat": -27.48,
+        "lon": -58.83
+      },
+      "timezone": "America/Argentina/Cordoba",
+      "max_depth": null,
+      "country_id": "bcfb8ba6-abe2-4909-8d8b-75b0b72df911",
+      "created_at": "2026-12-04T02:49:58.172355+00:00",
+      "scene_path": "/area/AR/Río Paraná",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    }
+  ],
+  "species": [
+    {
+      "id": "3e6abd48-3ee4-4636-aa8e-12ec6240fdbe",
+      "name": "Argentine humphead",
+      "image": "/fish/AR/Argentine-humphead.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 26.08,
+      "alertness": 8.29,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.6,
+      "weight_min": 0.29,
+      "active_time": "DAY",
+      "information": "Scientific name: Gymnogeophagus balzanii\nNotes: Max.  length 20 cm TL (Ref. 1672).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.04,
+      "experience_point": 3
+    },
+    {
+      "id": "1e55a6ea-84b8-45ef-a052-c0ffe80b43fd",
+      "name": "Argentinian sandperch",
+      "image": "/fish/AR/Argentinian-sandperch.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 99.9,
+      "alertness": 1.08,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.69,
+      "weight_min": 0.6,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Pseudopercis semifasciata\nNotes: Found on rocky and sandy bottoms in coastal waters (Ref. 53324).  Oviparous with low batch fecundity (Ref. 53324).  \"We frequently catch <i>P. semifasciata</i> off the Rio de Janeiro coast.  I have personally seen fish of 24 kg, with fish in the 12-18 kg range being fairly common (Capt. Eduardo Baumeier, pers. comm., 2001).\" Ref. 27569 gave 10 kg as maximum weight.",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.71,
+      "experience_point": 4
+    },
+    {
+      "id": "fc92f457-8a56-4b89-8a4f-b05b902e0df3",
+      "name": "Argentinian silverside",
+      "image": "/fish/AR/Argentinian-silverside.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 95.16,
+      "alertness": 5.97,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 6.04,
+      "weight_min": 0.13,
+      "active_time": "ALL",
+      "information": "Scientific name: Odontesthes bonariensis\nNotes: Inhabit coastal lagoons and near estuaries, usually in freshwater (Ref. 27363, 59043).  Gregarious.  Adults feed on zooplankton.  Mature adults spawn for the first time at 1-2 years.  Eggs are deposited among aquatic vegetation (Ref. 59043). Maximum length estimated from the fact that the congeneric <i>Odontesthes incisa</i> has a common length of 10 cm TL.  This species is a cool water predator that has affected the abundance of other species native to the lakes (Ref. 1739). The fisheries has now flourished especially in lakes and reservoirs, in Peru, Argentina, southern Brazil and Chile.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.71,
+      "experience_point": 2
+    },
+    {
+      "id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+      "name": "Bluefish",
+      "image": "/fish/US/Bluefish.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "US,RU,ZA,AR",
+      "strength": 82.9,
+      "alertness": 3.18,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 1.53,
+      "weight_min": 0.93,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Pomatomus saltatrix\nNotes: Occur in oceanic and coastal waters (Ref. 26340).  They are most common along surf beaches and rock headlands in clean, high energy waters, although adults can also be found in estuaries and into brackish water (Ref. 6492).  Small fish may be found in shallow coastal waters at least 2 m depth (Ref. 9563), in schools pursuing and attacking small fishes (Ref. 9626).  Adults are in loose groups, often attacking shoals of mullets or other fishes and destroying numbers apparently far in excess of feeding requirements (Ref. 9860).  Feed on other fish (Ref. 5377), crustaceans and cephalopods (Ref. 47377).  Associated with sharks and billfishes (Ref. 26340).  Voracious and aggressive  (Ref. 9626), reported to bite when handled.  Migrate to warmer water during winter and to cooler water in summer (Ref. 9987).  Popular game fish (Ref. 6638).  Good food fish; marketed mostly fresh (Ref. 9860), but also dried or salted (Ref. 5284), and frozen (Ref. 9987).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.76,
+      "experience_point": 2
+    },
+    {
+      "id": "59f55233-884c-433d-8a5c-7f6ff8a9e8da",
+      "name": "Brazilian flathead",
+      "image": "/fish/AR/Brazilian-flathead.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 30.3,
+      "alertness": 8.31,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.58,
+      "weight_min": 0.6,
+      "active_time": "DAY",
+      "information": "Scientific name: Percophis brasiliensis",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.47,
+      "experience_point": 3
+    },
+    {
+      "id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+      "name": "Brook trout",
+      "image": "/fish/CA/Brook-trout.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "CA,AR",
+      "strength": 25.97,
+      "alertness": 8.57,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.26,
+      "weight_min": 0.33,
+      "active_time": "ALL",
+      "information": "Scientific name: Salvelinus fontinalis\nNotes: Occurs in clear, cool, well-oxygenated creeks, small to medium rivers, and lakes (Ref. 5723, 86798).  Nerito-pelagic (Ref. 58426).  Anadromous in some populations (Ref. 86798).  In its native range, general upstream movements have been observed in early spring, summer and late fall; downstream movements, in late spring and fall (Ref. 28546, 28548, 28549, 28550).  Some fish, popularly known as salters, run to the sea in the spring as stream temperature rises, but never venture more than a few kilometers from river mouths. It may remain at sea for up to three months (Ref. 28546, 28549, 28551).  Feeds on a wide range of organisms including worms, leeches, crustaceans, insects (chironomids, caddisflies, blackflies, mayflies, stoneflies and dragonflies (Ref. 5951), mollusks, fishes and amphibians (Ref. 3348, 10294); also small mammals (Ref. 1998).  Stomachs of some individuals contained traces of plant remains (Ref. 1998).  There are reports of introduced fish reaching 15 years of age in California, USA (Ref. 28545).  Cultured for food and for stocking (Ref. 27547).  Extensively used as an experimental animal (Ref. 1998).  Marketed fresh and smoked; eaten fried, broiled, boiled, microwaved, and baked (Ref. 9988).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.19,
+      "experience_point": 1
+    },
+    {
+      "id": "0c153e1f-bf9f-4641-8ca6-54a1b21f2615",
+      "name": "Buenos Aires tetra",
+      "image": "/fish/AR/Buenos-Aires-tetra.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 71.76,
+      "alertness": 7.27,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 19,
+      "weight_min": 0.47,
+      "active_time": "ALL",
+      "information": "Scientific name: Psalidodon anisitsi\nNotes: Occurs in ponds (Ref. 11229).  Feeds on worms, crustaceans, insects and plants.  Oviparous (Ref. 205).  In captivity, spawning occurs among plants and eggs hatch usually in 20 to 24 hours.  One of the hardiest tropical fishes for the home aquarium (Ref. 7020).  Aquarium keeping:  eats plants; in groups of 5 or more individuals; minimum aquarium size 80 cm (Ref. 51539).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.3,
+      "experience_point": 1
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "US,CN,RU,CA,AU,ID,ZA,AR",
+      "strength": 99.97,
+      "alertness": 0.93,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.96,
+      "weight_min": 0.3,
+      "active_time": "ALL",
+      "information": "Scientific name: Cyprinus carpio\nNotes: Inhabits warm, deep, slow-flowing and still waters such as lowland rivers and large, well vegetated lakes (Ref. 59043).  Hardy and tolerant of a wide variety of conditions but generally favor large water bodies with slow flowing or standing water and soft bottom sediments.  Thrive in large turbid rivers (Ref. 1998).   Most active at dusk and dawn.  Both adults and juveniles feed on a variety of benthic organisms and plant material.  Breeds along shores or in backwaters.  Adults often undertake considerable spawning migration to suitable backwaters and flooded meadows. Larvae survive only in very warm water among shallow submerged vegetation (Ref. 59043).  Occurs at depths of <30m (Ref. 120613) and found sucking in floating insects at the surface (Ref. 120823). River regulation and hybridization with domesticated stocks, East Asian congeners and their hybrids have caused continuous decline of wild populations (Ref. 59043).  Utilized fresh and frozen (Ref. 9987).  Aquarium keeping:  in groups of 5 or more individuals; minimum aquarium size >200 cm; not recommended for home aquariums (Ref. 51539).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.9,
+      "experience_point": 1
+    },
+    {
+      "id": "a189d70f-9e81-40b9-bd7b-ec3002e88d90",
+      "name": "Creole perch",
+      "image": "/fish/AR/Creole-perch.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 88.81,
+      "alertness": 6.82,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 5.85,
+      "weight_min": 0.41,
+      "active_time": "DAY",
+      "information": "Scientific name: Percichthys trucha",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.02,
+      "experience_point": 3
+    },
+    {
+      "id": "2cf0f17f-7ff9-4ab1-969f-f7186eb08d3b",
+      "name": "Dorado",
+      "image": "/fish/BR/Salminus-brasiliensis.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "BR,AR",
+      "strength": 53.28,
+      "alertness": 8.3,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 19.67,
+      "weight_min": 0.56,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Salminus brasiliensis\nNotes: Occurs in ponds (Ref. 11229).  Carnivorous (Ref. 79585).  Feeds on fish and crustaceans (Ref. 13614).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.84,
+      "experience_point": 2
+    },
+    {
+      "id": "ab96f34b-a7c3-4837-a5f1-3b633d2da7ae",
+      "name": "Galaxias platei",
+      "image": "/fish/AR/Galaxias-platei.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 51.49,
+      "alertness": 5.65,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 12.65,
+      "weight_min": 0.47,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Galaxias platei",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.3,
+      "experience_point": 2
+    },
+    {
+      "id": "bfab9dcb-1cb0-4857-81a8-90548697abcd",
+      "name": "Inanga",
+      "image": "/fish/AR/Inanga.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 72.99,
+      "alertness": 3.65,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 3.82,
+      "weight_min": 0.45,
+      "active_time": "DAY",
+      "information": "Scientific name: Galaxias maculatus\nNotes: Occur in a wide variety of habitat, but mostly in still or slow-flowing waters, mainly in streams, rivers and lakes within a short distance of the sea.  Can survive in salinities up to 50 ppt.  Feed on aquatic and terrestrial insects, and crustaceans.  Adults typically migrate downstream into estuaries during high spring tides in autumn to spawn on fringing vegetation.  Spawning does not occur beyond the river estuaries, making this species 'only marginally catadromous' (Ref. 46888).  Many perish after spawning but some survive  another year.  Eggs develop out of water for two weeks and hatch upon the arrival of the next spring tide.  Newly hatched larvae spend their first 5-6 months at sea before returning to fresh shoals of whitebait during spring.  An important component of whitebait fisheries throughout the Southern Hemisphere (Ref. 44894).  Utilized fresh and eaten fried (Ref. 9988, 44894).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.8,
+      "experience_point": 3
+    },
+    {
+      "id": "b430ddc0-dd80-4ea6-8c0f-6f1d3112b334",
+      "name": "Lebranche mullet",
+      "image": "/fish/AR/Lebranche-mullet.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 74.85,
+      "alertness": 4.36,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 1.48,
+      "weight_min": 0.76,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Mugil liza\nNotes: Inhabit coastal marine waters and brackish estuaries (Ref. 3791); also found in hyper-saline lagoons and may enter freshwater (Ref. 5217).  Never far from the sea (Ref. 3791).  Form sizeable schools (Ref. 3791).  Appear to undergo trophic migrations along the coasts (Ref. 35237).  Feed on organic detritus and filamentous algae (Ref. 9626).  Oviparous, eggs are pelagic and non-adhesive (Ref. 205).  Spawn several million eggs (Ref. 35237) at sea (Ref. 3791).  Also caught with beach nets (Ref. 5217).  Marketed fresh and salted (Ref. 5217).  The roe is marketed salt-pickled  and dried and considered a delicacy (Ref. 5217).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.97,
+      "experience_point": 2
+    },
+    {
+      "id": "b494037d-5685-4ff3-8876-0e74cfe25ea2",
+      "name": "Megaleporinus obtusidens",
+      "image": "/fish/AR/Megaleporinus-obtusidens.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 68.09,
+      "alertness": 3.29,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.06,
+      "weight_min": 0.83,
+      "active_time": "ALL",
+      "information": "Scientific name: Megaleporinus obtusidens\nNotes: Adults inhabit medium to large rivers accomplishing very long reproductive and feeding\nmigration in rivers of the Paraná basin (Ref. 93038).  They also occur in ponds.  Omnivorous (Ref. 79585).  Distinct pairs breed on densely grown weedy places (Ref. 205).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.56,
+      "experience_point": 2
+    },
+    {
+      "id": "93083e50-e483-4797-9a3b-f6e4a0d5f8da",
+      "name": "Narrownose smooth-hound",
+      "image": "/fish/AR/Narrownose-smooth-hound.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 85.41,
+      "alertness": 3.18,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.74,
+      "weight_min": 0.78,
+      "active_time": "DAY",
+      "information": "Scientific name: Mustelus schmitti\nNotes: Found on the continental shelf.  Feeds on crabs and probably other crustaceans, and presumably small fishes.  Ovoviviparous (aplacental) with 2 to 7 pups per litter.  Size at birth 26 cm.  Utilized for human consumption.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.23,
+      "experience_point": 1
+    },
+    {
+      "id": "f0bfbd94-400f-4f75-8b50-2f1d9895a732",
+      "name": "Odontesthes argentinensis",
+      "image": "/fish/AR/Odontesthes-argentinensis.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 42.27,
+      "alertness": 5.05,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.31,
+      "weight_min": 0.32,
+      "active_time": "ALL",
+      "information": "Scientific name: Odontesthes argentinensis",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.43,
+      "experience_point": 4
+    },
+    {
+      "id": "e87fe8c0-d1a8-4076-949d-3be8c1d0c4f4",
+      "name": "Odontesthes hatcheri",
+      "image": "/fish/AR/Odontesthes-hatcheri.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 73.67,
+      "alertness": 0.89,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.13,
+      "weight_min": 0.47,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Odontesthes hatcheri",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.06,
+      "experience_point": 2
+    },
+    {
+      "id": "444b0242-24b5-4199-b84a-ecdfa68e92f7",
+      "name": "Pacu",
+      "image": "/fish/BR/Piaractus-mesopotamicus.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "BR,AR",
+      "strength": 7.66,
+      "alertness": 3.33,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 12.13,
+      "weight_min": 0.39,
+      "active_time": "DAY",
+      "information": "Scientific name: Piaractus mesopotamicus\nNotes: Invades the flooded forests to feed on nuts and seeds which fall from trees (Ref. 32894).  Reaches around 50.0 cm SL (Ref. 81048).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.82,
+      "experience_point": 1
+    },
+    {
+      "id": "5678c918-83de-4727-a31d-79cfc88daeb4",
+      "name": "Paralichthys orbignyanus",
+      "image": "/fish/AR/Paralichthys-orbignyanus.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 93.5,
+      "alertness": 7.51,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.45,
+      "weight_min": 0.7,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Paralichthys orbignyanus\nNotes: Populations are found in shallow coastal marine waters (Ref. 127691). They enter coastal lagoons (Ref. 36453).  Nursery grounds are found in estuaries, coastal lagoons and brackish surf waters (Ref. 127691). Adults feed on pelagic and benthic species of crustaceans (penaeids and brachyurans), and lesser important fishes (Ref. 43588). Juveniles mainly feed on plolychaetes (Ref. 127691).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.1,
+      "experience_point": 5
+    },
+    {
+      "id": "dc03896b-01f3-4220-b659-553f9c5575b3",
+      "name": "Patagonian flounder",
+      "image": "/fish/AR/Patagonian-flounder.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 58.79,
+      "alertness": 2.15,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 19.26,
+      "weight_min": 0.46,
+      "active_time": "ALL",
+      "information": "Scientific name: Paralichthys patagonicus\nNotes: Ranges from the coast to 200 m depth (Ref. 36453).  Frequently captured over sandy bottoms (Ref. 42588).  Feeds mainly on fishes, also shrimps (Ref. 36453).",
+      "rare_weight": 5,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.14,
+      "experience_point": 1
+    },
+    {
+      "id": "d84fde64-8972-4aac-88e4-84b5add9ba36",
+      "name": "Pati",
+      "image": "/fish/AR/Pati.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 45.47,
+      "alertness": 3,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 14.21,
+      "weight_min": 0.68,
+      "active_time": "DAY",
+      "information": "Scientific name: Luciopimelodus pati\nNotes: Found in rivers, mostly in turbid and deep waters with moderate current.  Carnivorous (Ref. 79585).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.87,
+      "experience_point": 1
+    },
+    {
+      "id": "92a90bb9-5036-4443-bdce-2f4761ab9e43",
+      "name": "Pimelodus albicans",
+      "image": "/fish/AR/Pimelodus-albicans.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 21.83,
+      "alertness": 6.75,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.67,
+      "weight_min": 0.13,
+      "active_time": "ALL",
+      "information": "Scientific name: Pimelodus albicans\nNotes: Occurs in ponds.",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.07,
+      "experience_point": 4
+    },
+    {
+      "id": "300ad761-6a62-42f2-99db-2df1ca343d6e",
+      "name": "Pimelodus maculatus",
+      "image": "/fish/AR/Pimelodus-maculatus.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 32.9,
+      "alertness": 7.29,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 5.09,
+      "weight_min": 0.31,
+      "active_time": "DAY",
+      "information": "Scientific name: Pimelodus maculatus\nNotes: Occurs in ponds (Ref. 11229).  Omnivorous (Ref. 79585).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.89,
+      "experience_point": 2
+    },
+    {
+      "id": "d35196f8-96f8-45e8-881a-07cbbdfa5056",
+      "name": "Pseudoplatystoma reticulatum",
+      "image": "/fish/BR/Pseudoplatystoma-reticulatum.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "BR,AR",
+      "strength": 92.53,
+      "alertness": 6,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 19.94,
+      "weight_min": 0.98,
+      "active_time": "ALL",
+      "information": "Scientific name: Pseudoplatystoma reticulatum",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.19,
+      "experience_point": 1
+    },
+    {
+      "id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+      "name": "Rainbow trout",
+      "image": "/fish/US/Rainbow-trout.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "US,RU,CA,AR",
+      "strength": 79.87,
+      "alertness": 1.43,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.18,
+      "weight_min": 0.47,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Oncorhynchus mykiss\nNotes: Inhabit clear, cold headwaters, creeks, small to large rivers, lakes, and intertidal areas (Ref. 86798).  Anadromous in coastal streams (Ref. 5723).  Stocked in almost all water bodies as lakes, rivers and streams, usually not stocked in water reaching summer temperatures above 25°C or ponds with very low oxygen concentrations.  Feed on a variety of aquatic and terrestrial invertebrates and small fishes. At the sea, they prey on fish and cephalopods.  Mature individuals undertake short spawning migrations.  Anadromous and lake forms may migrate long distances to spawning streams (Ref. 59043). Utilized fresh, smoked, canned, and frozen; eaten steamed, fried, broiled, boiled, microwaved and baked (Ref. 9988).  Cultured in many countries and is often hatched and stocked into rivers and lakes especially to attract recreational fishers (Ref. 9988).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.54,
+      "experience_point": 4
+    },
+    {
+      "id": "4b6a0cec-211b-48f4-97d7-2d952ada6825",
+      "name": "Red porgy",
+      "image": "/fish/AR/Red-porgy.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 66.74,
+      "alertness": 2.24,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.48,
+      "weight_min": 0.27,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Pagrus pagrus\nNotes: Found over rock, rubble, or sand bottoms (young frequently found on seagrass beds and the continental shelf (Ref. 47377)) down to about 250 m depth, often above 150 m.   In southwest Brazil found in 160 m depth (Ref. 47377).  Feeds on crustaceans, fishes, and mollusks (Ref. 3688).  Its toxic nature is uncertain (Ref. 4690).  Marketed fresh and frozen (Ref. 9987).  Reported weights of caught individuals were between 9 to 17 kgs (9-10 off the west coast of Greece) (Hans Bollnert, hassebollnert@yahoo.gr, pers.comm. 12/09). It is parasitised by the monogeneans <i>Anoplodiscus longivaginatus</i> and <i>Anoplodiscus richiardii</i> (species inquirenda) on the fins and body surface (Ref. 124057).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.28,
+      "experience_point": 1
+    },
+    {
+      "id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+      "name": "Sea trout",
+      "image": "/fish/US/Sea-trout.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "US,RU,AU,AR",
+      "strength": 70.68,
+      "alertness": 0.82,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 4.85,
+      "weight_min": 0.58,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Salmo trutta\nNotes: Found in streams, ponds, rivers and lakes (Ref. 5951).  Individuals spend 1 to 5 years in fresh water and 6 months to 5 years in salt water (Ref. 51442).  Juveniles mature in 3-4 years (Ref. 6885).  Lacustrine populations undertake migration to tributaries and lake outlets to spawn, rarely spawning on stone, wave-washed lake shores.  Spawns in rivers and streams with swift current, usually characterized by downward movement of water intro gravel (Ref. 59043).  Spawning takes place normally more than one time (Ref. 51442).  They prefer cold, well-oxygenated upland waters although their tolerance limits are lower than those of rainbow trout and favors large streams in the mountainous areas with adequate cover in the form of submerged rocks, undercut banks, and overhanging vegetation (Ref. 6465).  Life history and spawning behavior is similar to the salmon <i>Salmo salar</i> (Ref. 51442).  Each female produces about 10.000 eggs (Ref. 35388, Ref. 51442).  Mainly diurnal (Ref. 682).  Sea and lake trouts forage in pelagic and littoral habitats, while sea trouts mainly close to coast, not very far from estuary of natal river (Ref. 59043).  Juveniles feed mainly on aquatic and terrestrial insects; adults on mollusks, crustaceans and small fish (Ref. 26523, Ref. 51442).  Marketed fresh and smoked; eaten fried, broiled, boiled, cooked in microwave, and baked (Ref. 9988).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.07,
+      "experience_point": 1
+    },
+    {
+      "id": "a13c7948-9908-4b74-bd90-7bda46d436c6",
+      "name": "Serrasalmus maculatus",
+      "image": "/fish/AR/Serrasalmus-maculatus.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 97.88,
+      "alertness": 1.61,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 17.87,
+      "weight_min": 0.34,
+      "active_time": "DAY",
+      "information": "Scientific name: Serrasalmus maculatus\nNotes: Occurs usually in small groups of up to 20 individuals which appear to have a definite range within a pond or a creek.  Observed to be active mainly during the day.  Larger fish extend their foraging until about 9 at night.  where it stays in the shallows near the bottom, sheltered among vegetation (Ref. 9080).  Larvae and juveniles hide and feed within the root tangle of water hyacinths, which also act as a dispersal agent during floods (Ref. 40399).  Larvae feed on\nmicroscopic crustaceans and small aquatic insects; very small size juveniles (about 1.2 cm)\nalready clip fins of other fishes (Ref. 40399).  Juveniles and adults feed mostly on fins and muscle portions of fishes (Ref. 9080, 40398).  Adults may scavenge on dead mammals, including humans (Ref. 40400).  Attacks on humans with bite outbreaks may occur in dammed\nportions of rivers during the breeding season, related to brood protection by the spawning\nadults (Ref. 50802).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.76,
+      "experience_point": 4
+    },
+    {
+      "id": "cf25dbe5-d2f3-4932-9d0f-dc61a1938d78",
+      "name": "South American catfish",
+      "image": "/fish/AR/South-American-catfish.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 78.29,
+      "alertness": 4.3,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.74,
+      "weight_min": 0.46,
+      "active_time": "DAY",
+      "information": "Scientific name: Rhamdia quelen\nNotes: Occurs in littoral creeks, over sandy bottoms covered with dead leaves (Ref. 27188).  Inhabits also lakes and rivers, but seems to prefer rivers with a very slight current (Ref. 6868).  Prefers a muddy bottom covered with leaves and decaying wood, the latter providing for hiding places during the day (Ref. 35381).  Feeds on fish and insects (Ref. 27188), benthic zooplankton and crustaceans (Ref. 35381).  Omnivorous (Ref. 79585).  Mainly nocturnal (Ref. 11225).  Possesses poisonous spiny rays.  Its sex ratio is 2:1 in favor of females.  The male's reproductive apparatus includes multi-lobed testicles and accessory organs for secretion and storage.  Fertilization is external.  Non-sticking demersal eggs (1.1 to 2.8 mm diameter) are laid down, hatching after about 48 hours at 22°C.  Ten days later, the larvae weigh approximately 100 mg but growth is slow (0.5 to 1.15 g per day).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5,
+      "experience_point": 2
+    },
+    {
+      "id": "deacd19c-6db7-47ae-b879-e45040742e16",
+      "name": "Spotted sorubim",
+      "image": "/fish/BR/Pseudoplatystoma-corruscans.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "BR,AR",
+      "strength": 15.68,
+      "alertness": 1.13,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.89,
+      "weight_min": 0.18,
+      "active_time": "DAY",
+      "information": "Scientific name: Pseudoplatystoma corruscans\nNotes: Feeds mainly on fishes (Ref. 26762).  Utilized for human consumption (Ref. 4537).",
+      "rare_weight": 5,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.26,
+      "experience_point": 3
+    },
+    {
+      "id": "8b3c2b3a-14c2-4e9d-a090-553e591d23f5",
+      "name": "Streaked prochilod",
+      "image": "/fish/BR/Prochilodus-lineatus.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "BR,AR",
+      "strength": 19.66,
+      "alertness": 5.39,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 18.4,
+      "weight_min": 0.99,
+      "active_time": "DAY",
+      "information": "Scientific name: Prochilodus lineatus\nNotes: Maximum length based on examined specimen; reported to reach 74 cm TL in literature (Ref. 37057).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.96,
+      "experience_point": 1
+    },
+    {
+      "id": "4b035392-dac6-4e71-b92f-3f3f65e93470",
+      "name": "Stripped weakfish",
+      "image": "/fish/AR/Stripped-weakfish.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 90.18,
+      "alertness": 6.3,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 18.56,
+      "weight_min": 0.33,
+      "active_time": "DAY",
+      "information": "Scientific name: Cynoscion guatucupa\nNotes: A coastal demersal species, but more oceanic than similar species.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.71,
+      "experience_point": 1
+    },
+    {
+      "id": "efea3833-0839-4a57-aeea-b1cf8908c7a7",
+      "name": "Trahira",
+      "image": "/fish/BR/Hoplias-malabaricus.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "BR,AR",
+      "strength": 17.33,
+      "alertness": 3.59,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.1,
+      "weight_min": 0.35,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Hoplias malabaricus\nNotes: Occurs in diverse habitats from free flowing clear water streams, well up into the valleys, to slow turbid waters, water courses, irrigation and drainage ditches, and ponds on the plains (Ref. 11225).  Rests in vegetation during the day and is active at night (Ref. 6858).  Adults feed on fish; juveniles feed on crustacean and insect larvae (Ref. 26543), shrimps and other small invertebrates (Ref. 12225).  Spawn in pits located in shallow water at a temperature of about 26°C (Ref. 205).  Males guard the nests even after the eggs have hatched (Ref. 205).  Reaches more than 3 kg (Mark Fitzgerald, pers. comm., 2001).  Live fish are difficult to handle and potentially dangerous because of their sharp teeth, strong jaws, and slippery bodies.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.77,
+      "experience_point": 1
+    },
+    {
+      "id": "872e2022-a5fd-427d-b8cc-3bee05ce2d83",
+      "name": "Whitemouth croaker",
+      "image": "/fish/AR/Whitemouth-croaker.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "AR",
+      "strength": 95.53,
+      "alertness": 5.81,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 12.74,
+      "weight_min": 0.46,
+      "active_time": "DAY",
+      "information": "Scientific name: Micropogonias furnieri\nNotes: Found over muddy and sandy bottoms in coastal waters and in estuaries where the nursery and feeding grounds are located.  Adults form schools.  Feeding habits vary with ontogenic development and season; juveniles feed on benthic migratory crustaceans and sessile boring mollusks while  adults are benthos-feeders and occasionally capture fish (Ref. 27).  Undergoes seasonal migration.  An important food fish which is usually marketed fresh and salted.",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.35,
+      "experience_point": 1
+    }
+  ],
+  "memberships": [
+    {
+      "id": "e76cf0e7-3e9d-4bd0-9b04-921e520bd5d0",
+      "area_id": "26ee266a-442a-4f50-afef-6ba94374205b",
+      "boundary": null,
+      "scene_path": "/area/AR/Bahía San Blas",
+      "species_id": "4b035392-dac6-4e71-b92f-3f3f65e93470",
+      "weight_rate": 94,
+      "depth_scope_id": null
+    },
+    {
+      "id": "c6396830-f536-4ea0-8c5f-39034ae98e04",
+      "area_id": "26ee266a-442a-4f50-afef-6ba94374205b",
+      "boundary": null,
+      "scene_path": "/area/AR/Bahía San Blas",
+      "species_id": "5678c918-83de-4727-a31d-79cfc88daeb4",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "f18f3c13-238c-4f08-ad2c-606746d05e3c",
+      "area_id": "26ee266a-442a-4f50-afef-6ba94374205b",
+      "boundary": null,
+      "scene_path": "/area/AR/Bahía San Blas",
+      "species_id": "59f55233-884c-433d-8a5c-7f6ff8a9e8da",
+      "weight_rate": 82,
+      "depth_scope_id": null
+    },
+    {
+      "id": "c261bea8-7b5e-4a31-b638-48d5ff8b63d1",
+      "area_id": "26ee266a-442a-4f50-afef-6ba94374205b",
+      "boundary": null,
+      "scene_path": "/area/AR/Bahía San Blas",
+      "species_id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+      "weight_rate": 52,
+      "depth_scope_id": null
+    },
+    {
+      "id": "ba25570b-5120-47d1-82b7-e3584a826f00",
+      "area_id": "26ee266a-442a-4f50-afef-6ba94374205b",
+      "boundary": null,
+      "scene_path": "/area/AR/Bahía San Blas",
+      "species_id": "872e2022-a5fd-427d-b8cc-3bee05ce2d83",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "905121aa-eced-4de9-91e3-3d9e283aab26",
+      "area_id": "26ee266a-442a-4f50-afef-6ba94374205b",
+      "boundary": null,
+      "scene_path": "/area/AR/Bahía San Blas",
+      "species_id": "93083e50-e483-4797-9a3b-f6e4a0d5f8da",
+      "weight_rate": 58,
+      "depth_scope_id": null
+    },
+    {
+      "id": "a6c9ca48-7c40-45cb-9cf3-f9b6162d1707",
+      "area_id": "26ee266a-442a-4f50-afef-6ba94374205b",
+      "boundary": null,
+      "scene_path": "/area/AR/Bahía San Blas",
+      "species_id": "b430ddc0-dd80-4ea6-8c0f-6f1d3112b334",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "f49be181-2483-4f83-b0c2-1456111d5a4e",
+      "area_id": "26ee266a-442a-4f50-afef-6ba94374205b",
+      "boundary": null,
+      "scene_path": "/area/AR/Bahía San Blas",
+      "species_id": "dc03896b-01f3-4220-b659-553f9c5575b3",
+      "weight_rate": 70,
+      "depth_scope_id": null
+    },
+    {
+      "id": "ad740bf3-d65c-4205-98e7-2d03405d0fca",
+      "area_id": "26ee266a-442a-4f50-afef-6ba94374205b",
+      "boundary": null,
+      "scene_path": "/area/AR/Bahía San Blas",
+      "species_id": "f0bfbd94-400f-4f75-8b50-2f1d9895a732",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "c400b383-11b4-4aa4-b99d-480f2d61ca49",
+      "area_id": "2f70f124-700d-4981-a0f0-7f16ecadf63b",
+      "boundary": null,
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "species_id": "0c153e1f-bf9f-4641-8ca6-54a1b21f2615",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "bc62aeef-dde7-4013-b985-527783362d25",
+      "area_id": "2f70f124-700d-4981-a0f0-7f16ecadf63b",
+      "boundary": null,
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "species_id": "2cf0f17f-7ff9-4ab1-969f-f7186eb08d3b",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "a494f312-ab1e-4bbc-953e-526bd9f630cb",
+      "area_id": "2f70f124-700d-4981-a0f0-7f16ecadf63b",
+      "boundary": null,
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "species_id": "300ad761-6a62-42f2-99db-2df1ca343d6e",
+      "weight_rate": 46,
+      "depth_scope_id": null
+    },
+    {
+      "id": "825d7acf-4163-4a32-800e-fe7165fd72b5",
+      "area_id": "2f70f124-700d-4981-a0f0-7f16ecadf63b",
+      "boundary": null,
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "species_id": "3e6abd48-3ee4-4636-aa8e-12ec6240fdbe",
+      "weight_rate": 52,
+      "depth_scope_id": null
+    },
+    {
+      "id": "db946432-8e73-41e6-9405-d32cb2c278d4",
+      "area_id": "2f70f124-700d-4981-a0f0-7f16ecadf63b",
+      "boundary": null,
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "species_id": "444b0242-24b5-4199-b84a-ecdfa68e92f7",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "ef2e466c-ba73-4dd1-a1dc-3353f736ba3d",
+      "area_id": "2f70f124-700d-4981-a0f0-7f16ecadf63b",
+      "boundary": null,
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "species_id": "8b3c2b3a-14c2-4e9d-a090-553e591d23f5",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "7fa8d05a-debd-4040-bf64-ce4cc6dca0f0",
+      "area_id": "2f70f124-700d-4981-a0f0-7f16ecadf63b",
+      "boundary": null,
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "species_id": "a13c7948-9908-4b74-bd90-7bda46d436c6",
+      "weight_rate": 58,
+      "depth_scope_id": null
+    },
+    {
+      "id": "5722dedc-ae35-4dcf-beb2-fbf37090c6bd",
+      "area_id": "2f70f124-700d-4981-a0f0-7f16ecadf63b",
+      "boundary": null,
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "species_id": "b494037d-5685-4ff3-8876-0e74cfe25ea2",
+      "weight_rate": 82,
+      "depth_scope_id": null
+    },
+    {
+      "id": "500568b7-4cb5-48d4-aeb4-fef88220c0e2",
+      "area_id": "2f70f124-700d-4981-a0f0-7f16ecadf63b",
+      "boundary": null,
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "species_id": "cf25dbe5-d2f3-4932-9d0f-dc61a1938d78",
+      "weight_rate": 70,
+      "depth_scope_id": null
+    },
+    {
+      "id": "dea6e30f-926d-4008-984d-30b7e014c24f",
+      "area_id": "2f70f124-700d-4981-a0f0-7f16ecadf63b",
+      "boundary": null,
+      "scene_path": "/area/AR/Esteros del Iberá",
+      "species_id": "efea3833-0839-4a57-aeea-b1cf8908c7a7",
+      "weight_rate": 94,
+      "depth_scope_id": null
+    },
+    {
+      "id": "f826182e-1c5e-4bd2-9282-3cb90e2c23a6",
+      "area_id": "d90e5600-9365-4689-8b23-2dbac60c7880",
+      "boundary": null,
+      "scene_path": "/area/AR/Lago Nahuel Huapi",
+      "species_id": "a189d70f-9e81-40b9-bd7b-ec3002e88d90",
+      "weight_rate": 82,
+      "depth_scope_id": null
+    },
+    {
+      "id": "a8d6aa84-f360-4571-aa0b-3e018819cf96",
+      "area_id": "d90e5600-9365-4689-8b23-2dbac60c7880",
+      "boundary": null,
+      "scene_path": "/area/AR/Lago Nahuel Huapi",
+      "species_id": "ab96f34b-a7c3-4837-a5f1-3b633d2da7ae",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "945b9e1a-5c56-45cf-b38a-e5925dc80e3b",
+      "area_id": "d90e5600-9365-4689-8b23-2dbac60c7880",
+      "boundary": null,
+      "scene_path": "/area/AR/Lago Nahuel Huapi",
+      "species_id": "bfab9dcb-1cb0-4857-81a8-90548697abcd",
+      "weight_rate": 70,
+      "depth_scope_id": null
+    },
+    {
+      "id": "ba80e769-526a-4bfe-a698-afa86ba81b76",
+      "area_id": "d90e5600-9365-4689-8b23-2dbac60c7880",
+      "boundary": null,
+      "scene_path": "/area/AR/Lago Nahuel Huapi",
+      "species_id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "90364696-1d1b-4a25-bb6b-f9d57426e55d",
+      "area_id": "d90e5600-9365-4689-8b23-2dbac60c7880",
+      "boundary": null,
+      "scene_path": "/area/AR/Lago Nahuel Huapi",
+      "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "96adf18c-1b36-459d-8fde-063b1ad13a55",
+      "area_id": "d90e5600-9365-4689-8b23-2dbac60c7880",
+      "boundary": null,
+      "scene_path": "/area/AR/Lago Nahuel Huapi",
+      "species_id": "e87fe8c0-d1a8-4076-949d-3be8c1d0c4f4",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "269d69ce-b738-4219-b714-38771e8792cf",
+      "area_id": "d90e5600-9365-4689-8b23-2dbac60c7880",
+      "boundary": null,
+      "scene_path": "/area/AR/Lago Nahuel Huapi",
+      "species_id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+      "weight_rate": 94,
+      "depth_scope_id": null
+    },
+    {
+      "id": "63383225-ee20-40ff-bb50-f96e0901e001",
+      "area_id": "9a8decf3-0459-41a6-b5d3-68ccf3748c80",
+      "boundary": null,
+      "scene_path": "/area/AR/Lago Strobel",
+      "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "692c0670-cdd7-4e3e-9ff9-f5e96a8070dc",
+      "area_id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "boundary": null,
+      "scene_path": "/area/AR/Mar del Plata",
+      "species_id": "1e55a6ea-84b8-45ef-a052-c0ffe80b43fd",
+      "weight_rate": 58,
+      "depth_scope_id": null
+    },
+    {
+      "id": "7888281b-e81d-4ab4-a4e8-14176b2fd2a8",
+      "area_id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "boundary": null,
+      "scene_path": "/area/AR/Mar del Plata",
+      "species_id": "4b035392-dac6-4e71-b92f-3f3f65e93470",
+      "weight_rate": 94,
+      "depth_scope_id": null
+    },
+    {
+      "id": "0d1adfb0-fd37-4b81-a04f-fb1d1a72f08a",
+      "area_id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "boundary": null,
+      "scene_path": "/area/AR/Mar del Plata",
+      "species_id": "4b6a0cec-211b-48f4-97d7-2d952ada6825",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "5d295d31-0cbf-444f-8073-13b7f00afb2f",
+      "area_id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "boundary": null,
+      "scene_path": "/area/AR/Mar del Plata",
+      "species_id": "5678c918-83de-4727-a31d-79cfc88daeb4",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "17ba658f-a20f-4bec-bcef-60e49463846d",
+      "area_id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "boundary": null,
+      "scene_path": "/area/AR/Mar del Plata",
+      "species_id": "59f55233-884c-433d-8a5c-7f6ff8a9e8da",
+      "weight_rate": 82,
+      "depth_scope_id": null
+    },
+    {
+      "id": "8c6785cb-59e3-4d96-93a0-662fffcfd31e",
+      "area_id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "boundary": null,
+      "scene_path": "/area/AR/Mar del Plata",
+      "species_id": "76a9dde4-7377-440f-9ffb-d0bb31a1ffdc",
+      "weight_rate": 40,
+      "depth_scope_id": null
+    },
+    {
+      "id": "9de4e3e7-a654-4039-8bf9-5f2fe401a2bf",
+      "area_id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "boundary": null,
+      "scene_path": "/area/AR/Mar del Plata",
+      "species_id": "872e2022-a5fd-427d-b8cc-3bee05ce2d83",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "37fb58a3-360c-4541-9849-52b2fa2b6def",
+      "area_id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "boundary": null,
+      "scene_path": "/area/AR/Mar del Plata",
+      "species_id": "93083e50-e483-4797-9a3b-f6e4a0d5f8da",
+      "weight_rate": 46,
+      "depth_scope_id": null
+    },
+    {
+      "id": "70034075-5800-47dd-85ae-ef4b39fc8541",
+      "area_id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "boundary": null,
+      "scene_path": "/area/AR/Mar del Plata",
+      "species_id": "b430ddc0-dd80-4ea6-8c0f-6f1d3112b334",
+      "weight_rate": 52,
+      "depth_scope_id": null
+    },
+    {
+      "id": "f9b5a016-22be-44f9-8f74-1189287b30e2",
+      "area_id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "boundary": null,
+      "scene_path": "/area/AR/Mar del Plata",
+      "species_id": "dc03896b-01f3-4220-b659-553f9c5575b3",
+      "weight_rate": 70,
+      "depth_scope_id": null
+    },
+    {
+      "id": "85b00075-6abb-41ea-a21a-d14b377892ec",
+      "area_id": "7104cc6b-cccf-48a3-931d-6b1819510b67",
+      "boundary": null,
+      "scene_path": "/area/AR/Mar del Plata",
+      "species_id": "f0bfbd94-400f-4f75-8b50-2f1d9895a732",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "50545a71-993d-4ad4-b509-4d1ab5327e56",
+      "area_id": "694533cf-33b5-46f9-b488-1c93def37e5b",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Chimehuín",
+      "species_id": "a189d70f-9e81-40b9-bd7b-ec3002e88d90",
+      "weight_rate": 82,
+      "depth_scope_id": null
+    },
+    {
+      "id": "960b5a81-2104-4c40-a090-eb63e36cc2d5",
+      "area_id": "694533cf-33b5-46f9-b488-1c93def37e5b",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Chimehuín",
+      "species_id": "bfab9dcb-1cb0-4857-81a8-90548697abcd",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "51a32b25-cb70-4ff3-bdc9-0a31cd42553f",
+      "area_id": "694533cf-33b5-46f9-b488-1c93def37e5b",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Chimehuín",
+      "species_id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "36f252fd-45b1-4886-9212-1ff1d6a3eedf",
+      "area_id": "694533cf-33b5-46f9-b488-1c93def37e5b",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Chimehuín",
+      "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "810b227c-b8a0-4ed1-a66f-d6518fae4ed7",
+      "area_id": "694533cf-33b5-46f9-b488-1c93def37e5b",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Chimehuín",
+      "species_id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+      "weight_rate": 94,
+      "depth_scope_id": null
+    },
+    {
+      "id": "debcd303-a549-499e-b87d-1bc7e35a6431",
+      "area_id": "02d7f8d7-e5d3-40da-b570-34e42c43b155",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Dulce",
+      "species_id": "2cf0f17f-7ff9-4ab1-969f-f7186eb08d3b",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "ee306d5f-1c41-4dad-b5a3-128dd3ff6f86",
+      "area_id": "02d7f8d7-e5d3-40da-b570-34e42c43b155",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Dulce",
+      "species_id": "300ad761-6a62-42f2-99db-2df1ca343d6e",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "4362b13a-0d6a-4292-b510-b4b3b3a49bf9",
+      "area_id": "02d7f8d7-e5d3-40da-b570-34e42c43b155",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Dulce",
+      "species_id": "8b3c2b3a-14c2-4e9d-a090-553e591d23f5",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "177d7fe5-e64f-4796-86d1-8a66ab78141f",
+      "area_id": "02d7f8d7-e5d3-40da-b570-34e42c43b155",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Dulce",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 52,
+      "depth_scope_id": null
+    },
+    {
+      "id": "d9e4b705-8dba-4e93-be8c-9e861ac6853f",
+      "area_id": "02d7f8d7-e5d3-40da-b570-34e42c43b155",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Dulce",
+      "species_id": "92a90bb9-5036-4443-bdce-2f4761ab9e43",
+      "weight_rate": 70,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6d253f98-7916-40da-a88f-9656e569b4bb",
+      "area_id": "02d7f8d7-e5d3-40da-b570-34e42c43b155",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Dulce",
+      "species_id": "b494037d-5685-4ff3-8876-0e74cfe25ea2",
+      "weight_rate": 82,
+      "depth_scope_id": null
+    },
+    {
+      "id": "89027868-2982-488c-b951-33fa398fad31",
+      "area_id": "02d7f8d7-e5d3-40da-b570-34e42c43b155",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Dulce",
+      "species_id": "cf25dbe5-d2f3-4932-9d0f-dc61a1938d78",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "a2a2bdf4-c890-4ffb-8ddf-5a04269e1083",
+      "area_id": "02d7f8d7-e5d3-40da-b570-34e42c43b155",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Dulce",
+      "species_id": "efea3833-0839-4a57-aeea-b1cf8908c7a7",
+      "weight_rate": 94,
+      "depth_scope_id": null
+    },
+    {
+      "id": "e2a399c0-6f53-48e8-a983-00a0bef687c3",
+      "area_id": "02d7f8d7-e5d3-40da-b570-34e42c43b155",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Dulce",
+      "species_id": "fc92f457-8a56-4b89-8a4f-b05b902e0df3",
+      "weight_rate": 58,
+      "depth_scope_id": null
+    },
+    {
+      "id": "c1cac9da-61f8-40f9-a9d6-4cbb7e00968d",
+      "area_id": "99877a81-c1d2-47e8-b159-4e1c4f77ba61",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Grande",
+      "species_id": "bfab9dcb-1cb0-4857-81a8-90548697abcd",
+      "weight_rate": 82,
+      "depth_scope_id": null
+    },
+    {
+      "id": "bc9eb33b-ef39-4a9a-b3a8-dcb7bdbbdae8",
+      "area_id": "99877a81-c1d2-47e8-b159-4e1c4f77ba61",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Grande",
+      "species_id": "c0b2bf0b-767c-4b11-9102-5ad7702aacca",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "56505ae4-cfab-4020-8358-9b7569989207",
+      "area_id": "99877a81-c1d2-47e8-b159-4e1c4f77ba61",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Grande",
+      "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+      "weight_rate": 94,
+      "depth_scope_id": null
+    },
+    {
+      "id": "85e76691-3c04-4989-9e41-0e297df426ed",
+      "area_id": "99877a81-c1d2-47e8-b159-4e1c4f77ba61",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Grande",
+      "species_id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "ea3f2641-2dc1-4708-826d-97b5ea77307a",
+      "area_id": "bfa43324-779d-4621-a9c5-069a112928ef",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Limay",
+      "species_id": "a189d70f-9e81-40b9-bd7b-ec3002e88d90",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "1ae5e925-d005-4122-9694-fb1f78a3bed7",
+      "area_id": "bfa43324-779d-4621-a9c5-069a112928ef",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Limay",
+      "species_id": "bfab9dcb-1cb0-4857-81a8-90548697abcd",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "9ea873d3-df07-43cb-8da8-4371a18b6af5",
+      "area_id": "bfa43324-779d-4621-a9c5-069a112928ef",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Limay",
+      "species_id": "c1e44a3e-c7ec-4d76-a314-b5282f56442b",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "4fb077f7-7de3-45de-b957-efc6679008c0",
+      "area_id": "bfa43324-779d-4621-a9c5-069a112928ef",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Limay",
+      "species_id": "e87fe8c0-d1a8-4076-949d-3be8c1d0c4f4",
+      "weight_rate": 82,
+      "depth_scope_id": null
+    },
+    {
+      "id": "fe3eb953-191a-4389-a201-2e9f7aebea45",
+      "area_id": "bfa43324-779d-4621-a9c5-069a112928ef",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Limay",
+      "species_id": "f6c09f76-f5c5-4856-9004-dd19735d5846",
+      "weight_rate": 94,
+      "depth_scope_id": null
+    },
+    {
+      "id": "2a7e3b27-6812-4f1c-86cd-86254a64da2e",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "0c153e1f-bf9f-4641-8ca6-54a1b21f2615",
+      "weight_rate": 34,
+      "depth_scope_id": null
+    },
+    {
+      "id": "7ba36ae4-111e-481b-928d-b50e6c8b1c3e",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "2cf0f17f-7ff9-4ab1-969f-f7186eb08d3b",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "2118065e-88f3-42c0-ab1f-e89598e533b2",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "300ad761-6a62-42f2-99db-2df1ca343d6e",
+      "weight_rate": 52,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6721f74c-c24c-4301-a949-ed40689302b5",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "3e6abd48-3ee4-4636-aa8e-12ec6240fdbe",
+      "weight_rate": 22,
+      "depth_scope_id": null
+    },
+    {
+      "id": "b926cc98-294e-4d36-a251-e66c373d58c2",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "444b0242-24b5-4199-b84a-ecdfa68e92f7",
+      "weight_rate": 94,
+      "depth_scope_id": null
+    },
+    {
+      "id": "1580f06f-d1f6-46ff-ab63-57679e0d0b02",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "8b3c2b3a-14c2-4e9d-a090-553e591d23f5",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "15f9ca77-f2da-43c8-8c57-54618f6c6e9f",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "92a90bb9-5036-4443-bdce-2f4761ab9e43",
+      "weight_rate": 46,
+      "depth_scope_id": null
+    },
+    {
+      "id": "06188d31-1307-4c25-a36d-19a51124e91a",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "a13c7948-9908-4b74-bd90-7bda46d436c6",
+      "weight_rate": 28,
+      "depth_scope_id": null
+    },
+    {
+      "id": "f159a696-efd9-4725-96a6-f64aca8b1e7e",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "b494037d-5685-4ff3-8876-0e74cfe25ea2",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "8cc97aeb-fdbb-445e-bbab-118a65fa1ccf",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "cf25dbe5-d2f3-4932-9d0f-dc61a1938d78",
+      "weight_rate": 40,
+      "depth_scope_id": null
+    },
+    {
+      "id": "5ae50c37-61d0-4ff2-9463-a05cb24de094",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "d35196f8-96f8-45e8-881a-07cbbdfa5056",
+      "weight_rate": 82,
+      "depth_scope_id": null
+    },
+    {
+      "id": "beae4bfc-d6b7-4276-a382-2d31228a2ca6",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "d84fde64-8972-4aac-88e4-84b5add9ba36",
+      "weight_rate": 58,
+      "depth_scope_id": null
+    },
+    {
+      "id": "cd77f9a4-095d-43d2-aac9-7d84cda3b025",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "deacd19c-6db7-47ae-b879-e45040742e16",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "e478a552-b6d9-4671-b051-ea30c7787307",
+      "area_id": "793e58fa-1f82-457d-b728-c0f31aea1a06",
+      "boundary": null,
+      "scene_path": "/area/AR/Río Paraná",
+      "species_id": "efea3833-0839-4a57-aeea-b1cf8908c7a7",
+      "weight_rate": 70,
+      "depth_scope_id": null
+    }
+  ],
+  "vault_remaining": 0
+}
