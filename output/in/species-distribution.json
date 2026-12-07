@@ -1,0 +1,500 @@
+[
+  {
+    "scene_path": "/area/IN/Cauvery River",
+    "species_id": "27a84de3-4758-40ac-98bb-83f86adc7323",
+    "name": "Hump-backed mahseer",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Cauvery River",
+    "species_id": "6bcfb527-1eb8-45bd-8e9f-878af9de4b19",
+    "name": "Deccan mahseer",
+    "weight_rate": 97
+  },
+  {
+    "scene_path": "/area/IN/Cauvery River",
+    "species_id": "a87a2f82-ac28-410f-859f-d846c1585ec7",
+    "name": "Roho labeo",
+    "weight_rate": 94
+  },
+  {
+    "scene_path": "/area/IN/Cauvery River",
+    "species_id": "480a1d09-cef6-4944-a8f5-75d83fcc2fc3",
+    "name": "Catla",
+    "weight_rate": 91
+  },
+  {
+    "scene_path": "/area/IN/Cauvery River",
+    "species_id": "13437f9f-90a1-4f37-834d-35848c875175",
+    "name": "Mrigal carp",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/IN/Cauvery River",
+    "species_id": "30910c2a-afbf-4882-9389-dc42c75b400d",
+    "name": "Great snakehead",
+    "weight_rate": 85
+  },
+  {
+    "scene_path": "/area/IN/Cauvery River",
+    "species_id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+    "name": "Wallago",
+    "weight_rate": 82
+  },
+  {
+    "scene_path": "/area/IN/Cauvery River",
+    "species_id": "2a4cf9d1-bd65-4e40-b504-51868f31f7b4",
+    "name": "Indian mottled eel",
+    "weight_rate": 79
+  },
+  {
+    "scene_path": "/area/IN/Cauvery River",
+    "species_id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+    "name": "Striped snakehead",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/IN/Cauvery River",
+    "species_id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+    "name": "Mozambique tilapia",
+    "weight_rate": 73
+  },
+  {
+    "scene_path": "/area/IN/Ramganga River",
+    "species_id": "4f019e42-1ccb-401a-92fc-0be6344041c7",
+    "name": "Putitor mahseer",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Ramganga River",
+    "species_id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+    "name": "Tor barb",
+    "weight_rate": 97
+  },
+  {
+    "scene_path": "/area/IN/Ramganga River",
+    "species_id": "81cf9d9f-fdb2-4f52-828c-17744ed18125",
+    "name": "Snowtrout",
+    "weight_rate": 94
+  },
+  {
+    "scene_path": "/area/IN/Ramganga River",
+    "species_id": "e224673e-73d4-412e-aba8-1b97d071d393",
+    "name": "Schizothorax plagiostomus",
+    "weight_rate": 91
+  },
+  {
+    "scene_path": "/area/IN/Ramganga River",
+    "species_id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+    "name": "Goonch",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Ramganga River",
+    "species_id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+    "name": "Wallago",
+    "weight_rate": 85
+  },
+  {
+    "scene_path": "/area/IN/Ramganga River",
+    "species_id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+    "name": "Indian glassy fish",
+    "weight_rate": 82
+  },
+  {
+    "scene_path": "/area/IN/Kali River",
+    "species_id": "4f019e42-1ccb-401a-92fc-0be6344041c7",
+    "name": "Putitor mahseer",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Kali River",
+    "species_id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+    "name": "Tor barb",
+    "weight_rate": 97
+  },
+  {
+    "scene_path": "/area/IN/Kali River",
+    "species_id": "81cf9d9f-fdb2-4f52-828c-17744ed18125",
+    "name": "Snowtrout",
+    "weight_rate": 94
+  },
+  {
+    "scene_path": "/area/IN/Kali River",
+    "species_id": "e224673e-73d4-412e-aba8-1b97d071d393",
+    "name": "Schizothorax plagiostomus",
+    "weight_rate": 91
+  },
+  {
+    "scene_path": "/area/IN/Kali River",
+    "species_id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+    "name": "Goonch",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Brahmaputra River",
+    "species_id": "a87a2f82-ac28-410f-859f-d846c1585ec7",
+    "name": "Roho labeo",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/IN/Brahmaputra River",
+    "species_id": "480a1d09-cef6-4944-a8f5-75d83fcc2fc3",
+    "name": "Catla",
+    "weight_rate": 97
+  },
+  {
+    "scene_path": "/area/IN/Brahmaputra River",
+    "species_id": "13437f9f-90a1-4f37-834d-35848c875175",
+    "name": "Mrigal carp",
+    "weight_rate": 94
+  },
+  {
+    "scene_path": "/area/IN/Brahmaputra River",
+    "species_id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+    "name": "Goonch",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Brahmaputra River",
+    "species_id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+    "name": "Wallago",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/IN/Brahmaputra River",
+    "species_id": "ac9e1dc4-48a2-47df-b803-5090d6d6be26",
+    "name": "Clown knifefish",
+    "weight_rate": 85
+  },
+  {
+    "scene_path": "/area/IN/Brahmaputra River",
+    "species_id": "30910c2a-afbf-4882-9389-dc42c75b400d",
+    "name": "Great snakehead",
+    "weight_rate": 82
+  },
+  {
+    "scene_path": "/area/IN/Brahmaputra River",
+    "species_id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+    "name": "Indian glassy fish",
+    "weight_rate": 79
+  },
+  {
+    "scene_path": "/area/IN/Brahmaputra River",
+    "species_id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+    "name": "Striped snakehead",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/IN/Jia Bhoreli River",
+    "species_id": "4f019e42-1ccb-401a-92fc-0be6344041c7",
+    "name": "Putitor mahseer",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Jia Bhoreli River",
+    "species_id": "8b75e928-d730-4864-8f87-ecb5fc5b656d",
+    "name": "Copper mahseer",
+    "weight_rate": 97
+  },
+  {
+    "scene_path": "/area/IN/Jia Bhoreli River",
+    "species_id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+    "name": "Tor barb",
+    "weight_rate": 94
+  },
+  {
+    "scene_path": "/area/IN/Jia Bhoreli River",
+    "species_id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+    "name": "Goonch",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Jia Bhoreli River",
+    "species_id": "81cf9d9f-fdb2-4f52-828c-17744ed18125",
+    "name": "Snowtrout",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/IN/Jia Bhoreli River",
+    "species_id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+    "name": "Indian glassy fish",
+    "weight_rate": 85
+  },
+  {
+    "scene_path": "/area/IN/Subansiri River",
+    "species_id": "8b75e928-d730-4864-8f87-ecb5fc5b656d",
+    "name": "Copper mahseer",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/IN/Subansiri River",
+    "species_id": "4f019e42-1ccb-401a-92fc-0be6344041c7",
+    "name": "Putitor mahseer",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Subansiri River",
+    "species_id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+    "name": "Tor barb",
+    "weight_rate": 94
+  },
+  {
+    "scene_path": "/area/IN/Subansiri River",
+    "species_id": "81cf9d9f-fdb2-4f52-828c-17744ed18125",
+    "name": "Snowtrout",
+    "weight_rate": 91
+  },
+  {
+    "scene_path": "/area/IN/Subansiri River",
+    "species_id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+    "name": "Goonch",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Andaman Islands",
+    "species_id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+    "name": "Giant trevally",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/IN/Andaman Islands",
+    "species_id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+    "name": "Bluefin trevally",
+    "weight_rate": 97
+  },
+  {
+    "scene_path": "/area/IN/Andaman Islands",
+    "species_id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+    "name": "Bigeye trevally",
+    "weight_rate": 94
+  },
+  {
+    "scene_path": "/area/IN/Andaman Islands",
+    "species_id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+    "name": "Great barracuda",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Andaman Islands",
+    "species_id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+    "name": "Brown-marbled grouper",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Andaman Islands",
+    "species_id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+    "name": "Common bluestripe snapper",
+    "weight_rate": 85
+  },
+  {
+    "scene_path": "/area/IN/Andaman Islands",
+    "species_id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+    "name": "Mangrove red snapper",
+    "weight_rate": 82
+  },
+  {
+    "scene_path": "/area/IN/Andaman Islands",
+    "species_id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+    "name": "Orange-spotted grouper",
+    "weight_rate": 79
+  },
+  {
+    "scene_path": "/area/IN/Andaman Islands",
+    "species_id": "88da2ed3-ac30-40a9-afc5-2d563e887b15",
+    "name": "Indian mackerel",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/IN/Andaman Islands",
+    "species_id": "e35742f8-6c88-485f-b866-95557f28a760",
+    "name": "Smalltooth emperor",
+    "weight_rate": 73
+  },
+  {
+    "scene_path": "/area/IN/Lakshadweep",
+    "species_id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+    "name": "Giant trevally",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/IN/Lakshadweep",
+    "species_id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+    "name": "Bluefin trevally",
+    "weight_rate": 97
+  },
+  {
+    "scene_path": "/area/IN/Lakshadweep",
+    "species_id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+    "name": "Bigeye trevally",
+    "weight_rate": 94
+  },
+  {
+    "scene_path": "/area/IN/Lakshadweep",
+    "species_id": "ddac2177-76a0-4b8c-93ae-2a336e7c7856",
+    "name": "Golden trevally",
+    "weight_rate": 91
+  },
+  {
+    "scene_path": "/area/IN/Lakshadweep",
+    "species_id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+    "name": "Great barracuda",
+    "weight_rate": 35
+  },
+  {
+    "scene_path": "/area/IN/Lakshadweep",
+    "species_id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+    "name": "Common bluestripe snapper",
+    "weight_rate": 85
+  },
+  {
+    "scene_path": "/area/IN/Lakshadweep",
+    "species_id": "868999a3-9305-45f5-b036-c37b373f2b85",
+    "name": "Spangled emperor",
+    "weight_rate": 82
+  },
+  {
+    "scene_path": "/area/IN/Lakshadweep",
+    "species_id": "e35742f8-6c88-485f-b866-95557f28a760",
+    "name": "Smalltooth emperor",
+    "weight_rate": 79
+  },
+  {
+    "scene_path": "/area/IN/Lakshadweep",
+    "species_id": "88da2ed3-ac30-40a9-afc5-2d563e887b15",
+    "name": "Indian mackerel",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "ede0c28d-db94-4542-9aea-b59fe6542c0a",
+    "name": "Pearlspot",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "cd43716a-101b-4975-a3dc-cfd134380d0f",
+    "name": "Orange chromide",
+    "weight_rate": 97
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "2a4cf9d1-bd65-4e40-b504-51868f31f7b4",
+    "name": "Indian mottled eel",
+    "weight_rate": 94
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "30910c2a-afbf-4882-9389-dc42c75b400d",
+    "name": "Great snakehead",
+    "weight_rate": 91
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+    "name": "Striped snakehead",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+    "name": "Wallago",
+    "weight_rate": 85
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "a87a2f82-ac28-410f-859f-d846c1585ec7",
+    "name": "Roho labeo",
+    "weight_rate": 82
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "480a1d09-cef6-4944-a8f5-75d83fcc2fc3",
+    "name": "Catla",
+    "weight_rate": 79
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+    "name": "Indian glassy fish",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+    "name": "Mozambique tilapia",
+    "weight_rate": 73
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "d00cbd6f-d2d3-4a5c-8b2b-135f4014e803",
+    "name": "Barramundi",
+    "weight_rate": 70
+  },
+  {
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+    "name": "Flathead grey mullet",
+    "weight_rate": 67
+  },
+  {
+    "scene_path": "/area/IN/Mahanadi River",
+    "species_id": "a87a2f82-ac28-410f-859f-d846c1585ec7",
+    "name": "Roho labeo",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/IN/Mahanadi River",
+    "species_id": "480a1d09-cef6-4944-a8f5-75d83fcc2fc3",
+    "name": "Catla",
+    "weight_rate": 97
+  },
+  {
+    "scene_path": "/area/IN/Mahanadi River",
+    "species_id": "13437f9f-90a1-4f37-834d-35848c875175",
+    "name": "Mrigal carp",
+    "weight_rate": 94
+  },
+  {
+    "scene_path": "/area/IN/Mahanadi River",
+    "species_id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+    "name": "Tor barb",
+    "weight_rate": 91
+  },
+  {
+    "scene_path": "/area/IN/Mahanadi River",
+    "species_id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+    "name": "Wallago",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/IN/Mahanadi River",
+    "species_id": "ac9e1dc4-48a2-47df-b803-5090d6d6be26",
+    "name": "Clown knifefish",
+    "weight_rate": 85
+  },
+  {
+    "scene_path": "/area/IN/Mahanadi River",
+    "species_id": "30910c2a-afbf-4882-9389-dc42c75b400d",
+    "name": "Great snakehead",
+    "weight_rate": 82
+  },
+  {
+    "scene_path": "/area/IN/Mahanadi River",
+    "species_id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+    "name": "Indian glassy fish",
+    "weight_rate": 79
+  },
+  {
+    "scene_path": "/area/IN/Mahanadi River",
+    "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+    "name": "Common carp",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/IN/Mahanadi River",
+    "species_id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+    "name": "Striped snakehead",
+    "weight_rate": 73
+  }
+]

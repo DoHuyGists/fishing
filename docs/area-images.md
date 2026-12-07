@@ -1,5 +1,11 @@
 # Area scene images
 
+## India content (2026-12-07)
+
+See [India fishing content](in-content.md) for ten IN locations, four phase
+scenes, species allocation, portrait conventions, guarded seed and validation.
+This batch defines 20 promotions, 15 shared species and 83 area memberships.
+
 ## Korea content (2026-12-07)
 
 See [Korea fishing content](kr-kp-content.md) for the twenty KR/KP locations,

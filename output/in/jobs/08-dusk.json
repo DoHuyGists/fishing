@@ -1,0 +1,10 @@
+{
+  "i": "8",
+  "phase": "dusk",
+  "destination": "/area/IN/Backwaters of Kerala/dusk.webp",
+  "references": [
+    "C:/Users/lapto/.codex/generated_images/01a24e70-7785-7fa0-b55d-adb754a42d2c/exec-60ebbaf3-4c16-4750-a2dc-7db30d5d6df0.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit this exact Backwaters of Kerala, India shoreline landscape into 18:15 dusk: sunset orange and rose sky, warm copper reflections across water, dim shaded shoreline, distant landscape remains visible. Preserve the identical fixed camera, lens, framing, viewpoint, shoreline, rocks, trees, hills, buildings and water level. Change only illumination, sky colors, and corresponding reflections and faint natural atmospheric haze. Same photorealistic style and wide 16:9 landscape. Keep central casting area unobstructed water. No people, boats, fish, fishing equipment, text, logos, UI or collage.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-167501cb-5ddf-4b22-ab2c-9139b996bc4e.png"
+}

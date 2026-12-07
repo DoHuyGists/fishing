@@ -1,0 +1,10 @@
+{
+  "i": "4",
+  "phase": "night",
+  "destination": "/area/IN/Jia Bhoreli River/night.webp",
+  "references": [
+    "C:/Users/lapto/.codex/generated_images/01a24e70-7785-7fa0-b55d-adb754a42d2c/exec-97aa1341-aa68-4030-9cd0-2e3df35f258f.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit this exact Jia Bhoreli River, India shoreline landscape into 22:00 night: deep navy sky with sparse stars and natural moonlight, dark blue silhouettes, subtle silver moonlit water reflections, clearly nighttime exposure but water and shore readable. No daylight and no artificial lights. Preserve the identical fixed camera, lens, framing, viewpoint, shoreline, rocks, trees, hills, buildings and water level. Change only illumination, sky colors, and corresponding reflections and faint natural atmospheric haze. Same photorealistic style and wide 16:9 landscape. Keep central casting area unobstructed water. No people, boats, fish, fishing equipment, text, logos, UI or collage.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-6b1199c5-f391-4d0b-93e9-64d8b3ab248d.png"
+}

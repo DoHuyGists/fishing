@@ -1,0 +1,10 @@
+{
+  "i": 2,
+  "phase": "dusk",
+  "destination": "/area/IN/Kali River/dusk.webp",
+  "references": [
+    "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-87a785ac-5b0d-45b2-96c9-e78a12083755.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit this exact Kali River, India shoreline landscape into 18:15 dusk: sunset orange and rose sky, warm copper reflections across water, dim shaded shoreline, distant landscape remains visible. Preserve the identical fixed camera, lens, framing, viewpoint, shoreline, rocks, trees, hills, buildings and water level. Change only illumination, sky colors, and corresponding reflections and faint natural atmospheric haze. Same photorealistic style and wide 16:9 landscape. Keep central casting area unobstructed water. No people, boats, fish, fishing equipment, text, logos, UI or collage.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-a1dcfe73-d8e8-43fa-98bc-5d746ce5b0e6.png"
+}

@@ -1,0 +1,312 @@
+[
+  {
+    "country": "IN",
+    "title": "Cauvery River",
+    "location": {
+      "k": 25,
+      "lat": 12.3,
+      "lon": 77.3
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Broad emerald river pool, rounded granite boulders at lower corners, lush dry-deciduous tropical forest opposite, low rocky hills",
+    "timezone": "Asia/Kolkata",
+    "scene_path": "/area/IN/Cauvery River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "IN",
+    "title": "Ramganga River",
+    "location": {
+      "k": 25,
+      "lat": 29.55,
+      "lon": 78.91
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Clear green Himalayan foothill river, pale rounded cobbles at lower corners, sal forest opposite, layered blue Shivalik hills",
+    "timezone": "Asia/Kolkata",
+    "scene_path": "/area/IN/Ramganga River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "IN",
+    "title": "Kali River",
+    "location": {
+      "k": 25,
+      "lat": 29.59,
+      "lon": 80.41
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Kali/Sharda River Uttarakhand at India Nepal border, deep turquoise Himalayan river pool, gray slate rocks at lower corners, steep densely forested mountain slopes",
+    "timezone": "Asia/Kolkata",
+    "scene_path": "/area/IN/Kali River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "IN",
+    "title": "Brahmaputra River",
+    "location": {
+      "k": 25,
+      "lat": 26.71,
+      "lon": 93.18
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Vast sediment-tinted olive Brahmaputra River Assam, sandy bank at lower corners, distant low sandbar with tall riverine grasses and hazy flat horizon",
+    "timezone": "Asia/Kolkata",
+    "scene_path": "/area/IN/Brahmaputra River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "IN",
+    "title": "Jia Bhoreli River",
+    "location": {
+      "k": 25,
+      "lat": 26.94,
+      "lon": 92.83
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Clear blue-green Jia Bhoreli river pool near Nameri Assam, rounded pebbles at lower corners, dense subtropical forest opposite, distant Arunachal foothills",
+    "timezone": "Asia/Kolkata",
+    "scene_path": "/area/IN/Jia Bhoreli River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "IN",
+    "title": "Subansiri River",
+    "location": {
+      "k": 25,
+      "lat": 27.59,
+      "lon": 94.25
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Wide jade-green Subansiri river pool in Arunachal foothills, large pale boulders at lower corners, lush steep forested valley and layered mountain ridge",
+    "timezone": "Asia/Kolkata",
+    "scene_path": "/area/IN/Subansiri River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "IN",
+    "title": "Andaman Islands",
+    "location": {
+      "k": 25,
+      "lat": 11.99,
+      "lon": 92.96
+    },
+    "zone": "COASTAL",
+    "scene": "Sheltered Andaman island tidal bay, clear turquoise saltwater foreground, mangrove fringe at far left, tropical rainforest headland and distant island, pale sand at lower corners",
+    "timezone": "Asia/Kolkata",
+    "scene_path": "/area/IN/Andaman Islands",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "IN",
+    "title": "Lakshadweep",
+    "location": {
+      "k": 25,
+      "lat": 10.86,
+      "lon": 72.19
+    },
+    "zone": "COASTAL",
+    "scene": "Lakshadweep atoll lagoon, clear aquamarine Indian Ocean water, white coral sand at lower corners, low coconut-palm islet on distant left and reef line along horizon, no mountains",
+    "timezone": "Asia/Kolkata",
+    "scene_path": "/area/IN/Lakshadweep",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "IN",
+    "title": "Backwaters of Kerala",
+    "location": {
+      "k": 25,
+      "lat": 9.54,
+      "lon": 76.4
+    },
+    "zone": "SWAMPLANDS",
+    "scene": "Wide calm Vembanad backwater channel Kerala, dark green water with coconut palm reflections, palm-covered low banks, reeds at lower corners, distant small traditional tiled-roof house",
+    "timezone": "Asia/Kolkata",
+    "scene_path": "/area/IN/Backwaters of Kerala",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "IN",
+    "title": "Mahanadi River",
+    "location": {
+      "k": 25,
+      "lat": 20.48,
+      "lon": 85.76
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Broad slow Mahanadi river Odisha, olive water, warm sandy gravel shore at lower corners, distant low rocky hills and scattered deciduous trees on opposite bank",
+    "timezone": "Asia/Kolkata",
+    "scene_path": "/area/IN/Mahanadi River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  }
+]

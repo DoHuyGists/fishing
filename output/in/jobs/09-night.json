@@ -1,0 +1,10 @@
+{
+  "i": "9",
+  "phase": "night",
+  "destination": "/area/IN/Mahanadi River/night.webp",
+  "references": [
+    "C:/Users/lapto/.codex/generated_images/01a24e70-7785-7fa0-b55d-adb754a42d2c/exec-6d11ebf7-e259-450c-bbb6-4f032537e481.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit this exact Mahanadi River, India shoreline landscape into 22:00 night: deep navy sky with sparse stars and natural moonlight, dark blue silhouettes, subtle silver moonlit water reflections, clearly nighttime exposure but water and shore readable. No daylight and no artificial lights. Preserve the identical fixed camera, lens, framing, viewpoint, shoreline, rocks, trees, hills, buildings and water level. Change only illumination, sky colors, and corresponding reflections and faint natural atmospheric haze. Same photorealistic style and wide 16:9 landscape. Keep central casting area unobstructed water. No people, boats, fish, fishing equipment, text, logos, UI or collage.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-521bfb55-0f97-4b3b-abb5-74172d123878.png"
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "13437f9f-90a1-4f37-834d-35848c875175",
+    "name": "Mrigal carp",
+    "image": "/fish/IN/Mrigal-carp.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Cirrhinus cirrhosus"
+  },
+  {
+    "id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+    "name": "Wallago",
+    "image": "/fish/IN/Wallago.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Wallago attu"
+  },
+  {
+    "id": "27a84de3-4758-40ac-98bb-83f86adc7323",
+    "name": "Hump-backed mahseer",
+    "image": "/fish/IN/Hump-backed-mahseer.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Tor remadeviae"
+  },
+  {
+    "id": "2a4cf9d1-bd65-4e40-b504-51868f31f7b4",
+    "name": "Indian mottled eel",
+    "image": "/fish/IN/Indian-mottled-eel.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Anguilla bengalensis"
+  },
+  {
+    "id": "30910c2a-afbf-4882-9389-dc42c75b400d",
+    "name": "Great snakehead",
+    "image": "/fish/IN/Great-snakehead.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Channa marulius"
+  },
+  {
+    "id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+    "name": "Goonch",
+    "image": "/fish/IN/Goonch.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Bagarius bagarius"
+  },
+  {
+    "id": "480a1d09-cef6-4944-a8f5-75d83fcc2fc3",
+    "name": "Catla",
+    "image": "/fish/IN/Catla.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Labeo catla"
+  },
+  {
+    "id": "4f019e42-1ccb-401a-92fc-0be6344041c7",
+    "name": "Putitor mahseer",
+    "image": "/fish/IN/Putitor-mahseer.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Tor putitora"
+  },
+  {
+    "id": "6bcfb527-1eb8-45bd-8e9f-878af9de4b19",
+    "name": "Deccan mahseer",
+    "image": "/fish/IN/Deccan-mahseer.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Tor khudree"
+  },
+  {
+    "id": "81cf9d9f-fdb2-4f52-828c-17744ed18125",
+    "name": "Snowtrout",
+    "image": "/fish/IN/Snowtrout.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Schizothorax richardsonii"
+  },
+  {
+    "id": "88da2ed3-ac30-40a9-afc5-2d563e887b15",
+    "name": "Indian mackerel",
+    "image": "/fish/IN/Indian-mackerel.webp",
+    "location": "IN",
+    "fish_type": "salt_water",
+    "scientific": "Rastrelliger kanagurta"
+  },
+  {
+    "id": "8b75e928-d730-4864-8f87-ecb5fc5b656d",
+    "name": "Copper mahseer",
+    "image": "/fish/IN/Copper-mahseer.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Neolissochilus hexagonolepis"
+  },
+  {
+    "id": "a87a2f82-ac28-410f-859f-d846c1585ec7",
+    "name": "Roho labeo",
+    "image": "/fish/IN/Roho-labeo.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Labeo rohita"
+  },
+  {
+    "id": "ac9e1dc4-48a2-47df-b803-5090d6d6be26",
+    "name": "Clown knifefish",
+    "image": "/fish/IN/Clown-knifefish.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Chitala chitala"
+  },
+  {
+    "id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+    "name": "Indian glassy fish",
+    "image": "/fish/IN/Indian-glassy-fish.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Parambassis ranga"
+  },
+  {
+    "id": "cd43716a-101b-4975-a3dc-cfd134380d0f",
+    "name": "Orange chromide",
+    "image": "/fish/IN/Orange-chromide.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Pseudetroplus maculatus"
+  },
+  {
+    "id": "e224673e-73d4-412e-aba8-1b97d071d393",
+    "name": "Schizothorax plagiostomus",
+    "image": "/fish/IN/Schizothorax-plagiostomus.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Schizothorax plagiostomus"
+  },
+  {
+    "id": "e35742f8-6c88-485f-b866-95557f28a760",
+    "name": "Smalltooth emperor",
+    "image": "/fish/IN/Smalltooth-emperor.webp",
+    "location": "IN",
+    "fish_type": "salt_water",
+    "scientific": "Lethrinus microdon"
+  },
+  {
+    "id": "ede0c28d-db94-4542-9aea-b59fe6542c0a",
+    "name": "Pearlspot",
+    "image": "/fish/IN/Pearlspot.webp",
+    "location": "IN",
+    "fish_type": "salt_water",
+    "scientific": "Etroplus suratensis"
+  },
+  {
+    "id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+    "name": "Tor barb",
+    "image": "/fish/IN/Tor-barb.webp",
+    "location": "IN",
+    "fish_type": "fresh_water",
+    "scientific": "Tor tor"
+  }
+]

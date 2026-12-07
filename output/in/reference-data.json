@@ -1,0 +1,61 @@
+{
+  "countries": [
+    {
+      "id": "0489a157-d390-42e6-919d-187734945fae",
+      "code": "IN",
+      "name": "India",
+      "location": {
+        "k": 12,
+        "lat": 22.5,
+        "lon": 79
+      },
+      "created_at": "2026-10-19T16:27:17.977402+00:00",
+      "updated_at": "2026-11-11T08:30:06.615154+00:00",
+      "information": "\"Môi trường tự nhiên của India: Địa hình đa dạng từ dãy núi cao và sông băng đến đồng bằng phù sa, vùng đất ngập nước và bờ biển nhiệt đới; gió mùa tạo mùa lũ quan trọng cho sinh sản của cá. Các nhóm cá tiêu biểu gồm cá chép lớn châu Á, cá da trơn, cá lóc, cá rô phi ở nơi du nhập và nhiều loài cá nước lợ, cá biển ven bờ.\"",
+      "default_timezone": "Asia/Kolkata"
+    }
+  ],
+  "zones": [
+    {
+      "id": "a8c641b1-47b2-47d5-8f6a-66fb7d677c98",
+      "code": "VOLCANIC"
+    },
+    {
+      "id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "code": "LAKES"
+    },
+    {
+      "id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "code": "RIVERLANDS"
+    },
+    {
+      "id": "9f9d8ffb-7d20-442f-a691-7b0ce6b5685b",
+      "code": "JUNGLE"
+    },
+    {
+      "id": "6cb036b4-a191-4b2f-978d-2b91ec428cb6",
+      "code": "SWAMPLANDS"
+    },
+    {
+      "id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "code": "COASTAL"
+    },
+    {
+      "id": "1887d10c-fa6b-46c4-83a8-c971d0b57b41",
+      "code": "DEEP_SEA"
+    },
+    {
+      "id": "51dfd247-35b5-4051-affb-ee3156ec4de6",
+      "code": "MYSTIC"
+    },
+    {
+      "id": "3dec270c-c9d9-4d7e-8dda-59872bda857e",
+      "code": "MOUNTAINS"
+    },
+    {
+      "id": "75d3fd65-3255-40b3-9ba9-9de5486fbc35",
+      "code": "ICE"
+    }
+  ],
+  "areas": []
+}

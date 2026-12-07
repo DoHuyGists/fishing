@@ -1,0 +1,1602 @@
+{
+  "areas": [
+    {
+      "id": "a138d02e-d5cc-483a-ab39-38655183bc17",
+      "title": "Andaman Islands",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 11.99,
+        "lon": 92.96
+      },
+      "timezone": "Asia/Kolkata",
+      "max_depth": null,
+      "country_id": "0489a157-d390-42e6-919d-187734945fae",
+      "created_at": "2026-12-07T03:19:52.727094+00:00",
+      "scene_path": "/area/IN/Andaman Islands",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "93e9214d-6ba1-466e-8a8b-0498f032ae14",
+      "title": "Backwaters of Kerala",
+      "zone_id": "6cb036b4-a191-4b2f-978d-2b91ec428cb6",
+      "location": {
+        "k": 25,
+        "lat": 9.54,
+        "lon": 76.4
+      },
+      "timezone": "Asia/Kolkata",
+      "max_depth": null,
+      "country_id": "0489a157-d390-42e6-919d-187734945fae",
+      "created_at": "2026-12-07T03:19:52.727094+00:00",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "5a56139c-5c05-4467-a292-7b4fb1c60e09",
+      "title": "Brahmaputra River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 26.71,
+        "lon": 93.18
+      },
+      "timezone": "Asia/Kolkata",
+      "max_depth": null,
+      "country_id": "0489a157-d390-42e6-919d-187734945fae",
+      "created_at": "2026-12-07T03:19:52.727094+00:00",
+      "scene_path": "/area/IN/Brahmaputra River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "bf5e505e-db06-4401-9b3c-1ad59d10584b",
+      "title": "Cauvery River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 12.3,
+        "lon": 77.3
+      },
+      "timezone": "Asia/Kolkata",
+      "max_depth": null,
+      "country_id": "0489a157-d390-42e6-919d-187734945fae",
+      "created_at": "2026-12-07T03:19:52.727094+00:00",
+      "scene_path": "/area/IN/Cauvery River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "d317b69e-0b80-4ef8-8e08-66e227c4bce4",
+      "title": "Jia Bhoreli River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 26.94,
+        "lon": 92.83
+      },
+      "timezone": "Asia/Kolkata",
+      "max_depth": null,
+      "country_id": "0489a157-d390-42e6-919d-187734945fae",
+      "created_at": "2026-12-07T03:19:52.727094+00:00",
+      "scene_path": "/area/IN/Jia Bhoreli River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "651c6c49-fcc4-4eac-95e8-c266942729e3",
+      "title": "Kali River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 29.59,
+        "lon": 80.41
+      },
+      "timezone": "Asia/Kolkata",
+      "max_depth": null,
+      "country_id": "0489a157-d390-42e6-919d-187734945fae",
+      "created_at": "2026-12-07T03:19:52.727094+00:00",
+      "scene_path": "/area/IN/Kali River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "924ead42-7bdd-4875-b3f0-bc78e3450c9c",
+      "title": "Lakshadweep",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 10.86,
+        "lon": 72.19
+      },
+      "timezone": "Asia/Kolkata",
+      "max_depth": null,
+      "country_id": "0489a157-d390-42e6-919d-187734945fae",
+      "created_at": "2026-12-07T03:19:52.727094+00:00",
+      "scene_path": "/area/IN/Lakshadweep",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "5cd2806b-eba8-4865-94a9-f88309fe093b",
+      "title": "Mahanadi River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 20.48,
+        "lon": 85.76
+      },
+      "timezone": "Asia/Kolkata",
+      "max_depth": null,
+      "country_id": "0489a157-d390-42e6-919d-187734945fae",
+      "created_at": "2026-12-07T03:19:52.727094+00:00",
+      "scene_path": "/area/IN/Mahanadi River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "3ef46942-55cd-4ac2-9e83-4d6bef581939",
+      "title": "Ramganga River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 29.55,
+        "lon": 78.91
+      },
+      "timezone": "Asia/Kolkata",
+      "max_depth": null,
+      "country_id": "0489a157-d390-42e6-919d-187734945fae",
+      "created_at": "2026-12-07T03:19:52.727094+00:00",
+      "scene_path": "/area/IN/Ramganga River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "8fa9367b-2f25-4d8d-9af4-143753118d0b",
+      "title": "Subansiri River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 27.59,
+        "lon": 94.25
+      },
+      "timezone": "Asia/Kolkata",
+      "max_depth": null,
+      "country_id": "0489a157-d390-42e6-919d-187734945fae",
+      "created_at": "2026-12-07T03:19:52.727094+00:00",
+      "scene_path": "/area/IN/Subansiri River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    }
+  ],
+  "species": [
+    {
+      "id": "d00cbd6f-d2d3-4a5c-8b2b-135f4014e803",
+      "name": "Barramundi",
+      "image": "/fish/AU/Barramundi.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "AU,KH,IN",
+      "strength": 27.41,
+      "alertness": 2.9,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 6.66,
+      "weight_min": 0.33,
+      "active_time": "ALL",
+      "information": "Scientific name: Lates calcarifer\nNotes: Found in coastal waters, estuaries and lagoons, in clear to turbid water (Ref. 5259, 44894).  A diadromous fish, inhabiting rivers before returning to the estuaries to spawn.  A protandrous hermaphrodite (Ref. 32209).  Larvae and young juveniles live in brackish temporary swamps associated with estuaries, and older juveniles inhabit the upper reaches of rivers (Ref. 6390, 44894).  Have preference for cover on undercut banks, submerged logs and overhanging vegetation (Ref. 44894).  Feed on fishes and crustaceans.  They reach 1500-3000 g in one year in ponds under optimum conditions (Ref. 11046, 44894).  Juveniles also eat insects (Ref. 44894).  Sold fresh and frozen; consumed steamed, pan-fried, broiled and baked (Ref. 9987).  A very popular and sought-after fish of very considerable economic importance (Ref. 9799).  Presently used for aquaculture in Thailand, Indonesia and Australia (Ref. 9799).  Australia's most important commercial fish and one of the most popular angling species (Ref. 44894).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.32,
+      "experience_point": 1
+    },
+    {
+      "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+      "name": "Bigeye trevally",
+      "image": "/fish/ID/Bigeye-trevally.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "ID,KH,ZA,IN",
+      "strength": 17.07,
+      "alertness": 8.26,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 2.95,
+      "weight_min": 0.64,
+      "active_time": "ALL",
+      "information": "Scientific name: Caranx sexfasciatus\nNotes: Adults inhabit coastal and oceanic waters associated with reefs (Ref. 9283, 58302). Pelagic at 1-96 m (Ref. 58302). They are often seen in large daytime schools but solitary at night when feeding (Ref. 90102). During the day they are usually seen milling in stationary aggregations (Ref. 44894), forming slow-moving schools in the passes or outside the reef (Ref. 4795). Juveniles may be encountered in estuaries (Ref. 9283, 44894), occasionally entering rivers and penetrating well inland (Ref. 2847, 44894). Adults feed mainly on fishes, squids and crustaceans (Ref. 9283, Ref. 90102). They are caught mainly on hook-and-line; also with gill nets, purse seines, and other artisanal gear (Ref. 9894). Marketed fresh, dried or salted (Ref. 9283) and frozen (Ref. 9987). Consumed broiled and baked (Ref. 9987).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.29,
+      "experience_point": 1
+    },
+    {
+      "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+      "name": "Bluefin trevally",
+      "image": "/fish/AU/Bluefin-trevally.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "AU,ID,ZA,IN",
+      "strength": 6.4,
+      "alertness": 0.2,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 2.95,
+      "weight_min": 0.46,
+      "active_time": "DAY",
+      "information": "Scientific name: Caranx melampygus\nNotes: The most common trevally in coral reefs occurring singly or occasionally in schools (Ref. 90102). Adults are pelagic in coastal and oceanic waters, associated with reefs (Ref. 9283, 58302). Juveniles occur seasonally in shallow sandy inshore waters (Ref. 9710) and rivers (Ref. 12792). Adults feed mainly on other fishes (Ref. 9283) and crustaceans (Ref. 9710). They are often toxic when length reaches more than 50 cm (Ref. 4795). Mainly marketed fresh, but also dried or salted (Ref. 9283). They are caught primarily on hook-and-line and by spearing; also with traps and gill nets. An excellent sports fish (Ref. 9894).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.55,
+      "experience_point": 1
+    },
+    {
+      "id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+      "name": "Brown-marbled grouper",
+      "image": "/fish/ID/Brown-marbled-grouper.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "ID,IN",
+      "strength": 55.97,
+      "alertness": 8.62,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.35,
+      "weight_min": 0.78,
+      "active_time": "DAY",
+      "information": "Scientific name: Epinephelus fuscoguttatus\nNotes: Occurs in lagoon pinnacles, channels, and outer reef slopes, in coral-rich (Ref. 1937) areas and with clear waters.  Juveniles in seagrass beds (Ref. 30573, 41878).  Feeds on fishes, crabs, and cephalopods.  May be ciguatoxic in some areas (Ref. 1602).  Mainly active at dusk (Ref. 48635).  Palau fishers increase their drop-line and spear-gun catches through knowledge of reproductive cycle of remochel, one of most important species in the area (Ref. 2928).  Cultured under experimental conditions in the Philippines; a candidate for aquaculture in Singapore.  In Hong Kong live fish markets (Ref. 27253). Caught with hook-and-line, traps, and spear and occasionally seen in local markets (Ref. 39231).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.97,
+      "experience_point": 2
+    },
+    {
+      "id": "480a1d09-cef6-4944-a8f5-75d83fcc2fc3",
+      "name": "Catla",
+      "image": "/fish/IN/Catla.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 92.16,
+      "alertness": 2.27,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.32,
+      "weight_min": 0.87,
+      "active_time": "ALL",
+      "information": "Scientific name: Labeo catla\nNotes: Adults occur in rivers, lakes and culture ponds (Ref. 41236).  Mature individuals breed in rivers (Ref. 4832).  Surface and mid-water feeders, mainly omnivorous with juveniles feeding on aquatic and terrestrial insects, detritus and phytoplankton.",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.66,
+      "experience_point": 1
+    },
+    {
+      "id": "ac9e1dc4-48a2-47df-b803-5090d6d6be26",
+      "name": "Clown knifefish",
+      "image": "/fish/IN/Clown-knifefish.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 17.68,
+      "alertness": 1.39,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 9.18,
+      "weight_min": 0.7,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Chitala chitala\nNotes: Adults inhabit freshwater rivers, lakes, beels, nullahs in the plains (Ref. 41236), reservoirs, canals and ponds (Ref. 1479).  Feed on aquatic insects, mollusks, shrimps and small fishes (Ref. 1479).  Females lay eggs usually on stake or stump of wood, males fan them with tail, keep them aerated and silt-free, guard them against small catfish and other predators; complete give-away to fishermen; females not observed at egg posts; moderately important food fish (Ref. 2686).  Spawn once a year during May to August (Ref. 6459).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.56,
+      "experience_point": 4
+    },
+    {
+      "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+      "name": "Common bluestripe snapper",
+      "image": "/fish/ID/Common-bluestripe-snapper.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "ID,KH,IN",
+      "strength": 35.44,
+      "alertness": 9.53,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.39,
+      "weight_min": 0.15,
+      "active_time": "ALL",
+      "information": "Scientific name: Lutjanus kasmira\nNotes: Adults inhabit coral reefs, occurring in both shallow lagoons and on outer reef slopes.  Frequently found in large aggregations around coral formation, caves or wrecks during the day.  Juveniles inhabit seagrass beds around patch reefs (Ref. 9710).  Benthopelagic (Ref. 58302).  Feed on fishes, shrimps, crabs, stomatopods, cephalopods, and planktonic crustaceans.  Also take a variety of algae (Ref. 4821).  Minimum depth reported taken from Ref. 30874.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.23,
+      "experience_point": 1
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "US,CN,RU,CA,AU,ID,ZA,AR,KR,KP,IN",
+      "strength": 99.97,
+      "alertness": 0.93,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.96,
+      "weight_min": 0.3,
+      "active_time": "ALL",
+      "information": "Scientific name: Cyprinus carpio\nNotes: Inhabits warm, deep, slow-flowing and still waters such as lowland rivers and large, well vegetated lakes (Ref. 59043).  Hardy and tolerant of a wide variety of conditions but generally favor large water bodies with slow flowing or standing water and soft bottom sediments.  Thrive in large turbid rivers (Ref. 1998).   Most active at dusk and dawn.  Both adults and juveniles feed on a variety of benthic organisms and plant material.  Breeds along shores or in backwaters.  Adults often undertake considerable spawning migration to suitable backwaters and flooded meadows. Larvae survive only in very warm water among shallow submerged vegetation (Ref. 59043).  Occurs at depths of <30m (Ref. 120613) and found sucking in floating insects at the surface (Ref. 120823). River regulation and hybridization with domesticated stocks, East Asian congeners and their hybrids have caused continuous decline of wild populations (Ref. 59043).  Utilized fresh and frozen (Ref. 9987).  Aquarium keeping:  in groups of 5 or more individuals; minimum aquarium size >200 cm; not recommended for home aquariums (Ref. 51539).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.9,
+      "experience_point": 1
+    },
+    {
+      "id": "8b75e928-d730-4864-8f87-ecb5fc5b656d",
+      "name": "Copper mahseer",
+      "image": "/fish/IN/Copper-mahseer.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 72.04,
+      "alertness": 7.24,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.09,
+      "weight_min": 0.32,
+      "active_time": "ALL",
+      "information": "Scientific name: Neolissochilus hexagonolepis\nNotes: Adults occur in fast flowing streams and rivers with rocky bottom (Ref. 41236), mainly in the middle of streams.  Omnivorous.  Adults feed mainly on filamentous green algae, lesser on chironomid larvae, crustaceans and water beetles (Ref. 40961).  They migrate upstream during the breeding season where spawning takes place on stones and gravel (Ref. 41864).  Spawning occur  from April to October with a peak in August to September.  Males mature at 9 cm.  Flesh is considered delicious and market demand is great.",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.92,
+      "experience_point": 1
+    },
+    {
+      "id": "6bcfb527-1eb8-45bd-8e9f-878af9de4b19",
+      "name": "Deccan mahseer",
+      "image": "/fish/IN/Deccan-mahseer.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 90.78,
+      "alertness": 1.56,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.21,
+      "weight_min": 0.96,
+      "active_time": "ALL",
+      "information": "Scientific name: Tor khudree\nNotes: This species is mesopelagic, potadromous. Inhabits cool, fast flowing, rocky streams and rivers.  Occurs in mountain lakes (Ref. 41236).  Moves to upper reaches of small streams to spawn (Ref. 41236).  Feeds on plants, insects, shrimps and mollusks.  Can be cultured in ponds and lakes.  Regarded to be of medicinal value.  Known to grow over a meter and 45 kg in weight but have not been recorded in recent times (Ref. 41236).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.15,
+      "experience_point": 1
+    },
+    {
+      "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "name": "Flathead grey mullet",
+      "image": "/fish/US/Flathead-grey-mullet.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "US,CN,RU,AU,KH,ZA,KR,KP,IN",
+      "strength": 90.92,
+      "alertness": 5.58,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.17,
+      "weight_min": 0.15,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Mugil cephalus\nNotes: Adults are found in coastal waters (Ref. 2850, 44894, 57400), often entering estuaries and rivers (Ref. 2847, 3573, 11230, 44894, 57400), sometimes far-up-river, lagoons and hypersaline environments (Ref. 57400).  They are usually in schools over sand or mud bottom (Ref. 2850), between 0 and 10 m, occurring equally in tropical, subtropical and temperate waters (Project MUGIL).  They are mainly diurnal, feeding on detritus, micro-algae and benthic organisms (Ref. 56548, 74902, 74760).  Juveniles feed on zooplankton until about 3.0 cm SL (Ref. 59043).  Reproduction takes place at sea, at various times of the year depending on the location (Ref. 74907, Amour).  Adults form schools and migrate offshore to spawn and developing larvae migrate back inshore (Ref. 81659). There is absence of an obligatory freshwater phase in the life cycle (Ref. 74752).   Females spawn 0.8 to 2.6 million eggs which develop at sea (Ref. 74912, Chen & Su 1986).  Sexually mature at 3 to 4 years (Ref. 74902).  Maximum length reported as 120 cm SL (Ref. 7399, 57400, 81659) remains to be confirmed (Project MUGIL).  Maximum weight reported as 12 kg (Ref. 56527) seems too high for the area and remains to be confirmed (Project MUGIL).  Widely cultivated in freshwater and brackish ponds (Ref. 2847, Jackson 1984, Liao 1981).  Marketed fresh, dried, salted, and frozen; roe sold fresh or smoked (Ref. 9321); also used in Chinese medicine (Ref. 12166).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.53,
+      "experience_point": 1
+    },
+    {
+      "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+      "name": "Giant trevally",
+      "image": "/fish/AU/Giant-trevally.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "AU,ID,KH,ZA,IN",
+      "strength": 79.88,
+      "alertness": 6.54,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 2.21,
+      "weight_min": 0.14,
+      "active_time": "DAY",
+      "information": "Scientific name: Caranx ignobilis\nNotes: Adults are pelagic over sand and rock (Ref. 58302). They occur singly and inhabit clear lagoon and seaward reefs (Ref. 9710). They feed on crustaceans (like crabs and spiny lobsters) and fishes at night (Ref. 4887). Juveniles are found in estuaries. Large individuals may be ciguatoxic. The largest trevally reaches 1.7 m in length and a weight of over 60 kg (Ref. 48635). Spawning occurs on shallow seaward reefs and offshore banks (Ref. 37816). Sold mostly fresh and dried salted.",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.84,
+      "experience_point": 3
+    },
+    {
+      "id": "ddac2177-76a0-4b8c-93ae-2a336e7c7856",
+      "name": "Golden trevally",
+      "image": "/fish/AU/Golden-trevally.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "AU,ID,IN",
+      "strength": 13.12,
+      "alertness": 7.56,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.25,
+      "weight_min": 0.58,
+      "active_time": "DAY",
+      "information": "Scientific name: Gnathanodon speciosus\nNotes: Adults occur in deep lagoon and seaward reefs where they feed by rooting for crustaceans and fossorial invertebrates in the sand but they also feed on small fishes (Ref. 9710, 90102).  Small juveniles live among the tentacles of jellyfish (Ref. 9710).  Adults form schools and are also noted for their behavior to closely swim around sharks and other large fishes, and also follow divers (Ref. 10361). Juveniles particularly display this piloting behavior  to gain protection from likely predators (Ref. 9710, 90102).  Marketed fresh and salted or dried (Ref. 9283).  Juveniles are used in the aquarium trade.  Minimum depth reported taken from Ref. 128797.",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.97,
+      "experience_point": 4
+    },
+    {
+      "id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+      "name": "Goonch",
+      "image": "/fish/IN/Goonch.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 84.4,
+      "alertness": 7.03,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 4.94,
+      "weight_min": 0.36,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Bagarius bagarius",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.9,
+      "experience_point": 1
+    },
+    {
+      "id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+      "name": "Great barracuda",
+      "image": "/fish/BR/Sphyraena-barracuda.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "BR,AU,ID,IN",
+      "strength": 57.14,
+      "alertness": 6.64,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.53,
+      "weight_min": 0.55,
+      "active_time": "DAY",
+      "information": "Scientific name: Sphyraena barracuda\nNotes: Found predominantly at or near the surface (Ref. 6949, 48637). Juvenile occurs among mangroves, estuaries and shallow sheltered inner reef areas; adult occurs in a wide range of habitats from murky inner harbors to open seas.  Diurnal and solitary, but can also be found in small aggregations.  Feeds on fishes, cephalopods and sometimes on shrimps (Ref. 9626, 48637).  Sold fresh.  Utilized also dried or salted (Ref. 9987).  Although this species is ciguatoxic elsewhere throughout its range, it has not been reported to be poisonous in the eastern Atlantic (Ref. 6949, 48637).  Rarely attacks humans, usually with one quick, fierce strike, which, although serious, is rarely fatal.  The world's record on hook and line is a 5.5-ft.  fish taken in the Bahamas that weighed 103 lbs. (Ref. 13442).  Caught by handline, set nets, and other fishing gear (Ref. 9768).  Minimum depth reported taken from Ref. 128797.",
+      "rare_weight": 5,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.15,
+      "experience_point": 3
+    },
+    {
+      "id": "30910c2a-afbf-4882-9389-dc42c75b400d",
+      "name": "Great snakehead",
+      "image": "/fish/IN/Great-snakehead.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 35.42,
+      "alertness": 6.78,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 5.83,
+      "weight_min": 0.56,
+      "active_time": "DAY",
+      "information": "Scientific name: Channa marulius\nNotes: Adults occur in sluggish or standing water in canals, lakes, and swamps (Ref.  12693).  Inhabit waters with submerged aquatic vegetation (Ref. 12693).  Usually found only in deep pools in rivers and occasionally in lakes.  They enter flooded forest (Ref. 9497).  Carnivorous and subsist on fish, frogs, snakes, insects, earthworms and tadpoles (Ref. 1479).  There are reports of this species taking water birds, snakes, and rodents.  Males are territorial.  May bite when caught (Elliot Bligh, pers. comm., 2001).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.73,
+      "experience_point": 1
+    },
+    {
+      "id": "27a84de3-4758-40ac-98bb-83f86adc7323",
+      "name": "Hump-backed mahseer",
+      "image": "/fish/IN/Hump-backed-mahseer.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 19.73,
+      "alertness": 9.11,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 12.33,
+      "weight_min": 0.72,
+      "active_time": "DAY",
+      "information": "Scientific name: Tor remadeviae\nNotes: While functional habitats are yet to be elucidated, <i>T. remadevii</i> inhabits the middle to upper reaches of the River Cauvery and some of its tributaries. Mesohabitat utilization is known to incorporate shallow high velocity rapids to deep, slow flowing pools, with substrates typically composed of bedrock and boulders (Ref. 123478).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.02,
+      "experience_point": 4
+    },
+    {
+      "id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+      "name": "Indian glassy fish",
+      "image": "/fish/IN/Indian-glassy-fish.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 30.14,
+      "alertness": 9.86,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 2.56,
+      "weight_min": 0.54,
+      "active_time": "DAY",
+      "information": "Scientific name: Parambassis ranga\nNotes: Found in sluggish and standing water.  A common species proliferating in impoundments.  Most abundant during the rainy season.  Feeds on invertebrates (Ref. 12693), worms and crustaceans (Ref. 7020).  Breeds everywhere during the rains.  Builds a nest and guards its young.  Rare in markets and often found in the aquarium trade (Ref. 12693).  Aquarium keeping:  in groups of 5 or more individuals; minimum aquarium size 60 cm (Ref. 51539).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.76,
+      "experience_point": 1
+    },
+    {
+      "id": "88da2ed3-ac30-40a9-afc5-2d563e887b15",
+      "name": "Indian mackerel",
+      "image": "/fish/IN/Indian-mackerel.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 15.94,
+      "alertness": 3.63,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.53,
+      "weight_min": 0.39,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Rastrelliger kanagurta\nNotes: Adults occur in coastal bays, harbors and deep lagoons, usually in some turbid plankton-rich waters.  Form schools.  Feed on phytoplankton (diatoms) and small zooplankton (cladocerans, ostracods, larval polychaetes, etc.) (Ref. 9684).  Small groups were seen eating eggs of <i>Cheilio inermis</i> straight after spawning (Ref. 48637).  Adult individuals feed on macroplankton such as larval shrimps and fish.  Eggs and larvae are pelagic (Ref. 6769).  Generally marketed fresh, frozen, canned, dried-salted, and smoked; also made into fish sauce (Ref. 9684).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.89,
+      "experience_point": 5
+    },
+    {
+      "id": "2a4cf9d1-bd65-4e40-b504-51868f31f7b4",
+      "name": "Indian mottled eel",
+      "image": "/fish/IN/Indian-mottled-eel.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 65.58,
+      "alertness": 5.14,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 19.17,
+      "weight_min": 0.13,
+      "active_time": "ALL",
+      "information": "Scientific name: Anguilla bengalensis\nNotes: Lives in freshwaters, but also occurs in estuaries and in the sea during early life and near maturity (Ref. 4832).  Occurs in freshwater streams, pools and reservoirs and commonly found in mud substrates of tanks and in deep rock pools of rivers (Ref. 41236).  Most common eel in Indian inland waters.  There exists a good export market for both live elvers and eels.  Highly prized as food fish because of its nutritional value.  Fish mucous from live fish mixed with rice or wheat flour is used as medicine for arthritis (Ref. 44150).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.82,
+      "experience_point": 1
+    },
+    {
+      "id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+      "name": "Mangrove red snapper",
+      "image": "/fish/AU/Mangrove-red-snapper.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "AU,ID,KH,IN",
+      "strength": 62.87,
+      "alertness": 3.97,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.45,
+      "weight_min": 0.52,
+      "active_time": "DAY",
+      "information": "Scientific name: Lutjanus argentimaculatus\nNotes: A euryhaline species (Ref. 12743).  Juveniles and young adults occur in mangrove estuaries, the lower reaches of freshwater streams (Ref. 30573, 48635, 44894) and tidal creeks (Ref. 44894).  Adults are often found in groups around coral reefs (Ref. 9710).  Eventually migrate offshore to deeper reef areas, sometimes penetrating to depths in excess of 100 m.  Mainly nocturnal, this species feeds mostly on fishes and crustaceans.  Excellent food fish (Ref. 5484, 44894).  An important market species throughout the Indo-Pacific region, but never found in large quantities.  A good aquaculture species because it doesn’t get rancid easily when frozen (Ref. 47992).  It commands a good export market price with no limit on body size (Ref. 47992).  No reported damaging diseases (Ref. 47992).  Found in Hong Kong live fish markets (Ref. 27253).  Caught mainly with handlines, bottom longlines, and trawls; marketed mostly fresh and dried-salted (Ref. 9821).  Maximum length is 104 cm, max weight 14.5 kg and max age 39 years for specimens from the east coast of Australia  (pers.  comm., Andrew McDougall, 2007).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.2,
+      "experience_point": 1
+    },
+    {
+      "id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+      "name": "Mozambique tilapia",
+      "image": "/fish/ZA/Mozambique-tilapia.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "ZA,IN",
+      "strength": 30.15,
+      "alertness": 1.71,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.95,
+      "weight_min": 0.58,
+      "active_time": "ALL",
+      "information": "Scientific name: Oreochromis mossambicus\nNotes: Adults thrive in standing waters (Ref. 7248, 12501). Inhabits reservoirs, rivers, creeks, drains, swamps and tidal creeks; commonly over mud bottoms, often in well-vegetated areas (Ref. 44894). Also found in warm weedy pools of sluggish streams, canals, and ponds (Ref. 5723). Most common in blind estuaries and coastal lakes (Ref. 32693), but usually absent from permanently open estuaries and open sea (Ref. 6465) and from fast-flowing waters (Ref. 7248, 12501). Normally not found at high altitudes (Ref. 6465). Able to survive extreme reduction of temporary water bodies (Ref. 2, 27445). Highly euryhaline (Ref. 2, 3, 23, 58, 61, 6465, 12501, 12522, 12524, 13337, 27445, 55352). Grows and reproduces in fresh-, brackish and seawater (Ref. 2, 21, 23, 61, 5214, 27445, 36683, 54362). Can be reared under hyper-saline conditions (Ref. 4537, 44894, 52307). Tolerates low dissolved oxygen levels (Ref. 3, 23, 6465) and can utilise atmospheric oxygen when water oxygen levels drop (Ref. 61, 6465). Mainly diurnal. May form schools (Ref. 3, 4537, 44894). Omnivorous (Ref. 21, 12524), feeds mainly on algae and phytoplankton (Ref. 4537, 7248, 12501, 12522, 12524, 13337, 36683, 44894, 52307) but also takes some zooplankton, small insects and their larvae (Ref. 4537, 7248, 12524, 13337, 44894, 52307), shrimps (Ref. 12524, 13337), earthworms (Ref. 12501) and aquatic macrophytes (Ref. 6465). Juveniles carnivorous/omnivorous, adults tend to be herbivorous or detritus feeders (Ref. 2, 6465, 13517). Large individuals have been reported to prey on small fishes (Ref. 2, 6465, 12501, 12522), and occasionally cannibalise their own young (Ref. 2, 6465). Exhibits considerable plasticity in feeding habits (Ref. 6465, 13544) as well as in reproductive biology (Ref. 13544). Polygamous (Ref. 12524, 13337), maternal mouthbrooder (Ref. 1, 5214, 12524, 13337). Reaches sexual maturity at 15 centimeter length (Ref. 44894), but stunted fish may breed at 6-7 centimeters and at an age of just over 2 months (Ref. 52307). Fecundity high (Ref. 55352). Extended temperature range 8-42 °C, natural temperature range 17-35°C (Ref. 3), with salinity-dependent difference in temperature tolerance (Ref. 2, 23). Somewhat aggressive toward other species (Ref. 36683). Marketed fresh and frozen (Ref. 9987). Excellent palatability (Ref. 6465), with small head and large dress-out weight (Ref. 61), and filets without small bones (Ref. 57960). Used extensively in biological, physiological and behavioural research (Ref. 7248). Translocated and introduced for aquaculture, sport fishing, stocking man-made lakes and biological control of nuisance plants and animals (Ref. 6465). Eurytopic; a most successful and vagile invader (Ref. 6465).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.85,
+      "experience_point": 1
+    },
+    {
+      "id": "13437f9f-90a1-4f37-834d-35848c875175",
+      "name": "Mrigal carp",
+      "image": "/fish/IN/Mrigal-carp.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 56.46,
+      "alertness": 3.58,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.07,
+      "weight_min": 0.19,
+      "active_time": "DAY",
+      "information": "Scientific name: Cirrhinus cirrhosus\nNotes: Adults inhabit fast flowing streams and rivers (Ref. 41236).  Can tolerate high levels of salinity.  Juveniles are omnivorous to about 5 cm TL, adults are almost entirely herbivorous.  Feed on plankton, but also grazes on algae.  Spawning occurs in marginal areas of the water body with a depth of 50-100 cm over a sand or clay substrate.  A 6 kg female can lay a million eggs (of 1 mm diameter) (Ref. 6028).  Widely cultured in India but fails to breed naturally in ponds, thus induced breeding is done.  Fishery harvests 40 cm fish weighing 1000 g and of about 3 years.  A very active fish that thrives in ponds but spawns in swift rivers.  Fingerlings are in great demand for stocking ponds between July and November (Ref. 4832).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.41,
+      "experience_point": 1
+    },
+    {
+      "id": "cd43716a-101b-4975-a3dc-cfd134380d0f",
+      "name": "Orange chromide",
+      "image": "/fish/IN/Orange-chromide.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 47.81,
+      "alertness": 9.09,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.32,
+      "weight_min": 0.71,
+      "active_time": "DAY",
+      "information": "Scientific name: Pseudetroplus maculatus\nNotes: Occurs in lagoons and small streams.  Enters estuaries (Ref. 4833).  Often found among marginal roots and weeds in lagoons and some dry zone tanks (now relatively rare in the latter habitat).  Feeds on fish fry, zooplankton and algae.",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.07,
+      "experience_point": 4
+    },
+    {
+      "id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+      "name": "Orange-spotted grouper",
+      "image": "/fish/KH/Orange-spotted-grouper.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "KH,IN",
+      "strength": 46.86,
+      "alertness": 8.7,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 18.21,
+      "weight_min": 0.45,
+      "active_time": "DAY",
+      "information": "Scientific name: Epinephelus coioides\nNotes: Inhabit turbid coastal reefs (Ref. 9710) and are often found in brackish water (Ref. 27362) over mud and rubble (Ref. 6390).  Solitary (Ref 90102).  Juveniles are common in shallow waters of estuaries over sand, mud and gravel and among mangroves (Ref. 6390).  Feed on small fishes, shrimps, and crabs.  Probably spawn during restricted periods and form aggregations when doing so (Ref. 27352).  Females mature at 25 to 30 cm (2 to 3 years old), and sexual transition occurs at 55 to 75 cm (Ref. 39231). Eggs and early larvae are probably pelagic (Ref. 6390).  Has been tested in several countries as a potential species for mariculture (Ref. 43448). Caught with hook-and-line, traps, trawls, and lift nets. Common and expensive in markets of the region; sold fresh and kept alive at restaurants in Asian countries (e.g. Hong Kong and Taiwan Province of China) (Ref. 39231).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.12,
+      "experience_point": 4
+    },
+    {
+      "id": "ede0c28d-db94-4542-9aea-b59fe6542c0a",
+      "name": "Pearlspot",
+      "image": "/fish/IN/Pearlspot.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 58.22,
+      "alertness": 7.1,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10.93,
+      "weight_min": 0.12,
+      "active_time": "DAY",
+      "information": "Scientific name: Etroplus suratensis\nNotes: Primarily found in brackish water but known to tolerate fresh or marine waters for short periods (Ref. 48490).  Found in large rivers, reservoirs, lagoons and estuaries.  Feed on filamentous algae, plant material and insects.",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.58,
+      "experience_point": 2
+    },
+    {
+      "id": "4f019e42-1ccb-401a-92fc-0be6344041c7",
+      "name": "Putitor mahseer",
+      "image": "/fish/IN/Putitor-mahseer.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 64.37,
+      "alertness": 8.45,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 14.47,
+      "weight_min": 0.37,
+      "active_time": "DAY",
+      "information": "Scientific name: Tor putitora\nNotes: Inhabit streams, riverine pools and lakes.  Found in rapid streams with rocky bottom (Ref. 41236).  Omnivorous, feeding on fish, zooplankton, dipteran larvae and plant matter (Ref. 40948).  Juveniles subsist on plankton while fingerlings feed mainly on algae (Ref. 40948).  Ascend streams to breed over gravel and stones and returns to perennial ponds after breeding.  The most common Himalayan mahseer and a very attractive sport fish, with excellent food value.  Specimens over 30 cm and 5 kg in weight are rarely caught in recent times (Ref. 41236).  Threatened due to over harvesting and habitat loss (Ref. 58490).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.16,
+      "experience_point": 3
+    },
+    {
+      "id": "a87a2f82-ac28-410f-859f-d846c1585ec7",
+      "name": "Roho labeo",
+      "image": "/fish/IN/Roho-labeo.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 44.44,
+      "alertness": 5.83,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10.98,
+      "weight_min": 0.15,
+      "active_time": "ALL",
+      "information": "Scientific name: Labeo rohita\nNotes: Adults inhabit rivers (Ref. 4832).  A diurnal species and usually solitary.  They burrow occasionally.  Feed on plants.  Spawning season generally coincides with the southwest monsoon.  Spawning occurs in flooded rivers.  Fecundity varies from 226,000 to 2,794,000 depending upon the length and weight of the fish and weight of the ovary.  Widely introduced outside its native range for stocking reservoirs and aquaculture.  Utilized fresh (Ref. 9987).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.83,
+      "experience_point": 1
+    },
+    {
+      "id": "e224673e-73d4-412e-aba8-1b97d071d393",
+      "name": "Schizothorax plagiostomus",
+      "image": "/fish/IN/Schizothorax-plagiostomus.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 23.22,
+      "alertness": 6.87,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.27,
+      "weight_min": 0.41,
+      "active_time": "DAY",
+      "information": "Scientific name: Schizothorax plagiostomus\nNotes: Feed on detritus material (Ref. 40974).  Breed in streams (Ref. 40974).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.41,
+      "experience_point": 1
+    },
+    {
+      "id": "e35742f8-6c88-485f-b866-95557f28a760",
+      "name": "Smalltooth emperor",
+      "image": "/fish/IN/Smalltooth-emperor.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 19.04,
+      "alertness": 3.75,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 17.02,
+      "weight_min": 0.63,
+      "active_time": "DAY",
+      "information": "Scientific name: Lethrinus microdon\nNotes: Found over sandy areas near coral reefs (Ref. 30573).  Feeds on fish, crustaceans, cephalopods, and polychaetes.  Swims in small schools sometimes together with <i>L. olivaceous</i>.  Utilized as a food fish.  Maximum depth reported taken from Ref. 9773.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.17,
+      "experience_point": 1
+    },
+    {
+      "id": "81cf9d9f-fdb2-4f52-828c-17744ed18125",
+      "name": "Snowtrout",
+      "image": "/fish/IN/Snowtrout.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 17.32,
+      "alertness": 3.86,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.36,
+      "weight_min": 0.17,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Schizothorax richardsonii\nNotes: Adults inhabit mountain streams and rivers (Ref. 41236), preferring to live among rocks (Ref. 4832).  Are herbivores feeding mainly on algae, aquatic plants and detritus (Ref. 6351).  Mature individuals breed during April and May (Ref. 4832).  The flesh of this species is much relished (Ref. 4832).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.69,
+      "experience_point": 1
+    },
+    {
+      "id": "868999a3-9305-45f5-b036-c37b373f2b85",
+      "name": "Spangled emperor",
+      "image": "/fish/AU/Spangled-emperor.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "AU,ID,IN",
+      "strength": 81.36,
+      "alertness": 8.74,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.29,
+      "weight_min": 0.28,
+      "active_time": "DAY",
+      "information": "Scientific name: Lethrinus nebulosus\nNotes: Inhabit coral reefs, coralline lagoons, seagrass beds, mangrove swamps, flat sand bottoms, and coastal rock areas.  Adults solitary or in small schools; juveniles form large schools in shallow, sheltered sandy areas, also harbors where seagrasses, algae or sponge habitats are found at various depths.  Feed on echinoderms, mollusks and crustaceans, and to some extent on polychaetes and fish.  The reproductive nature of spangled emperors is uncertain, although they also may be protogynous hermaphrodites (Ref. 27260, 55367).  However, recent study classified juvenile hermaphroditism for this species wherein transition from ovary to testis occurs before ovarian maturation, hence, no true sex-reversal in the sense of protogynous hermaphroditism is observed (Ref. 107020).  May have a coppery or iodine taste or smell in the Indian Ocean (Ref. 2295, 11888).  It has been shown that this species can survive for long periods in salinities as low as 10 parts per thousand and therefore it is a potential estuarine aquaculture species (Ref. 2295).  Taken by handline, traps, trawls, seines, and gill nets. Marketed mostly fresh. Very important commercial and sport fish in some countries (Ref. 68703).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.08,
+      "experience_point": 4
+    },
+    {
+      "id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+      "name": "Striped snakehead",
+      "image": "/fish/KH/Striped-snakehead.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "KH,IN",
+      "strength": 10.3,
+      "alertness": 8.3,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 9.15,
+      "weight_min": 0.72,
+      "active_time": "DAY",
+      "information": "Scientific name: Channa striata\nNotes: Adults inhabit ponds, streams and rivers, preferring stagnant and muddy water of plains (Ref. 41236).  Found mainly in swamps, but also occurs in the lowland rivers.  More common in relatively deep (1-2 m), still water.  Very common in freshwater plains (Ref. 4515, 57235).  Occur in medium to large rivers, brooks, flooded fields and stagnant waters including sluggish flowing canals (Ref. 12975). Recorded as having been or being farmed in rice fields (Ref. 119549).  Survive dry season by burrowing in bottom mud of lakes, canals and swamps as long as skin and air-breathing apparatus remain moist (Ref. 2686) and subsists on the stored fat (Ref. 1479).  Feed on fish,  frogs, snakes, insects, earthworms, tadpoles (Ref. 1479) and crustaceans (Ref. 2847).  Undertake lateral migration from the Mekong mainstream, or other permanent water bodies, to flooded areas during the flood season and return to the permanent water bodies at the onset of the dry season (Ref. 37770).  During winter and dry season, its flesh around coelomic cavity is heavily infested by a larval trematode <i>Isoparorchis hypselobargi</i>.  Other parasites infecting this fish include <i>Pallisentis ophicephali</i> in the intestine and <i>Neocamallanus ophicepahli</i> in the pyloric caecae (Ref. 1479).  Processed into pra-hoc, mam-ruot, and mam-ca-loc (varieties of fish paste) in Kampuchea (Ref.4929).  Perhaps the main food fish in Thailand, Indochina and Malaysia (Ref. 2686).  Firm white flesh almost bone-free, heavy dark skin good for soup and usually sold separately (Ref. 2686).  In Hawaiian waters the largest specimen taken reportedly exceeded 150 cm (Ref. 44091).  Very economic important on both cultures and captures throughout southern and southeastern Asia (Ref. 57235).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.25,
+      "experience_point": 1
+    },
+    {
+      "id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+      "name": "Tor barb",
+      "image": "/fish/IN/Tor-barb.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 13.04,
+      "alertness": 9.87,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.35,
+      "weight_min": 0.6,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Tor tor\nNotes: Inhabit rivers and lakes, also in rapid streams with rocky bottom (Ref. 41236).  Grow better in a river with a rocky bottom.  Travel toward headwaters at the start of the rainy season and downstream at the end of the rainy season.  Omnivorous, feed on filamentous algae, chironomid larvae, water beetles and crustaceans.  Spawn from March to September, over stones and gravel (Ref. 40948).  Reported to reach 150 cm TL (Ref. 12192), and gain a maximum weight of 68 kg by Thomas, 1897 (Ref. 4832).  Considered a long-living species (Ref. 58486).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.16,
+      "experience_point": 1
+    },
+    {
+      "id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+      "name": "Wallago",
+      "image": "/fish/IN/Wallago.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "IN",
+      "strength": 37.23,
+      "alertness": 5.01,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 1.99,
+      "weight_min": 0.7,
+      "active_time": "ALL",
+      "information": "Scientific name: Wallago attu\nNotes: Found in large rivers, lakes and tanks.  A large, voracious and predatory catfish which thrives in heels with grassy margin (Ref. 6028); mostly hides under holes in river banks and canals (Ref. 44149).  Associated with deep, still or slow-flowing water with a mud or silt substrate (Ref. 6028).  Sluggish and stays on muddy or silty bottom in search of food.  Juveniles feed mainly on insects; adults feed on smaller fish, crustaceans, and mollusks.  Oviparous, distinct pairing possibly like other members of the same family (Ref. 205).  Abundant during the warm season; a pre-monsoon summer breeder.  In the Mekong, it is reported to migrate to smaller streams, canals and to the floodplain during the flood season (Ref. 37770).  When the water level in the Mekong drops and the flood recedes, it moves to the Mekong or larger tributaries, where it stays in deep pools until the next inundation period (Ref. 37770).  Destructive to other more valuable food-fishes.  Bites strongly if handled, with its huge mouth, formidable jaws, and band of conical teeth.  Threatened due to over harvesting (Ref. 58490).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.44,
+      "experience_point": 4
+    }
+  ],
+  "memberships": [
+    {
+      "name": "Bigeye trevally",
+      "scene_path": "/area/IN/Andaman Islands",
+      "species_id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+      "weight_rate": 94
+    },
+    {
+      "name": "Bluefin trevally",
+      "scene_path": "/area/IN/Andaman Islands",
+      "species_id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+      "weight_rate": 97
+    },
+    {
+      "name": "Brown-marbled grouper",
+      "scene_path": "/area/IN/Andaman Islands",
+      "species_id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+      "weight_rate": 35
+    },
+    {
+      "name": "Common bluestripe snapper",
+      "scene_path": "/area/IN/Andaman Islands",
+      "species_id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+      "weight_rate": 85
+    },
+    {
+      "name": "Giant trevally",
+      "scene_path": "/area/IN/Andaman Islands",
+      "species_id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+      "weight_rate": 100
+    },
+    {
+      "name": "Great barracuda",
+      "scene_path": "/area/IN/Andaman Islands",
+      "species_id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+      "weight_rate": 35
+    },
+    {
+      "name": "Indian mackerel",
+      "scene_path": "/area/IN/Andaman Islands",
+      "species_id": "88da2ed3-ac30-40a9-afc5-2d563e887b15",
+      "weight_rate": 76
+    },
+    {
+      "name": "Mangrove red snapper",
+      "scene_path": "/area/IN/Andaman Islands",
+      "species_id": "1cd53516-d3be-4bf6-a91f-4deaec04d217",
+      "weight_rate": 82
+    },
+    {
+      "name": "Orange-spotted grouper",
+      "scene_path": "/area/IN/Andaman Islands",
+      "species_id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+      "weight_rate": 79
+    },
+    {
+      "name": "Smalltooth emperor",
+      "scene_path": "/area/IN/Andaman Islands",
+      "species_id": "e35742f8-6c88-485f-b866-95557f28a760",
+      "weight_rate": 73
+    },
+    {
+      "name": "Barramundi",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "d00cbd6f-d2d3-4a5c-8b2b-135f4014e803",
+      "weight_rate": 70
+    },
+    {
+      "name": "Catla",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "480a1d09-cef6-4944-a8f5-75d83fcc2fc3",
+      "weight_rate": 79
+    },
+    {
+      "name": "Flathead grey mullet",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "weight_rate": 67
+    },
+    {
+      "name": "Great snakehead",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "30910c2a-afbf-4882-9389-dc42c75b400d",
+      "weight_rate": 91
+    },
+    {
+      "name": "Indian glassy fish",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+      "weight_rate": 76
+    },
+    {
+      "name": "Indian mottled eel",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "2a4cf9d1-bd65-4e40-b504-51868f31f7b4",
+      "weight_rate": 94
+    },
+    {
+      "name": "Mozambique tilapia",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+      "weight_rate": 73
+    },
+    {
+      "name": "Orange chromide",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "cd43716a-101b-4975-a3dc-cfd134380d0f",
+      "weight_rate": 97
+    },
+    {
+      "name": "Pearlspot",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "ede0c28d-db94-4542-9aea-b59fe6542c0a",
+      "weight_rate": 100
+    },
+    {
+      "name": "Roho labeo",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "a87a2f82-ac28-410f-859f-d846c1585ec7",
+      "weight_rate": 82
+    },
+    {
+      "name": "Striped snakehead",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+      "weight_rate": 88
+    },
+    {
+      "name": "Wallago",
+      "scene_path": "/area/IN/Backwaters of Kerala",
+      "species_id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+      "weight_rate": 85
+    },
+    {
+      "name": "Catla",
+      "scene_path": "/area/IN/Brahmaputra River",
+      "species_id": "480a1d09-cef6-4944-a8f5-75d83fcc2fc3",
+      "weight_rate": 97
+    },
+    {
+      "name": "Clown knifefish",
+      "scene_path": "/area/IN/Brahmaputra River",
+      "species_id": "ac9e1dc4-48a2-47df-b803-5090d6d6be26",
+      "weight_rate": 85
+    },
+    {
+      "name": "Goonch",
+      "scene_path": "/area/IN/Brahmaputra River",
+      "species_id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+      "weight_rate": 35
+    },
+    {
+      "name": "Great snakehead",
+      "scene_path": "/area/IN/Brahmaputra River",
+      "species_id": "30910c2a-afbf-4882-9389-dc42c75b400d",
+      "weight_rate": 82
+    },
+    {
+      "name": "Indian glassy fish",
+      "scene_path": "/area/IN/Brahmaputra River",
+      "species_id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+      "weight_rate": 79
+    },
+    {
+      "name": "Mrigal carp",
+      "scene_path": "/area/IN/Brahmaputra River",
+      "species_id": "13437f9f-90a1-4f37-834d-35848c875175",
+      "weight_rate": 94
+    },
+    {
+      "name": "Roho labeo",
+      "scene_path": "/area/IN/Brahmaputra River",
+      "species_id": "a87a2f82-ac28-410f-859f-d846c1585ec7",
+      "weight_rate": 100
+    },
+    {
+      "name": "Striped snakehead",
+      "scene_path": "/area/IN/Brahmaputra River",
+      "species_id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+      "weight_rate": 76
+    },
+    {
+      "name": "Wallago",
+      "scene_path": "/area/IN/Brahmaputra River",
+      "species_id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+      "weight_rate": 88
+    },
+    {
+      "name": "Catla",
+      "scene_path": "/area/IN/Cauvery River",
+      "species_id": "480a1d09-cef6-4944-a8f5-75d83fcc2fc3",
+      "weight_rate": 91
+    },
+    {
+      "name": "Deccan mahseer",
+      "scene_path": "/area/IN/Cauvery River",
+      "species_id": "6bcfb527-1eb8-45bd-8e9f-878af9de4b19",
+      "weight_rate": 97
+    },
+    {
+      "name": "Great snakehead",
+      "scene_path": "/area/IN/Cauvery River",
+      "species_id": "30910c2a-afbf-4882-9389-dc42c75b400d",
+      "weight_rate": 85
+    },
+    {
+      "name": "Hump-backed mahseer",
+      "scene_path": "/area/IN/Cauvery River",
+      "species_id": "27a84de3-4758-40ac-98bb-83f86adc7323",
+      "weight_rate": 35
+    },
+    {
+      "name": "Indian mottled eel",
+      "scene_path": "/area/IN/Cauvery River",
+      "species_id": "2a4cf9d1-bd65-4e40-b504-51868f31f7b4",
+      "weight_rate": 79
+    },
+    {
+      "name": "Mozambique tilapia",
+      "scene_path": "/area/IN/Cauvery River",
+      "species_id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+      "weight_rate": 73
+    },
+    {
+      "name": "Mrigal carp",
+      "scene_path": "/area/IN/Cauvery River",
+      "species_id": "13437f9f-90a1-4f37-834d-35848c875175",
+      "weight_rate": 88
+    },
+    {
+      "name": "Roho labeo",
+      "scene_path": "/area/IN/Cauvery River",
+      "species_id": "a87a2f82-ac28-410f-859f-d846c1585ec7",
+      "weight_rate": 94
+    },
+    {
+      "name": "Striped snakehead",
+      "scene_path": "/area/IN/Cauvery River",
+      "species_id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+      "weight_rate": 76
+    },
+    {
+      "name": "Wallago",
+      "scene_path": "/area/IN/Cauvery River",
+      "species_id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+      "weight_rate": 82
+    },
+    {
+      "name": "Copper mahseer",
+      "scene_path": "/area/IN/Jia Bhoreli River",
+      "species_id": "8b75e928-d730-4864-8f87-ecb5fc5b656d",
+      "weight_rate": 97
+    },
+    {
+      "name": "Goonch",
+      "scene_path": "/area/IN/Jia Bhoreli River",
+      "species_id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+      "weight_rate": 35
+    },
+    {
+      "name": "Indian glassy fish",
+      "scene_path": "/area/IN/Jia Bhoreli River",
+      "species_id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+      "weight_rate": 85
+    },
+    {
+      "name": "Putitor mahseer",
+      "scene_path": "/area/IN/Jia Bhoreli River",
+      "species_id": "4f019e42-1ccb-401a-92fc-0be6344041c7",
+      "weight_rate": 35
+    },
+    {
+      "name": "Snowtrout",
+      "scene_path": "/area/IN/Jia Bhoreli River",
+      "species_id": "81cf9d9f-fdb2-4f52-828c-17744ed18125",
+      "weight_rate": 88
+    },
+    {
+      "name": "Tor barb",
+      "scene_path": "/area/IN/Jia Bhoreli River",
+      "species_id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+      "weight_rate": 94
+    },
+    {
+      "name": "Goonch",
+      "scene_path": "/area/IN/Kali River",
+      "species_id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+      "weight_rate": 35
+    },
+    {
+      "name": "Putitor mahseer",
+      "scene_path": "/area/IN/Kali River",
+      "species_id": "4f019e42-1ccb-401a-92fc-0be6344041c7",
+      "weight_rate": 35
+    },
+    {
+      "name": "Schizothorax plagiostomus",
+      "scene_path": "/area/IN/Kali River",
+      "species_id": "e224673e-73d4-412e-aba8-1b97d071d393",
+      "weight_rate": 91
+    },
+    {
+      "name": "Snowtrout",
+      "scene_path": "/area/IN/Kali River",
+      "species_id": "81cf9d9f-fdb2-4f52-828c-17744ed18125",
+      "weight_rate": 94
+    },
+    {
+      "name": "Tor barb",
+      "scene_path": "/area/IN/Kali River",
+      "species_id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+      "weight_rate": 97
+    },
+    {
+      "name": "Bigeye trevally",
+      "scene_path": "/area/IN/Lakshadweep",
+      "species_id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+      "weight_rate": 94
+    },
+    {
+      "name": "Bluefin trevally",
+      "scene_path": "/area/IN/Lakshadweep",
+      "species_id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+      "weight_rate": 97
+    },
+    {
+      "name": "Common bluestripe snapper",
+      "scene_path": "/area/IN/Lakshadweep",
+      "species_id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+      "weight_rate": 85
+    },
+    {
+      "name": "Giant trevally",
+      "scene_path": "/area/IN/Lakshadweep",
+      "species_id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+      "weight_rate": 100
+    },
+    {
+      "name": "Golden trevally",
+      "scene_path": "/area/IN/Lakshadweep",
+      "species_id": "ddac2177-76a0-4b8c-93ae-2a336e7c7856",
+      "weight_rate": 91
+    },
+    {
+      "name": "Great barracuda",
+      "scene_path": "/area/IN/Lakshadweep",
+      "species_id": "fa94e14d-7716-4521-bf4a-28ebae4c949b",
+      "weight_rate": 35
+    },
+    {
+      "name": "Indian mackerel",
+      "scene_path": "/area/IN/Lakshadweep",
+      "species_id": "88da2ed3-ac30-40a9-afc5-2d563e887b15",
+      "weight_rate": 76
+    },
+    {
+      "name": "Smalltooth emperor",
+      "scene_path": "/area/IN/Lakshadweep",
+      "species_id": "e35742f8-6c88-485f-b866-95557f28a760",
+      "weight_rate": 79
+    },
+    {
+      "name": "Spangled emperor",
+      "scene_path": "/area/IN/Lakshadweep",
+      "species_id": "868999a3-9305-45f5-b036-c37b373f2b85",
+      "weight_rate": 82
+    },
+    {
+      "name": "Catla",
+      "scene_path": "/area/IN/Mahanadi River",
+      "species_id": "480a1d09-cef6-4944-a8f5-75d83fcc2fc3",
+      "weight_rate": 97
+    },
+    {
+      "name": "Clown knifefish",
+      "scene_path": "/area/IN/Mahanadi River",
+      "species_id": "ac9e1dc4-48a2-47df-b803-5090d6d6be26",
+      "weight_rate": 85
+    },
+    {
+      "name": "Common carp",
+      "scene_path": "/area/IN/Mahanadi River",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 76
+    },
+    {
+      "name": "Great snakehead",
+      "scene_path": "/area/IN/Mahanadi River",
+      "species_id": "30910c2a-afbf-4882-9389-dc42c75b400d",
+      "weight_rate": 82
+    },
+    {
+      "name": "Indian glassy fish",
+      "scene_path": "/area/IN/Mahanadi River",
+      "species_id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+      "weight_rate": 79
+    },
+    {
+      "name": "Mrigal carp",
+      "scene_path": "/area/IN/Mahanadi River",
+      "species_id": "13437f9f-90a1-4f37-834d-35848c875175",
+      "weight_rate": 94
+    },
+    {
+      "name": "Roho labeo",
+      "scene_path": "/area/IN/Mahanadi River",
+      "species_id": "a87a2f82-ac28-410f-859f-d846c1585ec7",
+      "weight_rate": 100
+    },
+    {
+      "name": "Striped snakehead",
+      "scene_path": "/area/IN/Mahanadi River",
+      "species_id": "9e8b6e99-ca5e-49c8-8286-ff5573298f4e",
+      "weight_rate": 73
+    },
+    {
+      "name": "Tor barb",
+      "scene_path": "/area/IN/Mahanadi River",
+      "species_id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+      "weight_rate": 91
+    },
+    {
+      "name": "Wallago",
+      "scene_path": "/area/IN/Mahanadi River",
+      "species_id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+      "weight_rate": 88
+    },
+    {
+      "name": "Goonch",
+      "scene_path": "/area/IN/Ramganga River",
+      "species_id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+      "weight_rate": 35
+    },
+    {
+      "name": "Indian glassy fish",
+      "scene_path": "/area/IN/Ramganga River",
+      "species_id": "b3a55807-e9d5-4a11-87f9-cf11f5a7009f",
+      "weight_rate": 82
+    },
+    {
+      "name": "Putitor mahseer",
+      "scene_path": "/area/IN/Ramganga River",
+      "species_id": "4f019e42-1ccb-401a-92fc-0be6344041c7",
+      "weight_rate": 35
+    },
+    {
+      "name": "Schizothorax plagiostomus",
+      "scene_path": "/area/IN/Ramganga River",
+      "species_id": "e224673e-73d4-412e-aba8-1b97d071d393",
+      "weight_rate": 91
+    },
+    {
+      "name": "Snowtrout",
+      "scene_path": "/area/IN/Ramganga River",
+      "species_id": "81cf9d9f-fdb2-4f52-828c-17744ed18125",
+      "weight_rate": 94
+    },
+    {
+      "name": "Tor barb",
+      "scene_path": "/area/IN/Ramganga River",
+      "species_id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+      "weight_rate": 97
+    },
+    {
+      "name": "Wallago",
+      "scene_path": "/area/IN/Ramganga River",
+      "species_id": "18c04fdd-7e64-4046-9fe3-9e66f0d216f2",
+      "weight_rate": 85
+    },
+    {
+      "name": "Copper mahseer",
+      "scene_path": "/area/IN/Subansiri River",
+      "species_id": "8b75e928-d730-4864-8f87-ecb5fc5b656d",
+      "weight_rate": 100
+    },
+    {
+      "name": "Goonch",
+      "scene_path": "/area/IN/Subansiri River",
+      "species_id": "332a83f1-a4ed-432d-868a-1e14e181eca3",
+      "weight_rate": 35
+    },
+    {
+      "name": "Putitor mahseer",
+      "scene_path": "/area/IN/Subansiri River",
+      "species_id": "4f019e42-1ccb-401a-92fc-0be6344041c7",
+      "weight_rate": 35
+    },
+    {
+      "name": "Snowtrout",
+      "scene_path": "/area/IN/Subansiri River",
+      "species_id": "81cf9d9f-fdb2-4f52-828c-17744ed18125",
+      "weight_rate": 91
+    },
+    {
+      "name": "Tor barb",
+      "scene_path": "/area/IN/Subansiri River",
+      "species_id": "fad36b79-3caf-4880-b950-7bfd2eaa584d",
+      "weight_rate": 94
+    }
+  ],
+  "vault_remaining": 0
+}

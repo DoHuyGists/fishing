@@ -1,0 +1,9 @@
+{
+  "phase": "dawn",
+  "destination": "/area/IN/Lakshadweep/dawn.webp",
+  "references": [
+    "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-c5dd5da7-8d1e-401c-9f5c-b3e65dccdf82.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit this exact Lakshadweep India shoreline landscape into 05:45 dawn: cool blue ambient light, pale pink and soft peach near horizon, faint mist just above water, low warm first light. Preserve identical camera, lens, framing, viewpoint, shore, sand, coral stones, palms, distant islet, reef and water level. Change only illumination, sky colors and corresponding water reflections. Same photorealistic style and wide 16:9 landscape. Keep central casting area unobstructed water. No people, boats, fish, fishing equipment, text, logos, UI or collage.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-952ed25f-a7c1-41a5-ad55-d097673a8a8a.png"
+}

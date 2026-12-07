@@ -1,0 +1,706 @@
+{
+  "columns": [
+    {
+      "name": "id",
+      "type": "uuid",
+      "table": "countries",
+      "default": "gen_random_uuid()",
+      "nullable": "NO"
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "table": "countries",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "name": "code",
+      "type": "varchar",
+      "table": "countries",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "name": "information",
+      "type": "text",
+      "table": "countries",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamptz",
+      "table": "countries",
+      "default": "now()",
+      "nullable": "NO"
+    },
+    {
+      "name": "updated_at",
+      "type": "timestamptz",
+      "table": "countries",
+      "default": "now()",
+      "nullable": "NO"
+    },
+    {
+      "name": "default_timezone",
+      "type": "text",
+      "table": "countries",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "location",
+      "type": "jsonb",
+      "table": "countries",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "id",
+      "type": "uuid",
+      "table": "fishing_areas",
+      "default": "gen_random_uuid()",
+      "nullable": "NO"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamptz",
+      "table": "fishing_areas",
+      "default": "now()",
+      "nullable": "NO"
+    },
+    {
+      "name": "country_id",
+      "type": "uuid",
+      "table": "fishing_areas",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "is_available",
+      "type": "bool",
+      "table": "fishing_areas",
+      "default": "false",
+      "nullable": "NO"
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "table": "fishing_areas",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "location",
+      "type": "jsonb",
+      "table": "fishing_areas",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "scene_path",
+      "type": "text",
+      "table": "fishing_areas",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "fishing_boundary",
+      "type": "jsonb",
+      "table": "fishing_areas",
+      "default": "'[]'::jsonb",
+      "nullable": "NO"
+    },
+    {
+      "name": "zone_id",
+      "type": "uuid",
+      "table": "fishing_areas",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "max_depth",
+      "type": "int8",
+      "table": "fishing_areas",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "timezone",
+      "type": "text",
+      "table": "fishing_areas",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "allow_depth_tool",
+      "type": "bool",
+      "table": "fishing_areas",
+      "default": "false",
+      "nullable": "YES"
+    },
+    {
+      "name": "survival_mode",
+      "type": "bool",
+      "table": "fishing_areas",
+      "default": "false",
+      "nullable": "YES"
+    },
+    {
+      "name": "id",
+      "type": "uuid",
+      "table": "species",
+      "default": "gen_random_uuid()",
+      "nullable": "NO"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamptz",
+      "table": "species",
+      "default": "now()",
+      "nullable": "NO"
+    },
+    {
+      "name": "information",
+      "type": "text",
+      "table": "species",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "location",
+      "type": "text",
+      "table": "species",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "table": "species",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "name": "image",
+      "type": "text",
+      "table": "species",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "rarity",
+      "type": "text",
+      "table": "species",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "weight_min",
+      "type": "numeric",
+      "table": "species",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "weight_max",
+      "type": "numeric",
+      "table": "species",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "base_catch_rate",
+      "type": "numeric",
+      "table": "species",
+      "default": "0.50",
+      "nullable": "YES"
+    },
+    {
+      "name": "active_time",
+      "type": "text",
+      "table": "species",
+      "default": "'ALL'::text",
+      "nullable": "YES"
+    },
+    {
+      "name": "rare_weight",
+      "type": "numeric",
+      "table": "species",
+      "default": "1",
+      "nullable": "NO"
+    },
+    {
+      "name": "experience_point",
+      "type": "int8",
+      "table": "species",
+      "default": "'1'::bigint",
+      "nullable": "NO"
+    },
+    {
+      "name": "fish_type",
+      "type": "text",
+      "table": "species",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "strength",
+      "type": "numeric",
+      "table": "species",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "alertness",
+      "type": "numeric",
+      "table": "species",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "burst_multiplier",
+      "type": "numeric",
+      "table": "species",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "season_weight",
+      "type": "numeric",
+      "table": "species",
+      "default": "1",
+      "nullable": "NO"
+    },
+    {
+      "name": "classify",
+      "type": "text",
+      "table": "species",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "id",
+      "type": "uuid",
+      "table": "species_in_area",
+      "default": "gen_random_uuid()",
+      "nullable": "NO"
+    },
+    {
+      "name": "area_id",
+      "type": "uuid",
+      "table": "species_in_area",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "name": "species_id",
+      "type": "uuid",
+      "table": "species_in_area",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "name": "weight_rate",
+      "type": "int4",
+      "table": "species_in_area",
+      "default": "100",
+      "nullable": "NO"
+    },
+    {
+      "name": "depth_scope_id",
+      "type": "uuid",
+      "table": "species_in_area",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "boundary",
+      "type": "jsonb",
+      "table": "species_in_area",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "id",
+      "type": "uuid",
+      "table": "species_in_vault",
+      "default": "gen_random_uuid()",
+      "nullable": "NO"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamptz",
+      "table": "species_in_vault",
+      "default": "now()",
+      "nullable": "NO"
+    },
+    {
+      "name": "information",
+      "type": "text",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "location",
+      "type": "text",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "name": "image",
+      "type": "text",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "rarity",
+      "type": "text",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "weight_min",
+      "type": "numeric",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "weight_max",
+      "type": "numeric",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "base_catch_rate",
+      "type": "numeric",
+      "table": "species_in_vault",
+      "default": "0.50",
+      "nullable": "YES"
+    },
+    {
+      "name": "active_time",
+      "type": "text",
+      "table": "species_in_vault",
+      "default": "'ALL'::text",
+      "nullable": "YES"
+    },
+    {
+      "name": "rare_weight",
+      "type": "numeric",
+      "table": "species_in_vault",
+      "default": "1",
+      "nullable": "NO"
+    },
+    {
+      "name": "experience_point",
+      "type": "int8",
+      "table": "species_in_vault",
+      "default": "'1'::bigint",
+      "nullable": "NO"
+    },
+    {
+      "name": "fish_type",
+      "type": "text",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "strength",
+      "type": "numeric",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "alertness",
+      "type": "numeric",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "burst_multiplier",
+      "type": "numeric",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "season_weight",
+      "type": "numeric",
+      "table": "species_in_vault",
+      "default": "1",
+      "nullable": "NO"
+    },
+    {
+      "name": "classify",
+      "type": "text",
+      "table": "species_in_vault",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "id",
+      "type": "uuid",
+      "table": "zones",
+      "default": "gen_random_uuid()",
+      "nullable": "NO"
+    },
+    {
+      "name": "code",
+      "type": "text",
+      "table": "zones",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "name": "name",
+      "type": "text",
+      "table": "zones",
+      "default": null,
+      "nullable": "NO"
+    },
+    {
+      "name": "created_at",
+      "type": "timestamptz",
+      "table": "zones",
+      "default": "now()",
+      "nullable": "YES"
+    },
+    {
+      "name": "weather_id",
+      "type": "uuid",
+      "table": "zones",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "weather_expires_at",
+      "type": "timestamptz",
+      "table": "zones",
+      "default": null,
+      "nullable": "YES"
+    },
+    {
+      "name": "weather_active_modifiers",
+      "type": "jsonb",
+      "table": "zones",
+      "default": "'{}'::jsonb",
+      "nullable": "NO"
+    },
+    {
+      "name": "weather_seed",
+      "type": "int8",
+      "table": "zones",
+      "default": "0",
+      "nullable": "NO"
+    },
+    {
+      "name": "weather_updated_at",
+      "type": "timestamptz",
+      "table": "zones",
+      "default": "now()",
+      "nullable": "YES"
+    }
+  ],
+  "policies": [
+    {
+      "cmd": "INSERT",
+      "qual": null,
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "fishing_areas",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable insert for authenticated users only",
+      "schemaname": "public",
+      "with_check": "true"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "fishing_areas",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable read access for all users",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "fishing_areas",
+      "permissive": "PERMISSIVE",
+      "policyname": "Policy with table joins",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "qual": null,
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable insert for authenticated users only",
+      "schemaname": "public",
+      "with_check": "true"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable read access for all users",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species",
+      "permissive": "PERMISSIVE",
+      "policyname": "Policy with table joins",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "DELETE",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species_in_area",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable delete for users based on user_id",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "qual": null,
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species_in_area",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable insert for authenticated users only",
+      "schemaname": "public",
+      "with_check": "true"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species_in_area",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable read access for all users",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "qual": "true",
+      "roles": [
+        "public"
+      ],
+      "tablename": "species_in_area",
+      "permissive": "PERMISSIVE",
+      "policyname": "Policy with table joins",
+      "schemaname": "public",
+      "with_check": null
+    }
+  ],
+  "constraints": [
+    {
+      "def": "FOREIGN KEY (country_id) REFERENCES countries(id) ON DELETE CASCADE",
+      "table": "fishing_areas"
+    },
+    {
+      "def": "PRIMARY KEY (id)",
+      "table": "fishing_areas"
+    },
+    {
+      "def": "FOREIGN KEY (zone_id) REFERENCES zones(id)",
+      "table": "fishing_areas"
+    },
+    {
+      "def": "CHECK (((burst_multiplier >= (1)::numeric) AND (burst_multiplier <= (10)::numeric)))",
+      "table": "species"
+    },
+    {
+      "def": "PRIMARY KEY (id)",
+      "table": "species"
+    },
+    {
+      "def": "CHECK (((rare_weight > (0)::numeric) AND (rare_weight <= (1000000)::numeric)))",
+      "table": "species"
+    },
+    {
+      "def": "CHECK (((season_weight > (0)::numeric) AND (season_weight <= (1000000)::numeric)))",
+      "table": "species"
+    },
+    {
+      "def": "FOREIGN KEY (area_id) REFERENCES fishing_areas(id) ON DELETE CASCADE",
+      "table": "species_in_area"
+    },
+    {
+      "def": "FOREIGN KEY (depth_scope_id) REFERENCES depth_scope(id)",
+      "table": "species_in_area"
+    },
+    {
+      "def": "PRIMARY KEY (area_id, species_id)",
+      "table": "species_in_area"
+    },
+    {
+      "def": "FOREIGN KEY (species_id) REFERENCES species(id) ON DELETE CASCADE",
+      "table": "species_in_area"
+    },
+    {
+      "def": "CHECK (((burst_multiplier >= (1)::numeric) AND (burst_multiplier <= (10)::numeric)))",
+      "table": "species_in_vault"
+    },
+    {
+      "def": "PRIMARY KEY (id)",
+      "table": "species_in_vault"
+    },
+    {
+      "def": "CHECK (((rare_weight > (0)::numeric) AND (rare_weight <= (1000000)::numeric)))",
+      "table": "species_in_vault"
+    },
+    {
+      "def": "CHECK (((season_weight > (0)::numeric) AND (season_weight <= (1000000)::numeric)))",
+      "table": "species_in_vault"
+    }
+  ]
+}

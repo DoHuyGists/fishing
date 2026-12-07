@@ -1,0 +1,9 @@
+{
+  "phase": "night",
+  "destination": "/area/IN/Lakshadweep/night.webp",
+  "references": [
+    "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-c5dd5da7-8d1e-401c-9f5c-b3e65dccdf82.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit this exact Lakshadweep India shoreline landscape into 22:00 night: deep navy sky with sparse stars and natural moonlight, dark blue silhouettes, subtle silver moonlit water reflections, clearly nighttime exposure but water and shore readable. No daylight and no artificial lights. Preserve identical camera, lens, framing, viewpoint, shore, sand, coral stones, palms, distant islet, reef and water level. Change only illumination, sky colors and corresponding water reflections. Same photorealistic style and wide 16:9 landscape. Keep central casting area unobstructed water. No people, boats, fish, fishing equipment, text, logos, UI or collage.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-8bee09ea-fa9e-4b74-9ba5-15487012719d.png"
+}

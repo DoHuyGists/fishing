@@ -1,0 +1,10 @@
+{
+  "i": "6",
+  "phase": "dusk",
+  "destination": "/area/IN/Andaman Islands/dusk.webp",
+  "references": [
+    "C:/Users/lapto/.codex/generated_images/01a24e70-7785-7fa0-b55d-adb754a42d2c/exec-f14e34ff-4be2-40ca-9e27-919961132e7c.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit this exact Andaman Islands, India shoreline landscape into 18:15 dusk: sunset orange and rose sky, warm copper reflections across water, dim shaded shoreline, distant landscape remains visible. Preserve the identical fixed camera, lens, framing, viewpoint, shoreline, rocks, trees, hills, buildings and water level. Change only illumination, sky colors, and corresponding reflections and faint natural atmospheric haze. Same photorealistic style and wide 16:9 landscape. Keep central casting area unobstructed water. No people, boats, fish, fishing equipment, text, logos, UI or collage.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-ea207982-9a28-4d11-9dd7-365fd22bb043.png"
+}

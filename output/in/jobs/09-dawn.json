@@ -1,0 +1,10 @@
+{
+  "i": "9",
+  "phase": "dawn",
+  "destination": "/area/IN/Mahanadi River/dawn.webp",
+  "references": [
+    "C:/Users/lapto/.codex/generated_images/01a24e70-7785-7fa0-b55d-adb754a42d2c/exec-6d11ebf7-e259-450c-bbb6-4f032537e481.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit this exact Mahanadi River, India shoreline landscape into 05:45 dawn: cool blue ambient light, pale pink and soft peach near horizon, faint mist just above water, low warm first light. Preserve the identical fixed camera, lens, framing, viewpoint, shoreline, rocks, trees, hills, buildings and water level. Change only illumination, sky colors, and corresponding reflections and faint natural atmospheric haze. Same photorealistic style and wide 16:9 landscape. Keep central casting area unobstructed water. No people, boats, fish, fishing equipment, text, logos, UI or collage.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-4c597e1c-2601-499d-b4b1-99f956bc3641.png"
+}

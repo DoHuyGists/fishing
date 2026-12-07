@@ -1,0 +1,10 @@
+{
+  "i": "5",
+  "phase": "dusk",
+  "destination": "/area/IN/Subansiri River/dusk.webp",
+  "references": [
+    "C:/Users/lapto/.codex/generated_images/01a24e70-7785-7fa0-b55d-adb754a42d2c/exec-531bd4b9-7298-4eb8-b3ff-ef21f71ab2eb.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit this exact Subansiri River, India shoreline landscape into 18:15 dusk: sunset orange and rose sky, warm copper reflections across water, dim shaded shoreline, distant landscape remains visible. Preserve the identical fixed camera, lens, framing, viewpoint, shoreline, rocks, trees, hills, buildings and water level. Change only illumination, sky colors, and corresponding reflections and faint natural atmospheric haze. Same photorealistic style and wide 16:9 landscape. Keep central casting area unobstructed water. No people, boats, fish, fishing equipment, text, logos, UI or collage.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-e8dc6923-66d1-4c3d-8ed0-fa1494b178be.png"
+}

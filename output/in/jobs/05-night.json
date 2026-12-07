@@ -1,0 +1,10 @@
+{
+  "i": "5",
+  "phase": "night",
+  "destination": "/area/IN/Subansiri River/night.webp",
+  "references": [
+    "C:/Users/lapto/.codex/generated_images/01a24e70-7785-7fa0-b55d-adb754a42d2c/exec-531bd4b9-7298-4eb8-b3ff-ef21f71ab2eb.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit this exact Subansiri River, India shoreline landscape into 22:00 night: deep navy sky with sparse stars and natural moonlight, dark blue silhouettes, subtle silver moonlit water reflections, clearly nighttime exposure but water and shore readable. No daylight and no artificial lights. Preserve the identical fixed camera, lens, framing, viewpoint, shoreline, rocks, trees, hills, buildings and water level. Change only illumination, sky colors, and corresponding reflections and faint natural atmospheric haze. Same photorealistic style and wide 16:9 landscape. Keep central casting area unobstructed water. No people, boats, fish, fishing equipment, text, logos, UI or collage.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-34b68b59-0108-4276-9015-1ed60c6cd120.png"
+}

@@ -1,0 +1,10 @@
+{
+  "i": 0,
+  "phase": "dawn",
+  "destination": "/area/IN/Cauvery River/dawn.webp",
+  "references": [
+    "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-85c96fbd-1c94-4a5e-a5b3-73f34d9bc432.png"
+  ],
+  "prompt": "Use case: lighting-weather. Edit this exact Cauvery River, India shoreline landscape into 05:45 dawn: cool blue ambient light, pale pink and soft peach near horizon, faint mist just above water, low warm first light. Preserve the identical fixed camera, lens, framing, viewpoint, shoreline, rocks, trees, hills, buildings and water level. Change only illumination, sky colors, and corresponding reflections and faint natural atmospheric haze. Same photorealistic style and wide 16:9 landscape. Keep central casting area unobstructed water. No people, boats, fish, fishing equipment, text, logos, UI or collage.",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e70-7785-7fa0-b55d-adb754a42d2c\\exec-f5362c67-3c5f-465c-a5b6-20fe95e12066.png"
+}
