@@ -1,0 +1,622 @@
+[
+  {
+    "country": "KR",
+    "title": "Hangang River",
+    "location": {
+      "k": 25,
+      "lat": 37.52,
+      "lon": 126.94
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Broad calm Han River with distant Seoul skyline, distant bridge at far left, low forested hills, pebbly bank and grasses at bottom corners",
+    "timezone": "Asia/Seoul",
+    "scene_path": "/area/KR/Hangang River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Nakdonggang River",
+    "location": {
+      "k": 25,
+      "lat": 35.44,
+      "lon": 128.54
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Wide slow Nakdong River winding through green low hills, distant agricultural floodplain, reed fringe at left edge, sand and smooth cobbles bottom corners",
+    "timezone": "Asia/Seoul",
+    "scene_path": "/area/KR/Nakdonggang River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Soyangho Lake",
+    "location": {
+      "k": 25,
+      "lat": 37.98,
+      "lon": 127.89
+    },
+    "zone": "LAKES",
+    "scene": "Deep blue Soyang reservoir surrounded by steep densely forested Korean mountains, layered wooded headlands, coarse granite gravel shoreline",
+    "timezone": "Asia/Seoul",
+    "scene_path": "/area/KR/Soyangho Lake",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Chungjuho Lake",
+    "location": {
+      "k": 25,
+      "lat": 36.96,
+      "lon": 128.16
+    },
+    "zone": "LAKES",
+    "scene": "Clear Chungju reservoir with dramatic green ridges and pale limestone cliffs in distant Danyang landscape, small rocky cove, pine branch at far left",
+    "timezone": "Asia/Seoul",
+    "scene_path": "/area/KR/Chungjuho Lake",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Andongho Lake",
+    "location": {
+      "k": 25,
+      "lat": 36.62,
+      "lon": 128.84
+    },
+    "zone": "LAKES",
+    "scene": "Quiet green Andong reservoir with rounded pine-covered hills and small wooded peninsula in distance, reddish clay and scattered stones bottom corners",
+    "timezone": "Asia/Seoul",
+    "scene_path": "/area/KR/Andongho Lake",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Geumgang River",
+    "location": {
+      "k": 25,
+      "lat": 36.46,
+      "lon": 127.14
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Broad middle Geum River, sandy banks and willow trees, layered gentle hills and faraway rural floodplain, calm water foreground",
+    "timezone": "Asia/Seoul",
+    "scene_path": "/area/KR/Geumgang River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Seomjingang River",
+    "location": {
+      "k": 25,
+      "lat": 35.16,
+      "lon": 127.59
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Clean Seomjin River middle reach with gravel bar confined to far right and forested Jirisan foothills, small willows and smooth pale stones at bottom corners",
+    "timezone": "Asia/Seoul",
+    "scene_path": "/area/KR/Seomjingang River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Jeju Island Coast",
+    "location": {
+      "k": 25,
+      "lat": 33.24,
+      "lon": 126.57
+    },
+    "zone": "COASTAL",
+    "scene": "Jeju coastline seen from low black volcanic basalt shore, open turquoise sea and distant low volcanic headland, small surf at outer bottom corners",
+    "timezone": "Asia/Seoul",
+    "scene_path": "/area/KR/Jeju Island Coast",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Wando Archipelago",
+    "location": {
+      "k": 25,
+      "lat": 34.3,
+      "lon": 126.76
+    },
+    "zone": "COASTAL",
+    "scene": "Wando archipelago from low rocky shore, many distant rounded green islands scattered across calm blue sea, brown granite and coastal grasses bottom corners",
+    "timezone": "Asia/Seoul",
+    "scene_path": "/area/KR/Wando Archipelago",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Tongyeong Archipelago",
+    "location": {
+      "k": 25,
+      "lat": 34.79,
+      "lon": 128.42
+    },
+    "zone": "COASTAL",
+    "scene": "Tongyeong coastal archipelago from pine-fringed stone shore, overlapping steep forested islands and narrow distant sea channels, glassy teal foreground",
+    "timezone": "Asia/Seoul",
+    "scene_path": "/area/KR/Tongyeong Archipelago",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Amnokgang",
+    "location": {
+      "k": 25,
+      "lat": 41.36,
+      "lon": 128.18
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Upper middle Amnok Yalu River in rugged forested border valley, flowing clear green water across broad channel, steep dark green hills, cobble shoreline",
+    "timezone": "Asia/Pyongyang",
+    "scene_path": "/area/KP/Amnokgang",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Tumen River",
+    "location": {
+      "k": 25,
+      "lat": 42.76,
+      "lon": 129.79
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Tumen River broad northern border valley, long low hills and poplar groves, stony sand bank, open flowing river foreground, temperate northern summer",
+    "timezone": "Asia/Pyongyang",
+    "scene_path": "/area/KP/Tumen River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Taedonggang River",
+    "location": {
+      "k": 25,
+      "lat": 39.02,
+      "lon": 125.76
+    },
+    "zone": "RIVERLANDS",
+    "scene": "Broad Taedong River in Pyongyang, distant understated city skyline and low green hills, willow-fringed natural bank, calm broad water, no readable symbols",
+    "timezone": "Asia/Pyongyang",
+    "scene_path": "/area/KP/Taedonggang River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Supung Lake",
+    "location": {
+      "k": 25,
+      "lat": 40.51,
+      "lon": 124.98
+    },
+    "zone": "LAKES",
+    "scene": "Vast Supung reservoir on Yalu, steep forested mountain headlands overlapping into haze, grey rocky shore with few pine needles, wide calm water",
+    "timezone": "Asia/Pyongyang",
+    "scene_path": "/area/KP/Supung Lake",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Changjinho Lake",
+    "location": {
+      "k": 25,
+      "lat": 40.49,
+      "lon": 127.25
+    },
+    "zone": "LAKES",
+    "scene": "High elevation Changjin reservoir, remote northern Korean plateau, conifer forest and rounded rugged mountains, cold clear blue water, pale gravel shore, summer",
+    "timezone": "Asia/Pyongyang",
+    "scene_path": "/area/KP/Changjinho Lake",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Taesongho Lake",
+    "location": {
+      "k": 25,
+      "lat": 38.88,
+      "lon": 125.57
+    },
+    "zone": "LAKES",
+    "scene": "Lowland Taesong reservoir, gentle grassy hills, reed margins confined to edges and distant farmland, still green-blue water, flat earthy bank bottom corners",
+    "timezone": "Asia/Pyongyang",
+    "scene_path": "/area/KP/Taesongho Lake",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "East Korea Bay",
+    "location": {
+      "k": 25,
+      "lat": 39.36,
+      "lon": 127.58
+    },
+    "zone": "COASTAL",
+    "scene": "Wide East Korea Bay facing open sea from low granite shore, distant mountainous coastline at far left, pale blue open horizon, broad calm saltwater foreground",
+    "timezone": "Asia/Pyongyang",
+    "scene_path": "/area/KP/East Korea Bay",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Wonsan Coast",
+    "location": {
+      "k": 25,
+      "lat": 39.18,
+      "lon": 127.48
+    },
+    "zone": "COASTAL",
+    "scene": "Wonsan coast sheltered bay, fine pale sand at bottom corners and coastal pine at far left, distant wooded islands with mountain backdrop, clear blue sea",
+    "timezone": "Asia/Pyongyang",
+    "scene_path": "/area/KP/Wonsan Coast",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Hamhung Coast",
+    "location": {
+      "k": 25,
+      "lat": 39.83,
+      "lon": 127.65
+    },
+    "zone": "COASTAL",
+    "scene": "Hamhung eastern coast, pebbly shore and large weathered granite rocks bottom corners, distant rugged coastal mountains at far right, open cool turquoise sea",
+    "timezone": "Asia/Pyongyang",
+    "scene_path": "/area/KP/Hamhung Coast",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Yellow Sea Coast",
+    "location": {
+      "k": 25,
+      "lat": 38.72,
+      "lon": 125.02
+    },
+    "zone": "COASTAL",
+    "scene": "North Korean Yellow Sea coast at high tide, sandy mud-colored bank bottom corners, distant low islands and soft hazy horizon, muted green-grey sea, no exposed central tidal flat",
+    "timezone": "Asia/Pyongyang",
+    "scene_path": "/area/KP/Yellow Sea Coast",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  }
+]

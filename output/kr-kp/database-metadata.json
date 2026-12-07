@@ -1,0 +1,213 @@
+{
+  "policies": [
+    {
+      "cmd": "INSERT",
+      "qual": null,
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "fishing_areas",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable insert for authenticated users only",
+      "schemaname": "public",
+      "with_check": "true"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "fishing_areas",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable read access for all users",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "fishing_areas",
+      "permissive": "PERMISSIVE",
+      "policyname": "Policy with table joins",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "qual": null,
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable insert for authenticated users only",
+      "schemaname": "public",
+      "with_check": "true"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable read access for all users",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species",
+      "permissive": "PERMISSIVE",
+      "policyname": "Policy with table joins",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "DELETE",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species_in_area",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable delete for users based on user_id",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "qual": null,
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species_in_area",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable insert for authenticated users only",
+      "schemaname": "public",
+      "with_check": "true"
+    },
+    {
+      "cmd": "SELECT",
+      "qual": "true",
+      "roles": [
+        "authenticated"
+      ],
+      "tablename": "species_in_area",
+      "permissive": "PERMISSIVE",
+      "policyname": "Enable read access for all users",
+      "schemaname": "public",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "qual": "true",
+      "roles": [
+        "public"
+      ],
+      "tablename": "species_in_area",
+      "permissive": "PERMISSIVE",
+      "policyname": "Policy with table joins",
+      "schemaname": "public",
+      "with_check": null
+    }
+  ],
+  "triggers": [
+    {
+      "table": "fishing_areas",
+      "function": "CREATE OR REPLACE FUNCTION catalog_control.bump_revision()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\r\nDECLARE d text;\r\nBEGIN\r\n  FOR d IN SELECT domain FROM public.game_catalog_versions WHERE domain=ANY(TG_ARGV) ORDER BY domain LOOP\r\n    UPDATE public.game_catalog_versions SET revision=revision+1 WHERE domain=d;\r\n  END LOOP;\r\n  RETURN NULL;\r\nEND; $function$\n",
+      "definition": "CREATE TRIGGER game_catalog_revision BEFORE INSERT OR DELETE OR UPDATE OR TRUNCATE ON public.fishing_areas FOR EACH STATEMENT EXECUTE FUNCTION catalog_control.bump_revision('areas')"
+    },
+    {
+      "table": "species",
+      "function": "CREATE OR REPLACE FUNCTION catalog_control.bump_revision()\n RETURNS trigger\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO ''\nAS $function$\r\nDECLARE d text;\r\nBEGIN\r\n  FOR d IN SELECT domain FROM public.game_catalog_versions WHERE domain=ANY(TG_ARGV) ORDER BY domain LOOP\r\n    UPDATE public.game_catalog_versions SET revision=revision+1 WHERE domain=d;\r\n  END LOOP;\r\n  RETURN NULL;\r\nEND; $function$\n",
+      "definition": "CREATE TRIGGER game_catalog_revision BEFORE INSERT OR DELETE OR UPDATE OR TRUNCATE ON public.species FOR EACH STATEMENT EXECUTE FUNCTION catalog_control.bump_revision('species', 'aquaculture')"
+    }
+  ],
+  "constraints": [
+    {
+      "name": "fishing_areas_country_id_fkey",
+      "table": "fishing_areas",
+      "definition": "FOREIGN KEY (country_id) REFERENCES countries(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "fishing_areas_pkey",
+      "table": "fishing_areas",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "fishing_areas_zone_id_fkey",
+      "table": "fishing_areas",
+      "definition": "FOREIGN KEY (zone_id) REFERENCES zones(id)"
+    },
+    {
+      "name": "species_burst_multiplier_check",
+      "table": "species",
+      "definition": "CHECK (((burst_multiplier >= (1)::numeric) AND (burst_multiplier <= (10)::numeric)))"
+    },
+    {
+      "name": "species_pkey",
+      "table": "species",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "species_rare_weight_valid",
+      "table": "species",
+      "definition": "CHECK (((rare_weight > (0)::numeric) AND (rare_weight <= (1000000)::numeric)))"
+    },
+    {
+      "name": "species_season_weight_valid",
+      "table": "species",
+      "definition": "CHECK (((season_weight > (0)::numeric) AND (season_weight <= (1000000)::numeric)))"
+    },
+    {
+      "name": "species_in_area_area_id_fkey1",
+      "table": "species_in_area",
+      "definition": "FOREIGN KEY (area_id) REFERENCES fishing_areas(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "species_in_area_depth_scope_id_fkey",
+      "table": "species_in_area",
+      "definition": "FOREIGN KEY (depth_scope_id) REFERENCES depth_scope(id)"
+    },
+    {
+      "name": "species_in_area_pkey1",
+      "table": "species_in_area",
+      "definition": "PRIMARY KEY (area_id, species_id)"
+    },
+    {
+      "name": "species_in_area_species_id_fkey",
+      "table": "species_in_area",
+      "definition": "FOREIGN KEY (species_id) REFERENCES species(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "species_burst_multiplier_check",
+      "table": "species_in_vault",
+      "definition": "CHECK (((burst_multiplier >= (1)::numeric) AND (burst_multiplier <= (10)::numeric)))"
+    },
+    {
+      "name": "species_in_vault_pkey",
+      "table": "species_in_vault",
+      "definition": "PRIMARY KEY (id)"
+    },
+    {
+      "name": "species_rare_weight_valid",
+      "table": "species_in_vault",
+      "definition": "CHECK (((rare_weight > (0)::numeric) AND (rare_weight <= (1000000)::numeric)))"
+    },
+    {
+      "name": "species_season_weight_valid",
+      "table": "species_in_vault",
+      "definition": "CHECK (((season_weight > (0)::numeric) AND (season_weight <= (1000000)::numeric)))"
+    }
+  ]
+}

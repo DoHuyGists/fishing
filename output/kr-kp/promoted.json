@@ -1,0 +1,329 @@
+[
+  {
+    "src": "vault",
+    "id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+    "name": "Coreoperca herzi",
+    "scientific": "Scientific name: Coreoperca herzi",
+    "image": "/fish/KR/Coreoperca-herzi.webp",
+    "promoted": true,
+    "countries": [
+      "KR"
+    ],
+    "location": "KR",
+    "fish_type": "fresh_water",
+    "description": "Korean perch, compact robust olive-brown perch body with irregular dark vertical saddle bars, scattered rusty orange flecks, large head and mouth, spiny raised dorsal fin, rounded tail"
+  },
+  {
+    "src": "vault",
+    "id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+    "name": "Leopard mandarin fish",
+    "scientific": "Scientific name: Siniperca scherzeri",
+    "image": "/fish/KR/Leopard-mandarin-fish.webp",
+    "promoted": true,
+    "countries": [
+      "KR",
+      "KP"
+    ],
+    "location": "KR,KP",
+    "fish_type": "fresh_water",
+    "description": "Siniperca scherzeri, stocky elongated freshwater perch, broad head large mouth, warm tan olive body with large irregular dark brown leopard blotches and speckled rounded fins, spiny dorsal fin"
+  },
+  {
+    "src": "vault",
+    "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+    "name": "Freshwater minnow",
+    "scientific": "Scientific name: Zacco platypus",
+    "image": "/fish/KR/Freshwater-minnow.webp",
+    "promoted": true,
+    "countries": [
+      "KR",
+      "KP"
+    ],
+    "location": "KR,KP",
+    "fish_type": "fresh_water",
+    "description": "Zacco platypus pale chub, streamlined silver small minnow, blue-green iridescent back and pink-blue subtle vertical flank marks, orange tint to anal and pelvic fins, forked translucent tail"
+  },
+  {
+    "src": "vault",
+    "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+    "name": "Barbel steed",
+    "scientific": "Scientific name: Hemibarbus labeo",
+    "image": "/fish/KR/Barbel-steed.webp",
+    "promoted": true,
+    "countries": [
+      "KR",
+      "KP"
+    ],
+    "location": "KR,KP",
+    "fish_type": "fresh_water",
+    "description": "Hemibarbus labeo, elongated silver-bronze cyprinid, arched back and pointed long snout, inferior small mouth with short corner barbels, large dark-edged scales, tall triangular dorsal fin, grey forked tail"
+  },
+  {
+    "src": "vault",
+    "id": "f053c0c3-f547-4398-935d-b525036b2fb4",
+    "name": "Hemibarbus longirostris",
+    "scientific": "Scientific name: Hemibarbus longirostris",
+    "image": "/fish/KR/Hemibarbus-longirostris.webp",
+    "promoted": true,
+    "countries": [
+      "KR"
+    ],
+    "location": "KR",
+    "fish_type": "fresh_water",
+    "description": "longnose barbel, slender silver-olive cyprinid, very long pointed snout, tiny subterminal mouth and short barbels, dark blotches along flank and speckled dorsal and caudal fins, forked tail"
+  },
+  {
+    "src": "vault",
+    "id": "50c29758-9b5b-49df-9e17-ac4720b60d80",
+    "name": "Coreoleuciscus splendidus",
+    "scientific": "Scientific name: Coreoleuciscus splendidus",
+    "image": "/fish/KR/Coreoleuciscus-splendidus.webp",
+    "promoted": true,
+    "countries": [
+      "KR"
+    ],
+    "location": "KR",
+    "fish_type": "fresh_water",
+    "description": "Korean shiri minnow, slender elongated silver fish with broad bright orange-red lateral band above crisp black lateral stripe, olive green back, golden iris, elegant forked tail, transparent fins with dark edging"
+  },
+  {
+    "src": "vault",
+    "id": "0bccd03b-25cc-4f2d-ac2c-3f61cfc861f9",
+    "name": "Coreoleuciscus aeruginos",
+    "scientific": "Scientific name: Coreoleuciscus aeruginos",
+    "image": "/fish/KR/Coreoleuciscus-aeruginos.webp",
+    "promoted": true,
+    "countries": [
+      "KR"
+    ],
+    "location": "KR",
+    "fish_type": "fresh_water",
+    "description": "southern Korean shiri minnow, slim elongated silver fish, copper orange lateral band above dark lateral stripe, metallic blue-green back, pale belly, dark patterned fin rays, forked tail"
+  },
+  {
+    "src": "vault",
+    "id": "20202d20-3813-46eb-b2fd-2de6b1d6534e",
+    "name": "Korean stumpy bullhead",
+    "scientific": "Scientific name: Coreobagrus brevicorpus",
+    "image": "/fish/KR/Korean-stumpy-bullhead.webp",
+    "promoted": true,
+    "countries": [
+      "KR"
+    ],
+    "location": "KR",
+    "fish_type": "fresh_water",
+    "description": "Coreobagrus brevicorpus, very short stocky miniature brown bullhead catfish, flattened broad head, small eyes and four pairs of slender barbels, cream belly, small dorsal and fleshy adipose fin, yellow-brown rounded lobed caudal"
+  },
+  {
+    "src": "vault",
+    "id": "eb6e2217-0027-42b1-ae0b-97b8624ce256",
+    "name": "Pseudobagrus koreanus",
+    "scientific": "Scientific name: Pseudobagrus koreanus",
+    "image": "/fish/KR/Pseudobagrus-koreanus.webp",
+    "promoted": true,
+    "countries": [
+      "KR"
+    ],
+    "location": "KR",
+    "fish_type": "fresh_water",
+    "description": "Korean bullhead catfish, small slender ochre-brown body with dark saddle blotches, wide flattened head, long slender mouth barbels, cream belly, dorsal spine and long low adipose fin, rounded caudal"
+  },
+  {
+    "id": "dfc2e584-2c6f-4fac-9852-8c4aad769522",
+    "name": "Nipponocypris koreanus",
+    "image": "/fish/KR/Nipponocypris-koreanus.webp",
+    "location": "KR",
+    "fish_type": "fresh_water",
+    "information": "Scientific name: Nipponocypris koreanus",
+    "promoted": true,
+    "countries": [
+      "KR"
+    ],
+    "description": "Korean dark chub, slender small silver fish with olive green back, continuous strong dark blue-black lateral band from gill to tail, subtle rosy flank, orange-red lower fins, forked translucent tail"
+  },
+  {
+    "id": "5ab27033-ed5f-444a-b967-80e12978a333",
+    "name": "Manchurian Lake minnow",
+    "image": "/fish/KP/Manchurian-Lake-minnow.webp",
+    "location": "KP",
+    "fish_type": "fresh_water",
+    "information": "Scientific name: Rhynchocypris mantschurica",
+    "promoted": true,
+    "countries": [
+      "KP"
+    ],
+    "description": "Rhynchocypris mantschurica, small streamlined minnow, dark olive back, silver flanks with dark longitudinal stripe, pale belly, small translucent grey-yellow fins, forked tail"
+  },
+  {
+    "id": "d6a24d9f-ea4e-4683-a5b7-aadeb643e805",
+    "name": "Amur minnow",
+    "image": "/fish/KP/Amur-minnow.webp",
+    "location": "KP",
+    "fish_type": "fresh_water",
+    "information": "Scientific name: Rhynchocypris lagowskii\nNotes: Inhabits rivers (Ref. 1441).",
+    "promoted": true,
+    "countries": [
+      "KP"
+    ],
+    "description": "Rhynchocypris lagowskii, elongated small silvery grey minnow, olive back, fine dark lateral line and small darker speckles along flank, pale cream belly, translucent orange tinted fins, shallow forked tail"
+  },
+  {
+    "src": "vault",
+    "id": "af27ea3a-ef3c-46bf-9db0-5f9cbbe7ce7f",
+    "name": "Brachymystax tumensis",
+    "scientific": "Scientific name: Brachymystax tumensis",
+    "image": "/fish/KP/Brachymystax-tumensis.webp",
+    "promoted": true,
+    "countries": [
+      "KP"
+    ],
+    "location": "KP",
+    "fish_type": "fresh_water",
+    "description": "blunt-snouted Tumen lenok, elongated salmonid, blunt rounded snout small terminal mouth, bronze olive flanks densely covered in small rounded dark spots, faint rosy wash and copper fins, small adipose fin, slightly forked tail"
+  },
+  {
+    "src": "vault",
+    "id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+    "name": "Korean rockfish",
+    "scientific": "Scientific name: Sebastes schlegelii",
+    "image": "/fish/KR/Korean-rockfish.webp",
+    "promoted": true,
+    "countries": [
+      "KR",
+      "KP"
+    ],
+    "location": "KR,KP",
+    "fish_type": "salt_water",
+    "description": "Sebastes schlegelii Korean rockfish, robust charcoal black and mottled grey rockfish with pale belly, large head and mouth, strong spiny raised dorsal fin, broad rounded pectoral fins, slightly rounded tail"
+  },
+  {
+    "src": "vault",
+    "id": "748e04de-e068-43d2-a63d-b97798a2963c",
+    "name": "Fat greenling",
+    "scientific": "Scientific name: Hexagrammos otakii",
+    "image": "/fish/KR/Fat-greenling-v2.webp",
+    "promoted": true,
+    "countries": [
+      "KR",
+      "KP"
+    ],
+    "location": "KR,KP",
+    "fish_type": "salt_water",
+    "description": "Hexagrammos otakii fat greenling, elongated thick-bodied mottled brown-olive marine fish with pale irregular spots, long continuous low spiny dorsal fin and large round pectoral fins, slightly rounded tail"
+  },
+  {
+    "src": "vault",
+    "id": "1be08280-a3bf-4d8f-a6e2-05114f8c84ef",
+    "name": "Barred knifejaw",
+    "scientific": "Scientific name: Oplegnathus fasciatus",
+    "image": "/fish/KR/Barred-knifejaw.webp",
+    "promoted": true,
+    "countries": [
+      "KR"
+    ],
+    "location": "KR",
+    "fish_type": "salt_water",
+    "description": "Oplegnathus fasciatus, deep oval silvery grey fish with exactly seven broad dark vertical bars crossing body including head and caudal peduncle, small beaklike mouth, continuous spiny dorsal, thick forked tail"
+  },
+  {
+    "src": "vault",
+    "id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+    "name": "Bastard halibut",
+    "scientific": "Scientific name: Paralichthys olivaceus",
+    "image": "/fish/KR/Bastard-halibut.webp",
+    "promoted": true,
+    "countries": [
+      "KR",
+      "KP"
+    ],
+    "location": "KR,KP",
+    "fish_type": "salt_water",
+    "description": "Paralichthys olivaceus olive flounder, complete flattened broad oval flatfish visible from eyed upper surface, BOTH eyes on left side of head, olive brown mottled surface with pale and dark spots, long fringe dorsal and anal fins, broad tail. Head at left."
+  },
+  {
+    "src": "vault",
+    "id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+    "name": "Marbled flounder",
+    "scientific": "Scientific name: Pseudopleuronectes yokohamae",
+    "image": "/fish/KR/Marbled-flounder.webp",
+    "promoted": true,
+    "countries": [
+      "KR",
+      "KP"
+    ],
+    "location": "KR,KP",
+    "fish_type": "salt_water",
+    "description": "Pseudopleuronectes yokohamae marbled flounder, complete flat oval fish visible from eyed upper surface, both eyes on right side of head, small mouth, mottled chestnut brown and pale marbling, continuous fine dorsal and anal fin fringe. Head at left."
+  },
+  {
+    "id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+    "name": "Chub mackerel",
+    "image": "/fish/KR/Chub-mackerel.webp",
+    "location": "KR,KP",
+    "fish_type": "salt_water",
+    "information": "Scientific name: Scomber japonicus\nNotes: A coastal pelagic species, to a lesser extent epipelagic to mesopelagic over the continental slope (Ref. 168).  Schooling by size is well developed and initiates at approximately 3 cm (Ref. 168); may also form schools with <i>Sarda chiliensis</i>, <i>Trachurus symmetricus</i> and <i>Sardinops sagax</i> (Ref. 9340).  Adults stay near the bottom during the day; go up to the open water at night,  (Ref. 5377) where they feed on copepods and other crustaceans, fishes and squids (Ref. 168).  They spawn in batches (Ref. 51846).  Eggs and larvae are pelagic (Ref. 6769).  In Asian waters, they move to deeper water and remain inactive during the winter season (Ref. 4576).  Commercially cultured in Japan.  Marketed fresh, frozen, smoked, salted and occasionally canned (Ref. 9684).  Eaten fried, broiled and baked (Ref. 9988).  Used in Chinese medicine (Ref. 12166).",
+    "promoted": true,
+    "countries": [
+      "KR",
+      "KP"
+    ],
+    "description": "Scomber japonicus, streamlined torpedo fish, metallic blue-green upper back with many irregular dark wavy tiger stripes restricted ABOVE lateral line, clean plain silver sides and white belly, small dorsal finlets, deeply forked tail"
+  },
+  {
+    "src": "vault",
+    "id": "4785acdd-457f-41c9-98d8-0745b0665fd0",
+    "name": "Pacific herring",
+    "scientific": "Scientific name: Clupea pallasii",
+    "image": "/fish/KP/Pacific-herring.webp",
+    "promoted": true,
+    "countries": [
+      "KP"
+    ],
+    "location": "KP",
+    "fish_type": "salt_water",
+    "description": "Clupea pallasii, slender laterally compressed silver fish, blue-green dark back, large fine silvery scales, no spots, one small dorsal fin near midbody, sharp ventral keel, deeply forked grey tail"
+  },
+  {
+    "src": "vault",
+    "id": "41264101-0842-4c6a-8336-d3fe62e54e22",
+    "name": "Dotted gizzard shad",
+    "scientific": "Scientific name: Konosirus punctatus",
+    "image": "/fish/KR/Dotted-gizzard-shad.webp",
+    "promoted": true,
+    "countries": [
+      "KR",
+      "KP"
+    ],
+    "location": "KR,KP",
+    "fish_type": "salt_water",
+    "description": "Konosirus punctatus, deep compressed silver shad, blue-grey back and neat rows of small black dots on upper flanks, distinct large dark spot behind gill, last dorsal ray extended as a thin filament, forked tail"
+  },
+  {
+    "src": "vault",
+    "id": "48ac1f1c-4555-4dda-a5cf-0131506bd8bd",
+    "name": "Red seabream",
+    "scientific": "Scientific name: Pagrus major",
+    "image": "/fish/KR/Red-seabream.webp",
+    "promoted": true,
+    "countries": [
+      "KR"
+    ],
+    "location": "KR",
+    "fish_type": "salt_water",
+    "description": "Pagrus major, deep oval reddish pink silver sea bream, rose-red back, tiny bright blue iridescent dots across upper flank, silver-white belly, raised spiny dorsal fin, pink forked tail with dark edge"
+  },
+  {
+    "src": "vault",
+    "id": "15a1b333-85b7-4b68-a65e-a315c4091756",
+    "name": "Japanese sillago",
+    "scientific": "Scientific name: Sillago japonica",
+    "image": "/fish/KR/Japanese-sillago.webp",
+    "promoted": true,
+    "countries": [
+      "KR"
+    ],
+    "location": "KR",
+    "fish_type": "salt_water",
+    "description": "Sillago japonica, slender elongated sand whiting, pale sandy golden back, bright silver flanks white belly, pointed conical snout and small mouth, two low dorsal fins, translucent pale yellow fins and forked tail"
+  }
+]

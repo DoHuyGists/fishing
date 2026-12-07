@@ -1,0 +1,6 @@
+{
+  "destination": "/area/KR/Hangang River/dusk.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-524a2da7-fd66-416e-bb9c-beed0b02b37d.png",
+  "prompt": "Edit this Hangang River fishing landscape to dusk. Sunset at 18:30, warm amber and pink sky, golden-orange low sunlight with deepening violet shadows, realistic sunset reflections. Keep EXACT original camera, aspect ratio, horizon, shoreline, rocks, vegetation, distant mountains and buildings, all geometry and composition. Change ONLY time-of-day lighting, sky and reflections. Photorealistic. Central water remains unobstructed. No people, boats, fish, fishing gear, text, UI or watermarks. Output one 16:9 landscape.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-93a5b459-b3a3-4dd4-8f05-77d40f8c0e58.png"
+}

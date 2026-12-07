@@ -1,0 +1,6 @@
+{
+  "destination": "/area/KR/Chungjuho Lake/dusk.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-741cc53a-7854-4248-9d47-c37c02867ffa.png",
+  "prompt": "Edit this Chungjuho Lake fishing landscape to dusk. Sunset at 18:30, warm amber and pink sky, golden-orange low sunlight with deepening violet shadows, realistic sunset reflections. Keep EXACT original camera, aspect ratio, horizon, shoreline, rocks, vegetation, distant mountains and buildings, all geometry and composition. Change ONLY time-of-day lighting, sky and reflections. Photorealistic. Central water remains unobstructed. No people, boats, fish, fishing gear, text, UI or watermarks. Output one 16:9 landscape.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-3a6518e6-54b2-4ff8-b2fc-42039123db73.png"
+}

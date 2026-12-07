@@ -1,5 +1,12 @@
 # Area scene images
 
+## Korea content (2026-12-07)
+
+See [Korea fishing content](kr-kp-content.md) for the twenty KR/KP locations,
+four phase scenes, species allocation, portrait conventions, guarded seed and
+validation workflow. This batch defines 23 promotions, 18 shared species and
+189 area memberships.
+
 ## Argentina content (2026-12-04)
 
 The ten requested directories under `public/area/AR/` preserve the location

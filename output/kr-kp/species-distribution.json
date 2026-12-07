@@ -1,0 +1,1087 @@
+[
+  {
+    "country": "KR",
+    "title": "Hangang River",
+    "scene_path": "/area/KR/Hangang River",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 110
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 104
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 98
+      },
+      {
+        "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+        "name": "Yellow catfish",
+        "weight_rate": 92
+      },
+      {
+        "id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+        "name": "Leopard mandarin fish",
+        "weight_rate": 86
+      },
+      {
+        "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+        "name": "Barbel steed",
+        "weight_rate": 80
+      },
+      {
+        "id": "f053c0c3-f547-4398-935d-b525036b2fb4",
+        "name": "Hemibarbus longirostris",
+        "weight_rate": 74
+      },
+      {
+        "id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+        "name": "Coreoperca herzi",
+        "weight_rate": 68
+      },
+      {
+        "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+        "name": "Freshwater minnow",
+        "weight_rate": 62
+      },
+      {
+        "id": "50c29758-9b5b-49df-9e17-ac4720b60d80",
+        "name": "Coreoleuciscus splendidus",
+        "weight_rate": 56
+      },
+      {
+        "id": "dfc2e584-2c6f-4fac-9852-8c4aad769522",
+        "name": "Nipponocypris koreanus",
+        "weight_rate": 50
+      },
+      {
+        "id": "eb6e2217-0027-42b1-ae0b-97b8624ce256",
+        "name": "Pseudobagrus koreanus",
+        "weight_rate": 44
+      },
+      {
+        "id": "63e7420e-d026-4bc1-b347-e99445a3c654",
+        "name": "Acheilognathus rhombeus",
+        "weight_rate": 38
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Nakdonggang River",
+    "scene_path": "/area/KR/Nakdonggang River",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 114
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 108
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 102
+      },
+      {
+        "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+        "name": "Yellow catfish",
+        "weight_rate": 96
+      },
+      {
+        "id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+        "name": "Largemouth black bass",
+        "weight_rate": 90
+      },
+      {
+        "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+        "name": "Freshwater minnow",
+        "weight_rate": 84
+      },
+      {
+        "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+        "name": "Barbel steed",
+        "weight_rate": 78
+      },
+      {
+        "id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+        "name": "Coreoperca herzi",
+        "weight_rate": 72
+      },
+      {
+        "id": "0bccd03b-25cc-4f2d-ac2c-3f61cfc861f9",
+        "name": "Coreoleuciscus aeruginos",
+        "weight_rate": 66
+      },
+      {
+        "id": "20202d20-3813-46eb-b2fd-2de6b1d6534e",
+        "name": "Korean stumpy bullhead",
+        "weight_rate": 60
+      },
+      {
+        "id": "dfc2e584-2c6f-4fac-9852-8c4aad769522",
+        "name": "Nipponocypris koreanus",
+        "weight_rate": 54
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Soyangho Lake",
+    "scene_path": "/area/KR/Soyangho Lake",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 118
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 112
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 106
+      },
+      {
+        "id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+        "name": "Leopard mandarin fish",
+        "weight_rate": 100
+      },
+      {
+        "id": "539938f1-1045-4503-8ad7-b89409e5fab5",
+        "name": "Japanese smelt",
+        "weight_rate": 94
+      },
+      {
+        "id": "cd8cf9e0-2f73-4b3d-b329-114c0993d524",
+        "name": "Pond smelt",
+        "weight_rate": 88
+      },
+      {
+        "id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+        "name": "Largemouth black bass",
+        "weight_rate": 82
+      },
+      {
+        "id": "590f06e5-e62c-4db9-bd44-b092b3754968",
+        "name": "Japanese white crucian carp",
+        "weight_rate": 76
+      },
+      {
+        "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+        "name": "Freshwater minnow",
+        "weight_rate": 70
+      },
+      {
+        "id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+        "name": "Coreoperca herzi",
+        "weight_rate": 64
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Chungjuho Lake",
+    "scene_path": "/area/KR/Chungjuho Lake",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 110
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 104
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 98
+      },
+      {
+        "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+        "name": "Yellow catfish",
+        "weight_rate": 92
+      },
+      {
+        "id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+        "name": "Leopard mandarin fish",
+        "weight_rate": 86
+      },
+      {
+        "id": "539938f1-1045-4503-8ad7-b89409e5fab5",
+        "name": "Japanese smelt",
+        "weight_rate": 80
+      },
+      {
+        "id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+        "name": "Largemouth black bass",
+        "weight_rate": 74
+      },
+      {
+        "id": "590f06e5-e62c-4db9-bd44-b092b3754968",
+        "name": "Japanese white crucian carp",
+        "weight_rate": 68
+      },
+      {
+        "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+        "name": "Barbel steed",
+        "weight_rate": 62
+      },
+      {
+        "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+        "name": "Freshwater minnow",
+        "weight_rate": 56
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Andongho Lake",
+    "scene_path": "/area/KR/Andongho Lake",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 114
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 108
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 102
+      },
+      {
+        "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+        "name": "Yellow catfish",
+        "weight_rate": 96
+      },
+      {
+        "id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+        "name": "Leopard mandarin fish",
+        "weight_rate": 90
+      },
+      {
+        "id": "539938f1-1045-4503-8ad7-b89409e5fab5",
+        "name": "Japanese smelt",
+        "weight_rate": 84
+      },
+      {
+        "id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+        "name": "Largemouth black bass",
+        "weight_rate": 78
+      },
+      {
+        "id": "590f06e5-e62c-4db9-bd44-b092b3754968",
+        "name": "Japanese white crucian carp",
+        "weight_rate": 72
+      },
+      {
+        "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+        "name": "Barbel steed",
+        "weight_rate": 66
+      },
+      {
+        "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+        "name": "Freshwater minnow",
+        "weight_rate": 60
+      },
+      {
+        "id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+        "name": "Coreoperca herzi",
+        "weight_rate": 54
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Geumgang River",
+    "scene_path": "/area/KR/Geumgang River",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 118
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 112
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 106
+      },
+      {
+        "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+        "name": "Yellow catfish",
+        "weight_rate": 100
+      },
+      {
+        "id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+        "name": "Leopard mandarin fish",
+        "weight_rate": 94
+      },
+      {
+        "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+        "name": "Barbel steed",
+        "weight_rate": 88
+      },
+      {
+        "id": "f053c0c3-f547-4398-935d-b525036b2fb4",
+        "name": "Hemibarbus longirostris",
+        "weight_rate": 82
+      },
+      {
+        "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+        "name": "Freshwater minnow",
+        "weight_rate": 76
+      },
+      {
+        "id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+        "name": "Coreoperca herzi",
+        "weight_rate": 70
+      },
+      {
+        "id": "50c29758-9b5b-49df-9e17-ac4720b60d80",
+        "name": "Coreoleuciscus splendidus",
+        "weight_rate": 64
+      },
+      {
+        "id": "eb6e2217-0027-42b1-ae0b-97b8624ce256",
+        "name": "Pseudobagrus koreanus",
+        "weight_rate": 58
+      },
+      {
+        "id": "63e7420e-d026-4bc1-b347-e99445a3c654",
+        "name": "Acheilognathus rhombeus",
+        "weight_rate": 52
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Seomjingang River",
+    "scene_path": "/area/KR/Seomjingang River",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 110
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 104
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 98
+      },
+      {
+        "id": "042a4fe8-f829-4261-9906-fe3560ce7b1f",
+        "name": "Ayu sweetfish",
+        "weight_rate": 92
+      },
+      {
+        "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+        "name": "Freshwater minnow",
+        "weight_rate": 86
+      },
+      {
+        "id": "f053c0c3-f547-4398-935d-b525036b2fb4",
+        "name": "Hemibarbus longirostris",
+        "weight_rate": 80
+      },
+      {
+        "id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+        "name": "Coreoperca herzi",
+        "weight_rate": 74
+      },
+      {
+        "id": "0bccd03b-25cc-4f2d-ac2c-3f61cfc861f9",
+        "name": "Coreoleuciscus aeruginos",
+        "weight_rate": 68
+      },
+      {
+        "id": "eb6e2217-0027-42b1-ae0b-97b8624ce256",
+        "name": "Pseudobagrus koreanus",
+        "weight_rate": 62
+      },
+      {
+        "id": "dfc2e584-2c6f-4fac-9852-8c4aad769522",
+        "name": "Nipponocypris koreanus",
+        "weight_rate": 56
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Jeju Island Coast",
+    "scene_path": "/area/KR/Jeju Island Coast",
+    "species": [
+      {
+        "id": "1be08280-a3bf-4d8f-a6e2-05114f8c84ef",
+        "name": "Barred knifejaw",
+        "weight_rate": 114
+      },
+      {
+        "id": "48ac1f1c-4555-4dda-a5cf-0131506bd8bd",
+        "name": "Red seabream",
+        "weight_rate": 108
+      },
+      {
+        "id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+        "name": "Blackhead seabream",
+        "weight_rate": 102
+      },
+      {
+        "id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+        "name": "Japanese seabass",
+        "weight_rate": 96
+      },
+      {
+        "id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+        "name": "Japanese Spanish mackerel",
+        "weight_rate": 90
+      },
+      {
+        "id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+        "name": "Chub mackerel",
+        "weight_rate": 84
+      },
+      {
+        "id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+        "name": "Bastard halibut",
+        "weight_rate": 78
+      },
+      {
+        "id": "15a1b333-85b7-4b68-a65e-a315c4091756",
+        "name": "Japanese sillago",
+        "weight_rate": 72
+      },
+      {
+        "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+        "name": "Flathead grey mullet",
+        "weight_rate": 66
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Wando Archipelago",
+    "scene_path": "/area/KR/Wando Archipelago",
+    "species": [
+      {
+        "id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+        "name": "Korean rockfish",
+        "weight_rate": 118
+      },
+      {
+        "id": "748e04de-e068-43d2-a63d-b97798a2963c",
+        "name": "Fat greenling",
+        "weight_rate": 112
+      },
+      {
+        "id": "48ac1f1c-4555-4dda-a5cf-0131506bd8bd",
+        "name": "Red seabream",
+        "weight_rate": 106
+      },
+      {
+        "id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+        "name": "Blackhead seabream",
+        "weight_rate": 100
+      },
+      {
+        "id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+        "name": "Japanese seabass",
+        "weight_rate": 94
+      },
+      {
+        "id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+        "name": "Japanese Spanish mackerel",
+        "weight_rate": 88
+      },
+      {
+        "id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+        "name": "Chub mackerel",
+        "weight_rate": 82
+      },
+      {
+        "id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+        "name": "Bastard halibut",
+        "weight_rate": 76
+      },
+      {
+        "id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+        "name": "Marbled flounder",
+        "weight_rate": 70
+      },
+      {
+        "id": "41264101-0842-4c6a-8336-d3fe62e54e22",
+        "name": "Dotted gizzard shad",
+        "weight_rate": 64
+      },
+      {
+        "id": "4c4fdc8c-4cda-43ea-8eee-5872721e9161",
+        "name": "Yellow croaker",
+        "weight_rate": 58
+      },
+      {
+        "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+        "name": "Flathead grey mullet",
+        "weight_rate": 52
+      },
+      {
+        "id": "15a1b333-85b7-4b68-a65e-a315c4091756",
+        "name": "Japanese sillago",
+        "weight_rate": 46
+      }
+    ]
+  },
+  {
+    "country": "KR",
+    "title": "Tongyeong Archipelago",
+    "scene_path": "/area/KR/Tongyeong Archipelago",
+    "species": [
+      {
+        "id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+        "name": "Korean rockfish",
+        "weight_rate": 110
+      },
+      {
+        "id": "748e04de-e068-43d2-a63d-b97798a2963c",
+        "name": "Fat greenling",
+        "weight_rate": 104
+      },
+      {
+        "id": "1be08280-a3bf-4d8f-a6e2-05114f8c84ef",
+        "name": "Barred knifejaw",
+        "weight_rate": 98
+      },
+      {
+        "id": "48ac1f1c-4555-4dda-a5cf-0131506bd8bd",
+        "name": "Red seabream",
+        "weight_rate": 92
+      },
+      {
+        "id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+        "name": "Blackhead seabream",
+        "weight_rate": 86
+      },
+      {
+        "id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+        "name": "Japanese seabass",
+        "weight_rate": 80
+      },
+      {
+        "id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+        "name": "Japanese Spanish mackerel",
+        "weight_rate": 74
+      },
+      {
+        "id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+        "name": "Chub mackerel",
+        "weight_rate": 68
+      },
+      {
+        "id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+        "name": "Bastard halibut",
+        "weight_rate": 62
+      },
+      {
+        "id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+        "name": "Marbled flounder",
+        "weight_rate": 56
+      },
+      {
+        "id": "41264101-0842-4c6a-8336-d3fe62e54e22",
+        "name": "Dotted gizzard shad",
+        "weight_rate": 50
+      },
+      {
+        "id": "15a1b333-85b7-4b68-a65e-a315c4091756",
+        "name": "Japanese sillago",
+        "weight_rate": 44
+      },
+      {
+        "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+        "name": "Flathead grey mullet",
+        "weight_rate": 38
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Amnokgang",
+    "scene_path": "/area/KP/Amnokgang",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 114
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 108
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 102
+      },
+      {
+        "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+        "name": "Yellow catfish",
+        "weight_rate": 96
+      },
+      {
+        "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+        "name": "Barbel steed",
+        "weight_rate": 90
+      },
+      {
+        "id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+        "name": "Leopard mandarin fish",
+        "weight_rate": 84
+      },
+      {
+        "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+        "name": "Freshwater minnow",
+        "weight_rate": 78
+      },
+      {
+        "id": "d6a24d9f-ea4e-4683-a5b7-aadeb643e805",
+        "name": "Amur minnow",
+        "weight_rate": 72
+      },
+      {
+        "id": "12ddaf6d-fa97-4ea3-9d74-effd4b7c7e92",
+        "name": "Lenok",
+        "weight_rate": 60
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Tumen River",
+    "scene_path": "/area/KP/Tumen River",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 118
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 112
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 106
+      },
+      {
+        "id": "d6a24d9f-ea4e-4683-a5b7-aadeb643e805",
+        "name": "Amur minnow",
+        "weight_rate": 100
+      },
+      {
+        "id": "5ab27033-ed5f-444a-b967-80e12978a333",
+        "name": "Manchurian Lake minnow",
+        "weight_rate": 94
+      },
+      {
+        "id": "af27ea3a-ef3c-46bf-9db0-5f9cbbe7ce7f",
+        "name": "Brachymystax tumensis",
+        "weight_rate": 88
+      },
+      {
+        "id": "efba5e02-96bf-4602-babe-ebe89dc7259d",
+        "name": "Masu salmon",
+        "weight_rate": 82
+      },
+      {
+        "id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+        "name": "Chum salmon",
+        "weight_rate": 76
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Taedonggang River",
+    "scene_path": "/area/KP/Taedonggang River",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 110
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 104
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 98
+      },
+      {
+        "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+        "name": "Yellow catfish",
+        "weight_rate": 92
+      },
+      {
+        "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+        "name": "Barbel steed",
+        "weight_rate": 86
+      },
+      {
+        "id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+        "name": "Leopard mandarin fish",
+        "weight_rate": 80
+      },
+      {
+        "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+        "name": "Freshwater minnow",
+        "weight_rate": 74
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Supung Lake",
+    "scene_path": "/area/KP/Supung Lake",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 114
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 108
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 102
+      },
+      {
+        "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+        "name": "Yellow catfish",
+        "weight_rate": 96
+      },
+      {
+        "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+        "name": "Barbel steed",
+        "weight_rate": 90
+      },
+      {
+        "id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+        "name": "Leopard mandarin fish",
+        "weight_rate": 84
+      },
+      {
+        "id": "cd8cf9e0-2f73-4b3d-b329-114c0993d524",
+        "name": "Pond smelt",
+        "weight_rate": 78
+      },
+      {
+        "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+        "name": "Freshwater minnow",
+        "weight_rate": 72
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Changjinho Lake",
+    "scene_path": "/area/KP/Changjinho Lake",
+    "species": [
+      {
+        "id": "cd8cf9e0-2f73-4b3d-b329-114c0993d524",
+        "name": "Pond smelt",
+        "weight_rate": 118
+      },
+      {
+        "id": "12ddaf6d-fa97-4ea3-9d74-effd4b7c7e92",
+        "name": "Lenok",
+        "weight_rate": 112
+      },
+      {
+        "id": "d6a24d9f-ea4e-4683-a5b7-aadeb643e805",
+        "name": "Amur minnow",
+        "weight_rate": 106
+      },
+      {
+        "id": "5ab27033-ed5f-444a-b967-80e12978a333",
+        "name": "Manchurian Lake minnow",
+        "weight_rate": 100
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Taesongho Lake",
+    "scene_path": "/area/KP/Taesongho Lake",
+    "species": [
+      {
+        "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+        "name": "Common carp",
+        "weight_rate": 110
+      },
+      {
+        "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+        "name": "Goldfish",
+        "weight_rate": 104
+      },
+      {
+        "id": "2ad80845-172a-4852-b133-46732feb0c95",
+        "name": "Amur catfish",
+        "weight_rate": 98
+      },
+      {
+        "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+        "name": "Yellow catfish",
+        "weight_rate": 92
+      },
+      {
+        "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+        "name": "Freshwater minnow",
+        "weight_rate": 86
+      },
+      {
+        "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+        "name": "Barbel steed",
+        "weight_rate": 80
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "East Korea Bay",
+    "scene_path": "/area/KP/East Korea Bay",
+    "species": [
+      {
+        "id": "4785acdd-457f-41c9-98d8-0745b0665fd0",
+        "name": "Pacific herring",
+        "weight_rate": 114
+      },
+      {
+        "id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+        "name": "Korean rockfish",
+        "weight_rate": 108
+      },
+      {
+        "id": "748e04de-e068-43d2-a63d-b97798a2963c",
+        "name": "Fat greenling",
+        "weight_rate": 102
+      },
+      {
+        "id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+        "name": "Bastard halibut",
+        "weight_rate": 96
+      },
+      {
+        "id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+        "name": "Marbled flounder",
+        "weight_rate": 90
+      },
+      {
+        "id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+        "name": "Chub mackerel",
+        "weight_rate": 84
+      },
+      {
+        "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+        "name": "Flathead grey mullet",
+        "weight_rate": 78
+      },
+      {
+        "id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+        "name": "Japanese seabass",
+        "weight_rate": 72
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Wonsan Coast",
+    "scene_path": "/area/KP/Wonsan Coast",
+    "species": [
+      {
+        "id": "4785acdd-457f-41c9-98d8-0745b0665fd0",
+        "name": "Pacific herring",
+        "weight_rate": 118
+      },
+      {
+        "id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+        "name": "Korean rockfish",
+        "weight_rate": 112
+      },
+      {
+        "id": "748e04de-e068-43d2-a63d-b97798a2963c",
+        "name": "Fat greenling",
+        "weight_rate": 106
+      },
+      {
+        "id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+        "name": "Bastard halibut",
+        "weight_rate": 100
+      },
+      {
+        "id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+        "name": "Marbled flounder",
+        "weight_rate": 94
+      },
+      {
+        "id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+        "name": "Chub mackerel",
+        "weight_rate": 88
+      },
+      {
+        "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+        "name": "Flathead grey mullet",
+        "weight_rate": 82
+      },
+      {
+        "id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+        "name": "Japanese seabass",
+        "weight_rate": 76
+      },
+      {
+        "id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+        "name": "Japanese Spanish mackerel",
+        "weight_rate": 70
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Hamhung Coast",
+    "scene_path": "/area/KP/Hamhung Coast",
+    "species": [
+      {
+        "id": "4785acdd-457f-41c9-98d8-0745b0665fd0",
+        "name": "Pacific herring",
+        "weight_rate": 110
+      },
+      {
+        "id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+        "name": "Korean rockfish",
+        "weight_rate": 104
+      },
+      {
+        "id": "748e04de-e068-43d2-a63d-b97798a2963c",
+        "name": "Fat greenling",
+        "weight_rate": 98
+      },
+      {
+        "id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+        "name": "Bastard halibut",
+        "weight_rate": 92
+      },
+      {
+        "id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+        "name": "Marbled flounder",
+        "weight_rate": 86
+      },
+      {
+        "id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+        "name": "Chub mackerel",
+        "weight_rate": 80
+      },
+      {
+        "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+        "name": "Flathead grey mullet",
+        "weight_rate": 74
+      }
+    ]
+  },
+  {
+    "country": "KP",
+    "title": "Yellow Sea Coast",
+    "scene_path": "/area/KP/Yellow Sea Coast",
+    "species": [
+      {
+        "id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+        "name": "Korean rockfish",
+        "weight_rate": 114
+      },
+      {
+        "id": "748e04de-e068-43d2-a63d-b97798a2963c",
+        "name": "Fat greenling",
+        "weight_rate": 108
+      },
+      {
+        "id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+        "name": "Bastard halibut",
+        "weight_rate": 102
+      },
+      {
+        "id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+        "name": "Marbled flounder",
+        "weight_rate": 96
+      },
+      {
+        "id": "41264101-0842-4c6a-8336-d3fe62e54e22",
+        "name": "Dotted gizzard shad",
+        "weight_rate": 90
+      },
+      {
+        "id": "4c4fdc8c-4cda-43ea-8eee-5872721e9161",
+        "name": "Yellow croaker",
+        "weight_rate": 84
+      },
+      {
+        "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+        "name": "Flathead grey mullet",
+        "weight_rate": 78
+      },
+      {
+        "id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+        "name": "Japanese seabass",
+        "weight_rate": 72
+      },
+      {
+        "id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+        "name": "Blackhead seabream",
+        "weight_rate": 66
+      },
+      {
+        "id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+        "name": "Japanese Spanish mackerel",
+        "weight_rate": 60
+      },
+      {
+        "id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+        "name": "Chub mackerel",
+        "weight_rate": 54
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "destination": "/fish/KR/Fat-greenling-v2.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-e6fef5cb-f5f4-4389-8d29-465d4b1ed26c.png",
+  "prompt": "Correct this photorealistic Hexagrammos otakii (fat greenling) cutout. Remove ALL chin barbels, whiskers and dangling chin appendages: this species has a smooth clean chin with NO barbels. Remove every red edge artifact around the lips, fins and tail. Preserve the realistic fish anatomy, mottled brown olive scales, long continuous dorsal fin, broad pectoral fins, full body, left-facing orientation, canvas and neutral lighting. Isolate the single fish on a TRUE transparent background, smooth clean natural alpha silhouette with no colored outline, no shadow or matte, no text. Keep all fins inside frame.",
+  "reference": "D:/fishing/public/fish/KR/Fat-greenling.webp"
+}

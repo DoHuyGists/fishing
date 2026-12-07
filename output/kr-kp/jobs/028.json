@@ -1,0 +1,6 @@
+{
+  "destination": "/area/KR/Soyangho Lake/night.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-23526cf1-3869-4ecb-8487-9300bea8c1c4.png",
+  "prompt": "Edit this Soyangho Lake fishing landscape to night. Deep night at 23:00, dark navy sky and faint stars, subtle cool moonlight, dim readable water ripples and silhouetted land. Clearly dark nighttime, no orange daytime glow. Existing distant city buildings may have small lights. Keep EXACT original camera, aspect ratio, horizon, shoreline, rocks, vegetation, distant mountains and buildings, all geometry and composition. Change ONLY time-of-day lighting, sky and reflections. Photorealistic. Central water remains unobstructed. No people, boats, fish, fishing gear, text, UI or watermarks. Output one 16:9 landscape.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-cc96d11e-4d24-4168-8067-c306f6c285f0.png"
+}

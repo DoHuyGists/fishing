@@ -1,0 +1,6 @@
+{
+  "destination": "/area/KR/Andongho Lake/dusk.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-2184db64-05af-4be3-b0b7-31eb4a3ff06a.png",
+  "prompt": "Edit this Andongho Lake fishing landscape to dusk. Sunset at 18:30, warm amber and pink sky, golden-orange low sunlight with deepening violet shadows, realistic sunset reflections. Keep EXACT original camera, aspect ratio, horizon, shoreline, rocks, vegetation, distant mountains and buildings, all geometry and composition. Change ONLY time-of-day lighting, sky and reflections. Photorealistic. Central water remains unobstructed. No people, boats, fish, fishing gear, text, UI or watermarks. Output one 16:9 landscape.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-c142c4f0-f026-42f9-a6c1-23df53c582df.png"
+}

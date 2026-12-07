@@ -1,0 +1,2535 @@
+{
+  "areas": [
+    {
+      "id": "ad2f477f-17d1-449e-9fe8-1cbfd7e1c177",
+      "title": "Amnokgang",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 41.36,
+        "lon": 128.18
+      },
+      "timezone": "Asia/Pyongyang",
+      "max_depth": null,
+      "country_id": "6f9e30f3-6b0e-407c-87c2-c05349d40eb0",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KP/Amnokgang",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "8a80a98c-9460-4db0-bc65-754900c7078c",
+      "title": "Changjinho Lake",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 40.49,
+        "lon": 127.25
+      },
+      "timezone": "Asia/Pyongyang",
+      "max_depth": null,
+      "country_id": "6f9e30f3-6b0e-407c-87c2-c05349d40eb0",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KP/Changjinho Lake",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "8a69a7b1-d02e-458d-aece-28e434d381d2",
+      "title": "East Korea Bay",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 39.36,
+        "lon": 127.58
+      },
+      "timezone": "Asia/Pyongyang",
+      "max_depth": null,
+      "country_id": "6f9e30f3-6b0e-407c-87c2-c05349d40eb0",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KP/East Korea Bay",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "30f7ff2d-f82b-415c-9a97-f331a63196ec",
+      "title": "Hamhung Coast",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 39.83,
+        "lon": 127.65
+      },
+      "timezone": "Asia/Pyongyang",
+      "max_depth": null,
+      "country_id": "6f9e30f3-6b0e-407c-87c2-c05349d40eb0",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KP/Hamhung Coast",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "3b43add8-af8d-4db5-9198-237805de99ac",
+      "title": "Supung Lake",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 40.51,
+        "lon": 124.98
+      },
+      "timezone": "Asia/Pyongyang",
+      "max_depth": null,
+      "country_id": "6f9e30f3-6b0e-407c-87c2-c05349d40eb0",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KP/Supung Lake",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "e1f38a11-4dac-46d8-95cb-3adca1f1808c",
+      "title": "Taedonggang River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 39.02,
+        "lon": 125.76
+      },
+      "timezone": "Asia/Pyongyang",
+      "max_depth": null,
+      "country_id": "6f9e30f3-6b0e-407c-87c2-c05349d40eb0",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KP/Taedonggang River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "259b02b5-4c47-4d27-99ef-696efcb9501f",
+      "title": "Taesongho Lake",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 38.88,
+        "lon": 125.57
+      },
+      "timezone": "Asia/Pyongyang",
+      "max_depth": null,
+      "country_id": "6f9e30f3-6b0e-407c-87c2-c05349d40eb0",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KP/Taesongho Lake",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "74a5caaf-1bd6-4a6a-b003-5f48a8a510c6",
+      "title": "Tumen River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 42.76,
+        "lon": 129.79
+      },
+      "timezone": "Asia/Pyongyang",
+      "max_depth": null,
+      "country_id": "6f9e30f3-6b0e-407c-87c2-c05349d40eb0",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KP/Tumen River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "0822c4e2-d1ad-477d-9320-adfd242c412b",
+      "title": "Wonsan Coast",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 39.18,
+        "lon": 127.48
+      },
+      "timezone": "Asia/Pyongyang",
+      "max_depth": null,
+      "country_id": "6f9e30f3-6b0e-407c-87c2-c05349d40eb0",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KP/Wonsan Coast",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "7cc6aea9-a2a0-49f6-9f16-03f18a57a361",
+      "title": "Yellow Sea Coast",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 38.72,
+        "lon": 125.02
+      },
+      "timezone": "Asia/Pyongyang",
+      "max_depth": null,
+      "country_id": "6f9e30f3-6b0e-407c-87c2-c05349d40eb0",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "6f1d4e10-e2cd-4538-9b9e-ac6c7e7ddd58",
+      "title": "Andongho Lake",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 36.62,
+        "lon": 128.84
+      },
+      "timezone": "Asia/Seoul",
+      "max_depth": null,
+      "country_id": "065ecb9f-f2cf-4752-84dc-19f3cb56b166",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KR/Andongho Lake",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "90bbddd1-8254-48dd-877c-69ecaab72e90",
+      "title": "Chungjuho Lake",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 36.96,
+        "lon": 128.16
+      },
+      "timezone": "Asia/Seoul",
+      "max_depth": null,
+      "country_id": "065ecb9f-f2cf-4752-84dc-19f3cb56b166",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KR/Chungjuho Lake",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "eb990481-9e9e-474f-b8c3-b0cda34a4e8d",
+      "title": "Geumgang River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 36.46,
+        "lon": 127.14
+      },
+      "timezone": "Asia/Seoul",
+      "max_depth": null,
+      "country_id": "065ecb9f-f2cf-4752-84dc-19f3cb56b166",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KR/Geumgang River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "7ee1dfd6-cdfc-4aa0-8039-2dc7cf520b05",
+      "title": "Hangang River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 37.52,
+        "lon": 126.94
+      },
+      "timezone": "Asia/Seoul",
+      "max_depth": null,
+      "country_id": "065ecb9f-f2cf-4752-84dc-19f3cb56b166",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KR/Hangang River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "31a6ba26-88ab-4d28-b643-123cf01dda25",
+      "title": "Jeju Island Coast",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 33.24,
+        "lon": 126.57
+      },
+      "timezone": "Asia/Seoul",
+      "max_depth": null,
+      "country_id": "065ecb9f-f2cf-4752-84dc-19f3cb56b166",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KR/Jeju Island Coast",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "5acf1298-1ab8-463b-832c-68b0c6ad0278",
+      "title": "Nakdonggang River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 35.44,
+        "lon": 128.54
+      },
+      "timezone": "Asia/Seoul",
+      "max_depth": null,
+      "country_id": "065ecb9f-f2cf-4752-84dc-19f3cb56b166",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KR/Nakdonggang River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "4d8790cc-97b5-410d-ae02-c7b824f19988",
+      "title": "Seomjingang River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 35.16,
+        "lon": 127.59
+      },
+      "timezone": "Asia/Seoul",
+      "max_depth": null,
+      "country_id": "065ecb9f-f2cf-4752-84dc-19f3cb56b166",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KR/Seomjingang River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "90df443d-6b06-4b2c-9e93-b5fc9557158b",
+      "title": "Soyangho Lake",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 37.98,
+        "lon": 127.89
+      },
+      "timezone": "Asia/Seoul",
+      "max_depth": null,
+      "country_id": "065ecb9f-f2cf-4752-84dc-19f3cb56b166",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KR/Soyangho Lake",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "ce58e03d-db8b-424f-9450-1219ded28e15",
+      "title": "Tongyeong Archipelago",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 34.79,
+        "lon": 128.42
+      },
+      "timezone": "Asia/Seoul",
+      "max_depth": null,
+      "country_id": "065ecb9f-f2cf-4752-84dc-19f3cb56b166",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "bb651077-18e8-4f68-931d-c6c74cd4f19d",
+      "title": "Wando Archipelago",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 34.3,
+        "lon": 126.76
+      },
+      "timezone": "Asia/Seoul",
+      "max_depth": null,
+      "country_id": "065ecb9f-f2cf-4752-84dc-19f3cb56b166",
+      "created_at": "2026-12-07T02:06:25.110199+00:00",
+      "scene_path": "/area/KR/Wando Archipelago",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    }
+  ],
+  "vault": null,
+  "species": [
+    {
+      "id": "63e7420e-d026-4bc1-b347-e99445a3c654",
+      "name": "Acheilognathus rhombeus",
+      "image": "/fish/JP/Acheilognathus-rhombeus.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "JP,KR",
+      "strength": 7.43,
+      "alertness": 5.39,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 6.91,
+      "weight_min": 0.78,
+      "active_time": "ALL",
+      "information": "Scientific name: Acheilognathus rhombeus",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.58,
+      "experience_point": 1
+    },
+    {
+      "id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "name": "Amur catfish",
+      "image": "/fish/JP/Amur-catfish.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "JP,CN,KR,KP",
+      "strength": 68.94,
+      "alertness": 8.83,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.86,
+      "weight_min": 0.99,
+      "active_time": "DAY",
+      "information": "Scientific name: Silurus asotus\nNotes: Commercially cultured in Japan.  Adults feed on all types of fish (Ref. 41072).  Recorded as having been or being farmed in rice fields (Ref. 119549).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.45,
+      "experience_point": 2
+    },
+    {
+      "id": "d6a24d9f-ea4e-4683-a5b7-aadeb643e805",
+      "name": "Amur minnow",
+      "image": "/fish/KP/Amur-minnow.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "KP",
+      "strength": 35.03,
+      "alertness": 7.2,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 4.17,
+      "weight_min": 0.11,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Rhynchocypris lagowskii\nNotes: Inhabits rivers (Ref. 1441).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.62,
+      "experience_point": 1
+    },
+    {
+      "id": "042a4fe8-f829-4261-9906-fe3560ce7b1f",
+      "name": "Ayu sweetfish",
+      "image": "/fish/JP/Ayu-sweetfish.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "JP,KR",
+      "strength": 23.14,
+      "alertness": 9.39,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.7,
+      "weight_min": 0.74,
+      "active_time": "ALL",
+      "information": "Scientific name: Plecoglossus altivelis\nNotes: Typical amphidromous fish; appears in near shore from late autumn to spring (Ref. 11230).  Found in lakes and rivers, preferring clean river water and can be found the entire river long, from the head to the mouth (Ref. 12218).  Ascends the river during March when the temperature is around 10°C (Ref. 12218).  Adults spawn in the spring, in the lower reaches of rivers.  After spawning, some adults die while others return to the sea.  Larvae enter the sea immediately after hatching and remain there during winter, feeding on plankton.  In springtime, the young (5-7 cm TL) move upstream to the middle reaches of rivers to feed on algae.  Fish (about 6-9 cm) start schooling at the river mouth and are insectivores and eat algae\noff small pebbles (Ref. 12218); this is assisted by small leaf-like teeth which are loosely attached to the jaw with two ligaments (Ref. 45181).  Those that are ready to spawn (about 20 cm TL) move downstream to the lower reaches of the river.  Spawning adults from the sea migrate upstream to the lower reaches as well.  Some fish spawn two or three years in succession, others only once (Ref. 9987 & 559).  River forms live usually only one year whereas lake forms can live two or three years (Ref. 12218).  Reaches maturity at 30-40 cm (Ref. 12218).  Highly esteemed food fish.  Marketed fresh and consumed fresh, fried and broiled (Ref. 9987).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.12,
+      "experience_point": 3
+    },
+    {
+      "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "name": "Barbel steed",
+      "image": "/fish/KR/Barbel-steed.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "KR,KP",
+      "strength": 14.4,
+      "alertness": 4.43,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.07,
+      "weight_min": 0.39,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Hemibarbus labeo\nNotes: Omnivorous, feeding mainly on benthic invertebrates (Ref. 41299).  Females are larger than males (Ref. 1441).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.19,
+      "experience_point": 2
+    },
+    {
+      "id": "1be08280-a3bf-4d8f-a6e2-05114f8c84ef",
+      "name": "Barred knifejaw",
+      "image": "/fish/KR/Barred-knifejaw.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "KR",
+      "strength": 66.76,
+      "alertness": 0.14,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 19.12,
+      "weight_min": 0.38,
+      "active_time": "DAY",
+      "information": "Scientific name: Oplegnathus fasciatus\nNotes: Inhabits coastal rocky reefs (Ref. 43239).  Benthopelagic (Ref. 58302).  Juveniles associate with drifting seaweed (Ref. 12114, 12115, 58302).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.08,
+      "experience_point": 1
+    },
+    {
+      "id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+      "name": "Bastard halibut",
+      "image": "/fish/KR/Bastard-halibut.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "KR,KP",
+      "strength": 42.45,
+      "alertness": 2.38,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10.45,
+      "weight_min": 0.83,
+      "active_time": "DAY",
+      "information": "Scientific name: Paralichthys olivaceus\nNotes: Most highly prized of the Japanese flounders.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.83,
+      "experience_point": 3
+    },
+    {
+      "id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+      "name": "Blackhead seabream",
+      "image": "/fish/CN/Blackhead-seabream.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "CN,KR,KP",
+      "strength": 88.3,
+      "alertness": 0.9,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.41,
+      "weight_min": 0.26,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Acanthopagrus schlegelii\nNotes: Found in bays, shallow rocky reefs, and in brackish waters (Ref. 41299).  Feeds on mollusks and polychaetes.  Spawns in the spring and summer months (Ref. 41299).  It is parasitised by the monogenean <i>A. spari</i> on the fins and body surface (Ref. 124057).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.35,
+      "experience_point": 1
+    },
+    {
+      "id": "af27ea3a-ef3c-46bf-9db0-5f9cbbe7ce7f",
+      "name": "Brachymystax tumensis",
+      "image": "/fish/KP/Brachymystax-tumensis.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "KP",
+      "strength": 96.71,
+      "alertness": 4.99,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 17.99,
+      "weight_min": 0.54,
+      "active_time": "ALL",
+      "information": "Scientific name: Brachymystax tumensis",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.88,
+      "experience_point": 4
+    },
+    {
+      "id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+      "name": "Chub mackerel",
+      "image": "/fish/KR/Chub-mackerel.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "KR,KP",
+      "strength": 26.68,
+      "alertness": 3.86,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.99,
+      "weight_min": 0.27,
+      "active_time": "DAY",
+      "information": "Scientific name: Scomber japonicus\nNotes: A coastal pelagic species, to a lesser extent epipelagic to mesopelagic over the continental slope (Ref. 168).  Schooling by size is well developed and initiates at approximately 3 cm (Ref. 168); may also form schools with <i>Sarda chiliensis</i>, <i>Trachurus symmetricus</i> and <i>Sardinops sagax</i> (Ref. 9340).  Adults stay near the bottom during the day; go up to the open water at night,  (Ref. 5377) where they feed on copepods and other crustaceans, fishes and squids (Ref. 168).  They spawn in batches (Ref. 51846).  Eggs and larvae are pelagic (Ref. 6769).  In Asian waters, they move to deeper water and remain inactive during the winter season (Ref. 4576).  Commercially cultured in Japan.  Marketed fresh, frozen, smoked, salted and occasionally canned (Ref. 9684).  Eaten fried, broiled and baked (Ref. 9988).  Used in Chinese medicine (Ref. 12166).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.7,
+      "experience_point": 2
+    },
+    {
+      "id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+      "name": "Chum salmon",
+      "image": "/fish/US/Chum-salmon.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "US,RU,CA,KP",
+      "strength": 73.74,
+      "alertness": 3.32,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.08,
+      "weight_min": 0.95,
+      "active_time": "DAY",
+      "information": "Scientific name: Oncorhynchus keta\nNotes: Inhabits ocean and coastal streams (Ref. 86798).  Migrating fry form schools in estuaries, remain close to  shore for a few months and finally disperse to enter the sea (Ref. 1998).  Epipelagic (Ref. 58426).  Juveniles and adults feed mainly on copepods, tunicates and euphausiids but also on pteropods, squid and small fishes (Ref. 1998).  Adults cease feeding in freshwater (Ref. 1998).  Males and females die after spawning.  The catch is mostly canned but also sold fresh, dried-salted, smoked, and frozen.  Eaten steamed, fried, broiled, boiled, microwaved, and baked (Ref. 9988).  Utilized for caviar.",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.93,
+      "experience_point": 3
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "US,CN,RU,CA,AU,ID,ZA,AR,KR,KP",
+      "strength": 99.97,
+      "alertness": 0.93,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.96,
+      "weight_min": 0.3,
+      "active_time": "ALL",
+      "information": "Scientific name: Cyprinus carpio\nNotes: Inhabits warm, deep, slow-flowing and still waters such as lowland rivers and large, well vegetated lakes (Ref. 59043).  Hardy and tolerant of a wide variety of conditions but generally favor large water bodies with slow flowing or standing water and soft bottom sediments.  Thrive in large turbid rivers (Ref. 1998).   Most active at dusk and dawn.  Both adults and juveniles feed on a variety of benthic organisms and plant material.  Breeds along shores or in backwaters.  Adults often undertake considerable spawning migration to suitable backwaters and flooded meadows. Larvae survive only in very warm water among shallow submerged vegetation (Ref. 59043).  Occurs at depths of <30m (Ref. 120613) and found sucking in floating insects at the surface (Ref. 120823). River regulation and hybridization with domesticated stocks, East Asian congeners and their hybrids have caused continuous decline of wild populations (Ref. 59043).  Utilized fresh and frozen (Ref. 9987).  Aquarium keeping:  in groups of 5 or more individuals; minimum aquarium size >200 cm; not recommended for home aquariums (Ref. 51539).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.9,
+      "experience_point": 1
+    },
+    {
+      "id": "0bccd03b-25cc-4f2d-ac2c-3f61cfc861f9",
+      "name": "Coreoleuciscus aeruginos",
+      "image": "/fish/KR/Coreoleuciscus-aeruginos.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "KR",
+      "strength": 20.64,
+      "alertness": 2.27,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10.42,
+      "weight_min": 0.57,
+      "active_time": "DAY",
+      "information": "Scientific name: Coreoleuciscus aeruginos\nNotes: Usually occurs in rapids of streams (Ref. 100736).",
+      "rare_weight": 5,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.46,
+      "experience_point": 2
+    },
+    {
+      "id": "50c29758-9b5b-49df-9e17-ac4720b60d80",
+      "name": "Coreoleuciscus splendidus",
+      "image": "/fish/KR/Coreoleuciscus-splendidus.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "KR",
+      "strength": 21.84,
+      "alertness": 5.84,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.69,
+      "weight_min": 0.16,
+      "active_time": "ALL",
+      "information": "Scientific name: Coreoleuciscus splendidus",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.29,
+      "experience_point": 4
+    },
+    {
+      "id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+      "name": "Coreoperca herzi",
+      "image": "/fish/KR/Coreoperca-herzi.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "KR",
+      "strength": 10.51,
+      "alertness": 8.76,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 2.91,
+      "weight_min": 0.12,
+      "active_time": "DAY",
+      "information": "Scientific name: Coreoperca herzi",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.68,
+      "experience_point": 2
+    },
+    {
+      "id": "41264101-0842-4c6a-8336-d3fe62e54e22",
+      "name": "Dotted gizzard shad",
+      "image": "/fish/KR/Dotted-gizzard-shad.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "KR,KP",
+      "strength": 9.29,
+      "alertness": 2.17,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 19.23,
+      "weight_min": 0.36,
+      "active_time": "DAY",
+      "information": "Scientific name: Konosirus punctatus\nNotes: Found off coasts and in bays, but migrating into shallower brackish water for breeding, at least in Ariake Sound (south Kyushu), where spawning takes place far up the Sound in April and May.  Individuals apparently spawn twice or more during the season.",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.75,
+      "experience_point": 3
+    },
+    {
+      "id": "748e04de-e068-43d2-a63d-b97798a2963c",
+      "name": "Fat greenling",
+      "image": "/fish/KR/Fat-greenling-v2.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "KR,KP",
+      "strength": 58.93,
+      "alertness": 7.52,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.27,
+      "weight_min": 0.32,
+      "active_time": "DAY",
+      "information": "Scientific name: Hexagrammos otakii\nNotes: Minimum depth from Ref. 37936. Occurs in rocky coastal areas; often gather around artificial reefs.  Breeds from October to December.  The egg masses are attached to small rocks, guarded by the male (Ref. 559 and 637).  Commercially cultured in Japan.",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.6,
+      "experience_point": 1
+    },
+    {
+      "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "name": "Flathead grey mullet",
+      "image": "/fish/US/Flathead-grey-mullet.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "US,CN,RU,AU,KH,ZA,KR,KP",
+      "strength": 90.92,
+      "alertness": 5.58,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.17,
+      "weight_min": 0.15,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Mugil cephalus\nNotes: Adults are found in coastal waters (Ref. 2850, 44894, 57400), often entering estuaries and rivers (Ref. 2847, 3573, 11230, 44894, 57400), sometimes far-up-river, lagoons and hypersaline environments (Ref. 57400).  They are usually in schools over sand or mud bottom (Ref. 2850), between 0 and 10 m, occurring equally in tropical, subtropical and temperate waters (Project MUGIL).  They are mainly diurnal, feeding on detritus, micro-algae and benthic organisms (Ref. 56548, 74902, 74760).  Juveniles feed on zooplankton until about 3.0 cm SL (Ref. 59043).  Reproduction takes place at sea, at various times of the year depending on the location (Ref. 74907, Amour).  Adults form schools and migrate offshore to spawn and developing larvae migrate back inshore (Ref. 81659). There is absence of an obligatory freshwater phase in the life cycle (Ref. 74752).   Females spawn 0.8 to 2.6 million eggs which develop at sea (Ref. 74912, Chen & Su 1986).  Sexually mature at 3 to 4 years (Ref. 74902).  Maximum length reported as 120 cm SL (Ref. 7399, 57400, 81659) remains to be confirmed (Project MUGIL).  Maximum weight reported as 12 kg (Ref. 56527) seems too high for the area and remains to be confirmed (Project MUGIL).  Widely cultivated in freshwater and brackish ponds (Ref. 2847, Jackson 1984, Liao 1981).  Marketed fresh, dried, salted, and frozen; roe sold fresh or smoked (Ref. 9321); also used in Chinese medicine (Ref. 12166).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.53,
+      "experience_point": 1
+    },
+    {
+      "id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "name": "Freshwater minnow",
+      "image": "/fish/KR/Freshwater-minnow.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "KR,KP",
+      "strength": 84.86,
+      "alertness": 9.92,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 4.01,
+      "weight_min": 0.71,
+      "active_time": "DAY",
+      "information": "Scientific name: Zacco platypus\nNotes: Adults are common in streams and rivers with rapid water flow, but not deep or stagnant waters.  Feed on zooplankton, small crustaceans, macroscopic algae, small fish and detritus.",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.71,
+      "experience_point": 2
+    },
+    {
+      "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "name": "Goldfish",
+      "image": "/fish/CN/Goldfish.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "CN,VN,AU,KR,KP",
+      "strength": 85.67,
+      "alertness": 1.82,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.34,
+      "weight_min": 0.34,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Carassius auratus\nNotes: Inhabit rivers, lakes, ponds and ditches (Ref. 5258, 10294) with stagnant or slow-flowing water (Ref. 30578).  Occur in eutrophic waters, well vegetated ponds and canals (Ref. 59043).  Live better in cold water.  Feed mainly on plankton, benthic invertebrates, plant material and detritus (Ref. 59043).  Goldfish lay eggs on submerged vegetation.  Females spawn multiple times during the spawning period (Ref. 88808).  Oviparous, with pelagic larvae.  They last long in captivity (Ref. 7248).  Maximum recorded salinity is 17 ppt (Ref. 39171), but unable to withstand prolonged exposure above 15 ppt (Ref. 39172, 39174).  Used as an experimental species (Ref. 4537).  Valued as ornamental fish for ponds and aquaria; edible but rarely eaten (Ref. 9987).  Aquarium keeping:  in groups of 5 or more individuals; minimum aquarium size 100 cm (Ref. 51539).  Reported individual hooked by an angler in a lake in Poole, Dorset measured 40 cm (16 in), weighing 2.3 kg (Practical Fishkeeping, 2010).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.44,
+      "experience_point": 1
+    },
+    {
+      "id": "f053c0c3-f547-4398-935d-b525036b2fb4",
+      "name": "Hemibarbus longirostris",
+      "image": "/fish/KR/Hemibarbus-longirostris.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "KR",
+      "strength": 20.33,
+      "alertness": 8.92,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.22,
+      "weight_min": 0.23,
+      "active_time": "ALL",
+      "information": "Scientific name: Hemibarbus longirostris",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.27,
+      "experience_point": 2
+    },
+    {
+      "id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+      "name": "Japanese seabass",
+      "image": "/fish/JP/Japanese-seabass.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "JP,KR,KP",
+      "strength": 76.95,
+      "alertness": 4.82,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 12.25,
+      "weight_min": 0.86,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Lateolabrax japonicus\nNotes: Found in moving water of inshore rocky reefs.  Juveniles may ascend rivers and return to sea to spawn.  Protandrous, sex change happens after maturation at age 2 (Ref. 36558).  Spawning occurs during winter, in deeper rocky reefs or inshore areas.  Predaceous, feeding on zooplankton at an early age and on small fish and shrimps as adults (Ref. 12497).  Utilized as a food fish (Ref. 559).  Family placement uncertain (Ref. 1830).  Used in Chinese medicine (Ref. 12166).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.35,
+      "experience_point": 2
+    },
+    {
+      "id": "15a1b333-85b7-4b68-a65e-a315c4091756",
+      "name": "Japanese sillago",
+      "image": "/fish/KR/Japanese-sillago.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "KR",
+      "strength": 32.25,
+      "alertness": 6.02,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.95,
+      "weight_min": 0.97,
+      "active_time": "ALL",
+      "information": "Scientific name: Sillago japonica\nNotes: Occur in bays on shallow sandy flats.  Maximum size is over 30 cm (Mark Donachy, pers. comm., 2001).   Oviparous (Ref. 205).  Greatly esteemed for its delicate flavor (Ref. 6205).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.31,
+      "experience_point": 1
+    },
+    {
+      "id": "539938f1-1045-4503-8ad7-b89409e5fab5",
+      "name": "Japanese smelt",
+      "image": "/fish/JP/Japanese-smelt.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "JP,KR",
+      "strength": 53.28,
+      "alertness": 3.54,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.56,
+      "weight_min": 0.45,
+      "active_time": "DAY",
+      "information": "Scientific name: Hypomesus nipponensis\nNotes: Found in open water of impoundments and their tributaries, in fresh and brackish water.  Primarily a brackish water species (Ref.33312).  Anadromous (Ref. 37812).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.97,
+      "experience_point": 1
+    },
+    {
+      "id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+      "name": "Japanese Spanish mackerel",
+      "image": "/fish/CN/Japanese-Spanish-mackerel.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "CN,KR,KP",
+      "strength": 67.92,
+      "alertness": 8.8,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.14,
+      "weight_min": 0.99,
+      "active_time": "DAY",
+      "information": "Scientific name: Scomberomorus niphonius\nNotes: Found near shore (including semi-enclosed sea areas) (Ref. 11230).  Undergoes a spawning migration in spring (March to June) and a feeding migration in fall (September to November) in the Inland Sea of Japan.  Feeds on small fishes.  Another major fishing gear that is used are set nets.  This species is the most important <i>Scomberomorus</i> species in Japan which is cultured and released for fishery.  Marketed fresh and especially tasty in winter.  Eaten pan-fried, broiled and baked (Ref. 9988).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.49,
+      "experience_point": 4
+    },
+    {
+      "id": "590f06e5-e62c-4db9-bd44-b092b3754968",
+      "name": "Japanese white crucian carp",
+      "image": "/fish/JP/Japanese-white-crucian-carp.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "JP,KR",
+      "strength": 67.17,
+      "alertness": 1.38,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 9.23,
+      "weight_min": 0.35,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Carassius cuvieri",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.36,
+      "experience_point": 1
+    },
+    {
+      "id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+      "name": "Korean rockfish",
+      "image": "/fish/KR/Korean-rockfish.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "KR,KP",
+      "strength": 9.71,
+      "alertness": 4.52,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.98,
+      "weight_min": 0.83,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Sebastes schlegelii\nNotes: Found near shore, on rock bottoms (Ref. 11230).  Juveniles associate with drifting seaweed (Ref. 12114, 12115).  Ovoviviparous (Ref. 205).  Commercially cultured in Japan.  The species can be easily reared in aquaria (Ref. 5474).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.12,
+      "experience_point": 2
+    },
+    {
+      "id": "20202d20-3813-46eb-b2fd-2de6b1d6534e",
+      "name": "Korean stumpy bullhead",
+      "image": "/fish/KR/Korean-stumpy-bullhead.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "KR",
+      "strength": 18.13,
+      "alertness": 5.37,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.16,
+      "weight_min": 0.34,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Coreobagrus brevicorpus",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.98,
+      "experience_point": 2
+    },
+    {
+      "id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+      "name": "Largemouth black bass",
+      "image": "/fish/US/Largemouth-black-bass.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "US,CA,ZA,KR",
+      "strength": 97.7,
+      "alertness": 4.01,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.19,
+      "weight_min": 0.51,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Micropterus salmoides\nNotes: Inhabit lakes, ponds, swamps, and backwaters and pools of creeks, and small to large rivers (Ref. 86798).  Usually found over mud or sand and common in impoundments (Ref. 5723).  They prefer quiet, clear water and over-grown banks.  Adults feed on fishes, crayfish and frogs; young feed on crustaceans, insects and small fishes.  Sometimes cannibalistic.  They don't feed during spawning; as well as when the water temperature is below 5°C and above 37°C (Ref. 30578).  Builds nest  at 25 mm-203 mm deep (Ref. 1998). An introduced species in Europe reported to avoid fast-flowing waters and to occur in estuaries with a salinity up to 13 ppt (Ref. 59043).  Popular game fish in North America.  Preyed upon by herons, bitterns, and kingfishers (Ref. 1998).  Excellent food fish (Ref. 1998).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.75,
+      "experience_point": 2
+    },
+    {
+      "id": "12ddaf6d-fa97-4ea3-9d74-effd4b7c7e92",
+      "name": "Lenok",
+      "image": "/fish/CN/Lenok.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "CN,RU,KP",
+      "strength": 37.69,
+      "alertness": 6.17,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 5.95,
+      "weight_min": 0.79,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Brachymystax lenok\nNotes: A slow-growing fish which inhabits rivers.  A cold water fish and never goes to the ocean; finds deep cold waters during summer; can be found under the ice in late fall and winter (Ref. 12218).  Feeds on larval and adult insects, amphipods, small fish, frogs, mice and salmon spawn (Ref. 593).  During spawning the body turns to a dark red and the dorsal and pectoral fins change to a rainbow of colors (Ref. 12218).",
+      "rare_weight": 5,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.34,
+      "experience_point": 2
+    },
+    {
+      "id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+      "name": "Leopard mandarin fish",
+      "image": "/fish/KR/Leopard-mandarin-fish.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "KR,KP",
+      "strength": 76.2,
+      "alertness": 4.35,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 5.16,
+      "weight_min": 0.81,
+      "active_time": "ALL",
+      "information": "Scientific name: Siniperca scherzeri",
+      "rare_weight": 5,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.75,
+      "experience_point": 4
+    },
+    {
+      "id": "5ab27033-ed5f-444a-b967-80e12978a333",
+      "name": "Manchurian Lake minnow",
+      "image": "/fish/KP/Manchurian-Lake-minnow.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "KP",
+      "strength": 81.52,
+      "alertness": 6.79,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 14.64,
+      "weight_min": 0.8,
+      "active_time": "DAY",
+      "information": "Scientific name: Rhynchocypris mantschurica",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.81,
+      "experience_point": 1
+    },
+    {
+      "id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+      "name": "Marbled flounder",
+      "image": "/fish/KR/Marbled-flounder.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "KR,KP",
+      "strength": 75.63,
+      "alertness": 5.97,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 12.78,
+      "weight_min": 0.49,
+      "active_time": "ALL",
+      "information": "Scientific name: Pseudopleuronectes yokohamae\nNotes: Inhabits sandy and muddy bottoms in coastal areas (Ref. 9137, 11230). Carnivore, feeds mainly on polychaetes (Ref. 53305).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.23,
+      "experience_point": 3
+    },
+    {
+      "id": "efba5e02-96bf-4602-babe-ebe89dc7259d",
+      "name": "Masu salmon",
+      "image": "/fish/JP/Masu-salmon.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "JP,KP",
+      "strength": 9.23,
+      "alertness": 3.6,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 3.67,
+      "weight_min": 0.56,
+      "active_time": "DAY",
+      "information": "Scientific name: Oncorhynchus masou\nNotes: The fluviatile form generally inhabits headwaters and often maintains a territory; it feeds mainly on insects but also on small crustaceans and fishes.  The sea-run form goes downstream forming schools, and after a short stay in the brackish zone enters the sea where it feeds on small fishes and pelagic crustaceans.  Oviparous (Ref. 205).  Eggs are buried in unguarded nests (Ref. 205).  Marketed fresh and frozen; eaten broiled and baked (Ref. 9988).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.03,
+      "experience_point": 2
+    },
+    {
+      "id": "dfc2e584-2c6f-4fac-9852-8c4aad769522",
+      "name": "Nipponocypris koreanus",
+      "image": "/fish/KR/Nipponocypris-koreanus.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "KR",
+      "strength": 85.08,
+      "alertness": 9.42,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 19.99,
+      "weight_min": 0.85,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Nipponocypris koreanus",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.53,
+      "experience_point": 2
+    },
+    {
+      "id": "4785acdd-457f-41c9-98d8-0745b0665fd0",
+      "name": "Pacific herring",
+      "image": "/fish/KP/Pacific-herring.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "KP",
+      "strength": 33.91,
+      "alertness": 5.79,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 9.96,
+      "weight_min": 0.86,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Clupea pallasii\nNotes: Neritic species (Ref. 11230).  A coastal and schooling species (Ref. 188).  Landlocked populations exist.  Mature adults migrate inshore, entering estuaries to breed.  During the summer of their first year, young  form schools in shallow bays, inlets and channels that appear at the surface; these schools disappear in the fall and remain in deep water for the next 2-3 years (Ref. 6885, 27547).  Young feed mainly on crustaceans, but also take decapod and mollusk larvae; adults prey mainly on large crustaceans and small fishes (Ref. 6885, 27547).  Because it does not undertake extensive coastal migrations, the mixing of local populations is relatively rare (Ref. 27547).  In the eastern Pacific, the fish is mainly caught for roe markets in Asia (Ref. 9988).  There is a fishery for eggs laid on kelp, which when salted, is called kazunoko-kombu, and is considered a delicacy in Japan (Ref. 27547).  Used in Chinese medicine (Ref. 12166).  Utilized fresh, dried or salted, smoked, canned, and frozen; eaten pan-fried, broiled, and baked (Ref. 9988).  Possibly to 475 m depth (Ref. 6793).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.13,
+      "experience_point": 2
+    },
+    {
+      "id": "cd8cf9e0-2f73-4b3d-b329-114c0993d524",
+      "name": "Pond smelt",
+      "image": "/fish/JP/Pond-smelt.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "JP,KR,KP",
+      "strength": 77.16,
+      "alertness": 4.89,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 6.55,
+      "weight_min": 0.95,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Hypomesus olidus\nNotes: Inhabits brackish water of estuaries, lagoons, coastal waters of open sea, freshwater of lowland and piedmont rivers and lakes (Ref. 59043). Found in the middle and surface waters of ponds, lakes, and streams over a variety of bottom types (Ref. 5723, 86798).  The species is basically anadromous, ascending rivers to spawn in spring (Ref. 33312).  The anadromous populations are pelagic at the sea, commonly at 4-5 m depth and spawn in rivers.  Landlocked populations may spawn in lakes or undertake migration to their tributaries.  Spawns along shallow river shores and in backwaters with little or no current, often in lakes, on sand or gravel bottom (Ref. 59043).  Within a specific lake or pond, adults are generally found in inshore spawning areas in spring and early summer, later moving offshore (Ref. 27547).  Feeds on zooplankton, insects and algae (Ref. 28680, 28681).  Only a few survive beyond age 3 (Ref. 27547).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.96,
+      "experience_point": 2
+    },
+    {
+      "id": "eb6e2217-0027-42b1-ae0b-97b8624ce256",
+      "name": "Pseudobagrus koreanus",
+      "image": "/fish/KR/Pseudobagrus-koreanus.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "KR",
+      "strength": 63.2,
+      "alertness": 2.04,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 9.26,
+      "weight_min": 0.48,
+      "active_time": "DAY",
+      "information": "Scientific name: Pseudobagrus koreanus",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.62,
+      "experience_point": 2
+    },
+    {
+      "id": "48ac1f1c-4555-4dda-a5cf-0131506bd8bd",
+      "name": "Red seabream",
+      "image": "/fish/KR/Red-seabream.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "KR",
+      "strength": 62.65,
+      "alertness": 0.36,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 17.89,
+      "weight_min": 0.9,
+      "active_time": "ALL",
+      "information": "Scientific name: Pagrus major\nNotes: Occurs from 10 to 50 m depths, often on rough grounds, but also on softer bottoms.  Also inhabits reefs (Ref. 9988).  Adults migrate into shallower parts of their depth range to spawn in late spring and summer; juveniles occur mainly in the shallower areas.  It is a popular food fish throughout its range.  It is high-priced in Japan and used in various occasions such as wedding and festival.  Feeds on benthic invertebrates, including echinoderms, worms, mollusks and crustaceans; also on fishes.  Marketed live, fresh and frozen; eaten steamed, pan-fried, broiled, boiled and baked (Ref. 9988).  Cultivated in cages (Ref. 9988).  Used in Chinese medicine (Ref. 12166).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.81,
+      "experience_point": 2
+    },
+    {
+      "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+      "name": "Yellow catfish",
+      "image": "/fish/CN/Yellow-catfish.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "CN,KR,KP",
+      "strength": 87.89,
+      "alertness": 1.46,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 12.91,
+      "weight_min": 0.79,
+      "active_time": "ALL",
+      "information": "Scientific name: Tachysurus fulvidraco\nNotes: Adults occur mainly in river channels and lakes.  They feed on the bottom on insects (particularly on trichopterans and chironomids), mollusks, occasionally on fishes (Ref. 6868).  Oviparous (Ref. 205).  Eggs are guarded by the males (Ref. 45232). Important food fish (Ref. 89718).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.98,
+      "experience_point": 2
+    },
+    {
+      "id": "4c4fdc8c-4cda-43ea-8eee-5872721e9161",
+      "name": "Yellow croaker",
+      "image": "/fish/CN/Yellow-croaker.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "CN,KR,KP",
+      "strength": 45.68,
+      "alertness": 8.58,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10.62,
+      "weight_min": 0.58,
+      "active_time": "DAY",
+      "information": "Scientific name: Larimichthys polyactis\nNotes: Found in the sublittoral zone above 120 m in sandy mud bottoms (Ref. 11230).  Used in Chinese medicine (Ref. 12166).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.4,
+      "experience_point": 3
+    }
+  ],
+  "memberships": [
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "weight_rate": 80
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 98
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "50c29758-9b5b-49df-9e17-ac4720b60d80",
+      "weight_rate": 56
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "63e7420e-d026-4bc1-b347-e99445a3c654",
+      "weight_rate": 38
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 104
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+      "weight_rate": 68
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 110
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+      "weight_rate": 86
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "weight_rate": 62
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+      "weight_rate": 92
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "dfc2e584-2c6f-4fac-9852-8c4aad769522",
+      "weight_rate": 50
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "eb6e2217-0027-42b1-ae0b-97b8624ce256",
+      "weight_rate": 44
+    },
+    {
+      "scene_path": "/area/KR/Hangang River",
+      "species_id": "f053c0c3-f547-4398-935d-b525036b2fb4",
+      "weight_rate": 74
+    },
+    {
+      "scene_path": "/area/KR/Andongho Lake",
+      "species_id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "weight_rate": 66
+    },
+    {
+      "scene_path": "/area/KR/Andongho Lake",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 102
+    },
+    {
+      "scene_path": "/area/KR/Andongho Lake",
+      "species_id": "539938f1-1045-4503-8ad7-b89409e5fab5",
+      "weight_rate": 84
+    },
+    {
+      "scene_path": "/area/KR/Andongho Lake",
+      "species_id": "590f06e5-e62c-4db9-bd44-b092b3754968",
+      "weight_rate": 72
+    },
+    {
+      "scene_path": "/area/KR/Andongho Lake",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 108
+    },
+    {
+      "scene_path": "/area/KR/Andongho Lake",
+      "species_id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+      "weight_rate": 54
+    },
+    {
+      "scene_path": "/area/KR/Andongho Lake",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 114
+    },
+    {
+      "scene_path": "/area/KR/Andongho Lake",
+      "species_id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+      "weight_rate": 90
+    },
+    {
+      "scene_path": "/area/KR/Andongho Lake",
+      "species_id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+      "weight_rate": 78
+    },
+    {
+      "scene_path": "/area/KR/Andongho Lake",
+      "species_id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "weight_rate": 60
+    },
+    {
+      "scene_path": "/area/KR/Andongho Lake",
+      "species_id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+      "weight_rate": 96
+    },
+    {
+      "scene_path": "/area/KP/Supung Lake",
+      "species_id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "weight_rate": 90
+    },
+    {
+      "scene_path": "/area/KP/Supung Lake",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 102
+    },
+    {
+      "scene_path": "/area/KP/Supung Lake",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 108
+    },
+    {
+      "scene_path": "/area/KP/Supung Lake",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 114
+    },
+    {
+      "scene_path": "/area/KP/Supung Lake",
+      "species_id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+      "weight_rate": 84
+    },
+    {
+      "scene_path": "/area/KP/Supung Lake",
+      "species_id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "weight_rate": 72
+    },
+    {
+      "scene_path": "/area/KP/Supung Lake",
+      "species_id": "cd8cf9e0-2f73-4b3d-b329-114c0993d524",
+      "weight_rate": 78
+    },
+    {
+      "scene_path": "/area/KP/Supung Lake",
+      "species_id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+      "weight_rate": 96
+    },
+    {
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "species_id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+      "weight_rate": 102
+    },
+    {
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "species_id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+      "weight_rate": 72
+    },
+    {
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "species_id": "41264101-0842-4c6a-8336-d3fe62e54e22",
+      "weight_rate": 90
+    },
+    {
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "species_id": "4c4fdc8c-4cda-43ea-8eee-5872721e9161",
+      "weight_rate": 84
+    },
+    {
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "species_id": "748e04de-e068-43d2-a63d-b97798a2963c",
+      "weight_rate": 108
+    },
+    {
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "species_id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+      "weight_rate": 96
+    },
+    {
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "weight_rate": 78
+    },
+    {
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "species_id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+      "weight_rate": 54
+    },
+    {
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "species_id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+      "weight_rate": 60
+    },
+    {
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "species_id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+      "weight_rate": 114
+    },
+    {
+      "scene_path": "/area/KP/Yellow Sea Coast",
+      "species_id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+      "weight_rate": 66
+    },
+    {
+      "scene_path": "/area/KR/Soyangho Lake",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 106
+    },
+    {
+      "scene_path": "/area/KR/Soyangho Lake",
+      "species_id": "539938f1-1045-4503-8ad7-b89409e5fab5",
+      "weight_rate": 94
+    },
+    {
+      "scene_path": "/area/KR/Soyangho Lake",
+      "species_id": "590f06e5-e62c-4db9-bd44-b092b3754968",
+      "weight_rate": 76
+    },
+    {
+      "scene_path": "/area/KR/Soyangho Lake",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 112
+    },
+    {
+      "scene_path": "/area/KR/Soyangho Lake",
+      "species_id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+      "weight_rate": 64
+    },
+    {
+      "scene_path": "/area/KR/Soyangho Lake",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 118
+    },
+    {
+      "scene_path": "/area/KR/Soyangho Lake",
+      "species_id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+      "weight_rate": 100
+    },
+    {
+      "scene_path": "/area/KR/Soyangho Lake",
+      "species_id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+      "weight_rate": 82
+    },
+    {
+      "scene_path": "/area/KR/Soyangho Lake",
+      "species_id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "weight_rate": 70
+    },
+    {
+      "scene_path": "/area/KR/Soyangho Lake",
+      "species_id": "cd8cf9e0-2f73-4b3d-b329-114c0993d524",
+      "weight_rate": 88
+    },
+    {
+      "scene_path": "/area/KP/Changjinho Lake",
+      "species_id": "12ddaf6d-fa97-4ea3-9d74-effd4b7c7e92",
+      "weight_rate": 112
+    },
+    {
+      "scene_path": "/area/KP/Changjinho Lake",
+      "species_id": "5ab27033-ed5f-444a-b967-80e12978a333",
+      "weight_rate": 100
+    },
+    {
+      "scene_path": "/area/KP/Changjinho Lake",
+      "species_id": "cd8cf9e0-2f73-4b3d-b329-114c0993d524",
+      "weight_rate": 118
+    },
+    {
+      "scene_path": "/area/KP/Changjinho Lake",
+      "species_id": "d6a24d9f-ea4e-4683-a5b7-aadeb643e805",
+      "weight_rate": 106
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+      "weight_rate": 76
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "15a1b333-85b7-4b68-a65e-a315c4091756",
+      "weight_rate": 46
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+      "weight_rate": 94
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "41264101-0842-4c6a-8336-d3fe62e54e22",
+      "weight_rate": 64
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "48ac1f1c-4555-4dda-a5cf-0131506bd8bd",
+      "weight_rate": 106
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "4c4fdc8c-4cda-43ea-8eee-5872721e9161",
+      "weight_rate": 58
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "748e04de-e068-43d2-a63d-b97798a2963c",
+      "weight_rate": 112
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+      "weight_rate": 70
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "weight_rate": 52
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+      "weight_rate": 82
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+      "weight_rate": 88
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+      "weight_rate": 118
+    },
+    {
+      "scene_path": "/area/KR/Wando Archipelago",
+      "species_id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+      "weight_rate": 100
+    },
+    {
+      "scene_path": "/area/KP/Hamhung Coast",
+      "species_id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+      "weight_rate": 92
+    },
+    {
+      "scene_path": "/area/KP/Hamhung Coast",
+      "species_id": "4785acdd-457f-41c9-98d8-0745b0665fd0",
+      "weight_rate": 110
+    },
+    {
+      "scene_path": "/area/KP/Hamhung Coast",
+      "species_id": "748e04de-e068-43d2-a63d-b97798a2963c",
+      "weight_rate": 98
+    },
+    {
+      "scene_path": "/area/KP/Hamhung Coast",
+      "species_id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+      "weight_rate": 86
+    },
+    {
+      "scene_path": "/area/KP/Hamhung Coast",
+      "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "weight_rate": 74
+    },
+    {
+      "scene_path": "/area/KP/Hamhung Coast",
+      "species_id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+      "weight_rate": 80
+    },
+    {
+      "scene_path": "/area/KP/Hamhung Coast",
+      "species_id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+      "weight_rate": 104
+    },
+    {
+      "scene_path": "/area/KP/Amnokgang",
+      "species_id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "weight_rate": 90
+    },
+    {
+      "scene_path": "/area/KP/Amnokgang",
+      "species_id": "12ddaf6d-fa97-4ea3-9d74-effd4b7c7e92",
+      "weight_rate": 60
+    },
+    {
+      "scene_path": "/area/KP/Amnokgang",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 102
+    },
+    {
+      "scene_path": "/area/KP/Amnokgang",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 108
+    },
+    {
+      "scene_path": "/area/KP/Amnokgang",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 114
+    },
+    {
+      "scene_path": "/area/KP/Amnokgang",
+      "species_id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+      "weight_rate": 84
+    },
+    {
+      "scene_path": "/area/KP/Amnokgang",
+      "species_id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "weight_rate": 78
+    },
+    {
+      "scene_path": "/area/KP/Amnokgang",
+      "species_id": "d6a24d9f-ea4e-4683-a5b7-aadeb643e805",
+      "weight_rate": 72
+    },
+    {
+      "scene_path": "/area/KP/Amnokgang",
+      "species_id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+      "weight_rate": 96
+    },
+    {
+      "scene_path": "/area/KR/Seomjingang River",
+      "species_id": "042a4fe8-f829-4261-9906-fe3560ce7b1f",
+      "weight_rate": 92
+    },
+    {
+      "scene_path": "/area/KR/Seomjingang River",
+      "species_id": "0bccd03b-25cc-4f2d-ac2c-3f61cfc861f9",
+      "weight_rate": 68
+    },
+    {
+      "scene_path": "/area/KR/Seomjingang River",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 98
+    },
+    {
+      "scene_path": "/area/KR/Seomjingang River",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 104
+    },
+    {
+      "scene_path": "/area/KR/Seomjingang River",
+      "species_id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+      "weight_rate": 74
+    },
+    {
+      "scene_path": "/area/KR/Seomjingang River",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 110
+    },
+    {
+      "scene_path": "/area/KR/Seomjingang River",
+      "species_id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "weight_rate": 86
+    },
+    {
+      "scene_path": "/area/KR/Seomjingang River",
+      "species_id": "dfc2e584-2c6f-4fac-9852-8c4aad769522",
+      "weight_rate": 56
+    },
+    {
+      "scene_path": "/area/KR/Seomjingang River",
+      "species_id": "eb6e2217-0027-42b1-ae0b-97b8624ce256",
+      "weight_rate": 62
+    },
+    {
+      "scene_path": "/area/KR/Seomjingang River",
+      "species_id": "f053c0c3-f547-4398-935d-b525036b2fb4",
+      "weight_rate": 80
+    },
+    {
+      "scene_path": "/area/KR/Chungjuho Lake",
+      "species_id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "weight_rate": 62
+    },
+    {
+      "scene_path": "/area/KR/Chungjuho Lake",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 98
+    },
+    {
+      "scene_path": "/area/KR/Chungjuho Lake",
+      "species_id": "539938f1-1045-4503-8ad7-b89409e5fab5",
+      "weight_rate": 80
+    },
+    {
+      "scene_path": "/area/KR/Chungjuho Lake",
+      "species_id": "590f06e5-e62c-4db9-bd44-b092b3754968",
+      "weight_rate": 68
+    },
+    {
+      "scene_path": "/area/KR/Chungjuho Lake",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 104
+    },
+    {
+      "scene_path": "/area/KR/Chungjuho Lake",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 110
+    },
+    {
+      "scene_path": "/area/KR/Chungjuho Lake",
+      "species_id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+      "weight_rate": 86
+    },
+    {
+      "scene_path": "/area/KR/Chungjuho Lake",
+      "species_id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+      "weight_rate": 74
+    },
+    {
+      "scene_path": "/area/KR/Chungjuho Lake",
+      "species_id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "weight_rate": 56
+    },
+    {
+      "scene_path": "/area/KR/Chungjuho Lake",
+      "species_id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+      "weight_rate": 92
+    },
+    {
+      "scene_path": "/area/KP/Taesongho Lake",
+      "species_id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "weight_rate": 80
+    },
+    {
+      "scene_path": "/area/KP/Taesongho Lake",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 98
+    },
+    {
+      "scene_path": "/area/KP/Taesongho Lake",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 104
+    },
+    {
+      "scene_path": "/area/KP/Taesongho Lake",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 110
+    },
+    {
+      "scene_path": "/area/KP/Taesongho Lake",
+      "species_id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "weight_rate": 86
+    },
+    {
+      "scene_path": "/area/KP/Taesongho Lake",
+      "species_id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+      "weight_rate": 92
+    },
+    {
+      "scene_path": "/area/KP/East Korea Bay",
+      "species_id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+      "weight_rate": 96
+    },
+    {
+      "scene_path": "/area/KP/East Korea Bay",
+      "species_id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+      "weight_rate": 72
+    },
+    {
+      "scene_path": "/area/KP/East Korea Bay",
+      "species_id": "4785acdd-457f-41c9-98d8-0745b0665fd0",
+      "weight_rate": 114
+    },
+    {
+      "scene_path": "/area/KP/East Korea Bay",
+      "species_id": "748e04de-e068-43d2-a63d-b97798a2963c",
+      "weight_rate": 102
+    },
+    {
+      "scene_path": "/area/KP/East Korea Bay",
+      "species_id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+      "weight_rate": 90
+    },
+    {
+      "scene_path": "/area/KP/East Korea Bay",
+      "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "weight_rate": 78
+    },
+    {
+      "scene_path": "/area/KP/East Korea Bay",
+      "species_id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+      "weight_rate": 84
+    },
+    {
+      "scene_path": "/area/KP/East Korea Bay",
+      "species_id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+      "weight_rate": 108
+    },
+    {
+      "scene_path": "/area/KP/Wonsan Coast",
+      "species_id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+      "weight_rate": 100
+    },
+    {
+      "scene_path": "/area/KP/Wonsan Coast",
+      "species_id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+      "weight_rate": 76
+    },
+    {
+      "scene_path": "/area/KP/Wonsan Coast",
+      "species_id": "4785acdd-457f-41c9-98d8-0745b0665fd0",
+      "weight_rate": 118
+    },
+    {
+      "scene_path": "/area/KP/Wonsan Coast",
+      "species_id": "748e04de-e068-43d2-a63d-b97798a2963c",
+      "weight_rate": 106
+    },
+    {
+      "scene_path": "/area/KP/Wonsan Coast",
+      "species_id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+      "weight_rate": 94
+    },
+    {
+      "scene_path": "/area/KP/Wonsan Coast",
+      "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "weight_rate": 82
+    },
+    {
+      "scene_path": "/area/KP/Wonsan Coast",
+      "species_id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+      "weight_rate": 88
+    },
+    {
+      "scene_path": "/area/KP/Wonsan Coast",
+      "species_id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+      "weight_rate": 70
+    },
+    {
+      "scene_path": "/area/KP/Wonsan Coast",
+      "species_id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+      "weight_rate": 112
+    },
+    {
+      "scene_path": "/area/KR/Jeju Island Coast",
+      "species_id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+      "weight_rate": 78
+    },
+    {
+      "scene_path": "/area/KR/Jeju Island Coast",
+      "species_id": "15a1b333-85b7-4b68-a65e-a315c4091756",
+      "weight_rate": 72
+    },
+    {
+      "scene_path": "/area/KR/Jeju Island Coast",
+      "species_id": "1be08280-a3bf-4d8f-a6e2-05114f8c84ef",
+      "weight_rate": 114
+    },
+    {
+      "scene_path": "/area/KR/Jeju Island Coast",
+      "species_id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+      "weight_rate": 96
+    },
+    {
+      "scene_path": "/area/KR/Jeju Island Coast",
+      "species_id": "48ac1f1c-4555-4dda-a5cf-0131506bd8bd",
+      "weight_rate": 108
+    },
+    {
+      "scene_path": "/area/KR/Jeju Island Coast",
+      "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "weight_rate": 66
+    },
+    {
+      "scene_path": "/area/KR/Jeju Island Coast",
+      "species_id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+      "weight_rate": 84
+    },
+    {
+      "scene_path": "/area/KR/Jeju Island Coast",
+      "species_id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+      "weight_rate": 90
+    },
+    {
+      "scene_path": "/area/KR/Jeju Island Coast",
+      "species_id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+      "weight_rate": 102
+    },
+    {
+      "scene_path": "/area/KP/Taedonggang River",
+      "species_id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "weight_rate": 86
+    },
+    {
+      "scene_path": "/area/KP/Taedonggang River",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 98
+    },
+    {
+      "scene_path": "/area/KP/Taedonggang River",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 104
+    },
+    {
+      "scene_path": "/area/KP/Taedonggang River",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 110
+    },
+    {
+      "scene_path": "/area/KP/Taedonggang River",
+      "species_id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+      "weight_rate": 80
+    },
+    {
+      "scene_path": "/area/KP/Taedonggang River",
+      "species_id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "weight_rate": 74
+    },
+    {
+      "scene_path": "/area/KP/Taedonggang River",
+      "species_id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+      "weight_rate": 92
+    },
+    {
+      "scene_path": "/area/KR/Nakdonggang River",
+      "species_id": "0bccd03b-25cc-4f2d-ac2c-3f61cfc861f9",
+      "weight_rate": 66
+    },
+    {
+      "scene_path": "/area/KR/Nakdonggang River",
+      "species_id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "weight_rate": 78
+    },
+    {
+      "scene_path": "/area/KR/Nakdonggang River",
+      "species_id": "20202d20-3813-46eb-b2fd-2de6b1d6534e",
+      "weight_rate": 60
+    },
+    {
+      "scene_path": "/area/KR/Nakdonggang River",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 102
+    },
+    {
+      "scene_path": "/area/KR/Nakdonggang River",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 108
+    },
+    {
+      "scene_path": "/area/KR/Nakdonggang River",
+      "species_id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+      "weight_rate": 72
+    },
+    {
+      "scene_path": "/area/KR/Nakdonggang River",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 114
+    },
+    {
+      "scene_path": "/area/KR/Nakdonggang River",
+      "species_id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+      "weight_rate": 90
+    },
+    {
+      "scene_path": "/area/KR/Nakdonggang River",
+      "species_id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "weight_rate": 84
+    },
+    {
+      "scene_path": "/area/KR/Nakdonggang River",
+      "species_id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+      "weight_rate": 96
+    },
+    {
+      "scene_path": "/area/KR/Nakdonggang River",
+      "species_id": "dfc2e584-2c6f-4fac-9852-8c4aad769522",
+      "weight_rate": 54
+    },
+    {
+      "scene_path": "/area/KP/Tumen River",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 106
+    },
+    {
+      "scene_path": "/area/KP/Tumen River",
+      "species_id": "5ab27033-ed5f-444a-b967-80e12978a333",
+      "weight_rate": 94
+    },
+    {
+      "scene_path": "/area/KP/Tumen River",
+      "species_id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+      "weight_rate": 76
+    },
+    {
+      "scene_path": "/area/KP/Tumen River",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 112
+    },
+    {
+      "scene_path": "/area/KP/Tumen River",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 118
+    },
+    {
+      "scene_path": "/area/KP/Tumen River",
+      "species_id": "af27ea3a-ef3c-46bf-9db0-5f9cbbe7ce7f",
+      "weight_rate": 88
+    },
+    {
+      "scene_path": "/area/KP/Tumen River",
+      "species_id": "d6a24d9f-ea4e-4683-a5b7-aadeb643e805",
+      "weight_rate": 100
+    },
+    {
+      "scene_path": "/area/KP/Tumen River",
+      "species_id": "efba5e02-96bf-4602-babe-ebe89dc7259d",
+      "weight_rate": 82
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "0cc1c264-aad5-4972-9d3d-f0c6aff7006e",
+      "weight_rate": 62
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "15a1b333-85b7-4b68-a65e-a315c4091756",
+      "weight_rate": 44
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "1be08280-a3bf-4d8f-a6e2-05114f8c84ef",
+      "weight_rate": 98
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+      "weight_rate": 80
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "41264101-0842-4c6a-8336-d3fe62e54e22",
+      "weight_rate": 50
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "48ac1f1c-4555-4dda-a5cf-0131506bd8bd",
+      "weight_rate": 92
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "748e04de-e068-43d2-a63d-b97798a2963c",
+      "weight_rate": 104
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "8b0d8fb7-952c-42f5-a47d-f14543d894c6",
+      "weight_rate": 56
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "weight_rate": 38
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+      "weight_rate": 68
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+      "weight_rate": 74
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "ef531ab3-30ad-49d6-a8d1-e3ca5dc47f5d",
+      "weight_rate": 110
+    },
+    {
+      "scene_path": "/area/KR/Tongyeong Archipelago",
+      "species_id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+      "weight_rate": 86
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "weight_rate": 88
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 106
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "50c29758-9b5b-49df-9e17-ac4720b60d80",
+      "weight_rate": 64
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "63e7420e-d026-4bc1-b347-e99445a3c654",
+      "weight_rate": 52
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 112
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "81b3698c-909f-4c39-93ef-a2d8ef87edd1",
+      "weight_rate": 70
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 118
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "90a66edb-69ec-4be6-9c03-158a4f7eec08",
+      "weight_rate": 94
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "be3401b3-7b8e-4e29-b71d-f7a5b91d5bc6",
+      "weight_rate": 76
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+      "weight_rate": 100
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "eb6e2217-0027-42b1-ae0b-97b8624ce256",
+      "weight_rate": 58
+    },
+    {
+      "scene_path": "/area/KR/Geumgang River",
+      "species_id": "f053c0c3-f547-4398-935d-b525036b2fb4",
+      "weight_rate": 82
+    }
+  ]
+}

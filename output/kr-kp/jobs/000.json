@@ -1,0 +1,5 @@
+{
+  "destination": "/area/KR/Hangang River/day.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-93a5b459-b3a3-4dd4-8f05-77d40f8c0e58.png",
+  "prompt": "Generate ONE photorealistic 16:9 landscape image, 1664x936 or larger exact 16:9. Fishing game background: Hangang River, South Korea, daytime. Standing at water edge, looking across broad calm Han River towards distant Seoul skyline and low forested hills, a distant bridge only at far left horizon. Small rough stones and native grasses confined to bottom corners. Horizon at 36% height, unobstructed water covers central x20-80%, y50-80%. Realistic Korean temperate scenery, clear summer daylight, natural colors, detailed ripples. No people, rods, boats, fish, text, UI, watermarks. Camera must be reusable unchanged for dawn dusk night variants. Save generated image and return its local file path."
+}

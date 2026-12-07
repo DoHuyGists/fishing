@@ -1,0 +1,219 @@
+[
+  {
+    "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+    "name": "Common carp",
+    "image": "/fish/US/Common-carp.webp",
+    "location": "US,CN,RU,CA,AU,ID,ZA,AR",
+    "fish_type": "fresh_water",
+    "information": "Scientific name: Cyprinus carpio\nNotes: Inhabits warm, deep, slow-flowing and still waters such as lowland rivers and large, well vegetated lakes (Ref. 59043).  Hardy and tolerant of a wide variety of conditions but generally favor large water bodies with slow flowing or standing water and soft bottom sediments.  Thrive in large turbid rivers (Ref. 1998).   Most active at dusk and dawn.  Both adults and juveniles feed on a variety of benthic organisms and plant material.  Breeds along shores or in backwaters.  Adults often undertake considerable spawning migration to suitable backwaters and flooded meadows. Larvae survive only in very warm water among shallow submerged vegetation (Ref. 59043).  Occurs at depths of <30m (Ref. 120613) and found sucking in floating insects at the surface (Ref. 120823). River regulation and hybridization with domesticated stocks, East Asian congeners and their hybrids have caused continuous decline of wild populations (Ref. 59043).  Utilized fresh and frozen (Ref. 9987).  Aquarium keeping:  in groups of 5 or more individuals; minimum aquarium size >200 cm; not recommended for home aquariums (Ref. 51539).",
+    "promoted": false,
+    "countries": [
+      "KR",
+      "KP"
+    ]
+  },
+  {
+    "src": "species",
+    "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+    "name": "Goldfish",
+    "scientific": "Scientific name: Carassius auratus",
+    "image": "/fish/CN/Goldfish.webp",
+    "promoted": false,
+    "countries": [
+      "KR",
+      "KP"
+    ]
+  },
+  {
+    "id": "2ad80845-172a-4852-b133-46732feb0c95",
+    "name": "Amur catfish",
+    "image": "/fish/JP/Amur-catfish.webp",
+    "location": "JP,CN",
+    "fish_type": "fresh_water",
+    "information": "Scientific name: Silurus asotus\nNotes: Commercially cultured in Japan.  Adults feed on all types of fish (Ref. 41072).  Recorded as having been or being farmed in rice fields (Ref. 119549).",
+    "promoted": false,
+    "countries": [
+      "KR",
+      "KP"
+    ]
+  },
+  {
+    "src": "species",
+    "id": "de18d2f5-ddb9-4455-aff8-7a679f6624f8",
+    "name": "Yellow catfish",
+    "scientific": "Scientific name: Tachysurus fulvidraco",
+    "image": "/fish/CN/Yellow-catfish.webp",
+    "promoted": false,
+    "countries": [
+      "KR",
+      "KP"
+    ]
+  },
+  {
+    "src": "species",
+    "id": "539938f1-1045-4503-8ad7-b89409e5fab5",
+    "name": "Japanese smelt",
+    "scientific": "Scientific name: Hypomesus nipponensis",
+    "image": "/fish/JP/Japanese-smelt.webp",
+    "promoted": false,
+    "countries": [
+      "KR"
+    ]
+  },
+  {
+    "src": "species",
+    "id": "cd8cf9e0-2f73-4b3d-b329-114c0993d524",
+    "name": "Pond smelt",
+    "scientific": "Scientific name: Hypomesus olidus",
+    "image": "/fish/JP/Pond-smelt.webp",
+    "promoted": false,
+    "countries": [
+      "KR",
+      "KP"
+    ]
+  },
+  {
+    "id": "bd5f2b45-2ccd-44bb-bfb5-b067a6b90626",
+    "name": "Largemouth black bass",
+    "image": "/fish/US/Largemouth-black-bass.webp",
+    "location": "US,CA,ZA",
+    "fish_type": "fresh_water",
+    "information": "Scientific name: Micropterus salmoides\nNotes: Inhabit lakes, ponds, swamps, and backwaters and pools of creeks, and small to large rivers (Ref. 86798).  Usually found over mud or sand and common in impoundments (Ref. 5723).  They prefer quiet, clear water and over-grown banks.  Adults feed on fishes, crayfish and frogs; young feed on crustaceans, insects and small fishes.  Sometimes cannibalistic.  They don't feed during spawning; as well as when the water temperature is below 5°C and above 37°C (Ref. 30578).  Builds nest  at 25 mm-203 mm deep (Ref. 1998). An introduced species in Europe reported to avoid fast-flowing waters and to occur in estuaries with a salinity up to 13 ppt (Ref. 59043).  Popular game fish in North America.  Preyed upon by herons, bitterns, and kingfishers (Ref. 1998).  Excellent food fish (Ref. 1998).",
+    "promoted": false,
+    "countries": [
+      "KR"
+    ]
+  },
+  {
+    "id": "590f06e5-e62c-4db9-bd44-b092b3754968",
+    "name": "Japanese white crucian carp",
+    "image": "/fish/JP/Japanese-white-crucian-carp.webp",
+    "location": "JP",
+    "fish_type": "fresh_water",
+    "information": "Scientific name: Carassius cuvieri",
+    "promoted": false,
+    "countries": [
+      "KR"
+    ]
+  },
+  {
+    "src": "species",
+    "id": "042a4fe8-f829-4261-9906-fe3560ce7b1f",
+    "name": "Ayu sweetfish",
+    "scientific": "Scientific name: Plecoglossus altivelis",
+    "image": "/fish/JP/Ayu-sweetfish.webp",
+    "promoted": false,
+    "countries": [
+      "KR"
+    ]
+  },
+  {
+    "src": "species",
+    "id": "12ddaf6d-fa97-4ea3-9d74-effd4b7c7e92",
+    "name": "Lenok",
+    "scientific": "Scientific name: Brachymystax lenok",
+    "image": "/fish/CN/Lenok.webp",
+    "promoted": false,
+    "countries": [
+      "KP"
+    ]
+  },
+  {
+    "id": "efba5e02-96bf-4602-babe-ebe89dc7259d",
+    "name": "Masu salmon",
+    "image": "/fish/JP/Masu-salmon.webp",
+    "location": "JP",
+    "fish_type": "fresh_water",
+    "information": "Scientific name: Oncorhynchus masou\nNotes: The fluviatile form generally inhabits headwaters and often maintains a territory; it feeds mainly on insects but also on small crustaceans and fishes.  The sea-run form goes downstream forming schools, and after a short stay in the brackish zone enters the sea where it feeds on small fishes and pelagic crustaceans.  Oviparous (Ref. 205).  Eggs are buried in unguarded nests (Ref. 205).  Marketed fresh and frozen; eaten broiled and baked (Ref. 9988).",
+    "promoted": false,
+    "countries": [
+      "KP"
+    ]
+  },
+  {
+    "id": "5d6ae203-02d0-42a9-aeb3-87c7d4630bd5",
+    "name": "Chum salmon",
+    "image": "/fish/US/Chum-salmon.webp",
+    "location": "US,RU,CA",
+    "fish_type": "fresh_water",
+    "information": "Scientific name: Oncorhynchus keta\nNotes: Inhabits ocean and coastal streams (Ref. 86798).  Migrating fry form schools in estuaries, remain close to  shore for a few months and finally disperse to enter the sea (Ref. 1998).  Epipelagic (Ref. 58426).  Juveniles and adults feed mainly on copepods, tunicates and euphausiids but also on pteropods, squid and small fishes (Ref. 1998).  Adults cease feeding in freshwater (Ref. 1998).  Males and females die after spawning.  The catch is mostly canned but also sold fresh, dried-salted, smoked, and frozen.  Eaten steamed, fried, broiled, boiled, microwaved, and baked (Ref. 9988).  Utilized for caviar.",
+    "promoted": false,
+    "countries": [
+      "KP"
+    ]
+  },
+  {
+    "src": "species",
+    "id": "35dc0ef5-6140-40d4-b2d4-a5a551852e80",
+    "name": "Japanese seabass",
+    "scientific": "Scientific name: Lateolabrax japonicus",
+    "image": "/fish/JP/Japanese-seabass.webp",
+    "promoted": false,
+    "countries": [
+      "KR",
+      "KP"
+    ]
+  },
+  {
+    "id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+    "name": "Blackhead seabream",
+    "image": "/fish/CN/Blackhead-seabream.webp",
+    "location": "CN",
+    "fish_type": "salt_water",
+    "information": "Scientific name: Acanthopagrus schlegelii\nNotes: Found in bays, shallow rocky reefs, and in brackish waters (Ref. 41299).  Feeds on mollusks and polychaetes.  Spawns in the spring and summer months (Ref. 41299).  It is parasitised by the monogenean <i>A. spari</i> on the fins and body surface (Ref. 124057).",
+    "promoted": false,
+    "countries": [
+      "KR",
+      "KP"
+    ]
+  },
+  {
+    "id": "cd2f0f90-0ff0-467b-80c5-ac19233e404a",
+    "name": "Japanese Spanish mackerel",
+    "image": "/fish/CN/Japanese-Spanish-mackerel.webp",
+    "location": "CN",
+    "fish_type": "salt_water",
+    "information": "Scientific name: Scomberomorus niphonius\nNotes: Found near shore (including semi-enclosed sea areas) (Ref. 11230).  Undergoes a spawning migration in spring (March to June) and a feeding migration in fall (September to November) in the Inland Sea of Japan.  Feeds on small fishes.  Another major fishing gear that is used are set nets.  This species is the most important <i>Scomberomorus</i> species in Japan which is cultured and released for fishery.  Marketed fresh and especially tasty in winter.  Eaten pan-fried, broiled and baked (Ref. 9988).",
+    "promoted": false,
+    "countries": [
+      "KR",
+      "KP"
+    ]
+  },
+  {
+    "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+    "name": "Flathead grey mullet",
+    "image": "/fish/US/Flathead-grey-mullet.webp",
+    "location": "US,CN,RU,AU,KH,ZA",
+    "fish_type": "salt_water",
+    "information": "Scientific name: Mugil cephalus\nNotes: Adults are found in coastal waters (Ref. 2850, 44894, 57400), often entering estuaries and rivers (Ref. 2847, 3573, 11230, 44894, 57400), sometimes far-up-river, lagoons and hypersaline environments (Ref. 57400).  They are usually in schools over sand or mud bottom (Ref. 2850), between 0 and 10 m, occurring equally in tropical, subtropical and temperate waters (Project MUGIL).  They are mainly diurnal, feeding on detritus, micro-algae and benthic organisms (Ref. 56548, 74902, 74760).  Juveniles feed on zooplankton until about 3.0 cm SL (Ref. 59043).  Reproduction takes place at sea, at various times of the year depending on the location (Ref. 74907, Amour).  Adults form schools and migrate offshore to spawn and developing larvae migrate back inshore (Ref. 81659). There is absence of an obligatory freshwater phase in the life cycle (Ref. 74752).   Females spawn 0.8 to 2.6 million eggs which develop at sea (Ref. 74912, Chen & Su 1986).  Sexually mature at 3 to 4 years (Ref. 74902).  Maximum length reported as 120 cm SL (Ref. 7399, 57400, 81659) remains to be confirmed (Project MUGIL).  Maximum weight reported as 12 kg (Ref. 56527) seems too high for the area and remains to be confirmed (Project MUGIL).  Widely cultivated in freshwater and brackish ponds (Ref. 2847, Jackson 1984, Liao 1981).  Marketed fresh, dried, salted, and frozen; roe sold fresh or smoked (Ref. 9321); also used in Chinese medicine (Ref. 12166).",
+    "promoted": false,
+    "countries": [
+      "KR",
+      "KP"
+    ]
+  },
+  {
+    "src": "species",
+    "id": "4c4fdc8c-4cda-43ea-8eee-5872721e9161",
+    "name": "Yellow croaker",
+    "scientific": "Scientific name: Larimichthys polyactis",
+    "image": "/fish/CN/Yellow-croaker.webp",
+    "promoted": false,
+    "countries": [
+      "KR",
+      "KP"
+    ]
+  },
+  {
+    "src": "species",
+    "id": "63e7420e-d026-4bc1-b347-e99445a3c654",
+    "name": "Acheilognathus rhombeus",
+    "scientific": "Scientific name: Acheilognathus rhombeus",
+    "image": "/fish/JP/Acheilognathus-rhombeus.webp",
+    "promoted": false,
+    "countries": [
+      "KR"
+    ]
+  }
+]

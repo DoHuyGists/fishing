@@ -1,0 +1,6 @@
+{
+  "destination": "/area/KR/Hangang River/night.webp",
+  "source": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-067c00b1-330d-44ba-8ca7-576c469b4c0f.png",
+  "prompt": "Edit this Hangang River fishing landscape to night. Deep night at 23:00, dark navy sky and faint stars, subtle cool moonlight, dim readable water ripples and silhouetted land. Clearly dark nighttime, no orange daytime glow. Existing distant city buildings may have small lights. Keep EXACT original camera, aspect ratio, horizon, shoreline, rocks, vegetation, distant mountains and buildings, all geometry and composition. Change ONLY time-of-day lighting, sky and reflections. Photorealistic. Central water remains unobstructed. No people, boats, fish, fishing gear, text, UI or watermarks. Output one 16:9 landscape.",
+  "reference": "C:\\Users\\lapto\\.codex\\generated_images\\01a24e20-9bd0-7781-8269-34418d7dcfbb\\exec-93a5b459-b3a3-4dd4-8f05-77d40f8c0e58.png"
+}
