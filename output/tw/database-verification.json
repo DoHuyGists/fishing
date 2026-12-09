@@ -1,0 +1,2208 @@
+{
+  "areas": [
+    {
+      "id": "458bf6ba-e8cd-4c29-93f5-e8dc03a69f56",
+      "title": "Feitsui Reservoir",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 24.9,
+        "lon": 121.57
+      },
+      "timezone": "Asia/Taipei",
+      "max_depth": null,
+      "country_id": "93f4b964-a5b6-4d71-a633-380e96db1125",
+      "created_at": "2026-12-09T02:57:23.524834+00:00",
+      "scene_path": "/area/TW/Feitsui Reservoir",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "b22c3bae-9ce5-4a85-9581-b7d5f97762ed",
+      "title": "Gaoping River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 22.85,
+        "lon": 120.62
+      },
+      "timezone": "Asia/Taipei",
+      "max_depth": null,
+      "country_id": "93f4b964-a5b6-4d71-a633-380e96db1125",
+      "created_at": "2026-12-09T02:57:23.524834+00:00",
+      "scene_path": "/area/TW/Gaoping River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "7e4b8f1a-8d20-4422-a70d-e57a0d0bd906",
+      "title": "Green Island",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 22.66,
+        "lon": 121.49
+      },
+      "timezone": "Asia/Taipei",
+      "max_depth": null,
+      "country_id": "93f4b964-a5b6-4d71-a633-380e96db1125",
+      "created_at": "2026-12-09T02:57:23.524834+00:00",
+      "scene_path": "/area/TW/Green Island",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "title": "Northeast Coast",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 25.11,
+        "lon": 121.92
+      },
+      "timezone": "Asia/Taipei",
+      "max_depth": null,
+      "country_id": "93f4b964-a5b6-4d71-a633-380e96db1125",
+      "created_at": "2026-12-09T02:57:23.524834+00:00",
+      "scene_path": "/area/TW/Northeast Coast",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "f738f2f7-25bd-4595-9151-fbc445e0637e",
+      "title": "Orchid Island",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 22.04,
+        "lon": 121.55
+      },
+      "timezone": "Asia/Taipei",
+      "max_depth": null,
+      "country_id": "93f4b964-a5b6-4d71-a633-380e96db1125",
+      "created_at": "2026-12-09T02:57:23.524834+00:00",
+      "scene_path": "/area/TW/Orchid Island",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "title": "Penghu Archipelago",
+      "zone_id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "location": {
+        "k": 25,
+        "lat": 23.6,
+        "lon": 119.56
+      },
+      "timezone": "Asia/Taipei",
+      "max_depth": null,
+      "country_id": "93f4b964-a5b6-4d71-a633-380e96db1125",
+      "created_at": "2026-12-09T02:57:23.524834+00:00",
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "title": "Sun Moon Lake",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 23.86,
+        "lon": 120.91
+      },
+      "timezone": "Asia/Taipei",
+      "max_depth": null,
+      "country_id": "93f4b964-a5b6-4d71-a633-380e96db1125",
+      "created_at": "2026-12-09T02:57:23.524834+00:00",
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "title": "Tamsui River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 25.16,
+        "lon": 121.43
+      },
+      "timezone": "Asia/Taipei",
+      "max_depth": null,
+      "country_id": "93f4b964-a5b6-4d71-a633-380e96db1125",
+      "created_at": "2026-12-09T02:57:23.524834+00:00",
+      "scene_path": "/area/TW/Tamsui River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "62c80207-ee85-4453-9779-d1733ea9e3f6",
+      "title": "Zengwen Reservoir",
+      "zone_id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "location": {
+        "k": 25,
+        "lat": 23.26,
+        "lon": 120.54
+      },
+      "timezone": "Asia/Taipei",
+      "max_depth": null,
+      "country_id": "93f4b964-a5b6-4d71-a633-380e96db1125",
+      "created_at": "2026-12-09T02:57:23.524834+00:00",
+      "scene_path": "/area/TW/Zengwen Reservoir",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    },
+    {
+      "id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "title": "Zhuoshui River",
+      "zone_id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "location": {
+        "k": 25,
+        "lat": 23.8,
+        "lon": 120.68
+      },
+      "timezone": "Asia/Taipei",
+      "max_depth": null,
+      "country_id": "93f4b964-a5b6-4d71-a633-380e96db1125",
+      "created_at": "2026-12-09T02:57:23.524834+00:00",
+      "scene_path": "/area/TW/Zhuoshui River",
+      "is_available": true,
+      "survival_mode": false,
+      "allow_depth_tool": false,
+      "fishing_boundary": [
+        {
+          "x": 20,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 55
+        },
+        {
+          "x": 80,
+          "y": 73
+        },
+        {
+          "x": 20,
+          "y": 73
+        }
+      ]
+    }
+  ],
+  "species": [
+    {
+      "id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+      "name": "Bluefin trevally",
+      "image": "/fish/AU/Bluefin-trevally.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "AU,ID,ZA,IN,TW",
+      "strength": 6.4,
+      "alertness": 0.2,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 2.95,
+      "weight_min": 0.46,
+      "active_time": "DAY",
+      "information": "Scientific name: Caranx melampygus\nNotes: The most common trevally in coral reefs occurring singly or occasionally in schools (Ref. 90102). Adults are pelagic in coastal and oceanic waters, associated with reefs (Ref. 9283, 58302). Juveniles occur seasonally in shallow sandy inshore waters (Ref. 9710) and rivers (Ref. 12792). Adults feed mainly on other fishes (Ref. 9283) and crustaceans (Ref. 9710). They are often toxic when length reaches more than 50 cm (Ref. 4795). Mainly marketed fresh, but also dried or salted (Ref. 9283). They are caught primarily on hook-and-line and by spearing; also with traps and gill nets. An excellent sports fish (Ref. 9894).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.55,
+      "experience_point": 1
+    },
+    {
+      "id": "590f06e5-e62c-4db9-bd44-b092b3754968",
+      "name": "Japanese white crucian carp",
+      "image": "/fish/JP/Japanese-white-crucian-carp.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "JP,KR,TW",
+      "strength": 67.17,
+      "alertness": 1.38,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 9.23,
+      "weight_min": 0.35,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Carassius cuvieri",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.36,
+      "experience_point": 1
+    },
+    {
+      "id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+      "name": "Leopard coralgrouper",
+      "image": "/fish/AU/Leopard-coralgrouper.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "AU,ID,TW",
+      "strength": 78.19,
+      "alertness": 0.16,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 4.1,
+      "weight_min": 0.11,
+      "active_time": "DAY",
+      "information": "Scientific name: Plectropomus leopardus\nNotes: Inhabit coral-rich areas of lagoon reefs and mid-shelf reefs (Ref. 6390, 48635).  Solitary (Ref. 90102). Inactive at night, hiding under ledges (Ref. 9710).  Juveniles have a demersal existence in shallow water in reef habitats, especially around coral rubble (Ref. 27259).  Adults feed mainly on fish (Ref. 6390), juveniles feed on small fish and invertebrates such as crustaceans and squid (Ref. 27261).  A protogynous hermaphrodite (Ref. 55367).  Form several spawning aggregations on a reef occurring around the new moon (Ref. 27259).  Eggs float just below the surface (Ref. 6390).  Larvae are pelagic (Ref. 6390).  <i>P. leopardus</i> is used in cage culture; <i>P. maculatus</i> in Ref. 3081 was probably a mixture of <i>P. maculatus</i> and <i>P. leopardus</i>; the <i>Plectropomus</i> sp. used for the experiments reported in Capra et al., 1988 (Ref. 4719) consisted predominantly of <i>P. leopardus</i>, with some <i>P. maculatus</i> (M.F. Capra, pers. comm.).  On the Great Barrier Reef, its maximum lifespan is 14 years (Ref. 37816).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.02,
+      "experience_point": 1
+    },
+    {
+      "id": "589522dc-0125-49b6-b2dd-608a73fbea00",
+      "name": "Silver sillago",
+      "image": "/fish/KH/Silver-sillago.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "KH,TW",
+      "strength": 54.35,
+      "alertness": 4.69,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 17.5,
+      "weight_min": 0.81,
+      "active_time": "ALL",
+      "information": "Scientific name: Sillago sihama\nNotes: Common along beaches, sandbars, mangrove creeks and estuaries.  Recorded from freshwater.  Form schools.  Adults bury themselves in the sand when disturbed (Ref. 6205, 44894).  Feed mainly on polychaete worms, small prawns (<i>Penaeus</i>), shrimps and amphipods (Ref. 6226, 6227, 44894).  Oviparous (Ref. 205).  Larvae and juveniles are pelagic feeding on planktonic (Ref. 43081).  Rarely captured by prawn trawling vessels.  Marketed fresh and frozen (Ref. 9987).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.3,
+      "experience_point": 2
+    },
+    {
+      "id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+      "name": "Common bluestripe snapper",
+      "image": "/fish/ID/Common-bluestripe-snapper.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "ID,KH,IN,TW",
+      "strength": 35.44,
+      "alertness": 9.53,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.39,
+      "weight_min": 0.15,
+      "active_time": "ALL",
+      "information": "Scientific name: Lutjanus kasmira\nNotes: Adults inhabit coral reefs, occurring in both shallow lagoons and on outer reef slopes.  Frequently found in large aggregations around coral formation, caves or wrecks during the day.  Juveniles inhabit seagrass beds around patch reefs (Ref. 9710).  Benthopelagic (Ref. 58302).  Feed on fishes, shrimps, crabs, stomatopods, cephalopods, and planktonic crustaceans.  Also take a variety of algae (Ref. 4821).  Minimum depth reported taken from Ref. 30874.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.23,
+      "experience_point": 1
+    },
+    {
+      "id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+      "name": "Mozambique tilapia",
+      "image": "/fish/ZA/Mozambique-tilapia.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "ZA,IN,TW",
+      "strength": 30.15,
+      "alertness": 1.71,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.95,
+      "weight_min": 0.58,
+      "active_time": "ALL",
+      "information": "Scientific name: Oreochromis mossambicus\nNotes: Adults thrive in standing waters (Ref. 7248, 12501). Inhabits reservoirs, rivers, creeks, drains, swamps and tidal creeks; commonly over mud bottoms, often in well-vegetated areas (Ref. 44894). Also found in warm weedy pools of sluggish streams, canals, and ponds (Ref. 5723). Most common in blind estuaries and coastal lakes (Ref. 32693), but usually absent from permanently open estuaries and open sea (Ref. 6465) and from fast-flowing waters (Ref. 7248, 12501). Normally not found at high altitudes (Ref. 6465). Able to survive extreme reduction of temporary water bodies (Ref. 2, 27445). Highly euryhaline (Ref. 2, 3, 23, 58, 61, 6465, 12501, 12522, 12524, 13337, 27445, 55352). Grows and reproduces in fresh-, brackish and seawater (Ref. 2, 21, 23, 61, 5214, 27445, 36683, 54362). Can be reared under hyper-saline conditions (Ref. 4537, 44894, 52307). Tolerates low dissolved oxygen levels (Ref. 3, 23, 6465) and can utilise atmospheric oxygen when water oxygen levels drop (Ref. 61, 6465). Mainly diurnal. May form schools (Ref. 3, 4537, 44894). Omnivorous (Ref. 21, 12524), feeds mainly on algae and phytoplankton (Ref. 4537, 7248, 12501, 12522, 12524, 13337, 36683, 44894, 52307) but also takes some zooplankton, small insects and their larvae (Ref. 4537, 7248, 12524, 13337, 44894, 52307), shrimps (Ref. 12524, 13337), earthworms (Ref. 12501) and aquatic macrophytes (Ref. 6465). Juveniles carnivorous/omnivorous, adults tend to be herbivorous or detritus feeders (Ref. 2, 6465, 13517). Large individuals have been reported to prey on small fishes (Ref. 2, 6465, 12501, 12522), and occasionally cannibalise their own young (Ref. 2, 6465). Exhibits considerable plasticity in feeding habits (Ref. 6465, 13544) as well as in reproductive biology (Ref. 13544). Polygamous (Ref. 12524, 13337), maternal mouthbrooder (Ref. 1, 5214, 12524, 13337). Reaches sexual maturity at 15 centimeter length (Ref. 44894), but stunted fish may breed at 6-7 centimeters and at an age of just over 2 months (Ref. 52307). Fecundity high (Ref. 55352). Extended temperature range 8-42 °C, natural temperature range 17-35°C (Ref. 3), with salinity-dependent difference in temperature tolerance (Ref. 2, 23). Somewhat aggressive toward other species (Ref. 36683). Marketed fresh and frozen (Ref. 9987). Excellent palatability (Ref. 6465), with small head and large dress-out weight (Ref. 61), and filets without small bones (Ref. 57960). Used extensively in biological, physiological and behavioural research (Ref. 7248). Translocated and introduced for aquaculture, sport fishing, stocking man-made lakes and biological control of nuisance plants and animals (Ref. 6465). Eurytopic; a most successful and vagile invader (Ref. 6465).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.85,
+      "experience_point": 1
+    },
+    {
+      "id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+      "name": "Giant trevally",
+      "image": "/fish/AU/Giant-trevally.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "AU,ID,KH,ZA,IN,TW",
+      "strength": 79.88,
+      "alertness": 6.54,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 2.21,
+      "weight_min": 0.14,
+      "active_time": "DAY",
+      "information": "Scientific name: Caranx ignobilis\nNotes: Adults are pelagic over sand and rock (Ref. 58302). They occur singly and inhabit clear lagoon and seaward reefs (Ref. 9710). They feed on crustaceans (like crabs and spiny lobsters) and fishes at night (Ref. 4887). Juveniles are found in estuaries. Large individuals may be ciguatoxic. The largest trevally reaches 1.7 m in length and a weight of over 60 kg (Ref. 48635). Spawning occurs on shallow seaward reefs and offshore banks (Ref. 37816). Sold mostly fresh and dried salted.",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.84,
+      "experience_point": 3
+    },
+    {
+      "id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "name": "Common carp",
+      "image": "/fish/US/Common-carp.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "US,CN,RU,CA,AU,ID,ZA,AR,KR,KP,IN,TW",
+      "strength": 99.97,
+      "alertness": 0.93,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 13.96,
+      "weight_min": 0.3,
+      "active_time": "ALL",
+      "information": "Scientific name: Cyprinus carpio\nNotes: Inhabits warm, deep, slow-flowing and still waters such as lowland rivers and large, well vegetated lakes (Ref. 59043).  Hardy and tolerant of a wide variety of conditions but generally favor large water bodies with slow flowing or standing water and soft bottom sediments.  Thrive in large turbid rivers (Ref. 1998).   Most active at dusk and dawn.  Both adults and juveniles feed on a variety of benthic organisms and plant material.  Breeds along shores or in backwaters.  Adults often undertake considerable spawning migration to suitable backwaters and flooded meadows. Larvae survive only in very warm water among shallow submerged vegetation (Ref. 59043).  Occurs at depths of <30m (Ref. 120613) and found sucking in floating insects at the surface (Ref. 120823). River regulation and hybridization with domesticated stocks, East Asian congeners and their hybrids have caused continuous decline of wild populations (Ref. 59043).  Utilized fresh and frozen (Ref. 9987).  Aquarium keeping:  in groups of 5 or more individuals; minimum aquarium size >200 cm; not recommended for home aquariums (Ref. 51539).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.9,
+      "experience_point": 1
+    },
+    {
+      "id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "name": "Barbel steed",
+      "image": "/fish/KR/Barbel-steed.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "KR,KP,TW",
+      "strength": 14.4,
+      "alertness": 4.43,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.07,
+      "weight_min": 0.39,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Hemibarbus labeo\nNotes: Omnivorous, feeding mainly on benthic invertebrates (Ref. 41299).  Females are larger than males (Ref. 1441).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.19,
+      "experience_point": 2
+    },
+    {
+      "id": "2b5520db-272e-44d1-8e4e-124483a67592",
+      "name": "Taiwan shoveljaw carp",
+      "image": "/fish/TW/Taiwan-shoveljaw-carp.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 53.78,
+      "alertness": 9.75,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 3.07,
+      "weight_min": 0.68,
+      "active_time": "DAY",
+      "information": "Scientific name: Onychostoma barbatulum\nNotes: Utilized for food (Ref. 89718).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.02,
+      "experience_point": 2
+    },
+    {
+      "id": "3497a3db-2889-4b5d-8cd9-d573e1ddce78",
+      "name": "Acrossocheilus paradoxus",
+      "image": "/fish/TW/Acrossocheilus-paradoxus.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 49.37,
+      "alertness": 2.33,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.74,
+      "weight_min": 0.82,
+      "active_time": "DAY",
+      "information": "Scientific name: Acrossocheilus paradoxus\nNotes: Utilized for food and ornamental fish keeping (Ref. 5193).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.4,
+      "experience_point": 1
+    },
+    {
+      "id": "48b0186a-0a73-4e28-8d57-31b05abf2b53",
+      "name": "Spinibarbus hollandi",
+      "image": "/fish/TW/Spinibarbus-hollandi.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 47.89,
+      "alertness": 2.2,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.4,
+      "weight_min": 0.73,
+      "active_time": "DAY",
+      "information": "Scientific name: Spinibarbus hollandi",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.33,
+      "experience_point": 4
+    },
+    {
+      "id": "33ff3a55-57a2-4ea0-8213-5ffe6fe83cd0",
+      "name": "Opsariichthys evolans",
+      "image": "/fish/TW/Opsariichthys-evolans.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 91.92,
+      "alertness": 0.42,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.49,
+      "weight_min": 0.6,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Opsariichthys evolans",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.92,
+      "experience_point": 1
+    },
+    {
+      "id": "9250823f-6f99-47ff-9179-8b6bdacdca20",
+      "name": "Opsariichthys pachycephalus",
+      "image": "/fish/TW/Opsariichthys-pachycephalus.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 46.83,
+      "alertness": 4.11,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 17.85,
+      "weight_min": 0.77,
+      "active_time": "ALL",
+      "information": "Scientific name: Opsariichthys pachycephalus",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.89,
+      "experience_point": 1
+    },
+    {
+      "id": "66aca830-faf4-4abe-aea4-9bc355d8bcc0",
+      "name": "Opsariichthys kaopingensis",
+      "image": "/fish/TW/Opsariichthys-kaopingensis.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 88.46,
+      "alertness": 7.64,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.66,
+      "weight_min": 0.24,
+      "active_time": "DAY",
+      "information": "Scientific name: Opsariichthys kaopingensis",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.11,
+      "experience_point": 1
+    },
+    {
+      "id": "42fcf97a-0fc9-4ee5-9138-6a84795174c6",
+      "name": "Candidia barbata",
+      "image": "/fish/TW/Candidia-barbata.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 19.92,
+      "alertness": 3.14,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 4.57,
+      "weight_min": 0.88,
+      "active_time": "ALL",
+      "information": "Scientific name: Candidia barbata\nNotes: Lives in upper reaches of rivers and likes to stay in clear waters with lower temperature (Ref. 45563).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.24,
+      "experience_point": 1
+    },
+    {
+      "id": "3d81d378-d321-467c-8097-bdf2d683a9b1",
+      "name": "Candidia pingtungensis",
+      "image": "/fish/TW/Candidia-pingtungensis.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 30.04,
+      "alertness": 7.56,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 18.76,
+      "weight_min": 0.27,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Candidia pingtungensis\nNotes: Occurs in the anterior portion of  pools and edge-water habitats up to 2 m depth with benthic substratum composed of small pebbles to large boulders under slow to moderate water flow, in small and very clear tributaries and headwaters with better shaded vegetation along the stream bank (Ref. 79878).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.11,
+      "experience_point": 1
+    },
+    {
+      "id": "38fa780c-f61a-42d2-919b-a25b6232725d",
+      "name": "Rhinogobius candidianus",
+      "image": "/fish/TW/Rhinogobius-candidianus.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 52.92,
+      "alertness": 7.6,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 10.09,
+      "weight_min": 0.39,
+      "active_time": "ALL",
+      "information": "Scientific name: Rhinogobius candidianus\nNotes: Found in rivers.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1,
+      "experience_point": 1
+    },
+    {
+      "id": "2c58cad3-ecdc-45e1-89fe-f5e3fbceba1e",
+      "name": "Sharpbelly",
+      "image": "/fish/TW/Sharpbelly.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 75.89,
+      "alertness": 9.72,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 17.72,
+      "weight_min": 0.56,
+      "active_time": "DAY",
+      "information": "Scientific name: Hemiculter leucisculus\nNotes: The species is common in large streams and reservoirs in Hong Kong but not favored as a table fish because the flesh is unpalatable and very bony; abundant in China where it is canned.  The main bulk of the diet includes zooplankton, insects, crustaceans, algae and detritus.",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.39,
+      "experience_point": 5
+    },
+    {
+      "id": "503f34e9-018b-4d77-b087-1dfe6aa7d3a9",
+      "name": "Mottled spinefoot",
+      "image": "/fish/TW/Mottled-spinefoot.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 9.95,
+      "alertness": 6.64,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 2.67,
+      "weight_min": 0.55,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Siganus fuscescens\nNotes: Inhabits algal and seagrass flats and shallow lagoon and coastal reefs (Ref. 9710, 11230).  Forms schools.  Mainly diurnal.  Juveniles feed on filamentous algae, adults feed on leafy algae and seagrasses (Ref. 9710).  Commercially cultured in Japan.  Commonly found in large estuaries (Ref. 9002).  Anterolateral glandular groove with venom gland (Ref. 57406).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.49,
+      "experience_point": 2
+    },
+    {
+      "id": "534457a2-1062-401d-bc56-80ff1f89b4af",
+      "name": "Brown chub",
+      "image": "/fish/TW/Brown-chub.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 62.01,
+      "alertness": 7.59,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 9.55,
+      "weight_min": 0.58,
+      "active_time": "ALL",
+      "information": "Scientific name: Kyphosus bigibbus\nNotes: Found around exposed seaward reefs of isolated high islands such as the northernmost Mariana and Bonin Is.  Feeds on <i>Sargassum</i> and <i>Turbinaria</i> algae.  Valued as a food fish, but not in Hawaii (Ref. 3921).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.47,
+      "experience_point": 3
+    },
+    {
+      "id": "ae0e1c03-e17e-46b1-b976-d8fe98a95bd7",
+      "name": "Largescale blackfish",
+      "image": "/fish/TW/Largescale-blackfish.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 85.79,
+      "alertness": 7.64,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 1.32,
+      "weight_min": 0.59,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Girella punctata\nNotes: Inhabits rocky reefs in coastal areas (Ref. 9137).  Juveniles associate with drifting seaweed (Ref. 12114, 12115).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.25,
+      "experience_point": 1
+    },
+    {
+      "id": "c56bded0-ec60-436d-9638-ab8f65de8a80",
+      "name": "Girella leonina",
+      "image": "/fish/TW/Girella-leonina.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 60.59,
+      "alertness": 8.94,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 17.98,
+      "weight_min": 0.32,
+      "active_time": "ALL",
+      "information": "Scientific name: Girella leonina\nNotes: Inhabits shallow rocky reefs (Ref. 36349).  Benthopelagic (Ref. 58302).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.58,
+      "experience_point": 3
+    },
+    {
+      "id": "c42e7665-cbc4-4b96-9017-3bedee7fa9af",
+      "name": "Barred flagtail",
+      "image": "/fish/TW/Barred-flagtail.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 36.89,
+      "alertness": 9.07,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.03,
+      "weight_min": 0.63,
+      "active_time": "ALL",
+      "information": "Scientific name: Kuhlia mugil\nNotes: Tightly packed schools occur along the reef margin of rocky shorelines, from just below the breaking surf to a depth of a few meters.  Young commonly in tide pools (Ref. 41640).  Sometimes found in estuaries but reported to never enter freshwater environments (Ref. 41640).  Feeds on free-swimming crustaceans and small fishes at night (Ref. 5213).  Utilized fresh or dried salted (Ref. 7271).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.27,
+      "experience_point": 1
+    },
+    {
+      "id": "1e94a59b-c1c2-4129-977d-4da206a9d641",
+      "name": "Common silverbiddy",
+      "image": "/fish/TW/Common-silverbiddy.webp",
+      "rarity": "COMMON",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 79.81,
+      "alertness": 0.16,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.21,
+      "weight_min": 0.93,
+      "active_time": "DAY",
+      "information": "Scientific name: Gerres oyena\nNotes: Found along the coast, saltwater lagoons, and estuaries (Ref. 5213).  Also in sand bottoms in sheltered waters near reefs (Ref. 90102).   Occurs singly or in groups (Ref. 9710).  Feeds on small organisms living on sandy bottoms.  Utilized as fish meal and duck food.  Sold fresh in markets.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.06,
+      "experience_point": 1
+    },
+    {
+      "id": "2b226d65-9d59-44f9-b843-0ec17fcc850a",
+      "name": "Yellowfin seabream",
+      "image": "/fish/TW/Yellowfin-seabream.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 25.97,
+      "alertness": 6.61,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 19.55,
+      "weight_min": 0.28,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Acanthopagrus latus\nNotes: This species inhabits warm shallow and coastal waters, often entering river mouths and estuaries (Ref. 93743).  Used in Chinese medicine (Ref. 12166). It is parasitised by the monogenean <i>Anoplodiscus australis</i> on the fins and body surface (Ref. 124057).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 9.39,
+      "experience_point": 1
+    },
+    {
+      "id": "9a2d7a13-ff94-4ef3-b2e2-3e25407c35c2",
+      "name": "Taiwan sardinella",
+      "image": "/fish/TW/Taiwan-sardinella.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "TW",
+      "strength": 73.36,
+      "alertness": 6.8,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 6.74,
+      "weight_min": 0.3,
+      "active_time": "DAY",
+      "information": "Scientific name: Sardinella hualiensis\nNotes: Forms schools in coastal waters.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.05,
+      "experience_point": 1
+    },
+    {
+      "id": "f9a0802a-b709-4019-902d-ce2ba7954edf",
+      "name": "Silver carp",
+      "image": "/fish/CN/Silver-carp.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "CN,TW",
+      "strength": 45.88,
+      "alertness": 1.31,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 5.3,
+      "weight_min": 0.62,
+      "active_time": "DAY",
+      "information": "Scientific name: Hypophthalmichthys molitrix\nNotes: Found in their natural range in rivers with marked water-level fluctuations and overwinters in middle and lower stretches, swimming just beneath the surface.  They feed in shallow (0.5-1.0 m deep) and warm (over 21°C) backwaters, lakes and flooded areas with slow current on phytoplankton and zooplankton (Ref. 30578, 10294).  Bigger individuals from about 1.5 cm SL feed only on phytoplankton while larvae and small juveniles prey on zooplankton (Ref. 59043).  Adults breed in rivers or tributaries over shallow rapids with gravel or sand bottom, in upper water layer or even at surface during floods when the water level increases by 50-120 cm above normal level.  Conditions for spawning include high current (0.5-1.7 m/s), turbid water, temperatures above 15°C (usually 18-26°C)  and high oxygen concentrations (Ref. 59043).  Spawning ceases if conditions change (especially sensitive to water-level fall) and resumes again when water level increases.  Juveniles and adults form large schools during spawning season.  Mature individuals undertake long distance upriver migration at start of a rapid flood and water-level increase, able to leap over obstacles up to 1 m.  After spawning, adults migrate to foraging habitats,  In autumn, adults move to deeper places in main course of river where they remain without feeding.  Larvae drift downstream and settle in floodplain lakes, shallow shores and backwaters with little or no current (Ref. 59043).  In aquaculture, it can survive brackish water (up to 7 ppt) when released into estuaries and coastal lakes (Ref. 59043).  Escape from fish farms are widely known even as they are stocked in large rivers and almost all still water bodies like lakes and ponds.  Utilized fresh for human consumption and also introduced to many countries where its ability to clean reservoirs and other waters of clogging algae is appreciated even more than its food value (Ref. 9987).  One of among 3 or 4 species of cyprinids whose world production in aquaculture exceeds 1 million tons per year (Ref. 30578).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 6.82,
+      "experience_point": 1
+    },
+    {
+      "id": "0708d77b-603b-4d83-a195-b13f4c8265ef",
+      "name": "Bighead carp",
+      "image": "/fish/CN/Bighead-carp.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "CN,TW",
+      "strength": 7.27,
+      "alertness": 7.05,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.06,
+      "weight_min": 0.75,
+      "active_time": "ALL",
+      "information": "Scientific name: Hypophthalmichthys nobilis\nNotes: In its natural environment, it occurs in rivers with marked water-level fluctuations, overwinters in middle and lower stretches.  Forages in shallow (0.5-1.5 m deep) and warm (over 24°C) backwaters, lakes and flooded areas with slow current.  Feeds on zooplankton throughout its life under natural conditions (Ref. 120904). Breeds in very deep, very turbid and warm water above 18°C (usually 22-30°C), with high current (1.1-1.9 m/s) and high oxygen concentrations.  Stocked to large rivers and almost all still water bodies as lakes and ponds.  In aquaculture, adults can survive brackish water (up to 7 ppt) when released into estuaries and coastal lakes.  Feeds mainly on zooplankton, but also takes algae as food (Ref. 59043).  Bottom feeding fish (Ref. 6459).  Undertakes long distance upriver migration at start of a rapid flood and water-level increase (in April-July depending on locality). Spawns in upper water layer or even at surface during floods.  Spawning ceases if conditions change and resumes again when water level increases.  After spawning, adults migrate for foraging habitats,  Larvae drift downstream and settle in floodplain lakes, shallow shores and backwaters with little or no current.  During autumn-winter, when temperature drops to 10°C, juveniles and adults form separate large schools and migrate downstream to deeper places in main course of river to overwinter (Ref. 59043). Marketed fresh and frozen.",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.21,
+      "experience_point": 1
+    },
+    {
+      "id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "name": "Goldfish",
+      "image": "/fish/CN/Goldfish.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "CN,VN,AU,KR,KP,TW",
+      "strength": 85.67,
+      "alertness": 1.82,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.34,
+      "weight_min": 0.34,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Carassius auratus\nNotes: Inhabit rivers, lakes, ponds and ditches (Ref. 5258, 10294) with stagnant or slow-flowing water (Ref. 30578).  Occur in eutrophic waters, well vegetated ponds and canals (Ref. 59043).  Live better in cold water.  Feed mainly on plankton, benthic invertebrates, plant material and detritus (Ref. 59043).  Goldfish lay eggs on submerged vegetation.  Females spawn multiple times during the spawning period (Ref. 88808).  Oviparous, with pelagic larvae.  They last long in captivity (Ref. 7248).  Maximum recorded salinity is 17 ppt (Ref. 39171), but unable to withstand prolonged exposure above 15 ppt (Ref. 39172, 39174).  Used as an experimental species (Ref. 4537).  Valued as ornamental fish for ponds and aquaria; edible but rarely eaten (Ref. 9987).  Aquarium keeping:  in groups of 5 or more individuals; minimum aquarium size 100 cm (Ref. 51539).  Reported individual hooked by an angler in a lake in Poole, Dorset measured 40 cm (16 in), weighing 2.3 kg (Practical Fishkeeping, 2010).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.44,
+      "experience_point": 1
+    },
+    {
+      "id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+      "name": "Orange-spotted grouper",
+      "image": "/fish/KH/Orange-spotted-grouper.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "KH,IN,TW",
+      "strength": 46.86,
+      "alertness": 8.7,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 18.21,
+      "weight_min": 0.45,
+      "active_time": "DAY",
+      "information": "Scientific name: Epinephelus coioides\nNotes: Inhabit turbid coastal reefs (Ref. 9710) and are often found in brackish water (Ref. 27362) over mud and rubble (Ref. 6390).  Solitary (Ref 90102).  Juveniles are common in shallow waters of estuaries over sand, mud and gravel and among mangroves (Ref. 6390).  Feed on small fishes, shrimps, and crabs.  Probably spawn during restricted periods and form aggregations when doing so (Ref. 27352).  Females mature at 25 to 30 cm (2 to 3 years old), and sexual transition occurs at 55 to 75 cm (Ref. 39231). Eggs and early larvae are probably pelagic (Ref. 6390).  Has been tested in several countries as a potential species for mariculture (Ref. 43448). Caught with hook-and-line, traps, trawls, and lift nets. Common and expensive in markets of the region; sold fresh and kept alive at restaurants in Asian countries (e.g. Hong Kong and Taiwan Province of China) (Ref. 39231).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.12,
+      "experience_point": 4
+    },
+    {
+      "id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+      "name": "Bigeye trevally",
+      "image": "/fish/ID/Bigeye-trevally.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "ID,KH,ZA,IN,TW",
+      "strength": 17.07,
+      "alertness": 8.26,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 2.95,
+      "weight_min": 0.64,
+      "active_time": "ALL",
+      "information": "Scientific name: Caranx sexfasciatus\nNotes: Adults inhabit coastal and oceanic waters associated with reefs (Ref. 9283, 58302). Pelagic at 1-96 m (Ref. 58302). They are often seen in large daytime schools but solitary at night when feeding (Ref. 90102). During the day they are usually seen milling in stationary aggregations (Ref. 44894), forming slow-moving schools in the passes or outside the reef (Ref. 4795). Juveniles may be encountered in estuaries (Ref. 9283, 44894), occasionally entering rivers and penetrating well inland (Ref. 2847, 44894). Adults feed mainly on fishes, squids and crustaceans (Ref. 9283, Ref. 90102). They are caught mainly on hook-and-line; also with gill nets, purse seines, and other artisanal gear (Ref. 9894). Marketed fresh, dried or salted (Ref. 9283) and frozen (Ref. 9987). Consumed broiled and baked (Ref. 9987).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.29,
+      "experience_point": 1
+    },
+    {
+      "id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+      "name": "Brown-marbled grouper",
+      "image": "/fish/ID/Brown-marbled-grouper.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "ID,IN,TW",
+      "strength": 55.97,
+      "alertness": 8.62,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 8.35,
+      "weight_min": 0.78,
+      "active_time": "DAY",
+      "information": "Scientific name: Epinephelus fuscoguttatus\nNotes: Occurs in lagoon pinnacles, channels, and outer reef slopes, in coral-rich (Ref. 1937) areas and with clear waters.  Juveniles in seagrass beds (Ref. 30573, 41878).  Feeds on fishes, crabs, and cephalopods.  May be ciguatoxic in some areas (Ref. 1602).  Mainly active at dusk (Ref. 48635).  Palau fishers increase their drop-line and spear-gun catches through knowledge of reproductive cycle of remochel, one of most important species in the area (Ref. 2928).  Cultured under experimental conditions in the Philippines; a candidate for aquaculture in Singapore.  In Hong Kong live fish markets (Ref. 27253). Caught with hook-and-line, traps, and spear and occasionally seen in local markets (Ref. 39231).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.97,
+      "experience_point": 2
+    },
+    {
+      "id": "48ac1f1c-4555-4dda-a5cf-0131506bd8bd",
+      "name": "Red seabream",
+      "image": "/fish/KR/Red-seabream.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "KR,TW",
+      "strength": 62.65,
+      "alertness": 0.36,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 17.89,
+      "weight_min": 0.9,
+      "active_time": "ALL",
+      "information": "Scientific name: Pagrus major\nNotes: Occurs from 10 to 50 m depths, often on rough grounds, but also on softer bottoms.  Also inhabits reefs (Ref. 9988).  Adults migrate into shallower parts of their depth range to spawn in late spring and summer; juveniles occur mainly in the shallower areas.  It is a popular food fish throughout its range.  It is high-priced in Japan and used in various occasions such as wedding and festival.  Feeds on benthic invertebrates, including echinoderms, worms, mollusks and crustaceans; also on fishes.  Marketed live, fresh and frozen; eaten steamed, pan-fried, broiled, boiled and baked (Ref. 9988).  Cultivated in cages (Ref. 9988).  Used in Chinese medicine (Ref. 12166).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.81,
+      "experience_point": 2
+    },
+    {
+      "id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+      "name": "Chub mackerel",
+      "image": "/fish/KR/Chub-mackerel.webp",
+      "rarity": "EPIC",
+      "classify": "fish",
+      "location": "KR,KP,TW",
+      "strength": 26.68,
+      "alertness": 3.86,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.99,
+      "weight_min": 0.27,
+      "active_time": "DAY",
+      "information": "Scientific name: Scomber japonicus\nNotes: A coastal pelagic species, to a lesser extent epipelagic to mesopelagic over the continental slope (Ref. 168).  Schooling by size is well developed and initiates at approximately 3 cm (Ref. 168); may also form schools with <i>Sarda chiliensis</i>, <i>Trachurus symmetricus</i> and <i>Sardinops sagax</i> (Ref. 9340).  Adults stay near the bottom during the day; go up to the open water at night,  (Ref. 5377) where they feed on copepods and other crustaceans, fishes and squids (Ref. 168).  They spawn in batches (Ref. 51846).  Eggs and larvae are pelagic (Ref. 6769).  In Asian waters, they move to deeper water and remain inactive during the winter season (Ref. 4576).  Commercially cultured in Japan.  Marketed fresh, frozen, smoked, salted and occasionally canned (Ref. 9684).  Eaten fried, broiled and baked (Ref. 9988).  Used in Chinese medicine (Ref. 12166).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.7,
+      "experience_point": 2
+    },
+    {
+      "id": "bd61dd7d-f24f-47e1-952a-cafebaf38118",
+      "name": "Japanese eel",
+      "image": "/fish/JP/Japanese-eel.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "JP,TW",
+      "strength": 88.17,
+      "alertness": 0.45,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.74,
+      "weight_min": 0.85,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Anguilla japonica\nNotes: Spawning occurs in the sea; small eels ascend the rivers in schools; develop and grow in freshwater.  The species may crawl over land at night from one place to another (Ref. 5258, 11230).  Adults feed on crustaceans, insects and fish (Ref. 5258).  Maximum weight given (1889 g) has a maximum length of 100.8 cm TL in Ref. 82795.  Utilized fresh, smoked, canned and frozen; eaten steamed, broiled and baked (Ref. 9988).  Used in Chinese medicine (Ref. 12166).",
+      "rare_weight": 3,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.65,
+      "experience_point": 1
+    },
+    {
+      "id": "18506333-0d67-482c-891e-09dd7f4ec657",
+      "name": "Grass carp",
+      "image": "/fish/CN/Grass-carp.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "CN,VN,TW",
+      "strength": 25.41,
+      "alertness": 1.11,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 15.15,
+      "weight_min": 0.11,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Ctenopharyngodon idella\nNotes: Adults occur in lakes, ponds, pools and backwaters of large rivers (Ref. 5723), preferring large, slow-flowing or standing water bodies with vegetation (Ref. 52193). Tolerant of a wide range of temperatures from 0° to 38°C, and salinities to as much as 10 ppt and oxygen levels down to 0.5 ppm (Ref. 52193). It feeds on higher aquatic plants and submerged grasses; takes also detritus, insects and other invertebrates. One of the world's most important aquaculture species and also used for weed control in rivers, fish ponds and reservoirs (Ref. 9987).  Spawn on riverbeds with very strong current (Ref. 30578).  Utilized also fresh and eaten steamed, pan-fried, broiled and baked (Ref. 9987).  Considered as a pest in most countries because of the damages made to submerged vegetation (Ref. 43281).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 2.6,
+      "experience_point": 3
+    },
+    {
+      "id": "cf6652ef-571d-4006-8ae0-1718ca4f2e79",
+      "name": "Culter alburnus",
+      "image": "/fish/CN/Culter-alburnus.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "CN,TW",
+      "strength": 12.09,
+      "alertness": 3.64,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 14.03,
+      "weight_min": 0.78,
+      "active_time": "ALL",
+      "information": "Scientific name: Culter alburnus\nNotes: Inhabits rivers (Ref. 1441, 26334), floodplain lakes which are overgrown with aquatic macrophytes (Ref. 41072).",
+      "rare_weight": 5,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 7.63,
+      "experience_point": 5
+    },
+    {
+      "id": "de6080e8-811e-48a2-afb3-f6dce7c80c76",
+      "name": "Wuchang bream",
+      "image": "/fish/CN/Wuchang-bream.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "CN,TW",
+      "strength": 62.76,
+      "alertness": 2.5,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.02,
+      "weight_min": 0.38,
+      "active_time": "DAY",
+      "information": "Scientific name: Megalobrama amblycephala\nNotes: Utilized for food (Ref. 89718).",
+      "rare_weight": 1,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 5.63,
+      "experience_point": 4
+    },
+    {
+      "id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+      "name": "Blackhead seabream",
+      "image": "/fish/CN/Blackhead-seabream.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "CN,KR,KP,TW",
+      "strength": 88.3,
+      "alertness": 0.9,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 11.41,
+      "weight_min": 0.26,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Acanthopagrus schlegelii\nNotes: Found in bays, shallow rocky reefs, and in brackish waters (Ref. 41299).  Feeds on mollusks and polychaetes.  Spawns in the spring and summer months (Ref. 41299).  It is parasitised by the monogenean <i>A. spari</i> on the fins and body surface (Ref. 124057).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 4.35,
+      "experience_point": 1
+    },
+    {
+      "id": "75048781-12a9-4412-a788-f262ee89ce67",
+      "name": "Giant mottled eel",
+      "image": "/fish/JP/Giant-mottled-eel.webp",
+      "rarity": "LEGENDARY",
+      "classify": "fish",
+      "location": "JP,VN,TW",
+      "strength": 89.83,
+      "alertness": 8.25,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 3.13,
+      "weight_min": 0.52,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Anguilla marmorata\nNotes: Live in freshwater areas as adults, estuaries and seas as young (Ref. 12693).  Found in lowland rivers as well as upland tributaries (Ref. 2847).  While in river, the sex gland does not develop. But in winter when they move from the stream to river mouth, the sex gland begins to develop as mature individuals go to deep sea to breed (Ref. 45563).  The spawning grounds are deep sea gullies among the south of the Philippines, east of Indonesia and Papua New Guinea (Ref. 45563).  Are active at night, feeding on a wide range of prey (Ref. 7248, 79840), especially crabs, frogs and fish (Ref. 7248).  Thought to breed east of Madagascar where the young are wafted to the East Coast by ocean currents (Ref. 13337, 79840).",
+      "rare_weight": 4,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 1.87,
+      "experience_point": 4
+    },
+    {
+      "id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "name": "Amur catfish",
+      "image": "/fish/JP/Amur-catfish.webp",
+      "rarity": "UNCOMMON",
+      "classify": "fish",
+      "location": "JP,CN,KR,KP,TW",
+      "strength": 68.94,
+      "alertness": 8.83,
+      "fish_type": "fresh_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 7.86,
+      "weight_min": 0.99,
+      "active_time": "DAY",
+      "information": "Scientific name: Silurus asotus\nNotes: Commercially cultured in Japan.  Adults feed on all types of fish (Ref. 41072).  Recorded as having been or being farmed in rice fields (Ref. 119549).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 3.45,
+      "experience_point": 2
+    },
+    {
+      "id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "name": "Flathead grey mullet",
+      "image": "/fish/US/Flathead-grey-mullet.webp",
+      "rarity": "RARE",
+      "classify": "fish",
+      "location": "US,CN,RU,AU,KH,ZA,KR,KP,IN,TW",
+      "strength": 90.92,
+      "alertness": 5.58,
+      "fish_type": "salt_water",
+      "created_at": "2026-11-24T06:00:58.668601+00:00",
+      "weight_max": 16.17,
+      "weight_min": 0.15,
+      "active_time": "NIGHT",
+      "information": "Scientific name: Mugil cephalus\nNotes: Adults are found in coastal waters (Ref. 2850, 44894, 57400), often entering estuaries and rivers (Ref. 2847, 3573, 11230, 44894, 57400), sometimes far-up-river, lagoons and hypersaline environments (Ref. 57400).  They are usually in schools over sand or mud bottom (Ref. 2850), between 0 and 10 m, occurring equally in tropical, subtropical and temperate waters (Project MUGIL).  They are mainly diurnal, feeding on detritus, micro-algae and benthic organisms (Ref. 56548, 74902, 74760).  Juveniles feed on zooplankton until about 3.0 cm SL (Ref. 59043).  Reproduction takes place at sea, at various times of the year depending on the location (Ref. 74907, Amour).  Adults form schools and migrate offshore to spawn and developing larvae migrate back inshore (Ref. 81659). There is absence of an obligatory freshwater phase in the life cycle (Ref. 74752).   Females spawn 0.8 to 2.6 million eggs which develop at sea (Ref. 74912, Chen & Su 1986).  Sexually mature at 3 to 4 years (Ref. 74902).  Maximum length reported as 120 cm SL (Ref. 7399, 57400, 81659) remains to be confirmed (Project MUGIL).  Maximum weight reported as 12 kg (Ref. 56527) seems too high for the area and remains to be confirmed (Project MUGIL).  Widely cultivated in freshwater and brackish ponds (Ref. 2847, Jackson 1984, Liao 1981).  Marketed fresh, dried, salted, and frozen; roe sold fresh or smoked (Ref. 9321); also used in Chinese medicine (Ref. 12166).",
+      "rare_weight": 2,
+      "season_weight": 1,
+      "base_catch_rate": 0.5,
+      "burst_multiplier": 8.53,
+      "experience_point": 1
+    }
+  ],
+  "memberships": [
+    {
+      "id": "d517661d-dfef-4403-9d3b-569d48fae44c",
+      "area_id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "boundary": null,
+      "scene_path": "/area/TW/Zhuoshui River",
+      "species_id": "2b5520db-272e-44d1-8e4e-124483a67592",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "228676bd-f086-46c6-abb7-a0443283163c",
+      "area_id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "boundary": null,
+      "scene_path": "/area/TW/Zhuoshui River",
+      "species_id": "3497a3db-2889-4b5d-8cd9-d573e1ddce78",
+      "weight_rate": 96,
+      "depth_scope_id": null
+    },
+    {
+      "id": "75e74bf6-97a8-41b5-8ba9-1fc002592571",
+      "area_id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "boundary": null,
+      "scene_path": "/area/TW/Zhuoshui River",
+      "species_id": "9250823f-6f99-47ff-9179-8b6bdacdca20",
+      "weight_rate": 92,
+      "depth_scope_id": null
+    },
+    {
+      "id": "b0f7efde-1aa5-401a-ae7e-4bfd2fb36645",
+      "area_id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "boundary": null,
+      "scene_path": "/area/TW/Zhuoshui River",
+      "species_id": "42fcf97a-0fc9-4ee5-9138-6a84795174c6",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "564912fe-d74f-4985-913c-d1b7b4ccb53a",
+      "area_id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "boundary": null,
+      "scene_path": "/area/TW/Zhuoshui River",
+      "species_id": "38fa780c-f61a-42d2-919b-a25b6232725d",
+      "weight_rate": 84,
+      "depth_scope_id": null
+    },
+    {
+      "id": "3c49b947-32e1-44a2-a4a5-10f8bca88a28",
+      "area_id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "boundary": null,
+      "scene_path": "/area/TW/Zhuoshui River",
+      "species_id": "48b0186a-0a73-4e28-8d57-31b05abf2b53",
+      "weight_rate": 80,
+      "depth_scope_id": null
+    },
+    {
+      "id": "1f01dec2-daf8-47b0-83ba-ce4f5b5ec4e0",
+      "area_id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "boundary": null,
+      "scene_path": "/area/TW/Zhuoshui River",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "423bafb7-5fc4-4883-9eab-b018b48887ff",
+      "area_id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "boundary": null,
+      "scene_path": "/area/TW/Zhuoshui River",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 72,
+      "depth_scope_id": null
+    },
+    {
+      "id": "1478433f-bd93-4734-82fe-38ff1574ecf3",
+      "area_id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "boundary": null,
+      "scene_path": "/area/TW/Zhuoshui River",
+      "species_id": "75048781-12a9-4412-a788-f262ee89ce67",
+      "weight_rate": 68,
+      "depth_scope_id": null
+    },
+    {
+      "id": "5275bf54-2695-4caf-b418-00fa5b04861c",
+      "area_id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "boundary": null,
+      "scene_path": "/area/TW/Zhuoshui River",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "970fd861-721c-46a6-a305-304ea69c8af7",
+      "area_id": "748f258d-b2ed-4e06-bebf-70783c0050c2",
+      "boundary": null,
+      "scene_path": "/area/TW/Zhuoshui River",
+      "species_id": "2c58cad3-ecdc-45e1-89fe-f5e3fbceba1e",
+      "weight_rate": 60,
+      "depth_scope_id": null
+    },
+    {
+      "id": "3d89bf81-72b0-4fdf-a9de-5b9ef0ebd850",
+      "area_id": "b22c3bae-9ce5-4a85-9581-b7d5f97762ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Gaoping River",
+      "species_id": "66aca830-faf4-4abe-aea4-9bc355d8bcc0",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "a32ece1f-540a-428d-a7b0-6622ff0727ec",
+      "area_id": "b22c3bae-9ce5-4a85-9581-b7d5f97762ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Gaoping River",
+      "species_id": "3d81d378-d321-467c-8097-bdf2d683a9b1",
+      "weight_rate": 96,
+      "depth_scope_id": null
+    },
+    {
+      "id": "cd7932b1-7942-4fce-bba2-c9166cc0c98c",
+      "area_id": "b22c3bae-9ce5-4a85-9581-b7d5f97762ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Gaoping River",
+      "species_id": "3497a3db-2889-4b5d-8cd9-d573e1ddce78",
+      "weight_rate": 92,
+      "depth_scope_id": null
+    },
+    {
+      "id": "3b15d748-ae3c-4316-9690-b484e98a3274",
+      "area_id": "b22c3bae-9ce5-4a85-9581-b7d5f97762ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Gaoping River",
+      "species_id": "2b5520db-272e-44d1-8e4e-124483a67592",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "af6570bd-bce6-471a-9572-64648b425b18",
+      "area_id": "b22c3bae-9ce5-4a85-9581-b7d5f97762ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Gaoping River",
+      "species_id": "48b0186a-0a73-4e28-8d57-31b05abf2b53",
+      "weight_rate": 84,
+      "depth_scope_id": null
+    },
+    {
+      "id": "501d1a5c-6cdb-4299-9ce4-853a26abcf00",
+      "area_id": "b22c3bae-9ce5-4a85-9581-b7d5f97762ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Gaoping River",
+      "species_id": "75048781-12a9-4412-a788-f262ee89ce67",
+      "weight_rate": 80,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6e164a77-fd36-4d94-80fd-c8a081559453",
+      "area_id": "b22c3bae-9ce5-4a85-9581-b7d5f97762ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Gaoping River",
+      "species_id": "bd61dd7d-f24f-47e1-952a-cafebaf38118",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "963378ff-5264-4de8-a9ce-45c239ea599f",
+      "area_id": "b22c3bae-9ce5-4a85-9581-b7d5f97762ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Gaoping River",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 72,
+      "depth_scope_id": null
+    },
+    {
+      "id": "f3fd8565-f416-4fd6-9ee2-288e6c29ad35",
+      "area_id": "b22c3bae-9ce5-4a85-9581-b7d5f97762ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Gaoping River",
+      "species_id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+      "weight_rate": 68,
+      "depth_scope_id": null
+    },
+    {
+      "id": "c5702b0e-dd02-459e-82e5-bf1158da53aa",
+      "area_id": "458bf6ba-e8cd-4c29-93f5-e8dc03a69f56",
+      "boundary": null,
+      "scene_path": "/area/TW/Feitsui Reservoir",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "1b252be4-eca3-47a4-a181-e3cd1c69b9e1",
+      "area_id": "458bf6ba-e8cd-4c29-93f5-e8dc03a69f56",
+      "boundary": null,
+      "scene_path": "/area/TW/Feitsui Reservoir",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 96,
+      "depth_scope_id": null
+    },
+    {
+      "id": "2db78bf3-62a6-4f80-818a-b87e589cab36",
+      "area_id": "458bf6ba-e8cd-4c29-93f5-e8dc03a69f56",
+      "boundary": null,
+      "scene_path": "/area/TW/Feitsui Reservoir",
+      "species_id": "590f06e5-e62c-4db9-bd44-b092b3754968",
+      "weight_rate": 92,
+      "depth_scope_id": null
+    },
+    {
+      "id": "342f1e81-ad58-41a8-8e86-c7fd44b76899",
+      "area_id": "458bf6ba-e8cd-4c29-93f5-e8dc03a69f56",
+      "boundary": null,
+      "scene_path": "/area/TW/Feitsui Reservoir",
+      "species_id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "b3d3d94c-c97e-4243-ba78-48fdc60ca9ce",
+      "area_id": "458bf6ba-e8cd-4c29-93f5-e8dc03a69f56",
+      "boundary": null,
+      "scene_path": "/area/TW/Feitsui Reservoir",
+      "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+      "weight_rate": 84,
+      "depth_scope_id": null
+    },
+    {
+      "id": "48eda901-dc2c-4383-b92a-7b59e7a8e3b7",
+      "area_id": "458bf6ba-e8cd-4c29-93f5-e8dc03a69f56",
+      "boundary": null,
+      "scene_path": "/area/TW/Feitsui Reservoir",
+      "species_id": "3497a3db-2889-4b5d-8cd9-d573e1ddce78",
+      "weight_rate": 80,
+      "depth_scope_id": null
+    },
+    {
+      "id": "5771adb1-e322-4bc7-8116-0f26827945b0",
+      "area_id": "458bf6ba-e8cd-4c29-93f5-e8dc03a69f56",
+      "boundary": null,
+      "scene_path": "/area/TW/Feitsui Reservoir",
+      "species_id": "2b5520db-272e-44d1-8e4e-124483a67592",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "0afa39f9-0090-45be-b2fd-cc9a4013e3c7",
+      "area_id": "458bf6ba-e8cd-4c29-93f5-e8dc03a69f56",
+      "boundary": null,
+      "scene_path": "/area/TW/Feitsui Reservoir",
+      "species_id": "48b0186a-0a73-4e28-8d57-31b05abf2b53",
+      "weight_rate": 72,
+      "depth_scope_id": null
+    },
+    {
+      "id": "cd3384bb-e7f6-4eea-8423-299b0f02aba8",
+      "area_id": "458bf6ba-e8cd-4c29-93f5-e8dc03a69f56",
+      "boundary": null,
+      "scene_path": "/area/TW/Feitsui Reservoir",
+      "species_id": "2c58cad3-ecdc-45e1-89fe-f5e3fbceba1e",
+      "weight_rate": 68,
+      "depth_scope_id": null
+    },
+    {
+      "id": "df7f206c-9e7d-49f8-934f-d7fbb0df7d60",
+      "area_id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "boundary": null,
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "species_id": "503f34e9-018b-4d77-b087-1dfe6aa7d3a9",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "a13635af-4e50-401c-98a2-2196ede6dffc",
+      "area_id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "boundary": null,
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "species_id": "ae0e1c03-e17e-46b1-b976-d8fe98a95bd7",
+      "weight_rate": 96,
+      "depth_scope_id": null
+    },
+    {
+      "id": "f1f6942b-1d43-4b19-a1c1-de9299fbc3dc",
+      "area_id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "boundary": null,
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "species_id": "c56bded0-ec60-436d-9638-ab8f65de8a80",
+      "weight_rate": 92,
+      "depth_scope_id": null
+    },
+    {
+      "id": "94654c3a-4987-4071-a6ab-de4082f6a460",
+      "area_id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "boundary": null,
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "species_id": "534457a2-1062-401d-bc56-80ff1f89b4af",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "46082ed7-7622-43b6-b116-c302a0664abe",
+      "area_id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "boundary": null,
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "species_id": "2b226d65-9d59-44f9-b843-0ec17fcc850a",
+      "weight_rate": 84,
+      "depth_scope_id": null
+    },
+    {
+      "id": "7f7493b9-683a-4b74-a44e-f3e38f3973fd",
+      "area_id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "boundary": null,
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "species_id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+      "weight_rate": 80,
+      "depth_scope_id": null
+    },
+    {
+      "id": "0828f6ea-165e-491f-a53a-84076f67295c",
+      "area_id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "boundary": null,
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "species_id": "1e94a59b-c1c2-4129-977d-4da206a9d641",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6dd20e4b-2cca-406e-909b-6ce01a5ad329",
+      "area_id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "boundary": null,
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "species_id": "589522dc-0125-49b6-b2dd-608a73fbea00",
+      "weight_rate": 72,
+      "depth_scope_id": null
+    },
+    {
+      "id": "0dee8890-5fae-4038-b551-b25d9d2d2556",
+      "area_id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "boundary": null,
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "species_id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+      "weight_rate": 68,
+      "depth_scope_id": null
+    },
+    {
+      "id": "c06d61e7-e82b-4cfb-b10f-70e93a0dee12",
+      "area_id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "boundary": null,
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "species_id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "cd55617b-5269-4993-8556-c53178a324d9",
+      "area_id": "2bb13249-e5f5-41c7-ab06-f7606a48a8fe",
+      "boundary": null,
+      "scene_path": "/area/TW/Penghu Archipelago",
+      "species_id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+      "weight_rate": 60,
+      "depth_scope_id": null
+    },
+    {
+      "id": "7c3f1b18-5835-42b7-9a0e-ff8f53b94f1c",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6a25cb28-5fe6-4ec9-b828-239208f81aef",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+      "weight_rate": 96,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6f476d6c-6169-432b-b2b7-3f3995fe849b",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "2b226d65-9d59-44f9-b843-0ec17fcc850a",
+      "weight_rate": 92,
+      "depth_scope_id": null
+    },
+    {
+      "id": "c755f22a-360c-427b-a9be-cb0bab586106",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "bd61dd7d-f24f-47e1-952a-cafebaf38118",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "dc89ac62-5924-4ac5-bf2a-1a4fc152318d",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "1e94a59b-c1c2-4129-977d-4da206a9d641",
+      "weight_rate": 84,
+      "depth_scope_id": null
+    },
+    {
+      "id": "8354827d-02b3-4e4a-b994-a8d4fa767fc4",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "589522dc-0125-49b6-b2dd-608a73fbea00",
+      "weight_rate": 80,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6c40bc11-6284-4c13-904c-710b3acf5769",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "33ff3a55-57a2-4ea0-8213-5ffe6fe83cd0",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "1a919c0c-8e8a-4e70-a9ab-74e1fb53a761",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "3497a3db-2889-4b5d-8cd9-d573e1ddce78",
+      "weight_rate": 72,
+      "depth_scope_id": null
+    },
+    {
+      "id": "80279c8c-5a3c-46ce-a1b4-2b01f3510b92",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "2b5520db-272e-44d1-8e4e-124483a67592",
+      "weight_rate": 68,
+      "depth_scope_id": null
+    },
+    {
+      "id": "c4587cd8-af1d-493d-852f-6444924fdea7",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "42fcf97a-0fc9-4ee5-9138-6a84795174c6",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "1aa3b366-4b26-4946-9ed8-85382b63e039",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 60,
+      "depth_scope_id": null
+    },
+    {
+      "id": "a3549719-6c90-444b-92a8-0d75bf3e47a6",
+      "area_id": "b9768ebe-d342-48d4-b9e3-cb3db99190ed",
+      "boundary": null,
+      "scene_path": "/area/TW/Tamsui River",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 56,
+      "depth_scope_id": null
+    },
+    {
+      "id": "8e138edd-e629-4c20-b2b8-cd828b958ce0",
+      "area_id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "boundary": null,
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "5710f5a9-1faa-485b-9a63-c8dcc550d57d",
+      "area_id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "boundary": null,
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "species_id": "18506333-0d67-482c-891e-09dd7f4ec657",
+      "weight_rate": 96,
+      "depth_scope_id": null
+    },
+    {
+      "id": "f9f2f542-6053-4f99-8543-653cc5c5b3fe",
+      "area_id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "boundary": null,
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "species_id": "f9a0802a-b709-4019-902d-ce2ba7954edf",
+      "weight_rate": 92,
+      "depth_scope_id": null
+    },
+    {
+      "id": "c125409f-c7a4-4383-954b-d23b3564629a",
+      "area_id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "boundary": null,
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "species_id": "0708d77b-603b-4d83-a195-b13f4c8265ef",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "528fa2c5-f926-4277-8f3b-c00abebf1906",
+      "area_id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "boundary": null,
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 84,
+      "depth_scope_id": null
+    },
+    {
+      "id": "4b5c8a86-365a-4491-a700-914c278547f1",
+      "area_id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "boundary": null,
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "species_id": "cf6652ef-571d-4006-8ae0-1718ca4f2e79",
+      "weight_rate": 80,
+      "depth_scope_id": null
+    },
+    {
+      "id": "25453d13-106a-46b2-b5f7-66ed01b6be7e",
+      "area_id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "boundary": null,
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "species_id": "2c58cad3-ecdc-45e1-89fe-f5e3fbceba1e",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "a98c9143-396b-4a7b-ac6b-8ab20bec6101",
+      "area_id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "boundary": null,
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "species_id": "9250823f-6f99-47ff-9179-8b6bdacdca20",
+      "weight_rate": 72,
+      "depth_scope_id": null
+    },
+    {
+      "id": "8f488c8c-85e9-431b-ae93-f31059584e37",
+      "area_id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "boundary": null,
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "species_id": "42fcf97a-0fc9-4ee5-9138-6a84795174c6",
+      "weight_rate": 68,
+      "depth_scope_id": null
+    },
+    {
+      "id": "0f45c8ec-dfd7-49fb-8649-844a4ac8e610",
+      "area_id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "boundary": null,
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "species_id": "75048781-12a9-4412-a788-f262ee89ce67",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "dd3fa4df-f7c9-4e2b-87ed-736e43618cdd",
+      "area_id": "e7a1c606-fc30-410a-b4ec-39e1794c2e27",
+      "boundary": null,
+      "scene_path": "/area/TW/Sun Moon Lake",
+      "species_id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+      "weight_rate": 60,
+      "depth_scope_id": null
+    },
+    {
+      "id": "ec3c3b5c-4b33-495d-8d89-470f44565594",
+      "area_id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "boundary": null,
+      "scene_path": "/area/TW/Northeast Coast",
+      "species_id": "ae0e1c03-e17e-46b1-b976-d8fe98a95bd7",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "905ae09d-e883-4b6b-a6a9-3f8e4968d685",
+      "area_id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "boundary": null,
+      "scene_path": "/area/TW/Northeast Coast",
+      "species_id": "c56bded0-ec60-436d-9638-ab8f65de8a80",
+      "weight_rate": 96,
+      "depth_scope_id": null
+    },
+    {
+      "id": "3f46cdfb-e974-4968-9d7d-e11277c2a7e6",
+      "area_id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "boundary": null,
+      "scene_path": "/area/TW/Northeast Coast",
+      "species_id": "503f34e9-018b-4d77-b087-1dfe6aa7d3a9",
+      "weight_rate": 92,
+      "depth_scope_id": null
+    },
+    {
+      "id": "06512033-13af-445c-bf0d-e2be45f6ad83",
+      "area_id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "boundary": null,
+      "scene_path": "/area/TW/Northeast Coast",
+      "species_id": "534457a2-1062-401d-bc56-80ff1f89b4af",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "1dbce308-70a3-4a06-b1ee-8ce6c96d1a2e",
+      "area_id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "boundary": null,
+      "scene_path": "/area/TW/Northeast Coast",
+      "species_id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+      "weight_rate": 84,
+      "depth_scope_id": null
+    },
+    {
+      "id": "2f9080ce-924c-4f6d-81d6-bb5ff80998a3",
+      "area_id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "boundary": null,
+      "scene_path": "/area/TW/Northeast Coast",
+      "species_id": "c42e7665-cbc4-4b96-9017-3bedee7fa9af",
+      "weight_rate": 80,
+      "depth_scope_id": null
+    },
+    {
+      "id": "cbb2e60e-4680-44cb-97ba-922c91f2cef4",
+      "area_id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "boundary": null,
+      "scene_path": "/area/TW/Northeast Coast",
+      "species_id": "9a2d7a13-ff94-4ef3-b2e2-3e25407c35c2",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "3b3068f6-c61d-48bc-a5af-68d7c7525f1e",
+      "area_id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "boundary": null,
+      "scene_path": "/area/TW/Northeast Coast",
+      "species_id": "48ac1f1c-4555-4dda-a5cf-0131506bd8bd",
+      "weight_rate": 72,
+      "depth_scope_id": null
+    },
+    {
+      "id": "ea0ca4b4-82ca-42fe-9bce-a14a4fbe6ec2",
+      "area_id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "boundary": null,
+      "scene_path": "/area/TW/Northeast Coast",
+      "species_id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+      "weight_rate": 68,
+      "depth_scope_id": null
+    },
+    {
+      "id": "2bacd12f-49a7-463f-b610-ec4fb52b3a34",
+      "area_id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "boundary": null,
+      "scene_path": "/area/TW/Northeast Coast",
+      "species_id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6b631b19-c901-4590-9614-5a8c142bf8a5",
+      "area_id": "6a2d51ad-c21c-47dd-b59c-e91579fe8ec5",
+      "boundary": null,
+      "scene_path": "/area/TW/Northeast Coast",
+      "species_id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+      "weight_rate": 60,
+      "depth_scope_id": null
+    },
+    {
+      "id": "8729d885-6593-4570-b1de-84b91e53908a",
+      "area_id": "62c80207-ee85-4453-9779-d1733ea9e3f6",
+      "boundary": null,
+      "scene_path": "/area/TW/Zengwen Reservoir",
+      "species_id": "0708d77b-603b-4d83-a195-b13f4c8265ef",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "b8aeb97b-76ca-440a-a1b0-73644451893a",
+      "area_id": "62c80207-ee85-4453-9779-d1733ea9e3f6",
+      "boundary": null,
+      "scene_path": "/area/TW/Zengwen Reservoir",
+      "species_id": "18506333-0d67-482c-891e-09dd7f4ec657",
+      "weight_rate": 96,
+      "depth_scope_id": null
+    },
+    {
+      "id": "b7fa4761-f5b2-4627-83d1-e0e3a662bcfe",
+      "area_id": "62c80207-ee85-4453-9779-d1733ea9e3f6",
+      "boundary": null,
+      "scene_path": "/area/TW/Zengwen Reservoir",
+      "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+      "weight_rate": 92,
+      "depth_scope_id": null
+    },
+    {
+      "id": "3e8ddbb6-5a33-4326-8bc5-15477de166f2",
+      "area_id": "62c80207-ee85-4453-9779-d1733ea9e3f6",
+      "boundary": null,
+      "scene_path": "/area/TW/Zengwen Reservoir",
+      "species_id": "cf6652ef-571d-4006-8ae0-1718ca4f2e79",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "9dae690a-c521-433f-9d8b-66ad732b73ad",
+      "area_id": "62c80207-ee85-4453-9779-d1733ea9e3f6",
+      "boundary": null,
+      "scene_path": "/area/TW/Zengwen Reservoir",
+      "species_id": "de6080e8-811e-48a2-afb3-f6dce7c80c76",
+      "weight_rate": 84,
+      "depth_scope_id": null
+    },
+    {
+      "id": "9164369c-1217-4d37-9485-b7c350b8e063",
+      "area_id": "62c80207-ee85-4453-9779-d1733ea9e3f6",
+      "boundary": null,
+      "scene_path": "/area/TW/Zengwen Reservoir",
+      "species_id": "f9a0802a-b709-4019-902d-ce2ba7954edf",
+      "weight_rate": 80,
+      "depth_scope_id": null
+    },
+    {
+      "id": "026824a6-d711-4f2f-87cc-3156490ebd43",
+      "area_id": "62c80207-ee85-4453-9779-d1733ea9e3f6",
+      "boundary": null,
+      "scene_path": "/area/TW/Zengwen Reservoir",
+      "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "6f392738-167f-4a78-9984-a70a2b8fe6ae",
+      "area_id": "62c80207-ee85-4453-9779-d1733ea9e3f6",
+      "boundary": null,
+      "scene_path": "/area/TW/Zengwen Reservoir",
+      "species_id": "48b0186a-0a73-4e28-8d57-31b05abf2b53",
+      "weight_rate": 72,
+      "depth_scope_id": null
+    },
+    {
+      "id": "0449b1d2-fac1-42f1-9a78-17a1151339f0",
+      "area_id": "62c80207-ee85-4453-9779-d1733ea9e3f6",
+      "boundary": null,
+      "scene_path": "/area/TW/Zengwen Reservoir",
+      "species_id": "2c58cad3-ecdc-45e1-89fe-f5e3fbceba1e",
+      "weight_rate": 68,
+      "depth_scope_id": null
+    },
+    {
+      "id": "cec3d44e-b8a1-4eac-a9e1-c99e6eec5e6e",
+      "area_id": "62c80207-ee85-4453-9779-d1733ea9e3f6",
+      "boundary": null,
+      "scene_path": "/area/TW/Zengwen Reservoir",
+      "species_id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "b3e2bad0-657b-40d1-bf18-31a7328ae7cd",
+      "area_id": "f738f2f7-25bd-4595-9151-fbc445e0637e",
+      "boundary": null,
+      "scene_path": "/area/TW/Orchid Island",
+      "species_id": "503f34e9-018b-4d77-b087-1dfe6aa7d3a9",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "13ce940d-58ca-4816-8a05-0edee5858774",
+      "area_id": "f738f2f7-25bd-4595-9151-fbc445e0637e",
+      "boundary": null,
+      "scene_path": "/area/TW/Orchid Island",
+      "species_id": "534457a2-1062-401d-bc56-80ff1f89b4af",
+      "weight_rate": 96,
+      "depth_scope_id": null
+    },
+    {
+      "id": "773e3356-a1d6-4b99-b77a-7dd6e55435c7",
+      "area_id": "f738f2f7-25bd-4595-9151-fbc445e0637e",
+      "boundary": null,
+      "scene_path": "/area/TW/Orchid Island",
+      "species_id": "c42e7665-cbc4-4b96-9017-3bedee7fa9af",
+      "weight_rate": 92,
+      "depth_scope_id": null
+    },
+    {
+      "id": "364029fd-71ad-4888-aadf-f529253bfadd",
+      "area_id": "f738f2f7-25bd-4595-9151-fbc445e0637e",
+      "boundary": null,
+      "scene_path": "/area/TW/Orchid Island",
+      "species_id": "9a2d7a13-ff94-4ef3-b2e2-3e25407c35c2",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "92787dfd-7036-48b8-9717-b8684e2f5360",
+      "area_id": "f738f2f7-25bd-4595-9151-fbc445e0637e",
+      "boundary": null,
+      "scene_path": "/area/TW/Orchid Island",
+      "species_id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+      "weight_rate": 84,
+      "depth_scope_id": null
+    },
+    {
+      "id": "9427c92b-bd26-4396-8524-fe023618792a",
+      "area_id": "f738f2f7-25bd-4595-9151-fbc445e0637e",
+      "boundary": null,
+      "scene_path": "/area/TW/Orchid Island",
+      "species_id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+      "weight_rate": 80,
+      "depth_scope_id": null
+    },
+    {
+      "id": "c44fb29e-b29a-43ba-9d87-29e25e309314",
+      "area_id": "f738f2f7-25bd-4595-9151-fbc445e0637e",
+      "boundary": null,
+      "scene_path": "/area/TW/Orchid Island",
+      "species_id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "199407ab-92ff-4b4f-8254-4c7647b9e284",
+      "area_id": "f738f2f7-25bd-4595-9151-fbc445e0637e",
+      "boundary": null,
+      "scene_path": "/area/TW/Orchid Island",
+      "species_id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+      "weight_rate": 72,
+      "depth_scope_id": null
+    },
+    {
+      "id": "7a5f940c-0d9d-4087-82a6-b6aec49f99b3",
+      "area_id": "f738f2f7-25bd-4595-9151-fbc445e0637e",
+      "boundary": null,
+      "scene_path": "/area/TW/Orchid Island",
+      "species_id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+      "weight_rate": 68,
+      "depth_scope_id": null
+    },
+    {
+      "id": "4188dd63-9e82-40da-a457-d51d2a9a4b84",
+      "area_id": "f738f2f7-25bd-4595-9151-fbc445e0637e",
+      "boundary": null,
+      "scene_path": "/area/TW/Orchid Island",
+      "species_id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    },
+    {
+      "id": "2c1a76f9-fb18-416c-9d46-44f6f877a85b",
+      "area_id": "7e4b8f1a-8d20-4422-a70d-e57a0d0bd906",
+      "boundary": null,
+      "scene_path": "/area/TW/Green Island",
+      "species_id": "503f34e9-018b-4d77-b087-1dfe6aa7d3a9",
+      "weight_rate": 100,
+      "depth_scope_id": null
+    },
+    {
+      "id": "9d7f5cb7-5805-4b5b-a697-3180e9550a0d",
+      "area_id": "7e4b8f1a-8d20-4422-a70d-e57a0d0bd906",
+      "boundary": null,
+      "scene_path": "/area/TW/Green Island",
+      "species_id": "534457a2-1062-401d-bc56-80ff1f89b4af",
+      "weight_rate": 96,
+      "depth_scope_id": null
+    },
+    {
+      "id": "b431008d-5dad-4774-8eb3-d3454ee9677e",
+      "area_id": "7e4b8f1a-8d20-4422-a70d-e57a0d0bd906",
+      "boundary": null,
+      "scene_path": "/area/TW/Green Island",
+      "species_id": "c56bded0-ec60-436d-9638-ab8f65de8a80",
+      "weight_rate": 92,
+      "depth_scope_id": null
+    },
+    {
+      "id": "b72fa481-495f-45bf-af15-7515953bed0b",
+      "area_id": "7e4b8f1a-8d20-4422-a70d-e57a0d0bd906",
+      "boundary": null,
+      "scene_path": "/area/TW/Green Island",
+      "species_id": "c42e7665-cbc4-4b96-9017-3bedee7fa9af",
+      "weight_rate": 88,
+      "depth_scope_id": null
+    },
+    {
+      "id": "66453cc3-1583-49ce-9f86-fdd8391a3d1d",
+      "area_id": "7e4b8f1a-8d20-4422-a70d-e57a0d0bd906",
+      "boundary": null,
+      "scene_path": "/area/TW/Green Island",
+      "species_id": "9a2d7a13-ff94-4ef3-b2e2-3e25407c35c2",
+      "weight_rate": 84,
+      "depth_scope_id": null
+    },
+    {
+      "id": "b8cc7299-28b5-4986-b2c2-f8430820a9a7",
+      "area_id": "7e4b8f1a-8d20-4422-a70d-e57a0d0bd906",
+      "boundary": null,
+      "scene_path": "/area/TW/Green Island",
+      "species_id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+      "weight_rate": 80,
+      "depth_scope_id": null
+    },
+    {
+      "id": "805d1244-f52a-4993-9ad7-f336d216adae",
+      "area_id": "7e4b8f1a-8d20-4422-a70d-e57a0d0bd906",
+      "boundary": null,
+      "scene_path": "/area/TW/Green Island",
+      "species_id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+      "weight_rate": 76,
+      "depth_scope_id": null
+    },
+    {
+      "id": "75c23846-1e7e-47e0-a143-72cea318b35e",
+      "area_id": "7e4b8f1a-8d20-4422-a70d-e57a0d0bd906",
+      "boundary": null,
+      "scene_path": "/area/TW/Green Island",
+      "species_id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+      "weight_rate": 72,
+      "depth_scope_id": null
+    },
+    {
+      "id": "782ee35f-b47b-4fc1-9d49-fc458bc8fd1d",
+      "area_id": "7e4b8f1a-8d20-4422-a70d-e57a0d0bd906",
+      "boundary": null,
+      "scene_path": "/area/TW/Green Island",
+      "species_id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+      "weight_rate": 68,
+      "depth_scope_id": null
+    },
+    {
+      "id": "7dc2a233-248f-41ac-8b03-00f751e35d37",
+      "area_id": "7e4b8f1a-8d20-4422-a70d-e57a0d0bd906",
+      "boundary": null,
+      "scene_path": "/area/TW/Green Island",
+      "species_id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+      "weight_rate": 64,
+      "depth_scope_id": null
+    }
+  ],
+  "vault_remaining": 0
+}

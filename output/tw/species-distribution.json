@@ -1,0 +1,626 @@
+[
+  {
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+    "name": "Common carp",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "species_id": "18506333-0d67-482c-891e-09dd7f4ec657",
+    "name": "Grass carp",
+    "weight_rate": 96
+  },
+  {
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "species_id": "f9a0802a-b709-4019-902d-ce2ba7954edf",
+    "name": "Silver carp",
+    "weight_rate": 92
+  },
+  {
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "species_id": "0708d77b-603b-4d83-a195-b13f4c8265ef",
+    "name": "Bighead carp",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+    "name": "Goldfish",
+    "weight_rate": 84
+  },
+  {
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "species_id": "cf6652ef-571d-4006-8ae0-1718ca4f2e79",
+    "name": "Culter alburnus",
+    "weight_rate": 80
+  },
+  {
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "species_id": "2c58cad3-ecdc-45e1-89fe-f5e3fbceba1e",
+    "name": "Sharpbelly",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "species_id": "9250823f-6f99-47ff-9179-8b6bdacdca20",
+    "name": "Opsariichthys pachycephalus",
+    "weight_rate": 72
+  },
+  {
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "species_id": "42fcf97a-0fc9-4ee5-9138-6a84795174c6",
+    "name": "Candidia barbata",
+    "weight_rate": 68
+  },
+  {
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "species_id": "75048781-12a9-4412-a788-f262ee89ce67",
+    "name": "Giant mottled eel",
+    "weight_rate": 64
+  },
+  {
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "species_id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+    "name": "Mozambique tilapia",
+    "weight_rate": 60
+  },
+  {
+    "scene_path": "/area/TW/Zengwen Reservoir",
+    "species_id": "0708d77b-603b-4d83-a195-b13f4c8265ef",
+    "name": "Bighead carp",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/TW/Zengwen Reservoir",
+    "species_id": "18506333-0d67-482c-891e-09dd7f4ec657",
+    "name": "Grass carp",
+    "weight_rate": 96
+  },
+  {
+    "scene_path": "/area/TW/Zengwen Reservoir",
+    "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+    "name": "Common carp",
+    "weight_rate": 92
+  },
+  {
+    "scene_path": "/area/TW/Zengwen Reservoir",
+    "species_id": "cf6652ef-571d-4006-8ae0-1718ca4f2e79",
+    "name": "Culter alburnus",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/TW/Zengwen Reservoir",
+    "species_id": "de6080e8-811e-48a2-afb3-f6dce7c80c76",
+    "name": "Wuchang bream",
+    "weight_rate": 84
+  },
+  {
+    "scene_path": "/area/TW/Zengwen Reservoir",
+    "species_id": "f9a0802a-b709-4019-902d-ce2ba7954edf",
+    "name": "Silver carp",
+    "weight_rate": 80
+  },
+  {
+    "scene_path": "/area/TW/Zengwen Reservoir",
+    "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+    "name": "Goldfish",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/TW/Zengwen Reservoir",
+    "species_id": "48b0186a-0a73-4e28-8d57-31b05abf2b53",
+    "name": "Spinibarbus hollandi",
+    "weight_rate": 72
+  },
+  {
+    "scene_path": "/area/TW/Zengwen Reservoir",
+    "species_id": "2c58cad3-ecdc-45e1-89fe-f5e3fbceba1e",
+    "name": "Sharpbelly",
+    "weight_rate": 68
+  },
+  {
+    "scene_path": "/area/TW/Zengwen Reservoir",
+    "species_id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+    "name": "Mozambique tilapia",
+    "weight_rate": 64
+  },
+  {
+    "scene_path": "/area/TW/Feitsui Reservoir",
+    "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+    "name": "Common carp",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/TW/Feitsui Reservoir",
+    "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+    "name": "Goldfish",
+    "weight_rate": 96
+  },
+  {
+    "scene_path": "/area/TW/Feitsui Reservoir",
+    "species_id": "590f06e5-e62c-4db9-bd44-b092b3754968",
+    "name": "Japanese white crucian carp",
+    "weight_rate": 92
+  },
+  {
+    "scene_path": "/area/TW/Feitsui Reservoir",
+    "species_id": "10787820-62cd-4365-aa5b-7d1cae8725b3",
+    "name": "Barbel steed",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/TW/Feitsui Reservoir",
+    "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+    "name": "Amur catfish",
+    "weight_rate": 84
+  },
+  {
+    "scene_path": "/area/TW/Feitsui Reservoir",
+    "species_id": "3497a3db-2889-4b5d-8cd9-d573e1ddce78",
+    "name": "Acrossocheilus paradoxus",
+    "weight_rate": 80
+  },
+  {
+    "scene_path": "/area/TW/Feitsui Reservoir",
+    "species_id": "2b5520db-272e-44d1-8e4e-124483a67592",
+    "name": "Taiwan shoveljaw carp",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/TW/Feitsui Reservoir",
+    "species_id": "48b0186a-0a73-4e28-8d57-31b05abf2b53",
+    "name": "Spinibarbus hollandi",
+    "weight_rate": 72
+  },
+  {
+    "scene_path": "/area/TW/Feitsui Reservoir",
+    "species_id": "2c58cad3-ecdc-45e1-89fe-f5e3fbceba1e",
+    "name": "Sharpbelly",
+    "weight_rate": 68
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "bcf82d83-f79d-4882-8400-845fdbb57319",
+    "name": "Flathead grey mullet",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+    "name": "Blackhead seabream",
+    "weight_rate": 96
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "2b226d65-9d59-44f9-b843-0ec17fcc850a",
+    "name": "Yellowfin seabream",
+    "weight_rate": 92
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "bd61dd7d-f24f-47e1-952a-cafebaf38118",
+    "name": "Japanese eel",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "1e94a59b-c1c2-4129-977d-4da206a9d641",
+    "name": "Common silverbiddy",
+    "weight_rate": 84
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "589522dc-0125-49b6-b2dd-608a73fbea00",
+    "name": "Silver sillago",
+    "weight_rate": 80
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "33ff3a55-57a2-4ea0-8213-5ffe6fe83cd0",
+    "name": "Opsariichthys evolans",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "3497a3db-2889-4b5d-8cd9-d573e1ddce78",
+    "name": "Acrossocheilus paradoxus",
+    "weight_rate": 72
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "2b5520db-272e-44d1-8e4e-124483a67592",
+    "name": "Taiwan shoveljaw carp",
+    "weight_rate": 68
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "42fcf97a-0fc9-4ee5-9138-6a84795174c6",
+    "name": "Candidia barbata",
+    "weight_rate": 64
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+    "name": "Common carp",
+    "weight_rate": 60
+  },
+  {
+    "scene_path": "/area/TW/Tamsui River",
+    "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+    "name": "Goldfish",
+    "weight_rate": 56
+  },
+  {
+    "scene_path": "/area/TW/Zhuoshui River",
+    "species_id": "2b5520db-272e-44d1-8e4e-124483a67592",
+    "name": "Taiwan shoveljaw carp",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/TW/Zhuoshui River",
+    "species_id": "3497a3db-2889-4b5d-8cd9-d573e1ddce78",
+    "name": "Acrossocheilus paradoxus",
+    "weight_rate": 96
+  },
+  {
+    "scene_path": "/area/TW/Zhuoshui River",
+    "species_id": "9250823f-6f99-47ff-9179-8b6bdacdca20",
+    "name": "Opsariichthys pachycephalus",
+    "weight_rate": 92
+  },
+  {
+    "scene_path": "/area/TW/Zhuoshui River",
+    "species_id": "42fcf97a-0fc9-4ee5-9138-6a84795174c6",
+    "name": "Candidia barbata",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/TW/Zhuoshui River",
+    "species_id": "38fa780c-f61a-42d2-919b-a25b6232725d",
+    "name": "Rhinogobius candidianus",
+    "weight_rate": 84
+  },
+  {
+    "scene_path": "/area/TW/Zhuoshui River",
+    "species_id": "48b0186a-0a73-4e28-8d57-31b05abf2b53",
+    "name": "Spinibarbus hollandi",
+    "weight_rate": 80
+  },
+  {
+    "scene_path": "/area/TW/Zhuoshui River",
+    "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+    "name": "Common carp",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/TW/Zhuoshui River",
+    "species_id": "6e98c402-cd60-47b1-a1ca-842d8ebba8dc",
+    "name": "Goldfish",
+    "weight_rate": 72
+  },
+  {
+    "scene_path": "/area/TW/Zhuoshui River",
+    "species_id": "75048781-12a9-4412-a788-f262ee89ce67",
+    "name": "Giant mottled eel",
+    "weight_rate": 68
+  },
+  {
+    "scene_path": "/area/TW/Zhuoshui River",
+    "species_id": "2ad80845-172a-4852-b133-46732feb0c95",
+    "name": "Amur catfish",
+    "weight_rate": 64
+  },
+  {
+    "scene_path": "/area/TW/Zhuoshui River",
+    "species_id": "2c58cad3-ecdc-45e1-89fe-f5e3fbceba1e",
+    "name": "Sharpbelly",
+    "weight_rate": 60
+  },
+  {
+    "scene_path": "/area/TW/Gaoping River",
+    "species_id": "66aca830-faf4-4abe-aea4-9bc355d8bcc0",
+    "name": "Opsariichthys kaopingensis",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/TW/Gaoping River",
+    "species_id": "3d81d378-d321-467c-8097-bdf2d683a9b1",
+    "name": "Candidia pingtungensis",
+    "weight_rate": 96
+  },
+  {
+    "scene_path": "/area/TW/Gaoping River",
+    "species_id": "3497a3db-2889-4b5d-8cd9-d573e1ddce78",
+    "name": "Acrossocheilus paradoxus",
+    "weight_rate": 92
+  },
+  {
+    "scene_path": "/area/TW/Gaoping River",
+    "species_id": "2b5520db-272e-44d1-8e4e-124483a67592",
+    "name": "Taiwan shoveljaw carp",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/TW/Gaoping River",
+    "species_id": "48b0186a-0a73-4e28-8d57-31b05abf2b53",
+    "name": "Spinibarbus hollandi",
+    "weight_rate": 84
+  },
+  {
+    "scene_path": "/area/TW/Gaoping River",
+    "species_id": "75048781-12a9-4412-a788-f262ee89ce67",
+    "name": "Giant mottled eel",
+    "weight_rate": 80
+  },
+  {
+    "scene_path": "/area/TW/Gaoping River",
+    "species_id": "bd61dd7d-f24f-47e1-952a-cafebaf38118",
+    "name": "Japanese eel",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/TW/Gaoping River",
+    "species_id": "8da3e154-24be-4ddc-b643-599e1c3d3f2c",
+    "name": "Common carp",
+    "weight_rate": 72
+  },
+  {
+    "scene_path": "/area/TW/Gaoping River",
+    "species_id": "eaaeab1e-5e21-479e-aa06-16edea6297ae",
+    "name": "Mozambique tilapia",
+    "weight_rate": 68
+  },
+  {
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "species_id": "503f34e9-018b-4d77-b087-1dfe6aa7d3a9",
+    "name": "Mottled spinefoot",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "species_id": "ae0e1c03-e17e-46b1-b976-d8fe98a95bd7",
+    "name": "Largescale blackfish",
+    "weight_rate": 96
+  },
+  {
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "species_id": "c56bded0-ec60-436d-9638-ab8f65de8a80",
+    "name": "Girella leonina",
+    "weight_rate": 92
+  },
+  {
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "species_id": "534457a2-1062-401d-bc56-80ff1f89b4af",
+    "name": "Brown chub",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "species_id": "2b226d65-9d59-44f9-b843-0ec17fcc850a",
+    "name": "Yellowfin seabream",
+    "weight_rate": 84
+  },
+  {
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "species_id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+    "name": "Blackhead seabream",
+    "weight_rate": 80
+  },
+  {
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "species_id": "1e94a59b-c1c2-4129-977d-4da206a9d641",
+    "name": "Common silverbiddy",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "species_id": "589522dc-0125-49b6-b2dd-608a73fbea00",
+    "name": "Silver sillago",
+    "weight_rate": 72
+  },
+  {
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "species_id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+    "name": "Orange-spotted grouper",
+    "weight_rate": 68
+  },
+  {
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "species_id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+    "name": "Giant trevally",
+    "weight_rate": 64
+  },
+  {
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "species_id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+    "name": "Common bluestripe snapper",
+    "weight_rate": 60
+  },
+  {
+    "scene_path": "/area/TW/Green Island",
+    "species_id": "503f34e9-018b-4d77-b087-1dfe6aa7d3a9",
+    "name": "Mottled spinefoot",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/TW/Green Island",
+    "species_id": "534457a2-1062-401d-bc56-80ff1f89b4af",
+    "name": "Brown chub",
+    "weight_rate": 96
+  },
+  {
+    "scene_path": "/area/TW/Green Island",
+    "species_id": "c56bded0-ec60-436d-9638-ab8f65de8a80",
+    "name": "Girella leonina",
+    "weight_rate": 92
+  },
+  {
+    "scene_path": "/area/TW/Green Island",
+    "species_id": "c42e7665-cbc4-4b96-9017-3bedee7fa9af",
+    "name": "Barred flagtail",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/TW/Green Island",
+    "species_id": "9a2d7a13-ff94-4ef3-b2e2-3e25407c35c2",
+    "name": "Taiwan sardinella",
+    "weight_rate": 84
+  },
+  {
+    "scene_path": "/area/TW/Green Island",
+    "species_id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+    "name": "Bluefin trevally",
+    "weight_rate": 80
+  },
+  {
+    "scene_path": "/area/TW/Green Island",
+    "species_id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+    "name": "Bigeye trevally",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/TW/Green Island",
+    "species_id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+    "name": "Giant trevally",
+    "weight_rate": 72
+  },
+  {
+    "scene_path": "/area/TW/Green Island",
+    "species_id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+    "name": "Brown-marbled grouper",
+    "weight_rate": 68
+  },
+  {
+    "scene_path": "/area/TW/Green Island",
+    "species_id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+    "name": "Common bluestripe snapper",
+    "weight_rate": 64
+  },
+  {
+    "scene_path": "/area/TW/Orchid Island",
+    "species_id": "503f34e9-018b-4d77-b087-1dfe6aa7d3a9",
+    "name": "Mottled spinefoot",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/TW/Orchid Island",
+    "species_id": "534457a2-1062-401d-bc56-80ff1f89b4af",
+    "name": "Brown chub",
+    "weight_rate": 96
+  },
+  {
+    "scene_path": "/area/TW/Orchid Island",
+    "species_id": "c42e7665-cbc4-4b96-9017-3bedee7fa9af",
+    "name": "Barred flagtail",
+    "weight_rate": 92
+  },
+  {
+    "scene_path": "/area/TW/Orchid Island",
+    "species_id": "9a2d7a13-ff94-4ef3-b2e2-3e25407c35c2",
+    "name": "Taiwan sardinella",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/TW/Orchid Island",
+    "species_id": "07ac0b71-f28c-4a61-8a28-c067a16e3229",
+    "name": "Bluefin trevally",
+    "weight_rate": 84
+  },
+  {
+    "scene_path": "/area/TW/Orchid Island",
+    "species_id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+    "name": "Bigeye trevally",
+    "weight_rate": 80
+  },
+  {
+    "scene_path": "/area/TW/Orchid Island",
+    "species_id": "b25b9059-569d-43f6-b34f-d339ed17062f",
+    "name": "Giant trevally",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/TW/Orchid Island",
+    "species_id": "ac55a366-8cd7-4938-8e34-c440a7a9a99b",
+    "name": "Leopard coralgrouper",
+    "weight_rate": 72
+  },
+  {
+    "scene_path": "/area/TW/Orchid Island",
+    "species_id": "4cbb7127-f8db-45e6-a0d5-731a077a820c",
+    "name": "Brown-marbled grouper",
+    "weight_rate": 68
+  },
+  {
+    "scene_path": "/area/TW/Orchid Island",
+    "species_id": "69ea00a9-8b75-4096-8340-8a5c01994f31",
+    "name": "Common bluestripe snapper",
+    "weight_rate": 64
+  },
+  {
+    "scene_path": "/area/TW/Northeast Coast",
+    "species_id": "ae0e1c03-e17e-46b1-b976-d8fe98a95bd7",
+    "name": "Largescale blackfish",
+    "weight_rate": 100
+  },
+  {
+    "scene_path": "/area/TW/Northeast Coast",
+    "species_id": "c56bded0-ec60-436d-9638-ab8f65de8a80",
+    "name": "Girella leonina",
+    "weight_rate": 96
+  },
+  {
+    "scene_path": "/area/TW/Northeast Coast",
+    "species_id": "503f34e9-018b-4d77-b087-1dfe6aa7d3a9",
+    "name": "Mottled spinefoot",
+    "weight_rate": 92
+  },
+  {
+    "scene_path": "/area/TW/Northeast Coast",
+    "species_id": "534457a2-1062-401d-bc56-80ff1f89b4af",
+    "name": "Brown chub",
+    "weight_rate": 88
+  },
+  {
+    "scene_path": "/area/TW/Northeast Coast",
+    "species_id": "f8c588d0-d455-4b9a-9bba-f6f1a432f8f7",
+    "name": "Blackhead seabream",
+    "weight_rate": 84
+  },
+  {
+    "scene_path": "/area/TW/Northeast Coast",
+    "species_id": "c42e7665-cbc4-4b96-9017-3bedee7fa9af",
+    "name": "Barred flagtail",
+    "weight_rate": 80
+  },
+  {
+    "scene_path": "/area/TW/Northeast Coast",
+    "species_id": "9a2d7a13-ff94-4ef3-b2e2-3e25407c35c2",
+    "name": "Taiwan sardinella",
+    "weight_rate": 76
+  },
+  {
+    "scene_path": "/area/TW/Northeast Coast",
+    "species_id": "48ac1f1c-4555-4dda-a5cf-0131506bd8bd",
+    "name": "Red seabream",
+    "weight_rate": 72
+  },
+  {
+    "scene_path": "/area/TW/Northeast Coast",
+    "species_id": "bffd2dbd-9df0-4662-adef-7055bebfdfac",
+    "name": "Chub mackerel",
+    "weight_rate": 68
+  },
+  {
+    "scene_path": "/area/TW/Northeast Coast",
+    "species_id": "f0222b59-f2ca-4bf5-9dcb-4d4f957ab9d0",
+    "name": "Bigeye trevally",
+    "weight_rate": 64
+  },
+  {
+    "scene_path": "/area/TW/Northeast Coast",
+    "species_id": "804ffe7f-0547-46df-87c0-03945a6c481c",
+    "name": "Orange-spotted grouper",
+    "weight_rate": 60
+  }
+]

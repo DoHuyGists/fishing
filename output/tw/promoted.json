@@ -1,0 +1,146 @@
+[
+  {
+    "id": "2b5520db-272e-44d1-8e4e-124483a67592",
+    "name": "Taiwan shoveljaw carp",
+    "location": "TW",
+    "fish_type": "fresh_water",
+    "image": "/fish/TW/Taiwan-shoveljaw-carp.webp",
+    "scientific_name": "Onychostoma barbatulum"
+  },
+  {
+    "id": "3497a3db-2889-4b5d-8cd9-d573e1ddce78",
+    "name": "Acrossocheilus paradoxus",
+    "location": "TW",
+    "fish_type": "fresh_water",
+    "image": "/fish/TW/Acrossocheilus-paradoxus.webp",
+    "scientific_name": "Acrossocheilus paradoxus"
+  },
+  {
+    "id": "48b0186a-0a73-4e28-8d57-31b05abf2b53",
+    "name": "Spinibarbus hollandi",
+    "location": "TW",
+    "fish_type": "fresh_water",
+    "image": "/fish/TW/Spinibarbus-hollandi.webp",
+    "scientific_name": "Spinibarbus hollandi"
+  },
+  {
+    "id": "33ff3a55-57a2-4ea0-8213-5ffe6fe83cd0",
+    "name": "Opsariichthys evolans",
+    "location": "TW",
+    "fish_type": "fresh_water",
+    "image": "/fish/TW/Opsariichthys-evolans.webp",
+    "scientific_name": "Opsariichthys evolans"
+  },
+  {
+    "id": "9250823f-6f99-47ff-9179-8b6bdacdca20",
+    "name": "Opsariichthys pachycephalus",
+    "location": "TW",
+    "fish_type": "fresh_water",
+    "image": "/fish/TW/Opsariichthys-pachycephalus.webp",
+    "scientific_name": "Opsariichthys pachycephalus"
+  },
+  {
+    "id": "66aca830-faf4-4abe-aea4-9bc355d8bcc0",
+    "name": "Opsariichthys kaopingensis",
+    "location": "TW",
+    "fish_type": "fresh_water",
+    "image": "/fish/TW/Opsariichthys-kaopingensis.webp",
+    "scientific_name": "Opsariichthys kaopingensis"
+  },
+  {
+    "id": "42fcf97a-0fc9-4ee5-9138-6a84795174c6",
+    "name": "Candidia barbata",
+    "location": "TW",
+    "fish_type": "fresh_water",
+    "image": "/fish/TW/Candidia-barbata.webp",
+    "scientific_name": "Candidia barbata"
+  },
+  {
+    "id": "3d81d378-d321-467c-8097-bdf2d683a9b1",
+    "name": "Candidia pingtungensis",
+    "location": "TW",
+    "fish_type": "fresh_water",
+    "image": "/fish/TW/Candidia-pingtungensis.webp",
+    "scientific_name": "Candidia pingtungensis"
+  },
+  {
+    "id": "38fa780c-f61a-42d2-919b-a25b6232725d",
+    "name": "Rhinogobius candidianus",
+    "location": "TW",
+    "fish_type": "fresh_water",
+    "image": "/fish/TW/Rhinogobius-candidianus.webp",
+    "scientific_name": "Rhinogobius candidianus"
+  },
+  {
+    "id": "2c58cad3-ecdc-45e1-89fe-f5e3fbceba1e",
+    "name": "Sharpbelly",
+    "location": "TW",
+    "fish_type": "fresh_water",
+    "image": "/fish/TW/Sharpbelly.webp",
+    "scientific_name": "Hemiculter leucisculus"
+  },
+  {
+    "id": "503f34e9-018b-4d77-b087-1dfe6aa7d3a9",
+    "name": "Mottled spinefoot",
+    "location": "TW",
+    "fish_type": "salt_water",
+    "image": "/fish/TW/Mottled-spinefoot.webp",
+    "scientific_name": "Siganus fuscescens"
+  },
+  {
+    "id": "534457a2-1062-401d-bc56-80ff1f89b4af",
+    "name": "Brown chub",
+    "location": "TW",
+    "fish_type": "salt_water",
+    "image": "/fish/TW/Brown-chub.webp",
+    "scientific_name": "Kyphosus bigibbus"
+  },
+  {
+    "id": "ae0e1c03-e17e-46b1-b976-d8fe98a95bd7",
+    "name": "Largescale blackfish",
+    "location": "TW",
+    "fish_type": "salt_water",
+    "image": "/fish/TW/Largescale-blackfish.webp",
+    "scientific_name": "Girella punctata"
+  },
+  {
+    "id": "c56bded0-ec60-436d-9638-ab8f65de8a80",
+    "name": "Girella leonina",
+    "location": "TW",
+    "fish_type": "salt_water",
+    "image": "/fish/TW/Girella-leonina.webp",
+    "scientific_name": "Girella leonina"
+  },
+  {
+    "id": "c42e7665-cbc4-4b96-9017-3bedee7fa9af",
+    "name": "Barred flagtail",
+    "location": "TW",
+    "fish_type": "salt_water",
+    "image": "/fish/TW/Barred-flagtail.webp",
+    "scientific_name": "Kuhlia mugil"
+  },
+  {
+    "id": "1e94a59b-c1c2-4129-977d-4da206a9d641",
+    "name": "Common silverbiddy",
+    "location": "TW",
+    "fish_type": "salt_water",
+    "image": "/fish/TW/Common-silverbiddy.webp",
+    "scientific_name": "Gerres oyena"
+  },
+  {
+    "id": "2b226d65-9d59-44f9-b843-0ec17fcc850a",
+    "name": "Yellowfin seabream",
+    "location": "TW",
+    "fish_type": "salt_water",
+    "image": "/fish/TW/Yellowfin-seabream.webp",
+    "scientific_name": "Acanthopagrus latus"
+  },
+  {
+    "id": "9a2d7a13-ff94-4ef3-b2e2-3e25407c35c2",
+    "name": "Taiwan sardinella",
+    "location": "TW",
+    "fish_type": "salt_water",
+    "image": "/fish/TW/Taiwan-sardinella.webp",
+    "scientific_name": "Sardinella hualiensis"
+  }
+]

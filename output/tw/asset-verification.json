@@ -1,0 +1,1072 @@
+{
+  "assets": [
+    {
+      "file": "public/area/TW/Sun Moon Lake/dawn.webp",
+      "label": "Sun Moon Lake / dawn",
+      "area": "Sun Moon Lake",
+      "phase": "dawn",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 114.0904195678728,
+      "bytes": 281452
+    },
+    {
+      "file": "public/area/TW/Sun Moon Lake/day.webp",
+      "label": "Sun Moon Lake / day",
+      "area": "Sun Moon Lake",
+      "phase": "day",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 136.08458623092469,
+      "bytes": 412748
+    },
+    {
+      "file": "public/area/TW/Sun Moon Lake/dusk.webp",
+      "label": "Sun Moon Lake / dusk",
+      "area": "Sun Moon Lake",
+      "phase": "dusk",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 62.070922029043246,
+      "bytes": 273672
+    },
+    {
+      "file": "public/area/TW/Sun Moon Lake/night.webp",
+      "label": "Sun Moon Lake / night",
+      "area": "Sun Moon Lake",
+      "phase": "night",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 17.59316579001366,
+      "bytes": 115572
+    },
+    {
+      "file": "public/area/TW/Zengwen Reservoir/dawn.webp",
+      "label": "Zengwen Reservoir / dawn",
+      "area": "Zengwen Reservoir",
+      "phase": "dawn",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 106.76137854270121,
+      "bytes": 232966
+    },
+    {
+      "file": "public/area/TW/Zengwen Reservoir/day.webp",
+      "label": "Zengwen Reservoir / day",
+      "area": "Zengwen Reservoir",
+      "phase": "day",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 121.13893000039637,
+      "bytes": 378312
+    },
+    {
+      "file": "public/area/TW/Zengwen Reservoir/dusk.webp",
+      "label": "Zengwen Reservoir / dusk",
+      "area": "Zengwen Reservoir",
+      "phase": "dusk",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 65.41450984416086,
+      "bytes": 312720
+    },
+    {
+      "file": "public/area/TW/Zengwen Reservoir/night.webp",
+      "label": "Zengwen Reservoir / night",
+      "area": "Zengwen Reservoir",
+      "phase": "night",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 15.892168296245043,
+      "bytes": 136874
+    },
+    {
+      "file": "public/area/TW/Feitsui Reservoir/dawn.webp",
+      "label": "Feitsui Reservoir / dawn",
+      "area": "Feitsui Reservoir",
+      "phase": "dawn",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 104.0347219907413,
+      "bytes": 292142
+    },
+    {
+      "file": "public/area/TW/Feitsui Reservoir/day.webp",
+      "label": "Feitsui Reservoir / day",
+      "area": "Feitsui Reservoir",
+      "phase": "day",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 118.08693877366952,
+      "bytes": 431654
+    },
+    {
+      "file": "public/area/TW/Feitsui Reservoir/dusk.webp",
+      "label": "Feitsui Reservoir / dusk",
+      "area": "Feitsui Reservoir",
+      "phase": "dusk",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 65.6987461183473,
+      "bytes": 332648
+    },
+    {
+      "file": "public/area/TW/Feitsui Reservoir/night.webp",
+      "label": "Feitsui Reservoir / night",
+      "area": "Feitsui Reservoir",
+      "phase": "night",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 13.8607408558445,
+      "bytes": 170678
+    },
+    {
+      "file": "public/area/TW/Tamsui River/dawn.webp",
+      "label": "Tamsui River / dawn",
+      "area": "Tamsui River",
+      "phase": "dawn",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 132.55605580064127,
+      "bytes": 202072
+    },
+    {
+      "file": "public/area/TW/Tamsui River/day.webp",
+      "label": "Tamsui River / day",
+      "area": "Tamsui River",
+      "phase": "day",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 141.90403031684372,
+      "bytes": 266308
+    },
+    {
+      "file": "public/area/TW/Tamsui River/dusk.webp",
+      "label": "Tamsui River / dusk",
+      "area": "Tamsui River",
+      "phase": "dusk",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 82.36945216278497,
+      "bytes": 280724
+    },
+    {
+      "file": "public/area/TW/Tamsui River/night.webp",
+      "label": "Tamsui River / night",
+      "area": "Tamsui River",
+      "phase": "night",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 14.35226816333209,
+      "bytes": 101466
+    },
+    {
+      "file": "public/area/TW/Zhuoshui River/dawn.webp",
+      "label": "Zhuoshui River / dawn",
+      "area": "Zhuoshui River",
+      "phase": "dawn",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 122.51553593904569,
+      "bytes": 272054
+    },
+    {
+      "file": "public/area/TW/Zhuoshui River/day.webp",
+      "label": "Zhuoshui River / day",
+      "area": "Zhuoshui River",
+      "phase": "day",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 139.43443713220097,
+      "bytes": 324950
+    },
+    {
+      "file": "public/area/TW/Zhuoshui River/dusk.webp",
+      "label": "Zhuoshui River / dusk",
+      "area": "Zhuoshui River",
+      "phase": "dusk",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 74.96078915085641,
+      "bytes": 301166
+    },
+    {
+      "file": "public/area/TW/Zhuoshui River/night.webp",
+      "label": "Zhuoshui River / night",
+      "area": "Zhuoshui River",
+      "phase": "night",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 18.612869534193468,
+      "bytes": 154004
+    },
+    {
+      "file": "public/area/TW/Gaoping River/dawn.webp",
+      "label": "Gaoping River / dawn",
+      "area": "Gaoping River",
+      "phase": "dawn",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 103.45115198609935,
+      "bytes": 293382
+    },
+    {
+      "file": "public/area/TW/Gaoping River/day.webp",
+      "label": "Gaoping River / day",
+      "area": "Gaoping River",
+      "phase": "day",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 118.72124987740102,
+      "bytes": 455326
+    },
+    {
+      "file": "public/area/TW/Gaoping River/dusk.webp",
+      "label": "Gaoping River / dusk",
+      "area": "Gaoping River",
+      "phase": "dusk",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 62.62424823645607,
+      "bytes": 340046
+    },
+    {
+      "file": "public/area/TW/Gaoping River/night.webp",
+      "label": "Gaoping River / night",
+      "area": "Gaoping River",
+      "phase": "night",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 15.042202993229479,
+      "bytes": 163534
+    },
+    {
+      "file": "public/area/TW/Penghu Archipelago/dawn.webp",
+      "label": "Penghu Archipelago / dawn",
+      "area": "Penghu Archipelago",
+      "phase": "dawn",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 132.82207124486223,
+      "bytes": 238260
+    },
+    {
+      "file": "public/area/TW/Penghu Archipelago/day.webp",
+      "label": "Penghu Archipelago / day",
+      "area": "Penghu Archipelago",
+      "phase": "day",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 135.12916442079947,
+      "bytes": 266872
+    },
+    {
+      "file": "public/area/TW/Penghu Archipelago/dusk.webp",
+      "label": "Penghu Archipelago / dusk",
+      "area": "Penghu Archipelago",
+      "phase": "dusk",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 78.9039965919546,
+      "bytes": 263670
+    },
+    {
+      "file": "public/area/TW/Penghu Archipelago/night.webp",
+      "label": "Penghu Archipelago / night",
+      "area": "Penghu Archipelago",
+      "phase": "night",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 16.67847044534845,
+      "bytes": 133604
+    },
+    {
+      "file": "public/area/TW/Green Island/dawn.webp",
+      "label": "Green Island / dawn",
+      "area": "Green Island",
+      "phase": "dawn",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 118.44632711205436,
+      "bytes": 261568
+    },
+    {
+      "file": "public/area/TW/Green Island/day.webp",
+      "label": "Green Island / day",
+      "area": "Green Island",
+      "phase": "day",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 120.58103522497318,
+      "bytes": 335796
+    },
+    {
+      "file": "public/area/TW/Green Island/dusk.webp",
+      "label": "Green Island / dusk",
+      "area": "Green Island",
+      "phase": "dusk",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 73.31017796722115,
+      "bytes": 327134
+    },
+    {
+      "file": "public/area/TW/Green Island/night.webp",
+      "label": "Green Island / night",
+      "area": "Green Island",
+      "phase": "night",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 12.904726558718826,
+      "bytes": 129660
+    },
+    {
+      "file": "public/area/TW/Orchid Island/dawn.webp",
+      "label": "Orchid Island / dawn",
+      "area": "Orchid Island",
+      "phase": "dawn",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 117.56016085926125,
+      "bytes": 301054
+    },
+    {
+      "file": "public/area/TW/Orchid Island/day.webp",
+      "label": "Orchid Island / day",
+      "area": "Orchid Island",
+      "phase": "day",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 119.63226068845404,
+      "bytes": 364034
+    },
+    {
+      "file": "public/area/TW/Orchid Island/dusk.webp",
+      "label": "Orchid Island / dusk",
+      "area": "Orchid Island",
+      "phase": "dusk",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 64.3034598366537,
+      "bytes": 308102
+    },
+    {
+      "file": "public/area/TW/Orchid Island/night.webp",
+      "label": "Orchid Island / night",
+      "area": "Orchid Island",
+      "phase": "night",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 14.392699759870451,
+      "bytes": 147056
+    },
+    {
+      "file": "public/area/TW/Northeast Coast/dawn.webp",
+      "label": "Northeast Coast / dawn",
+      "area": "Northeast Coast",
+      "phase": "dawn",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 122.72949830515249,
+      "bytes": 237436
+    },
+    {
+      "file": "public/area/TW/Northeast Coast/day.webp",
+      "label": "Northeast Coast / day",
+      "area": "Northeast Coast",
+      "phase": "day",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 128.53175636059908,
+      "bytes": 336426
+    },
+    {
+      "file": "public/area/TW/Northeast Coast/dusk.webp",
+      "label": "Northeast Coast / dusk",
+      "area": "Northeast Coast",
+      "phase": "dusk",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 67.5317573212919,
+      "bytes": 284672
+    },
+    {
+      "file": "public/area/TW/Northeast Coast/night.webp",
+      "label": "Northeast Coast / night",
+      "area": "Northeast Coast",
+      "phase": "night",
+      "type": "area",
+      "width": 1664,
+      "height": 936,
+      "transparent": 0,
+      "opaque": 1557504,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 1663,
+        "maxY": 935
+      },
+      "luminance": 13.478069351080896,
+      "bytes": 140394
+    },
+    {
+      "file": "public/fish/TW/Taiwan-shoveljaw-carp.webp",
+      "label": "Taiwan shoveljaw carp",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 1076442,
+      "opaque": 467990,
+      "bounds": {
+        "minX": 33,
+        "minY": 183,
+        "maxX": 1646,
+        "maxY": 769
+      },
+      "luminance": 41.24876993625696,
+      "bytes": 266944
+    },
+    {
+      "file": "public/fish/TW/Acrossocheilus-paradoxus.webp",
+      "label": "Acrossocheilus paradoxus",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 1181662,
+      "opaque": 370698,
+      "bounds": {
+        "minX": 144,
+        "minY": 151,
+        "maxX": 1543,
+        "maxY": 735
+      },
+      "luminance": 37.88037829588974,
+      "bytes": 207528
+    },
+    {
+      "file": "public/fish/TW/Spinibarbus-hollandi.webp",
+      "label": "Spinibarbus hollandi",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 1017073,
+      "opaque": 521220,
+      "bounds": {
+        "minX": 48,
+        "minY": 108,
+        "maxX": 1644,
+        "maxY": 841
+      },
+      "luminance": 40.887251108688154,
+      "bytes": 344588
+    },
+    {
+      "file": "public/fish/TW/Opsariichthys-evolans.webp",
+      "label": "Opsariichthys evolans",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 1136751,
+      "opaque": 407951,
+      "bounds": {
+        "minX": 38,
+        "minY": 174,
+        "maxX": 1630,
+        "maxY": 765
+      },
+      "luminance": 39.63376907125853,
+      "bytes": 240408
+    },
+    {
+      "file": "public/fish/TW/Opsariichthys-pachycephalus.webp",
+      "label": "Opsariichthys pachycephalus",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 1063458,
+      "opaque": 474917,
+      "bounds": {
+        "minX": 24,
+        "minY": 176,
+        "maxX": 1654,
+        "maxY": 749
+      },
+      "luminance": 42.54465857800662,
+      "bytes": 286042
+    },
+    {
+      "file": "public/fish/TW/Opsariichthys-kaopingensis.webp",
+      "label": "Opsariichthys kaopingensis",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 1083139,
+      "opaque": 459126,
+      "bounds": {
+        "minX": 37,
+        "minY": 170,
+        "maxX": 1650,
+        "maxY": 750
+      },
+      "luminance": 41.71405803493136,
+      "bytes": 285616
+    },
+    {
+      "file": "public/fish/TW/Candidia-barbata.webp",
+      "label": "Candidia barbata",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 1138285,
+      "opaque": 392478,
+      "bounds": {
+        "minX": 49,
+        "minY": 191,
+        "maxX": 1638,
+        "maxY": 758
+      },
+      "luminance": 31.57474233609863,
+      "bytes": 274388
+    },
+    {
+      "file": "public/fish/TW/Candidia-pingtungensis.webp",
+      "label": "Candidia pingtungensis",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 1161622,
+      "opaque": 374849,
+      "bounds": {
+        "minX": 42,
+        "minY": 216,
+        "maxX": 1635,
+        "maxY": 738
+      },
+      "luminance": 32.483180515732656,
+      "bytes": 253454
+    },
+    {
+      "file": "public/fish/TW/Rhinogobius-candidianus.webp",
+      "label": "Rhinogobius candidianus",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 1047450,
+      "opaque": 492692,
+      "bounds": {
+        "minX": 30,
+        "minY": 185,
+        "maxX": 1642,
+        "maxY": 720
+      },
+      "luminance": 42.80233606233963,
+      "bytes": 313516
+    },
+    {
+      "file": "public/fish/TW/Sharpbelly.webp",
+      "label": "Sharpbelly",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 1186347,
+      "opaque": 350286,
+      "bounds": {
+        "minX": 59,
+        "minY": 226,
+        "maxX": 1620,
+        "maxY": 714
+      },
+      "luminance": 37.97006825414437,
+      "bytes": 215910
+    },
+    {
+      "file": "public/fish/TW/Mottled-spinefoot.webp",
+      "label": "Mottled spinefoot",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 831750,
+      "opaque": 699957,
+      "bounds": {
+        "minX": 42,
+        "minY": 77,
+        "maxX": 1630,
+        "maxY": 887
+      },
+      "luminance": 51.09149594114702,
+      "bytes": 394110
+    },
+    {
+      "file": "public/fish/TW/Brown-chub.webp",
+      "label": "Brown chub",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 855420,
+      "opaque": 681165,
+      "bounds": {
+        "minX": 49,
+        "minY": 74,
+        "maxX": 1642,
+        "maxY": 870
+      },
+      "luminance": 48.93045891635131,
+      "bytes": 401952
+    },
+    {
+      "file": "public/fish/TW/Largescale-blackfish.webp",
+      "label": "Largescale blackfish",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 786333,
+      "opaque": 740492,
+      "bounds": {
+        "minX": 65,
+        "minY": 112,
+        "maxX": 1632,
+        "maxY": 846
+      },
+      "luminance": 37.67713360972291,
+      "bytes": 398410
+    },
+    {
+      "file": "public/fish/TW/Girella-leonina.webp",
+      "label": "Girella leonina",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 878594,
+      "opaque": 666705,
+      "bounds": {
+        "minX": 60,
+        "minY": 108,
+        "maxX": 1628,
+        "maxY": 864
+      },
+      "luminance": 31.036479414718745,
+      "bytes": 361186
+    },
+    {
+      "file": "public/fish/TW/Barred-flagtail.webp",
+      "label": "Barred flagtail",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 964613,
+      "opaque": 572694,
+      "bounds": {
+        "minX": 33,
+        "minY": 118,
+        "maxX": 1639,
+        "maxY": 821
+      },
+      "luminance": 58.23594181755427,
+      "bytes": 330876
+    },
+    {
+      "file": "public/fish/TW/Common-silverbiddy.webp",
+      "label": "Common silverbiddy",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 844631,
+      "opaque": 681078,
+      "bounds": {
+        "minX": 31,
+        "minY": 12,
+        "maxX": 1641,
+        "maxY": 926
+      },
+      "luminance": 70.94116249787042,
+      "bytes": 393950
+    },
+    {
+      "file": "public/fish/TW/Yellowfin-seabream.webp",
+      "label": "Yellowfin seabream",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 813638,
+      "opaque": 714748,
+      "bounds": {
+        "minX": 39,
+        "minY": 27,
+        "maxX": 1632,
+        "maxY": 917
+      },
+      "luminance": 64.3848560035753,
+      "bytes": 467856
+    },
+    {
+      "file": "public/fish/TW/Taiwan-sardinella.webp",
+      "label": "Taiwan sardinella",
+      "type": "fish",
+      "width": 1672,
+      "height": 941,
+      "transparent": 1145582,
+      "opaque": 367314,
+      "bounds": {
+        "minX": 28,
+        "minY": 200,
+        "maxX": 1643,
+        "maxY": 738
+      },
+      "luminance": 33.5169344140791,
+      "bytes": 250766
+    }
+  ],
+  "total": 58,
+  "bytes": 16289708
+}

@@ -1,0 +1,312 @@
+[
+  {
+    "title": "Sun Moon Lake",
+    "location": {
+      "k": 25,
+      "lat": 23.86,
+      "lon": 120.91
+    },
+    "zone_code": "LAKES",
+    "scene": "Broad jade lake, small distant Lalu island, layered forested mountains, leafy branches framing upper corners, natural rock shore",
+    "country": "TW",
+    "timezone": "Asia/Taipei",
+    "scene_path": "/area/TW/Sun Moon Lake",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Zengwen Reservoir",
+    "location": {
+      "k": 25,
+      "lat": 23.26,
+      "lon": 120.54
+    },
+    "zone_code": "LAKES",
+    "scene": "Deep emerald reservoir winding between steep rugged subtropical forested mountains in southern Taiwan, pale sandstone shoreline corners, distant terraced slopes",
+    "country": "TW",
+    "timezone": "Asia/Taipei",
+    "scene_path": "/area/TW/Zengwen Reservoir",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Feitsui Reservoir",
+    "location": {
+      "k": 25,
+      "lat": 24.9,
+      "lon": 121.57
+    },
+    "zone_code": "LAKES",
+    "scene": "Quiet jade reservoir inlet in northern Taiwan, densely wooded rolling hills and tea plantations on distant slopes, mossy stone shore and ferns at lower corners",
+    "country": "TW",
+    "timezone": "Asia/Taipei",
+    "scene_path": "/area/TW/Feitsui Reservoir",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Tamsui River",
+    "location": {
+      "k": 25,
+      "lat": 25.16,
+      "lon": 121.43
+    },
+    "zone_code": "RIVERLANDS",
+    "scene": "Wide tidal Tamsui River estuary, mangrove bank at left, Guanyin mountain across water, distant low town waterfront, gray stones at bottom corners, open broad water",
+    "country": "TW",
+    "timezone": "Asia/Taipei",
+    "scene_path": "/area/TW/Tamsui River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Zhuoshui River",
+    "location": {
+      "k": 25,
+      "lat": 23.8,
+      "lon": 120.68
+    },
+    "zone_code": "RIVERLANDS",
+    "scene": "Broad sediment tinted gray green river pool in central Taiwan, gravel bars at edges, rounded cobble bank corners, distant foothills and vegetated opposite bank",
+    "country": "TW",
+    "timezone": "Asia/Taipei",
+    "scene_path": "/area/TW/Zhuoshui River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Gaoping River",
+    "location": {
+      "k": 25,
+      "lat": 22.85,
+      "lon": 120.62
+    },
+    "zone_code": "RIVERLANDS",
+    "scene": "Wide jade green river pool in southern Taiwan foothills, pale gravel shore at corners, dense subtropical trees opposite, rugged blue mountains beyond",
+    "country": "TW",
+    "timezone": "Asia/Taipei",
+    "scene_path": "/area/TW/Gaoping River",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Penghu Archipelago",
+    "location": {
+      "k": 25,
+      "lat": 23.6,
+      "lon": 119.56
+    },
+    "zone_code": "COASTAL",
+    "scene": "Sheltered turquoise sea bay, low dark basalt column headland at distant left, low flat Penghu islands on horizon, basalt rocks at bottom corners, no tall mountains",
+    "country": "TW",
+    "timezone": "Asia/Taipei",
+    "scene_path": "/area/TW/Penghu Archipelago",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Green Island",
+    "location": {
+      "k": 25,
+      "lat": 22.66,
+      "lon": 121.49
+    },
+    "zone_code": "COASTAL",
+    "scene": "Clear blue Pacific cove on Green Island Taiwan, black volcanic shoreline rocks, forested volcanic headland curving in from left, distant offshore rock and broad open water",
+    "country": "TW",
+    "timezone": "Asia/Taipei",
+    "scene_path": "/area/TW/Green Island",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Orchid Island",
+    "location": {
+      "k": 25,
+      "lat": 22.04,
+      "lon": 121.55
+    },
+    "zone_code": "COASTAL",
+    "scene": "Orchid Island Taiwan sheltered Pacific bay, dramatic lush green volcanic ridge and rugged dark sea stack at right distance, black volcanic rock shore corners, clear cobalt turquoise water",
+    "country": "TW",
+    "timezone": "Asia/Taipei",
+    "scene_path": "/area/TW/Orchid Island",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  },
+  {
+    "title": "Northeast Coast",
+    "location": {
+      "k": 25,
+      "lat": 25.11,
+      "lon": 121.92
+    },
+    "zone_code": "COASTAL",
+    "scene": "Northeast Taiwan rocky coast near Longdong, honey colored sandstone sea cliffs on left distance, low green headland across a calm blue bay, stratified sandstone shore at bottom corners",
+    "country": "TW",
+    "timezone": "Asia/Taipei",
+    "scene_path": "/area/TW/Northeast Coast",
+    "fishing_boundary": [
+      {
+        "x": 20,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 55
+      },
+      {
+        "x": 80,
+        "y": 73
+      },
+      {
+        "x": 20,
+        "y": 73
+      }
+    ]
+  }
+]

@@ -1,0 +1,170 @@
+{
+  "countries": [
+    {
+      "id": "93f4b964-a5b6-4d71-a633-380e96db1125",
+      "code": "TW",
+      "name": "Taiwan",
+      "location": {
+        "k": 19,
+        "lat": 23.7,
+        "lon": 121
+      },
+      "created_at": "2026-10-19T16:27:17.977402+00:00",
+      "updated_at": "2026-11-11T08:30:06.615154+00:00",
+      "information": "\"Môi trường tự nhiên của Taiwan: Môi trường thay đổi từ núi, cao nguyên và vùng khí hậu ôn đới đến các đồng bằng sông lớn, hồ, cửa sông và bờ biển dài. Cá nước ngọt gồm cá chép, cá rô, cá mè, cá da trơn và các loài bản địa theo lưu vực; vùng biển có cá tuyết, cá thu, cá trích, cá ngừ và cá rạn ở vùng ấm.\"",
+      "default_timezone": "Asia/Taipei"
+    }
+  ],
+  "zones": [
+    {
+      "id": "b51b10fd-1121-4a61-9381-4bb82f19572d",
+      "code": "COASTAL",
+      "name": "Vùng Ven Biển",
+      "created_at": "2026-10-05T09:32:51.047978+00:00",
+      "weather_id": "c45836ab-3851-424b-93b1-774e4fee0ea8",
+      "weather_seed": 1305353878833250300,
+      "weather_expires_at": "2026-12-09T02:32:00.074581+00:00",
+      "weather_updated_at": "2026-12-09T02:13:00.074581+00:00",
+      "weather_active_modifiers": []
+    },
+    {
+      "id": "1887d10c-fa6b-46c4-83a8-c971d0b57b41",
+      "code": "DEEP_SEA",
+      "name": "Vùng Biển Sâu",
+      "created_at": "2026-10-05T09:32:51.047978+00:00",
+      "weather_id": "f2786beb-a977-4e40-9df9-4595a13fd7ca",
+      "weather_seed": 6799858678164443000,
+      "weather_expires_at": "2026-12-09T02:36:00.092698+00:00",
+      "weather_updated_at": "2026-12-09T02:16:00.092698+00:00",
+      "weather_active_modifiers": [
+        {
+          "code": "CATCH_PROBABILITY",
+          "name": "Xác suất móc cá",
+          "unit": "PERCENT",
+          "value": -4.67
+        }
+      ]
+    },
+    {
+      "id": "66367be1-2ab7-4af4-9d56-8bb331d1979c",
+      "code": "RIVERLANDS",
+      "name": "Vùng Sông",
+      "created_at": "2026-10-05T09:32:51.047978+00:00",
+      "weather_id": "26166057-0753-4c1a-920f-885a85fac43d",
+      "weather_seed": 4311044898362380300,
+      "weather_expires_at": "2026-12-09T02:49:00.036815+00:00",
+      "weather_updated_at": "2026-12-09T02:20:00.036815+00:00",
+      "weather_active_modifiers": []
+    },
+    {
+      "id": "9f9d8ffb-7d20-442f-a691-7b0ce6b5685b",
+      "code": "JUNGLE",
+      "name": "Vùng Rừng Nhiệt Đới",
+      "created_at": "2026-10-05T09:32:51.047978+00:00",
+      "weather_id": "59788600-ecbc-42cb-b884-f63de94dbbc8",
+      "weather_seed": 8689045507288990000,
+      "weather_expires_at": "2026-12-09T02:37:00.060302+00:00",
+      "weather_updated_at": "2026-12-09T02:21:00.060302+00:00",
+      "weather_active_modifiers": []
+    },
+    {
+      "id": "6cb036b4-a191-4b2f-978d-2b91ec428cb6",
+      "code": "SWAMPLANDS",
+      "name": "Vùng Đầm Lầy",
+      "created_at": "2026-10-05T09:32:51.047978+00:00",
+      "weather_id": "f2786beb-a977-4e40-9df9-4595a13fd7ca",
+      "weather_seed": 6108887636570108000,
+      "weather_expires_at": "2026-12-09T02:41:00.046595+00:00",
+      "weather_updated_at": "2026-12-09T02:26:00.046595+00:00",
+      "weather_active_modifiers": []
+    },
+    {
+      "id": "51dfd247-35b5-4051-affb-ee3156ec4de6",
+      "code": "MYSTIC",
+      "name": "Vùng Huyền Bí",
+      "created_at": "2026-10-05T09:32:51.047978+00:00",
+      "weather_id": "ea81804a-6a2e-4a56-a4e9-f154f716a44f",
+      "weather_seed": 817033084295260200,
+      "weather_expires_at": "2026-12-09T02:45:00.05533+00:00",
+      "weather_updated_at": "2026-12-09T02:27:00.05533+00:00",
+      "weather_active_modifiers": [
+        {
+          "code": "DURABILITY",
+          "name": "Sức chịu lực căng của dây",
+          "unit": "PERCENT",
+          "value": -15
+        },
+        {
+          "code": "REEL_SPEED",
+          "name": "Tốc độ thu cá",
+          "unit": "PERCENT",
+          "value": -12.04
+        },
+        {
+          "code": "BURST_MULTIPLIER",
+          "name": "Cường độ cá giật",
+          "unit": "PERCENT",
+          "value": 25.06
+        }
+      ]
+    },
+    {
+      "id": "3dec270c-c9d9-4d7e-8dda-59872bda857e",
+      "code": "MOUNTAINS",
+      "name": "Vùng Núi",
+      "created_at": "2026-10-05T09:32:51.047978+00:00",
+      "weather_id": "75a45adf-7c27-401c-add2-b1b3af3cb09b",
+      "weather_seed": 9179224355828005000,
+      "weather_expires_at": "2026-12-09T02:45:00.074658+00:00",
+      "weather_updated_at": "2026-12-09T02:29:00.074658+00:00",
+      "weather_active_modifiers": []
+    },
+    {
+      "id": "75d3fd65-3255-40b3-9ba9-9de5486fbc35",
+      "code": "ICE",
+      "name": "Vùng Băng Giá",
+      "created_at": "2026-10-05T09:32:51.047978+00:00",
+      "weather_id": "976e1816-b747-4205-b1a3-d5bab4a94c0c",
+      "weather_seed": 6066905708588810000,
+      "weather_expires_at": "2026-12-09T02:46:00.032401+00:00",
+      "weather_updated_at": "2026-12-09T02:30:00.032401+00:00",
+      "weather_active_modifiers": [
+        {
+          "code": "FISH_STRENGTH",
+          "name": "Sức cá",
+          "unit": "PERCENT",
+          "value": 4.79
+        }
+      ]
+    },
+    {
+      "id": "a8c641b1-47b2-47d5-8f6a-66fb7d677c98",
+      "code": "VOLCANIC",
+      "name": "Vùng Núi Lửa",
+      "created_at": "2026-10-05T09:32:51.047978+00:00",
+      "weather_id": "75a45adf-7c27-401c-add2-b1b3af3cb09b",
+      "weather_seed": 3766132162216712000,
+      "weather_expires_at": "2026-12-09T02:51:00.032401+00:00",
+      "weather_updated_at": "2026-12-09T02:30:00.032401+00:00",
+      "weather_active_modifiers": [
+        {
+          "code": "FISH_STRENGTH",
+          "name": "Sức cá",
+          "unit": "PERCENT",
+          "value": 3.27
+        }
+      ]
+    },
+    {
+      "id": "fc317025-dc10-45de-9cac-27ad0add29f4",
+      "code": "LAKES",
+      "name": "Vùng Hồ",
+      "created_at": "2026-10-05T09:32:51.047978+00:00",
+      "weather_id": "59788600-ecbc-42cb-b884-f63de94dbbc8",
+      "weather_seed": 4759250975983426000,
+      "weather_expires_at": "2026-12-09T02:53:00.203764+00:00",
+      "weather_updated_at": "2026-12-09T02:31:00.203764+00:00",
+      "weather_active_modifiers": []
+    }
+  ]
+}

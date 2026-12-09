@@ -1,5 +1,11 @@
 # Area scene images
 
+## Taiwan content (2026-12-09)
+
+See [Taiwan fishing content](tw-content.md) for ten TW locations, four daily
+phases, species allocation, transparent portraits, guarded seed and validation.
+This batch defines 18 promotions, 25 shared species and 104 area memberships.
+
 ## India content (2026-12-07)
 
 See [India fishing content](in-content.md) for ten IN locations, four phase
